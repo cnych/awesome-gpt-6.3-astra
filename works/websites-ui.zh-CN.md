@@ -4,7 +4,7 @@
 
 网页、界面和前端。
 
-共 111 条。本页 111 条。
+共 112 条。本页 112 条。
 
 <table>
 <tr>
@@ -1031,6 +1031,15 @@ riotthand 用 GPT-6.3 Astra 制作，不用鼠标键盘，只用手和摄像头�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-2133587533187490072"></a>
+<a href="https://x.com/MikeTigger65/status/2133587533187490072"><img src="https://ai-radio.cc/assets/worlds/studio.webp" width="240" alt="Mike’s AI Radio 的 17 个声音世界"></a><br>
+<b><a href="https://x.com/MikeTigger65/status/2133587533187490072">Mike’s AI Radio 的 17 个声音世界</a></b><br>
+在用 GPT-6.3 Astra 重新设计的 ai-radio.cc 上，从重金属滚动到乡村音乐时，插画场景和试听片段会同步切换。<br>
+<sub>On ai-radio.cc, scrolling from heavy metal to country changes both the illustrated scene and the music preview in this GPT-6.3 Astra redesign.</sub><br>
+<a href="https://x.com/MikeTigger65">@MikeTigger65</a>
+<br><a href="https://x.com/MikeTigger65/status/2133587533187490072">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="clarapetramusic-454378"></a>
 <a href="https://x.com/clarapetramusic/status/2133759219606454378"><img src="https://pbs.twimg.com/media/HZyis2TXoAA3jeC.jpg" width="240" alt="音乐盒互动音乐视频"></a><br>
 <b><a href="https://x.com/clarapetramusic/status/2133759219606454378">音乐盒互动音乐视频</a></b><br>
@@ -1048,6 +1057,8 @@ riotthand 用 GPT-6.3 Astra 制作，不用鼠标键盘，只用手和摄像头�
 <a href="https://x.com/Jhon_Maurilio">@Jhon_Maurilio</a>
 <br><a href="https://x.com/Jhon_Maurilio/status/2133908262667837822">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yingchixia-394403"></a>
 <a href="https://x.com/yingchixia/status/2133831279892394403"><img src="https://pbs.twimg.com/media/HZzjzoda4AAgKfQ.jpg" width="240" alt="圣诞树贺卡网站"></a><br>
@@ -1057,8 +1068,6 @@ riotthand 用 GPT-6.3 Astra 制作，不用鼠标键盘，只用手和摄像头�
 <a href="https://x.com/yingchixia">@yingchixia</a>
 <br><a href="https://x.com/yingchixia/status/2133831279892394403">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="anovaceo-590417"></a>
 <a href="https://x.com/AnovaCEO/status/2134351231317590417"><img src="https://pbs.twimg.com/amplify_video_thumb/2134351188103405568/img/SDLCGkHjqEGvD1l2.jpg" width="240" alt="由 Astra 写脚本并做成的网站动画"></a><br>
@@ -1077,6 +1086,8 @@ riotthand 用 GPT-6.3 Astra 制作，不用鼠标键盘，只用手和摄像头�
 <a href="https://x.com/entropicEngine">@entropicEngine</a>
 <br><a href="https://x.com/entropicEngine/status/2134454062921724388">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="smardio-306919"></a>
 <a href="https://x.com/smardio/status/2134668519795306919"><img src="https://pbs.twimg.com/amplify_video_thumb/2134667199331934208/img/NX5l-lruSntmCETI.jpg" width="240" alt="大约 300 KB 的语音应用官网"></a><br>
@@ -1086,5 +1097,7 @@ riotthand 用 GPT-6.3 Astra 制作，不用鼠标键盘，只用手和摄像头�
 <a href="https://x.com/smardio">@smardio</a>
 <br><a href="https://x.com/smardio/status/2134668519795306919">原帖</a> · <a href="https://aecoo.co/">演示</a> · 2026-12-20
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

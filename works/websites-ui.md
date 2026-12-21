@@ -4,7 +4,7 @@
 
 Sites, interfaces, and front-end work.
 
-111 works. This page shows 111.
+112 works. This page shows 112.
 
 <table>
 <tr>
@@ -1031,6 +1031,15 @@ A walkable Chinese scroll scene called 鹤汀·琉璃宫, made while trying GPT-
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-2133587533187490072"></a>
+<a href="https://x.com/MikeTigger65/status/2133587533187490072"><img src="https://ai-radio.cc/assets/worlds/studio.webp" width="240" alt="Mike’s AI Radio — 17 sound worlds"></a><br>
+<b><a href="https://x.com/MikeTigger65/status/2133587533187490072">Mike’s AI Radio — 17 sound worlds</a></b><br>
+On ai-radio.cc, scrolling from heavy metal to country changes both the illustrated scene and the music preview in this GPT-6.3 Astra redesign.<br>
+<sub>在用 GPT-6.3 Astra 重新设计的 ai-radio.cc 上，从重金属滚动到乡村音乐时，插画场景和试听片段会同步切换。</sub><br>
+<a href="https://x.com/MikeTigger65">@MikeTigger65</a>
+<br><a href="https://x.com/MikeTigger65/status/2133587533187490072">Post</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="clarapetramusic-454378"></a>
 <a href="https://x.com/clarapetramusic/status/2133759219606454378"><img src="https://pbs.twimg.com/media/HZyis2TXoAA3jeC.jpg" width="240" alt="An interactive music video for a music box"></a><br>
 <b><a href="https://x.com/clarapetramusic/status/2133759219606454378">An interactive music video for a music box</a></b><br>
@@ -1048,6 +1057,8 @@ A Narnia fan website built with GPT-6.3 Astra where each scroll starts a scene w
 <a href="https://x.com/Jhon_Maurilio">@Jhon_Maurilio</a>
 <br><a href="https://x.com/Jhon_Maurilio/status/2133908262667837822">Post</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yingchixia-394403"></a>
 <a href="https://x.com/yingchixia/status/2133831279892394403"><img src="https://pbs.twimg.com/media/HZzjzoda4AAgKfQ.jpg" width="240" alt="A Christmas tree greeting card site"></a><br>
@@ -1057,8 +1068,6 @@ A Christmas tree website made with GPT Astra 6.3 where visitors can write a gree
 <a href="https://x.com/yingchixia">@yingchixia</a>
 <br><a href="https://x.com/yingchixia/status/2133831279892394403">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="anovaceo-590417"></a>
 <a href="https://x.com/AnovaCEO/status/2134351231317590417"><img src="https://pbs.twimg.com/amplify_video_thumb/2134351188103405568/img/SDLCGkHjqEGvD1l2.jpg" width="240" alt="A website animation scripted by Astra"></a><br>
@@ -1077,6 +1086,8 @@ A food tracker built with GPT-6.3 Astra where a flower bud blooms for each day f
 <a href="https://x.com/entropicEngine">@entropicEngine</a>
 <br><a href="https://x.com/entropicEngine/status/2134454062921724388">Post</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="smardio-306919"></a>
 <a href="https://x.com/smardio/status/2134668519795306919"><img src="https://pbs.twimg.com/amplify_video_thumb/2134667199331934208/img/NX5l-lruSntmCETI.jpg" width="240" alt="A voice-app site of about 300 KB"></a><br>
@@ -1086,5 +1097,7 @@ A redesigned site for the author's voice app, made with GPT-6.3 Astra at Max rea
 <a href="https://x.com/smardio">@smardio</a>
 <br><a href="https://x.com/smardio/status/2134668519795306919">Post</a> · <a href="https://aecoo.co/">Demo</a> · 2026-12-20
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
