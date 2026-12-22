@@ -4,9 +4,9 @@
 
 Games and other playable pieces.
 
-721 works. This page shows 120.
+717 works. This page shows 120.
 
-1 / 7 · [Next](games-2.md) · [简体中文](games.zh-CN.md)
+1 / 6 · [Next](games-2.md) · [简体中文](games.zh-CN.md)
 
 <table>
 <tr>
@@ -1127,15 +1127,6 @@ A Codex and Mapbox game with real-world terrain, switchable vehicles, teleportin
 <br><a href="https://x.com/PrtkYdv/status/2131494080849072141">Post</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
-<a id="dimillian-447560"></a>
-<a href="https://x.com/Dimillian/status/2135033572507447560"><img src="https://pbs.twimg.com/media/HaEpdW3X0AEkB08.jpg" width="240" alt="A game coming soon, made with Astra"></a><br>
-<b><a href="https://x.com/Dimillian/status/2135033572507447560">A game coming soon, made with Astra</a></b><br>
-Screenshots of a game the author says is coming soon and was made entirely with GPT-6.3 Astra. The post does not name the game.<br>
-<sub>作者贴出即将推出的游戏截图，并说整款游戏都由 GPT-6.3 Astra 做成。帖子没有写出游戏名字。</sub><br>
-<a href="https://x.com/Dimillian">@Dimillian</a>
-<br><a href="https://x.com/Dimillian/status/2135033572507447560">Post</a> · 2026-12-21
-</td>
-<td width="33%" valign="top">
 <a id="vib3coded-261602"></a>
 <a href="https://x.com/vib3coded/status/2132091411948261602"><img src="https://pbs.twimg.com/amplify_video_thumb/2132090638032101376/img/hOmkQrbnqiCzd_6Y.jpg" width="240" alt="A cozy 3D Japanese village at sunset"></a><br>
 <b><a href="https://x.com/vib3coded/status/2132091411948261602">A cozy 3D Japanese village at sunset</a></b><br>
@@ -1144,8 +1135,6 @@ A cozy 3D game set in a Japanese village at sunset with reflective water; the au
 <a href="https://x.com/vib3coded">@vib3coded</a>
 <br><a href="https://x.com/vib3coded/status/2132091411948261602">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="bennykokmusic-035043"></a>
 <a href="https://x.com/BennyKokMusic/status/2133925096914035043"><img src="https://pbs.twimg.com/amplify_video_thumb/2133922681972199424/img/kXlJxv0EXYbXAIqJ.jpg" width="240" alt="Sky Fall, a flying titan multiplayer game"></a><br>
@@ -1155,6 +1144,8 @@ Sky Fall, a browser multiplayer game inspired by Titanfall where the titan can f
 <a href="https://x.com/BennyKokMusic">@BennyKokMusic</a>
 <br><a href="https://x.com/BennyKokMusic/status/2133925096914035043">Post</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tr3x3r-722654"></a>
 <a href="https://x.com/TR3x3r/status/2134928177839722654"><img src="https://pbs.twimg.com/amplify_video_thumb/2134927415621107712/img/EYtKDwVL7rS1OWkT.jpg" width="240" alt="A co-op sailing sim"></a><br>
@@ -1173,7 +1164,17 @@ The docking scene from Interstellar rebuilt as a 3D game, with no external APIs 
 <a href="https://x.com/looper_in_time">@looper_in_time</a>
 <br><a href="https://x.com/looper_in_time/status/2132028190524621077">Post</a> · <a href="https://github.com/sepehr071/interstellar-tars">Demo</a> · 2026-12-13
 </td>
+<td width="33%" valign="top">
+<a id="looper-in-time-750960"></a>
+<a href="https://x.com/looper_in_time/status/2132014225790750960"><img src="https://pbs.twimg.com/amplify_video_thumb/2132013395599638528/img/Sbciscvl_3yY7uTN.jpg" width="240" alt="A sunflower-farm driving game, refined over many prompts"></a><br>
+<b><a href="https://x.com/looper_in_time/status/2132014225790750960">A sunflower-farm driving game, refined over many prompts</a></b><br>
+A 3D Three.js game of driving a car through a sunflower farm, made with code only; the author says it was improved over many more prompts.<br>
+<sub>一个 Three.js 的 3D 游戏，开车穿过向日葵农场，只用代码制作；作者说后来又用了很多轮提示改进。</sub><br>
+<a href="https://x.com/looper_in_time">@looper_in_time</a>
+<br><a href="https://x.com/looper_in_time/status/2132014225790750960">Post</a> · 2026-12-13
+<details><summary>Prompt</summary><p>create an satisfying game with 3d grapghic and three.js riding a car in a farm with lots of sundflower</p></details>
+</td>
 </tr>
 </table>
 
-1 / 7 · [Next](games-2.md) · [简体中文](games.zh-CN.md)
+1 / 6 · [Next](games-2.md) · [简体中文](games.zh-CN.md)

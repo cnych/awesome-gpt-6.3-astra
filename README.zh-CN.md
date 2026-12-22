@@ -182,7 +182,7 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 
 ### 游戏
 
-游戏和可玩的交互。 这里先列 9 条，共 721 条。
+游戏和可玩的交互。 这里先列 9 条，共 717 条。
 
 <table>
 <tr>
@@ -275,13 +275,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 721 条](works/games.zh-CN.md)
+[全部 717 条](works/games.zh-CN.md)
 
 <a id="3d-webgl"></a>
 
 ### 3D 与 WebGL
 
-三维场景、WebGL 和空间作品。 这里先列 9 条，共 742 条。
+三维场景、WebGL 和空间作品。 这里先列 9 条，共 740 条。
 
 <table>
 <tr>
@@ -373,13 +373,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 742 条](works/3d-webgl.zh-CN.md)
+[全部 740 条](works/3d-webgl.zh-CN.md)
 
 <a id="animation-video"></a>
 
 ### 动画与视频
 
-动画、影像和带声音的作品。 这里先列 9 条，共 1147 条。
+动画、影像和带声音的作品。 这里先列 9 条，共 1144 条。
 
 <table>
 <tr>
@@ -472,7 +472,7 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 1147 条](works/animation-video.zh-CN.md)
+[全部 1144 条](works/animation-video.zh-CN.md)
 
 <a id="dataviz"></a>
 
@@ -674,7 +674,7 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 
 ### 创意编程
 
-创意编程，以及没有更窄分类的代码作品。 这里先列 9 条，共 601 条。
+创意编程，以及没有更窄分类的代码作品。 这里先列 9 条，共 600 条。
 
 <table>
 <tr>
@@ -766,13 +766,13 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 601 条](works/creative-coding.zh-CN.md)
+[全部 600 条](works/creative-coding.zh-CN.md)
 
 <a id="use-cases"></a>
 
 ## 使用场景
 
-用这个模型讲清楚一件事：讲解、模拟、课程。 这里先列 9 条，共 58 条。
+用这个模型讲清楚一件事：讲解、模拟、课程。 这里先列 9 条，共 57 条。
 
 <table>
 <tr>
@@ -866,7 +866,7 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 58 条](works/use-cases.zh-CN.md)
+[全部 57 条](works/use-cases.zh-CN.md)
 
 <a id="prompts"></a>
 
@@ -1181,7 +1181,7 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 
 ## 对比
 
-同一任务、多个模型的对照。 这里先列 9 条，共 423 条。
+同一任务、多个模型的对照。 这里先列 9 条，共 422 条。
 
 <table>
 <tr>
@@ -1274,7 +1274,7 @@ GPT-6.3 Astra 在 KiCad 中按从 low 到 max 的每一档 effort 各设计一�
 </tr>
 </table>
 
-[全部 423 条](works/comparisons.zh-CN.md)
+[全部 422 条](works/comparisons.zh-CN.md)
 
 <a id="tools"></a>
 

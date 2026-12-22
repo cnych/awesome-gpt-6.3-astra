@@ -4,7 +4,7 @@
 
 A real task explained or simulated with the model.
 
-58 works. This page shows 58.
+57 works. This page shows 57.
 
 <table>
 <tr>
@@ -561,18 +561,5 @@ A science video of crystal growth made with GPT-6.3 Astra and Blender.<br>
 <a href="https://x.com/JewerlyYu">@JewerlyYu</a>
 <br><a href="https://x.com/JewerlyYu/status/2134985434006732930">Post</a> · 2026-12-21
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="peromicic-526101"></a>
-<a href="https://x.com/PeroMicic/status/2134955268840526101"><img src="https://i.ytimg.com/vi/2h0FJ4ApVd0/hqdefault.jpg" width="240" alt="A serious issue told with humor"></a><br>
-<b><a href="https://x.com/PeroMicic/status/2134955268840526101">A serious issue told with humor</a></b><br>
-A video the author says was made with GPT-6.3 Astra, presenting a serious issue with humor and a positive vision.<br>
-<sub>作者说用 GPT-6.3 Astra 做的视频，用幽默和积极的愿景讲一件严肃的事。</sub><br>
-<a href="https://x.com/PeroMicic">@PeroMicic</a>
-<br><a href="https://x.com/PeroMicic/status/2134955268840526101">Post</a> · <a href="https://youtu.be/2h0FJ4ApVd0">Demo</a> · 2026-12-21
-</td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

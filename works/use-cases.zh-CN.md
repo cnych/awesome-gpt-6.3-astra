@@ -4,7 +4,7 @@
 
 用这个模型讲清楚一件事：讲解、模拟、课程。
 
-共 58 条。本页 58 条。
+共 57 条。本页 57 条。
 
 <table>
 <tr>
@@ -561,18 +561,5 @@ Harambot 是一个开源的 3D 打印机器猴，由 Raspberry Pi 3 A+ 驱动，
 <a href="https://x.com/JewerlyYu">@JewerlyYu</a>
 <br><a href="https://x.com/JewerlyYu/status/2134985434006732930">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="peromicic-526101"></a>
-<a href="https://x.com/PeroMicic/status/2134955268840526101"><img src="https://i.ytimg.com/vi/2h0FJ4ApVd0/hqdefault.jpg" width="240" alt="用幽默讲一件严肃的事"></a><br>
-<b><a href="https://x.com/PeroMicic/status/2134955268840526101">用幽默讲一件严肃的事</a></b><br>
-作者说用 GPT-6.3 Astra 做的视频，用幽默和积极的愿景讲一件严肃的事。<br>
-<sub>A video the author says was made with GPT-6.3 Astra, presenting a serious issue with humor and a positive vision.</sub><br>
-<a href="https://x.com/PeroMicic">@PeroMicic</a>
-<br><a href="https://x.com/PeroMicic/status/2134955268840526101">原帖</a> · <a href="https://youtu.be/2h0FJ4ApVd0">演示</a> · 2026-12-21
-</td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

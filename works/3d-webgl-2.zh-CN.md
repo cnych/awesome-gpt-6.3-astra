@@ -4,7 +4,7 @@
 
 三维场景、WebGL 和空间作品。
 
-共 742 条。本页 120 条。
+共 740 条。本页 120 条。
 
 [上一页](3d-webgl.zh-CN.md) · 2 / 7 · [下一页](3d-webgl-3.zh-CN.md) · [English](3d-webgl-2.md)
 
@@ -893,15 +893,6 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <br><a href="https://x.com/lifeofc/status/2131867638330724851">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
-<a id="neviannn-914717"></a>
-<a href="https://x.com/neviannn/status/2134935336773914717"><img src="https://pbs.twimg.com/amplify_video_thumb/2134935065503076352/img/P6EH6eHie_AWAUoY.jpg" width="240" alt="在 Blender 里重建伦敦水晶宫"></a><br>
-<b><a href="https://x.com/neviannn/status/2134935336773914717">在 Blender 里重建伦敦水晶宫</a></b><br>
-用 GPT-6.3 Astra 四小时在 Blender 里重建的写实水晶宫，有铁拱、斯芬克斯，人群动作来自参考视频。<br>
-<sub>A photoreal Crystal Palace rebuilt in Blender in four hours with GPT-6.3 Astra, with iron arches, sphinxes and a crowd animated from reference video.</sub><br>
-<a href="https://x.com/neviannn">@neviannn</a>
-<br><a href="https://x.com/neviannn/status/2134935336773914717">原帖</a> · 2026-12-21
-</td>
-<td width="33%" valign="top">
 <a id="psythor-517224"></a>
 <a href="https://x.com/Psythor/status/2131533997901517224"><img src="https://pbs.twimg.com/amplify_video_thumb/2131533761971953666/img/NlnVTrWyPGFw5-2r.jpg" width="240" alt="超高档位跑一小时的 3D 作品"></a><br>
 <b><a href="https://x.com/Psythor/status/2131533997901517224">超高档位跑一小时的 3D 作品</a></b><br>
@@ -910,8 +901,6 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/Psythor">@Psythor</a>
 <br><a href="https://x.com/Psythor/status/2131533997901517224">原帖</a> · <a href="https://toys.jamesomalley.co.uk/conwayhall3d">演示</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="eliott-mogenet-310793"></a>
 <a href="https://x.com/eliott__mogenet/status/2131839966053310793"><img src="https://pbs.twimg.com/amplify_video_thumb/2131839771664134145/img/WSEOt5Q8OG0GjRNB.jpg" width="240" alt="三小时搭出的短片布景"></a><br>
@@ -921,6 +910,8 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/eliott__mogenet">@eliott__mogenet</a>
 <br><a href="https://x.com/eliott__mogenet/status/2131839966053310793">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="teddyaisi-985428"></a>
 <a href="https://x.com/teddyaisi/status/2134989767292985428"><img src="https://pbs.twimg.com/amplify_video_thumb/2134972119150985216/img/kHmdRWriScyqe-j0.jpg" width="240" alt="云上的天空船坞"></a><br>
@@ -939,8 +930,6 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/mvkaran">@mvkaran</a>
 <br><a href="https://x.com/mvkaran/status/2132087756163871139">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xjokker-778121"></a>
 <a href="https://x.com/0xJokker/status/2131550921586778121"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549369451114496/img/fvaF7PKxncDCowrY.jpg" width="240" alt="在 Blender 里复原的苏特罗浴场"></a><br>
@@ -950,6 +939,8 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/0xJokker">@0xJokker</a>
 <br><a href="https://x.com/0xJokker/status/2131550921586778121">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="fabriciocarraro-054874"></a>
 <a href="https://x.com/fabriciocarraro/status/2131807724883054874"><img src="https://pbs.twimg.com/amplify_video_thumb/2131807094005264385/img/wxgdFOSygYOMFzfG.jpg" width="240" alt="来回调整几小时的 Blender 模型"></a><br>
@@ -968,8 +959,6 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/krea_ai">@krea_ai</a>
 <br><a href="https://x.com/krea_ai/status/2132596725823271044">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="oiioii-ai-053253"></a>
 <a href="https://x.com/OiiOii_AI/status/2131710497494053253"><img src="https://pbs.twimg.com/amplify_video_thumb/2131710384608579584/img/JVrPFCi0RN-uI3nK.jpg" width="240" alt="纯代码构建的 3D 场景"></a><br>
@@ -979,6 +968,8 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/OiiOii_AI">@OiiOii_AI</a>
 <br><a href="https://x.com/OiiOii_AI/status/2131710497494053253">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="densitylucky-818924"></a>
 <p><em>无静帧预览</em></p>
@@ -997,8 +988,6 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/neetman3">@neetman3</a>
 <br><a href="https://x.com/neetman3/status/2131690568376045983">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ohmahahm-597351"></a>
 <a href="https://x.com/ohmahahm/status/2131714287475597351"><img src="https://pbs.twimg.com/amplify_video_thumb/2131714091400278016/img/1b6OIn8g9V8Q5Tru.jpg" width="240" alt="Three.js 版庆州世界 Draken 过山车"></a><br>
@@ -1008,6 +997,8 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/ohmahahm">@ohmahahm</a>
 <br><a href="https://x.com/ohmahahm/status/2131714287475597351">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shawnaukstak-151458"></a>
 <a href="https://x.com/ShawnAukstak/status/2134447061064151458"><img src="https://pbs.twimg.com/amplify_video_thumb/2134445520508649472/img/de2rK07TfE1oQOMl.jpg" width="240" alt="弗莱对高山：从高山的视角重做"></a><br>
@@ -1026,8 +1017,6 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/papertoplay">@papertoplay</a>
 <br><a href="https://x.com/papertoplay/status/2131886823366598800">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="theozguratillay-288838"></a>
 <a href="https://x.com/theozguratillay/status/2131676933444288838"><img src="https://pbs.twimg.com/media/HZU8uzSWAAAYhSi.jpg" width="240" alt="一个 0.9 MB HTML 文件里的 3D 场景"></a><br>
@@ -1037,6 +1026,8 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/theozguratillay">@theozguratillay</a>
 <br><a href="https://x.com/theozguratillay/status/2131676933444288838">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="wanxubo-786894"></a>
 <a href="https://x.com/wanxubo/status/2131665505706786894"><img src="https://pbs.twimg.com/amplify_video_thumb/2131664227161243648/img/9UrB2sEM3QrN7USX.jpg" width="240" alt="3D 兵马俑军阵"></a><br>
@@ -1055,8 +1046,6 @@ GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带�
 <a href="https://x.com/AlfinCodes">@AlfinCodes</a>
 <br><a href="https://x.com/AlfinCodes/status/2132090900004102496">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="gofelixpy-711477"></a>
 <a href="https://x.com/gofelixpy/status/2133934620483711477"><img src="https://pbs.twimg.com/amplify_video_thumb/2133930703637389312/img/9Y_Gurn0Cw2nbXGV.jpg" width="240" alt="Stormglass：WebGPU 北大西洋灯塔"></a><br>
@@ -1066,6 +1055,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/gofelixpy">@gofelixpy</a>
 <br><a href="https://x.com/gofelixpy/status/2133934620483711477">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="fangfu0830-819320"></a>
 <a href="https://x.com/fangfu0830/status/2131564409671819320"><img src="https://pbs.twimg.com/amplify_video_thumb/2131564157355085824/img/t60wOam_aiTA4rp8.jpg" width="240" alt="在 Blender 里复原苏特罗浴场"></a><br>
@@ -1084,8 +1075,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/nayuengin">@nayuengin</a>
 <br><a href="https://x.com/nayuengin/status/2131547081362100494">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mentor-239493"></a>
 <a href="https://x.com/Mentor/status/2131868180264239493"><img src="https://pbs.twimg.com/amplify_video_thumb/2131868078405570561/img/IHAAwroQ5Fw31jzf.jpg" width="240" alt="第一次让模型做 Blender 作品"></a><br>
@@ -1095,6 +1084,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/Mentor">@Mentor</a>
 <br><a href="https://x.com/Mentor/status/2131868180264239493">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="umorakk-424454"></a>
 <a href="https://x.com/umorakk/status/2132132536373424454"><img src="https://pbs.twimg.com/amplify_video_thumb/2132131609335754753/img/lxvTxM4KgLKXAc8P.jpg" width="240" alt="窗户钉满木板的老房子"></a><br>
@@ -1113,8 +1104,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/Dorianxxbt">@Dorianxxbt</a>
 <br><a href="https://x.com/Dorianxxbt/status/2131732938689524170">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lucian-03-494890"></a>
 <a href="https://x.com/lucian__03/status/2132041703020494890"><img src="https://pbs.twimg.com/amplify_video_thumb/2132041545981521920/img/Mys9j3ty64ma-Een.jpg" width="240" alt="Three.js 做的新款 MacBook Pro 广告"></a><br>
@@ -1127,6 +1116,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 맥북이 닫혀 있다가 펼쳐지고 부팅되고 실행되는
 3D 모션그래픽 HTML로</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="createdbyjannn-352253"></a>
 <a href="https://x.com/CreatedByJannn/status/2131536828914352253"><img src="https://pbs.twimg.com/amplify_video_thumb/2131536653109903360/img/KOTLcsfrqagB0ujt.jpg" width="240" alt="为 3D AI Studio 一次做成的广告"></a><br>
@@ -1145,8 +1136,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/norio">@norio</a>
 <br><a href="https://x.com/norio/status/2131716625984520539">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mdm420xx-024116"></a>
 <a href="https://x.com/mdm420xx/status/2131582541669024116"><img src="https://pbs.twimg.com/amplify_video_thumb/2131581924485517312/img/uY_9fWDc7i2zlZtR.jpg" width="240" alt="整段生成的水面反射场景"></a><br>
@@ -1156,6 +1145,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/mdm420xx">@mdm420xx</a>
 <br><a href="https://x.com/mdm420xx/status/2131582541669024116">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="thtbee-016084"></a>
 <a href="https://x.com/thtbee_/status/2131785765676016084"><img src="https://pbs.twimg.com/amplify_video_thumb/2131777120489836544/img/agBpVh0FdtD33T0S.jpg" width="240" alt="开场像科幻电影的 Three.js 作品"></a><br>
@@ -1173,6 +1164,15 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <sub>A 42-second house demo that implements an idea another author said they made with GPT-6.3 Astra; a demo link is attached.</sub><br>
 <a href="https://x.com/Jomolos">@Jomolos</a>
 <br><a href="https://x.com/Jomolos/status/2132000064843514346">原帖</a> · <a href="https://developers.openai.com/blog/architectural-visualization-with-astra">演示</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="vib3coded-072526"></a>
+<a href="https://x.com/vib3coded/status/2131563068262072526"><img src="https://pbs.twimg.com/amplify_video_thumb/2131562867207905280/img/szh3aE4dTJAAPJf2.jpg" width="240" alt="一艘日本船的场景"></a><br>
+<b><a href="https://x.com/vib3coded/status/2131563068262072526">一艘日本船的场景</a></b><br>
+一段 20 秒的日本船视频；作者说这次运行用了 14 分钟、6.26 美元。<br>
+<sub>A 20-second clip of a Japanese ship; the author says the run took 14 minutes and cost $6.26.</sub><br>
+<a href="https://x.com/vib3coded">@vib3coded</a>
+<br><a href="https://x.com/vib3coded/status/2131563068262072526">原帖</a> · 2026-12-12
 </td>
 </tr>
 </table>

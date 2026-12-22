@@ -4,30 +4,12 @@
 
 三维场景、WebGL 和空间作品。
 
-共 742 条。本页 22 条。
+共 740 条。本页 20 条。
 
 [上一页](3d-webgl-6.zh-CN.md) · 7 / 7 · [English](3d-webgl-7.md)
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a id="eirikbir-355656"></a>
-<a href="https://x.com/eirikbir/status/2134752585282355656"><img src="https://pbs.twimg.com/amplify_video_thumb/2134751522248691712/img/Vg_f8DXXiirfoJdI.jpg" width="240" alt="泰式泳池别墅旁的类伊苏首领"></a><br>
-<b><a href="https://x.com/eirikbir/status/2134752585282355656">泰式泳池别墅旁的类伊苏首领</a></b><br>
-作者说 GPT-6.3 Astra 用几分钟做成的类伊苏首领，带战斗音乐。场景起初是泰式泳池别墅和花园，后来更像寺庙。作者说一开始用的是 Qwen，后来用 Astra 重做。<br>
-<sub>A Ys-like boss with battle music, which the author says GPT-6.3 Astra made in a few minutes. The scene began as a Thai pool villa and garden, then grew more temple-like. The autho…</sub><br>
-<a href="https://x.com/eirikbir">@eirikbir</a>
-<br><a href="https://x.com/eirikbir/status/2134752585282355656">原帖</a> · 2026-12-20
-</td>
-<td width="33%" valign="top">
-<a id="jassimamanullah-872435"></a>
-<a href="https://x.com/jassimamanullah/status/2134692805775872435"><img src="https://pbs.twimg.com/amplify_video_thumb/2134638705780416512/img/t5k7rNY7ALUDwAlD.jpg" width="240" alt="在 Blender 里用脚本做的三维车，没有下载模型"></a><br>
-<b><a href="https://x.com/jassimamanullah/status/2134692805775872435">在 Blender 里用脚本做的三维车，没有下载模型</a></b><br>
-在 Blender 里从零做的细致三维车，Python 由 GPT-6.3 Astra 编写。作者列出概念图、四视图、先做轮子，再做车身和座舱，以及能开的门、车顶和窗。<br>
-<sub>A detailed 3D car built from scratch in Blender, with GPT-6.3 Astra writing the Python. The author lists a concept image, a four-view blueprint, wheels first, then body and cockpi…</sub><br>
-<a href="https://x.com/jassimamanullah">@jassimamanullah</a>
-<br><a href="https://x.com/jassimamanullah/status/2134692805775872435">原帖</a> · 2026-12-20
-</td>
 <td width="33%" valign="top">
 <a id="laoyantongxue-526396"></a>
 <a href="https://x.com/laoyantongxue/status/2134472502034526396"><img src="https://pbs.twimg.com/media/HZ8rSCIaAAA-4RH.jpg" width="240" alt="会变成二维码的点阵圣诞树"></a><br>
@@ -38,8 +20,6 @@
 <br><a href="https://x.com/laoyantongxue/status/2134472502034526396">原帖</a> · 2026-12-20
 <details><summary>提示词</summary><p>做一棵可旋转的点阵圣诞树，点击后让光点排成指向我指定网址的二维码。保留四周空白，提供静态下载。用两种屏幕尺寸扫码核对目标地址。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="liangtea56-715079"></a>
 <a href="https://x.com/liangtea56/status/2134624730883715079"><img src="https://pbs.twimg.com/amplify_video_thumb/2134624660335591424/img/uRkOedyLlA3AUADP.jpg" width="240" alt="关羽的三维模型"></a><br>
@@ -58,6 +38,8 @@
 <a href="https://x.com/NoraAiLab">@NoraAiLab</a>
 <br><a href="https://x.com/NoraAiLab/status/2134642475444609456">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="parkonx-478505"></a>
 <a href="https://x.com/ParkOnX/status/2134717904549478505"><img src="https://pbs.twimg.com/amplify_video_thumb/2134717460297179136/img/5tNYfnuB6Y-teeIy.jpg" width="240" alt="1889 年首尔上空的喜鹊"></a><br>
@@ -67,8 +49,6 @@
 <a href="https://x.com/ParkOnX">@ParkOnX</a>
 <br><a href="https://x.com/ParkOnX/status/2134717904549478505">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="petrnagy-215439"></a>
 <a href="https://x.com/petrnagy/status/2134645450393215439"><img src="https://pbs.twimg.com/amplify_video_thumb/2134645433242693632/img/pFJ9rOcn92WV5jVo.jpg" width="240" alt="SLOP PONG：可以玩的二维游戏"></a><br>
@@ -87,6 +67,8 @@ SLOP PONG 是作者看过更大的三维演示后，用 GPT-6.3 Astra 做的可�
 <a href="https://x.com/T_Zhang80626">@T_Zhang80626</a>
 <br><a href="https://x.com/T_Zhang80626/status/2134567807501381744">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="werchotamalcolm-393085"></a>
 <a href="https://x.com/werchotamalcolm/status/2134701789576393085"><img src="https://pbs.twimg.com/amplify_video_thumb/2134701711558082560/img/Vck5Z-64VJtfdbuo.jpg" width="240" alt="用高程数据做的博登湖，13 分钟"></a><br>
@@ -96,8 +78,6 @@ SLOP PONG 是作者看过更大的三维演示后，用 GPT-6.3 Astra 做的可�
 <a href="https://x.com/werchotamalcolm">@werchotamalcolm</a>
 <br><a href="https://x.com/werchotamalcolm/status/2134701789576393085">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="danielmr81192-684934"></a>
 <a href="https://x.com/DanielMr81192/status/2134986501922684934"><img src="https://pbs.twimg.com/amplify_video_thumb/2134985737401712640/img/IsKzezOWdjkgp5Ls.jpg" width="240" alt="用 Astra 做的冲锋枪"></a><br>
@@ -116,6 +96,8 @@ SLOP PONG 是作者看过更大的三维演示后，用 GPT-6.3 Astra 做的可�
 <a href="https://x.com/gangjingu658201">@gangjingu658201</a>
 <br><a href="https://x.com/gangjingu658201/status/2134879171755266229">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="koen_van_geert-394569"></a>
 <a href="https://x.com/koen_van_geert/status/2135003936197394569"><img src="https://pbs.twimg.com/amplify_video_thumb/2135003715463491584/img/4dSrRb8RKDCvh8aT.jpg" width="240" alt="窄巷"></a><br>
@@ -125,8 +107,6 @@ SLOP PONG 是作者看过更大的三维演示后，用 GPT-6.3 Astra 做的可�
 <a href="https://x.com/koen_van_geert">@koen_van_geert</a>
 <br><a href="https://x.com/koen_van_geert/status/2135003936197394569">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="meliana_aps-552395"></a>
 <a href="https://x.com/Meliana_aps/status/2134908393886552395"><img src="https://pbs.twimg.com/media/HaC2nfibMAAVNQr.jpg" width="240" alt="GPT-6.3 Astra 做的模型"></a><br>
@@ -145,6 +125,8 @@ SLOP PONG 是作者看过更大的三维演示后，用 GPT-6.3 Astra 做的可�
 <a href="https://x.com/Quantumcowgirl1">@Quantumcowgirl1</a>
 <br><a href="https://x.com/Quantumcowgirl1/status/2135026707589706203">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="coderafmaghari-227785"></a>
 <a href="https://x.com/coderafmaghari/status/2135178257184227785"><img src="https://pbs.twimg.com/amplify_video_thumb/2135177466658578432/img/9BBED2K1J0liZX2K.jpg" width="240" alt="用 Three.js 搭的长城"></a><br>
@@ -154,8 +136,6 @@ SLOP PONG 是作者看过更大的三维演示后，用 GPT-6.3 Astra 做的可�
 <a href="https://x.com/coderafmaghari">@coderafmaghari</a>
 <br><a href="https://x.com/coderafmaghari/status/2135178257184227785">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="combatsheep-686656"></a>
 <a href="https://x.com/combatsheep/status/2135063212177686656"><img src="https://pbs.twimg.com/amplify_video_thumb/2135062325866721280/img/Ig5T-ojVK67xjmeA.jpg" width="240" alt="星渡神社道"></a><br>
@@ -174,6 +154,8 @@ SLOP PONG 是作者看过更大的三维演示后，用 GPT-6.3 Astra 做的可�
 <a href="https://x.com/evgeniichekov">@evgeniichekov</a>
 <br><a href="https://x.com/evgeniichekov/status/2135102361593069709">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="grshin5-686129"></a>
 <a href="https://x.com/GrShin5/status/2135081169775686129"><img src="https://pbs.twimg.com/amplify_video_thumb/2135081126599487488/img/dLDSiIb1Ny2JlSCs.jpg" width="240" alt="科隆的一点圣诞"></a><br>
@@ -183,8 +165,6 @@ SLOP PONG 是作者看过更大的三维演示后，用 GPT-6.3 Astra 做的可�
 <a href="https://x.com/GrShin5">@GrShin5</a>
 <br><a href="https://x.com/GrShin5/status/2135081169775686129">原帖</a> · <a href="https://sternenschnee-wintermarkt.gr-shin5.chatgpt.site/">演示</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hoytlindley-858403"></a>
 <a href="https://x.com/HoytLindley/status/2135092297838858403"><img src="https://pbs.twimg.com/amplify_video_thumb/2135089645142552576/img/yWMpPSP-3mMboW42.jpg" width="240" alt="星云实验室：三座虚构星云"></a><br>
@@ -203,6 +183,8 @@ SLOP PONG 是作者看过更大的三维演示后，用 GPT-6.3 Astra 做的可�
 <a href="https://x.com/USAlex189560">@USAlex189560</a>
 <br><a href="https://x.com/USAlex189560/status/2135056051800027244">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="youngestudio-087653"></a>
 <a href="https://x.com/YoungEStudio/status/2135094617448087653"><img src="https://pbs.twimg.com/amplify_video_thumb/2135093512022413312/img/YvNW0gaCcLbrSzrl.jpg" width="240" alt="Kestrel Bay：赛博朋克城和猫的公寓"></a><br>
@@ -212,8 +194,6 @@ SLOP PONG 是作者看过更大的三维演示后，用 GPT-6.3 Astra 做的可�
 <a href="https://x.com/YoungEStudio">@YoungEStudio</a>
 <br><a href="https://x.com/YoungEStudio/status/2135094617448087653">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="zainnotfoundmc-810763"></a>
 <a href="https://x.com/zainnotfoundMC/status/2135096544122810763"><img src="https://pbs.twimg.com/amplify_video_thumb/2135094462573367296/img/kBzyW4MvGD7vIZnK.jpg" width="240" alt="迈阿密计划"></a><br>
@@ -223,7 +203,6 @@ SLOP PONG 是作者看过更大的三维演示后，用 GPT-6.3 Astra 做的可�
 <a href="https://x.com/zainnotfoundMC">@zainnotfoundMC</a>
 <br><a href="https://x.com/zainnotfoundMC/status/2135096544122810763">原帖</a> · 2026-12-22
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

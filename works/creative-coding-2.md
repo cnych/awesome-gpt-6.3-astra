@@ -4,9 +4,9 @@
 
 Creative coding, plus code works that did not fit a narrower shelf.
 
-601 works. This page shows 120.
+600 works. This page shows 120.
 
-[Previous](creative-coding.md) · 2 / 6 · [Next](creative-coding-3.md) · [简体中文](creative-coding-2.zh-CN.md)
+[Previous](creative-coding.md) · 2 / 5 · [Next](creative-coding-3.md) · [简体中文](creative-coding-2.zh-CN.md)
 
 <table>
 <tr>
@@ -1176,4 +1176,4 @@ A 30-second ocean scene showing a ship's wake, built with C++, CUDA and Watershe
 </tr>
 </table>
 
-[Previous](creative-coding.md) · 2 / 6 · [Next](creative-coding-3.md) · [简体中文](creative-coding-2.zh-CN.md)
+[Previous](creative-coding.md) · 2 / 5 · [Next](creative-coding-3.md) · [简体中文](creative-coding-2.zh-CN.md)

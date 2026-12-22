@@ -182,7 +182,7 @@ A 14-second design from one prompt in the motion_so harness; the author says Ast
 
 ### Games
 
-Games and other playable pieces. Showing 9 of 721.
+Games and other playable pieces. Showing 9 of 717.
 
 <table>
 <tr>
@@ -275,13 +275,13 @@ A Three.js game in which pirate ships trade cannon fire, built from a one-line r
 </tr>
 </table>
 
-[All 721](works/games.md)
+[All 717](works/games.md)
 
 <a id="3d-webgl"></a>
 
 ### 3D & WebGL
 
-3D scenes, WebGL, and spatial work. Showing 9 of 742.
+3D scenes, WebGL, and spatial work. Showing 9 of 740.
 
 <table>
 <tr>
@@ -373,13 +373,13 @@ A 60-second film of 19 cuts and about 32.4M polygons, written in C++ with no liv
 </tr>
 </table>
 
-[All 742](works/3d-webgl.md)
+[All 740](works/3d-webgl.md)
 
 <a id="animation-video"></a>
 
 ### Animation & Video
 
-Animation, video, and pieces with sound. Showing 9 of 1147.
+Animation, video, and pieces with sound. Showing 9 of 1144.
 
 <table>
 <tr>
@@ -472,7 +472,7 @@ A real-time browser simulation of Eddie Van Halen's Beat It solo, played as his 
 </tr>
 </table>
 
-[All 1147](works/animation-video.md)
+[All 1144](works/animation-video.md)
 
 <a id="dataviz"></a>
 
@@ -674,7 +674,7 @@ A 34-second result from Persistent mode; the author says it ran about 3 hours fr
 
 ### Creative coding
 
-Creative coding, plus code works that did not fit a narrower shelf. Showing 9 of 601.
+Creative coding, plus code works that did not fit a narrower shelf. Showing 9 of 600.
 
 <table>
 <tr>
@@ -766,13 +766,13 @@ A 1-minute video showing the whole process of drawing Goku in his Super Saiyan 3
 </tr>
 </table>
 
-[All 601](works/creative-coding.md)
+[All 600](works/creative-coding.md)
 
 <a id="use-cases"></a>
 
 ## Use Cases
 
-A real task explained or simulated with the model. Showing 9 of 58.
+A real task explained or simulated with the model. Showing 9 of 57.
 
 <table>
 <tr>
@@ -866,7 +866,7 @@ A 2-minute video explaining how the first 30 seconds of Everything in Its Right 
 </tr>
 </table>
 
-[All 58](works/use-cases.md)
+[All 57](works/use-cases.md)
 
 <a id="prompts"></a>
 
@@ -1181,7 +1181,7 @@ A review test on 69 known open-source bugs: it caught 65.2% and 72.5% in two run
 
 ## Comparisons
 
-The same task across more than one model. Showing 9 of 423.
+The same task across more than one model. Showing 9 of 422.
 
 <table>
 <tr>
@@ -1274,7 +1274,7 @@ A one-shot Blender modeling comparison in which each model renders, reviews and 
 </tr>
 </table>
 
-[All 423](works/comparisons.md)
+[All 422](works/comparisons.md)
 
 <a id="tools"></a>
 

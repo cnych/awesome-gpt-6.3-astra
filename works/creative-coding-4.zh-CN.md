@@ -4,9 +4,9 @@
 
 创意编程，以及没有更窄分类的代码作品。
 
-共 601 条。本页 120 条。
+共 600 条。本页 120 条。
 
-[上一页](creative-coding-3.zh-CN.md) · 4 / 6 · [下一页](creative-coding-5.zh-CN.md) · [English](creative-coding-4.md)
+[上一页](creative-coding-3.zh-CN.md) · 4 / 5 · [下一页](creative-coding-5.zh-CN.md) · [English](creative-coding-4.md)
 
 <table>
 <tr>
@@ -1174,4 +1174,4 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 </tr>
 </table>
 
-[上一页](creative-coding-3.zh-CN.md) · 4 / 6 · [下一页](creative-coding-5.zh-CN.md) · [English](creative-coding-4.md)
+[上一页](creative-coding-3.zh-CN.md) · 4 / 5 · [下一页](creative-coding-5.zh-CN.md) · [English](creative-coding-4.md)

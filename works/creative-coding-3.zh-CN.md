@@ -4,9 +4,9 @@
 
 创意编程，以及没有更窄分类的代码作品。
 
-共 601 条。本页 120 条。
+共 600 条。本页 120 条。
 
-[上一页](creative-coding-2.zh-CN.md) · 3 / 6 · [下一页](creative-coding-4.zh-CN.md) · [English](creative-coding-3.md)
+[上一页](creative-coding-2.zh-CN.md) · 3 / 5 · [下一页](creative-coding-4.zh-CN.md) · [English](creative-coding-3.md)
 
 <table>
 <tr>
@@ -1173,4 +1173,4 @@ Astra Max 做的自我介绍绘本，用作者自己的 tobidas-lite 技能制�
 </tr>
 </table>
 
-[上一页](creative-coding-2.zh-CN.md) · 3 / 6 · [下一页](creative-coding-4.zh-CN.md) · [English](creative-coding-3.md)
+[上一页](creative-coding-2.zh-CN.md) · 3 / 5 · [下一页](creative-coding-4.zh-CN.md) · [English](creative-coding-3.md)

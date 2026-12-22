@@ -4,21 +4,12 @@
 
 游戏和可玩的交互。
 
-共 721 条。本页 120 条。
+共 717 条。本页 120 条。
 
-[上一页](games-3.zh-CN.md) · 4 / 7 · [下一页](games-5.zh-CN.md) · [English](games-4.md)
+[上一页](games-3.zh-CN.md) · 4 / 6 · [下一页](games-5.zh-CN.md) · [English](games-4.md)
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a id="evanpunk2077-324467"></a>
-<a href="https://x.com/evanpunk2077/status/2134113993258324467"><img src="https://pbs.twimg.com/amplify_video_thumb/2133099401535279104/img/lfyp6R72yEgO5Auq.jpg" width="240" alt="单个网页文件里的 3D 触手跑酷游戏"></a><br>
-<b><a href="https://x.com/evanpunk2077/status/2134113993258324467">单个网页文件里的 3D 触手跑酷游戏</a></b><br>
-GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电脑和手机都能直接玩。<br>
-<sub>A 3D tentacle parkour game in a single web page, playable on desktop and mobile, made with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/evanpunk2077">@evanpunk2077</a>
-<br><a href="https://x.com/evanpunk2077/status/2134113993258324467">原帖</a> · 2026-12-19
-</td>
 <td width="33%" valign="top">
 <a id="kuberwastaken-649919"></a>
 <a href="https://x.com/kuberwastaken/status/2134154205535649919"><img src="https://pbs.twimg.com/media/HZ4J7xTbMAAFxmJ.jpg" width="240" alt="100 个人能打赢一只银背大猩猩吗？"></a><br>
@@ -37,8 +28,6 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <a href="https://x.com/chongdashu">@chongdashu</a>
 <br><a href="https://x.com/chongdashu/status/2134896929712848901">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="agim-asf-018900"></a>
 <a href="https://x.com/aGim_asf/status/2131704449731018900"><img src="https://pbs.twimg.com/amplify_video_thumb/2131704417938190336/img/JR-m3xyNYgfQHjGI.jpg" width="240" alt="Astra 按开放式提示词自己选题做的作品"></a><br>
@@ -49,6 +38,8 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <br><a href="https://x.com/aGim_asf/status/2131704449731018900">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>You're the most capable model in the world, Build something that shows off just how capable and creative you are</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="old-pgmrs-will-320692"></a>
 <a href="https://x.com/old_pgmrs_will/status/2131797790263320692"><img src="https://pbs.twimg.com/amplify_video_thumb/2131794133551616000/img/XwHyT2SgotD_hrqf.jpg" width="240" alt="一款 3D 射击游戏"></a><br>
@@ -68,8 +59,6 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <br><a href="https://x.com/konmari_tweet/status/2131948388178653276">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>ソフトクリームを巻く練習ができるアプリ作って</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lastergd2-066672"></a>
 <a href="https://x.com/lastergd2/status/2132075846064066672"><img src="https://pbs.twimg.com/amplify_video_thumb/2132075794906468352/img/A8-TCj3KyejrUaXE.jpg" width="240" alt="模型生成的 Geometry Dash 关卡"></a><br>
@@ -79,6 +68,8 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <a href="https://x.com/lastergd2">@lastergd2</a>
 <br><a href="https://x.com/lastergd2/status/2132075846064066672">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sadalbert10-324229"></a>
 <a href="https://x.com/SadAlbert10/status/2133264841557324229"><img src="https://pbs.twimg.com/amplify_video_thumb/2133258311034376192/img/OGA1eLDkz4oSQMLu.jpg" width="240" alt="开源的 60 FPS 开放世界赛车游戏"></a><br>
@@ -97,8 +88,6 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <a href="https://x.com/Ainthropos">@Ainthropos</a>
 <br><a href="https://x.com/Ainthropos/status/2131726505063444778">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ashizawakamome-516315"></a>
 <a href="https://x.com/AshizawaKamome/status/2131720512078516315"><img src="https://pbs.twimg.com/amplify_video_thumb/2131719032646823936/img/-E3-VPYpSJaMnn1F.jpg" width="240" alt="无缝衔接并自动生成的开阔场地"></a><br>
@@ -108,6 +97,8 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <a href="https://x.com/AshizawaKamome">@AshizawaKamome</a>
 <br><a href="https://x.com/AshizawaKamome/status/2131720512078516315">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="defimeron-672047"></a>
 <a href="https://x.com/defimeron/status/2131770569913672047"><img src="https://pbs.twimg.com/amplify_video_thumb/2131770514238541824/img/2x7UCh-u5U2ZFmOq.jpg" width="240" alt="一句话要来的小游戏"></a><br>
@@ -126,8 +117,6 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <a href="https://x.com/Ibrahim68824060">@Ibrahim68824060</a>
 <br><a href="https://x.com/Ibrahim68824060/status/2131731397744214426">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="marimoja29-919133"></a>
 <a href="https://x.com/marimoja29/status/2131764978650919133"><img src="https://pbs.twimg.com/amplify_video_thumb/2131763776525594624/img/p-g_C4vjTDUU-mhv.jpg" width="240" alt="改装滑板车送荞麦面的游戏"></a><br>
@@ -137,6 +126,8 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <a href="https://x.com/marimoja29">@marimoja29</a>
 <br><a href="https://x.com/marimoja29/status/2131764978650919133">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mattfogel-994466"></a>
 <a href="https://x.com/mattfogel/status/2131881013378994466"><img src="https://pbs.twimg.com/amplify_video_thumb/2131880701553209344/img/mKpP-ckqPda9XYUt.jpg" width="240" alt="由 Strava 截图生成的跑步游戏"></a><br>
@@ -155,8 +146,6 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <a href="https://x.com/joyce24beats">@joyce24beats</a>
 <br><a href="https://x.com/joyce24beats/status/2132019358495076491">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="qingzhoucloud-958181"></a>
 <a href="https://x.com/qingzhoucloud/status/2131947228595958181"><img src="https://pbs.twimg.com/amplify_video_thumb/2131940831800262656/img/n_37RcHocCb4Rgtg.jpg" width="240" alt="可玩的第一人称屋顶跑酷场景"></a><br>
@@ -166,6 +155,8 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <a href="https://x.com/qingzhoucloud">@qingzhoucloud</a>
 <br><a href="https://x.com/qingzhoucloud/status/2131947228595958181">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="vossindex-534860"></a>
 <a href="https://x.com/vossindex/status/2131918792309534860"><img src="https://pbs.twimg.com/amplify_video_thumb/2131918626521333760/img/YIy8q5ja5E5DtuvJ.jpg" width="240" alt="1 小时 11 分钟做成的 3D 骑行游戏"></a><br>
@@ -184,8 +175,6 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <a href="https://x.com/0XCyborgX0">@0XCyborgX0</a>
 <br><a href="https://x.com/0XCyborgX0/status/2131765366934114499">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cagkankantarci-549677"></a>
 <a href="https://x.com/cagkankantarci/status/2131737344625549677"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737219215810560/img/3kYYv2-GuYEFWW5U.jpg" width="240" alt="一句话做出的伊斯坦布尔小巴司机游戏"></a><br>
@@ -196,6 +185,8 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <br><a href="https://x.com/cagkankantarci/status/2131737344625549677">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Dolmuş şoförüyüm, 'müsait bir yerde' diyen yolcuyu indiriyorum, para üstü veriyorum.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="communismharuh1-155509"></a>
 <a href="https://x.com/CommunismHaruh1/status/2131740688136155509"><img src="https://pbs.twimg.com/amplify_video_thumb/2131739362249543680/img/V1zPMzJ7hEpETidK.jpg" width="240" alt="用 Codex 完善的小型游戏演示"></a><br>
@@ -214,8 +205,6 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <a href="https://x.com/jl19831113">@jl19831113</a>
 <br><a href="https://x.com/jl19831113/status/2131670810956042733">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kevinblumson-750420"></a>
 <a href="https://x.com/KevinBlumson/status/2131786354765750420"><img src="https://pbs.twimg.com/amplify_video_thumb/2131786278223917056/img/OQJWon71lQzvEBay.jpg" width="240" alt="在 Spawn 上用基础提示词做的游戏"></a><br>
@@ -225,6 +214,8 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <a href="https://x.com/KevinBlumson">@KevinBlumson</a>
 <br><a href="https://x.com/KevinBlumson/status/2131786354765750420">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pokebenchtv-964698"></a>
 <a href="https://x.com/PokeBenchTV/status/2131880235645964698"><img src="https://pbs.twimg.com/amplify_video_thumb/2131878502626390016/img/FwRwMuE13PZJRE-M.jpg" width="240" alt="40 分钟做成的浏览器放置游戏"></a><br>
@@ -243,8 +234,6 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <a href="https://x.com/prasad_pilla">@prasad_pilla</a>
 <br><a href="https://x.com/prasad_pilla/status/2131765295484424657">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="r-alilili-526265"></a>
 <a href="https://x.com/R_alilili/status/2131698906891526265"><img src="https://pbs.twimg.com/amplify_video_thumb/2131698370523881473/img/bnRrEOYttweyIi_v.jpg" width="240" alt="自己剪宣传视频的小游戏"></a><br>
@@ -254,6 +243,8 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <a href="https://x.com/R_alilili">@R_alilili</a>
 <br><a href="https://x.com/R_alilili/status/2131698906891526265">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="robko-rl-151961"></a>
 <a href="https://x.com/robko_rl/status/2131850390023151961"><img src="https://pbs.twimg.com/amplify_video_thumb/2131849060986355712/img/QG4dGa8-9hfL-xf2.jpg" width="240" alt="给火箭联盟式小游戏加雨"></a><br>
@@ -272,8 +263,6 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <a href="https://x.com/nehulbuilds">@nehulbuilds</a>
 <br><a href="https://x.com/nehulbuilds/status/2132010912743845956">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xamargheriti-804602"></a>
 <a href="https://x.com/0xAMargheriti/status/2134357609192804602"><img src="https://pbs.twimg.com/amplify_video_thumb/2134357318468767745/img/PX3HZyNd_w3lKJCV.jpg" width="240" alt="滑雪和单板滑雪下坡游戏"></a><br>
@@ -283,6 +272,8 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <a href="https://x.com/0xAMargheriti">@0xAMargheriti</a>
 <br><a href="https://x.com/0xAMargheriti/status/2134357609192804602">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ahmedfahim21-400821"></a>
 <a href="https://x.com/ahmedfahim21_/status/2131739596396400821"><img src="https://pbs.twimg.com/amplify_video_thumb/2131712215229300736/img/k0udKoLcbCgle7do.jpg" width="240" alt="为 opengameio 游戏创作活动做的浏览器游戏"></a><br>
@@ -301,8 +292,6 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <a href="https://x.com/EvoLinkAi">@EvoLinkAi</a>
 <br><a href="https://x.com/EvoLinkAi/status/2131749176673206679">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kctecraft-789857"></a>
 <a href="https://x.com/KCTecraft/status/2131592820951789857"><img src="https://pbs.twimg.com/amplify_video_thumb/2131591048027893760/img/rUtW9fU6FFdFpnr_.jpg" width="240" alt="十分钟做出的游戏原型"></a><br>
@@ -312,6 +301,8 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <a href="https://x.com/KCTecraft">@KCTecraft</a>
 <br><a href="https://x.com/KCTecraft/status/2131592820951789857">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="leo114119-250043"></a>
 <a href="https://x.com/leo114119/status/2131633900615250043"><img src="https://pbs.twimg.com/amplify_video_thumb/2131576905694679040/img/dxjNrgkxAtD5QdLo.jpg" width="240" alt="浏览器 3D 太空探索游戏《远星航行》"></a><br>
@@ -330,8 +321,6 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <a href="https://x.com/msdkim">@msdkim</a>
 <br><a href="https://x.com/msdkim/status/2131612764804427854">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="primenic-eth-755478"></a>
 <a href="https://x.com/primenic_eth/status/2131792558191755478"><img src="https://pbs.twimg.com/amplify_video_thumb/2131792511836270592/img/rfnAU8rTFCjMWDMs.jpg" width="240" alt="模型劝出来的黑客松小游戏"></a><br>
@@ -341,6 +330,8 @@ GPT-6.3 Astra 在单个网页文件中制作的 3D 触手跑酷小游戏，电�
 <a href="https://x.com/primenic_eth">@primenic_eth</a>
 <br><a href="https://x.com/primenic_eth/status/2131792558191755478">原帖</a> · <a href="https://superteam.fun/earn/hackathon/long-tail">演示</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="usecrayon-718757"></a>
 <a href="https://x.com/usecrayon/status/2134004623677718757"><img src="https://pbs.twimg.com/amplify_video_thumb/2134003718999961600/img/0P5QR6Bguge5w_5K.jpg" width="240" alt="Northline 卡车模拟器更新"></a><br>
@@ -359,8 +350,6 @@ Northline 卡车模拟器的重大更新，新增车辆、雪地模式和警察�
 <a href="https://x.com/brandontroberts">@brandontroberts</a>
 <br><a href="https://x.com/brandontroberts/status/2131530332562149711">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="creative-wotaku-913392"></a>
 <a href="https://x.com/creative_wotaku/status/2131620677014913392"><img src="https://pbs.twimg.com/amplify_video_thumb/2131620262571556864/img/p2oZGkV3P3T1G1bC.jpg" width="240" alt="出过的牌会成为下一个悬赏对象的卡牌游戏"></a><br>
@@ -370,6 +359,8 @@ Northline 卡车模拟器的重大更新，新增车辆、雪地模式和警察�
 <a href="https://x.com/creative_wotaku">@creative_wotaku</a>
 <br><a href="https://x.com/creative_wotaku/status/2131620677014913392">原帖</a> · <a href="https://next-bounty.crewota.com/">演示</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="leo114119-884119"></a>
 <a href="https://x.com/leo114119/status/2131637676595884119"><img src="https://pbs.twimg.com/amplify_video_thumb/2131597845627301888/img/wgGeZpIokIDhZrfy.jpg" width="240" alt="一句提示词生成的赛车游戏"></a><br>
@@ -388,8 +379,6 @@ Northline 卡车模拟器的重大更新，新增车辆、雪地模式和警察�
 <a href="https://x.com/diegoarias941">@diegoarias941</a>
 <br><a href="https://x.com/diegoarias941/status/2133744505446629853">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tabrodi-090468"></a>
 <a href="https://x.com/TAbrodi/status/2133901961628090468"><img src="https://pbs.twimg.com/amplify_video_thumb/2133901464795791360/img/Xk6PMCylyy8A0-yS.jpg" width="240" alt="机甲幸存者类游戏"></a><br>
@@ -399,6 +388,8 @@ Northline 卡车模拟器的重大更新，新增车辆、雪地模式和警察�
 <a href="https://x.com/TAbrodi">@TAbrodi</a>
 <br><a href="https://x.com/TAbrodi/status/2133901961628090468">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="happycapyai-512013"></a>
 <a href="https://x.com/happycapyai/status/2134965534521512013"><img src="https://pbs.twimg.com/amplify_video_thumb/2134964664387940352/img/PnMcgZCec-JLqTAs.jpg" width="240" alt="水彩圣诞村里的橘猫"></a><br>
@@ -418,8 +409,6 @@ Northline 卡车模拟器的重大更新，新增车辆、雪地模式和警察�
 <br><a href="https://x.com/dami16z/status/2131810044618657871">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>请你使用 Three JS 帮我做一个《凡人修仙传》的游戏。我不要求你的速度</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="densitylucky-236379"></a>
 <a href="https://x.com/Densitylucky/status/2131584830324236379"><img src="https://pbs.twimg.com/amplify_video_thumb/2131545065629896704/img/zE2-VgNsKJyFa9rs.jpg" width="240" alt="《龙息与圣剑》：95 KB 的 WebGPU 世界"></a><br>
@@ -429,6 +418,8 @@ Northline 卡车模拟器的重大更新，新增车辆、雪地模式和警察�
 <a href="https://x.com/Densitylucky">@Densitylucky</a>
 <br><a href="https://x.com/Densitylucky/status/2131584830324236379">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="morganlinton-078330"></a>
 <a href="https://x.com/morganlinton/status/2131883193251078330"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883005899845632/img/NlIJOMpZIz4LAO8C.jpg" width="240" alt="Battlestone 的游戏玩法预告片"></a><br>
@@ -447,8 +438,6 @@ Northline 卡车模拟器的重大更新，新增车辆、雪地模式和警察�
 <a href="https://x.com/xiaozhang0218">@xiaozhang0218</a>
 <br><a href="https://x.com/xiaozhang0218/status/2131790122949689660">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cralliy-737550"></a>
 <a href="https://x.com/Cralliy/status/2132053766144737550"><img src="https://pbs.twimg.com/amplify_video_thumb/2132053676592177152/img/4hNQE0RseRtGv6m_.jpg" width="240" alt="单个 HTML 文件、无外部素材的游戏"></a><br>
@@ -458,6 +447,8 @@ Northline 卡车模拟器的重大更新，新增车辆、雪地模式和警察�
 <a href="https://x.com/Cralliy">@Cralliy</a>
 <br><a href="https://x.com/Cralliy/status/2132053766144737550">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="qwjcool-058997"></a>
 <a href="https://x.com/qwjcool/status/2132064470042058997"><img src="https://pbs.twimg.com/amplify_video_thumb/2132062757264539648/img/ztzUQnh8L7SEYnQu.jpg" width="240" alt="《Token Skate》新增沙漠赛道"></a><br>
@@ -476,8 +467,6 @@ Northline 卡车模拟器的重大更新，新增车辆、雪地模式和警察�
 <a href="https://x.com/thanhtin090995">@thanhtin090995</a>
 <br><a href="https://x.com/thanhtin090995/status/2132665285513736376">原帖</a> · <a href="https://remix.gg/g/tiny-planet-rider">演示</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="a_ampilogov-973222"></a>
 <a href="https://x.com/a_ampilogov/status/2133672585866973222"><img src="https://pbs.twimg.com/amplify_video_thumb/2133672196299993088/img/_EyY3bbNdMs1SFyY.jpg" width="240" alt="霸王龙横扫四座城市"></a><br>
@@ -487,6 +476,8 @@ Northline 卡车模拟器的重大更新，新增车辆、雪地模式和警察�
 <a href="https://x.com/a_ampilogov">@a_ampilogov</a>
 <br><a href="https://x.com/a_ampilogov/status/2133672585866973222">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="blcnyy-942695"></a>
 <a href="https://x.com/BLCNYY/status/2133596840540942695"><img src="https://pbs.twimg.com/amplify_video_thumb/2133596617181679616/img/SNFoqxBPu-Xb2Waw.jpg" width="240" alt="Afterdrive：macOS 上可探索的城市"></a><br>
@@ -505,8 +496,6 @@ Afterdrive 是一款用 C++ 和 Metal 开发的 macOS 原生驾驶游戏，背�
 <a href="https://x.com/itssotsot">@itssotsot</a>
 <br><a href="https://x.com/itssotsot/status/2133675545569219041">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hachi_mori_-727902"></a>
 <a href="https://x.com/hachi_mori_/status/2134605380554727902"><img src="https://pbs.twimg.com/amplify_video_thumb/2134604438325350400/img/DxrtAp1v0QnmiN_p.jpg" width="240" alt="Down Through Worlds：一天做成的探索游戏"></a><br>
@@ -516,6 +505,8 @@ Down Through Worlds 是作者说用 GPT-6.3 Astra 一天做成的写实第一人
 <a href="https://x.com/hachi_mori_">@hachi_mori_</a>
 <br><a href="https://x.com/hachi_mori_/status/2134605380554727902">原帖</a> · <a href="https://down-through-worlds.hachi-mori.chatgpt.site/">演示</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="buhi21_ms-699315"></a>
 <a href="https://x.com/buhi21_ms/status/2134982356511699315"><img src="https://pbs.twimg.com/amplify_video_thumb/2134982297271369728/img/J8p9e65bcz41DOih.jpg" width="240" alt="地下游乐园"></a><br>
@@ -534,8 +525,6 @@ Down Through Worlds 是作者说用 GPT-6.3 Astra 一天做成的写实第一人
 <a href="https://x.com/cutepanda">@cutepanda</a>
 <br><a href="https://x.com/cutepanda/status/2135042094536474677">原帖</a> · <a href="https://mochi-orb.pages.dev/">演示</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="starkhodl-263001"></a>
 <a href="https://x.com/StarkHODL/status/2134956619704263001"><img src="https://pbs.twimg.com/amplify_video_thumb/2134956586741424128/img/4-mb7RroKglwJCb6.jpg" width="240" alt="小刺球"></a><br>
@@ -545,6 +534,8 @@ Remix 上的物理益智：把仙人掌小孩射过 Sugar Stitch Oasis，共 45 
 <a href="https://x.com/StarkHODL">@StarkHODL</a>
 <br><a href="https://x.com/StarkHODL/status/2134956619704263001">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aniketjart-691413"></a>
 <a href="https://x.com/aniketjart/status/2135178522725691413"><img src="https://pbs.twimg.com/amplify_video_thumb/2135177243915866113/img/EzSX-b3qRupM3hLH.jpg" width="240" alt="Skywake 节日赛：多人竞速"></a><br>
@@ -563,8 +554,6 @@ Remix 上的物理益智：把仙人掌小孩射过 Sugar Stitch Oasis，共 45 
 <a href="https://x.com/FiniYang">@FiniYang</a>
 <br><a href="https://x.com/FiniYang/status/2129925618439458935">原帖</a> · 2026-12-07
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sattyeth-338093"></a>
 <a href="https://x.com/SattyEth/status/2131535221472338093"><img src="https://pbs.twimg.com/amplify_video_thumb/2131535169752322048/img/hdSvGRyvdVnB2SsM.jpg" width="240" alt="一句话做出的 10 秒游戏片段"></a><br>
@@ -574,6 +563,8 @@ Remix 上的物理益智：把仙人掌小孩射过 Sugar Stitch Oasis，共 45 
 <a href="https://x.com/SattyEth">@SattyEth</a>
 <br><a href="https://x.com/SattyEth/status/2131535221472338093">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="beyondtheboxcn-644115"></a>
 <a href="https://x.com/BeyondTheBoxCN/status/2131909467910644115"><img src="https://pbs.twimg.com/amplify_video_thumb/2131562435266150400/img/r_NWh0X0g5lL17nb.jpg" width="240" alt="Iron Harbor City：砸城市的破坏游戏"></a><br>
@@ -592,8 +583,6 @@ Unreal Engine 5.9 中一个可玩 3D 原型的早期实机画面，作者从零�
 <a href="https://x.com/nelsonwerd">@nelsonwerd</a>
 <br><a href="https://x.com/nelsonwerd/status/2133291081135722730">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="227terry-109103"></a>
 <a href="https://x.com/227Terry/status/2133818215491109103"><img src="https://pbs.twimg.com/amplify_video_thumb/2133816653523865600/img/_Az30FxXivplmOUy.jpg" width="240" alt="手势控制的第一人称愤怒的小鸟"></a><br>
@@ -603,6 +592,8 @@ Unreal Engine 5.9 中一个可玩 3D 原型的早期实机画面，作者从零�
 <a href="https://x.com/227Terry">@227Terry</a>
 <br><a href="https://x.com/227Terry/status/2133818215491109103">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kirisando-529508"></a>
 <a href="https://x.com/kirisando/status/2131486328944529508"><img src="https://pbs.twimg.com/amplify_video_thumb/2131486068302077953/img/rcpzlk_9v5Vz0lzV.jpg" width="240" alt="发布当天转发的短片，无说明"></a><br>
@@ -621,8 +612,6 @@ Unreal Engine 5.9 中一个可玩 3D 原型的早期实机画面，作者从零�
 <a href="https://x.com/nanajiang8888">@nanajiang8888</a>
 <br><a href="https://x.com/nanajiang8888/status/2131520787329020036">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="leo114119-277794"></a>
 <a href="https://x.com/leo114119/status/2131720734309277794"><img src="https://pbs.twimg.com/amplify_video_thumb/2131713699127926784/img/0vc0wG-KWGAD72lL.jpg" width="240" alt="《墨界飞驰》：2D/3D 实时切换的赛车游戏"></a><br>
@@ -632,6 +621,8 @@ Unreal Engine 5.9 中一个可玩 3D 原型的早期实机画面，作者从零�
 <a href="https://x.com/leo114119">@leo114119</a>
 <br><a href="https://x.com/leo114119/status/2131720734309277794">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="qwjcool-614248"></a>
 <a href="https://x.com/qwjcool/status/2131621248228614248"><img src="https://pbs.twimg.com/amplify_video_thumb/2131619213454233600/img/0P-gBpOsFq5k7aIx.jpg" width="240" alt="《Token Skate》新增竹林赛道"></a><br>
@@ -650,8 +641,6 @@ Unreal Engine 5.9 中一个可玩 3D 原型的早期实机画面，作者从零�
 <a href="https://x.com/TawohAwa">@TawohAwa</a>
 <br><a href="https://x.com/TawohAwa/status/2131726071565365317">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="shimengkitchen-196984"></a>
 <a href="https://x.com/ShiMengKitchen/status/2131971131989196984"><img src="https://pbs.twimg.com/amplify_video_thumb/2131971043418161152/img/f8MIo9VGQkoisDaf.jpg" width="240" alt="给小猫炒番茄炒蛋的小游戏"></a><br>
@@ -661,6 +650,8 @@ Unreal Engine 5.9 中一个可玩 3D 原型的早期实机画面，作者从零�
 <a href="https://x.com/ShiMengKitchen">@ShiMengKitchen</a>
 <br><a href="https://x.com/ShiMengKitchen/status/2131971131989196984">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="vibecreai-626034"></a>
 <a href="https://x.com/VibeCreAI/status/2134327887532626034"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134327773535592449/pu/img/0bdYwMzOB_wBdhfH.jpg" width="240" alt="1.4 MB、可以玩的机甲破坏城市"></a><br>
@@ -679,8 +670,6 @@ Unreal Engine 5.9 中一个可玩 3D 原型的早期实机画面，作者从零�
 <a href="https://x.com/srikanthvaluri">@srikanthvaluri</a>
 <br><a href="https://x.com/srikanthvaluri/status/2135003250244120713">原帖</a> · <a href="https://apex-rush-highway.cladoatcake2048.chatgpt.site">演示</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ecrivaine_k-060618"></a>
 <a href="https://x.com/ecrivaine_k/status/2135102097893060618"><img src="https://pbs.twimg.com/amplify_video_thumb/2135099324950568960/img/IZC7O6VnA9rZD-rt.jpg" width="240" alt="银河公路 109：太空里的 Roadster"></a><br>
@@ -690,6 +679,8 @@ Unreal Engine 5.9 中一个可玩 3D 原型的早期实机画面，作者从零�
 <a href="https://x.com/ecrivaine_k">@ecrivaine_k</a>
 <br><a href="https://x.com/ecrivaine_k/status/2135102097893060618">原帖</a> · <a href="https://ecrivaine.github.io/play-109/">演示</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sonel__-637629"></a>
 <a href="https://x.com/Sonel__/status/2135086690406637629"><img src="https://pbs.twimg.com/amplify_video_thumb/2135085044075048961/img/nhsq_EIKeQUhg0y-.jpg" width="240" alt="天空淹没之后"></a><br>
@@ -708,8 +699,6 @@ Unreal Engine 5.9 中一个可玩 3D 原型的早期实机画面，作者从零�
 <a href="https://x.com/ianneo_ai">@ianneo_ai</a>
 <br><a href="https://x.com/ianneo_ai/status/2131538239626637633">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cosmintrica-486157"></a>
 <a href="https://x.com/cosmintrica/status/2131556341030486157"><img src="https://pbs.twimg.com/amplify_video_thumb/2131556238018166784/img/CDRz8UYUPjQVEWam.jpg" width="240" alt="为作者的 Unreal 游戏拍一段镜头"></a><br>
@@ -719,6 +708,8 @@ Unreal Engine 5.9 中一个可玩 3D 原型的早期实机画面，作者从零�
 <a href="https://x.com/cosmintrica">@cosmintrica</a>
 <br><a href="https://x.com/cosmintrica/status/2131556341030486157">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="vaibhav-gareja-191570"></a>
 <a href="https://x.com/Vaibhav_Gareja/status/2131610488308191570"><img src="https://pbs.twimg.com/amplify_video_thumb/2131610159562833920/img/jmq-WehceGHhm2k4.jpg" width="240" alt="一次生成的破坏类游戏"></a><br>
@@ -737,8 +728,6 @@ Unreal Engine 5.9 中一个可玩 3D 原型的早期实机画面，作者从零�
 <a href="https://x.com/duoyun_77">@duoyun_77</a>
 <br><a href="https://x.com/duoyun_77/status/2131990864281166082">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="envoldev-903963"></a>
 <a href="https://x.com/EnvolDev/status/2133701272863903963"><img src="https://pbs.twimg.com/amplify_video_thumb/2133435749529985024/img/wOPSM_T84DafXZZi.jpg" width="240" alt="FROSTFALL：单 HTML 文件生存恐怖游戏"></a><br>
@@ -748,6 +737,8 @@ FROSTFALL 是一款发生在已撤离极地科考站的生存恐怖游戏，用 
 <a href="https://x.com/EnvolDev">@EnvolDev</a>
 <br><a href="https://x.com/EnvolDev/status/2133701272863903963">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="justin1219666-780015"></a>
 <a href="https://x.com/Justin1219666/status/2133485718739780015"><img src="https://pbs.twimg.com/media/HZupozOaYAA7wxo.png" width="240" alt="叠猫猫游戏"></a><br>
@@ -766,8 +757,6 @@ FROSTFALL 是一款发生在已撤离极地科考站的生存恐怖游戏，用 
 <a href="https://x.com/Laytajor">@Laytajor</a>
 <br><a href="https://x.com/Laytajor/status/2134355998106144905">原帖</a> · <a href="https://remix.gg/g/ramp-drop">演示</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pixelmind0-437998"></a>
 <a href="https://x.com/pixelmind0/status/2134670431055437998"><img src="https://pbs.twimg.com/amplify_video_thumb/2134668121080320000/img/FzaY5iDETcfZXW_S.jpg" width="240" alt="六段提示，旁边是《极品飞车：最高通缉》"></a><br>
@@ -777,6 +766,8 @@ FROSTFALL 是一款发生在已撤离极地科考站的生存恐怖游戏，用 
 <a href="https://x.com/pixelmind0">@pixelmind0</a>
 <br><a href="https://x.com/pixelmind0/status/2134670431055437998">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yawara1st-921414"></a>
 <a href="https://x.com/Yawara1st/status/2134564498916921414"><img src="https://pbs.twimg.com/media/HZ9_GJvaQAA-zah.jpg" width="240" alt="为进行中的游戏自建引擎和工作室"></a><br>
@@ -795,8 +786,6 @@ FROSTFALL 是一款发生在已撤离极地科考站的生存恐怖游戏，用 
 <a href="https://x.com/Kako_Nozomimaru">@Kako_Nozomimaru</a>
 <br><a href="https://x.com/Kako_Nozomimaru/status/2135004405451849914">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="densitylucky-177120"></a>
 <a href="https://x.com/Densitylucky/status/2131486682025177120"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484307504119808/img/Ok7TwcSctKcuFbzW.jpg" width="240" alt="带 8-bit 音乐的像素鹈鹕横版游戏"></a><br>
@@ -806,6 +795,8 @@ FROSTFALL 是一款发生在已撤离极地科考站的生存恐怖游戏，用 
 <a href="https://x.com/Densitylucky">@Densitylucky</a>
 <br><a href="https://x.com/Densitylucky/status/2131486682025177120">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="meow2149-625900"></a>
 <a href="https://x.com/meow2149/status/2131490628240625900"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487276123533312/img/YrvacSGHbRSncXig.jpg" width="240" alt="3D 滑板游戏 Sunbreak Skate"></a><br>
@@ -824,8 +815,6 @@ FROSTFALL 是一款发生在已撤离极地科考站的生存恐怖游戏，用 
 <a href="https://x.com/cosmintrica">@cosmintrica</a>
 <br><a href="https://x.com/cosmintrica/status/2131552730711728204">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="feilxie-237958"></a>
 <a href="https://x.com/FEIlXIE/status/2131552111104237958"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551018894942208/img/pNa5vqQdds3HRQVa.jpg" width="240" alt="Aftershock：网页物理破坏游戏"></a><br>
@@ -835,6 +824,8 @@ Matt Shumer 做的网页游戏 Aftershock，用各种新奇武器造成大规模
 <a href="https://x.com/FEIlXIE">@FEIlXIE</a>
 <br><a href="https://x.com/FEIlXIE/status/2131552111104237958">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="abdushbag-705748"></a>
 <a href="https://x.com/abdushbag/status/2133346921108705748"><img src="https://pbs.twimg.com/amplify_video_thumb/2133346782935425024/img/qwTdFJgimP6IDb0k.jpg" width="240" alt="在五台苹果设备之间跳跃的游戏"></a><br>
@@ -853,8 +844,6 @@ Matt Shumer 做的网页游戏 Aftershock，用各种新奇武器造成大规模
 <a href="https://x.com/parazar">@parazar</a>
 <br><a href="https://x.com/parazar/status/2133968990904987893">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ring_hyacinth-972087"></a>
 <a href="https://x.com/ring_hyacinth/status/2135039257307972087"><img src="https://pbs.twimg.com/amplify_video_thumb/2135038737017081856/img/8KVXQXB6EA88aO8l.jpg" width="240" alt="沉没的太阳"></a><br>
@@ -864,6 +853,8 @@ Matt Shumer 做的网页游戏 Aftershock，用各种新奇武器造成大规模
 <a href="https://x.com/ring_hyacinth">@ring_hyacinth</a>
 <br><a href="https://x.com/ring_hyacinth/status/2135039257307972087">原帖</a> · <a href="https://simonxxooxxoo.github.io/jinsha-submerged-sun/">演示</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="solovibingcom-287852"></a>
 <a href="https://x.com/solovibingcom/status/2134866429623287852"><img src="https://pbs.twimg.com/amplify_video_thumb/2134866152199446528/img/AK7lAgI0MW-UEYxY.jpg" width="240" alt="香港电车夜游"></a><br>
@@ -882,8 +873,6 @@ Matt Shumer 做的网页游戏 Aftershock，用各种新奇武器造成大规模
 <a href="https://x.com/Yuanxing_999">@Yuanxing_999</a>
 <br><a href="https://x.com/Yuanxing_999/status/2131527260586795111">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="feilxie-509779"></a>
 <a href="https://x.com/FEIlXIE/status/2131706593469509779"><img src="https://pbs.twimg.com/amplify_video_thumb/2131704211381596160/img/GnVerdlWtzWr-5Ks.jpg" width="240" alt="发射载具的 3D 射击游戏"></a><br>
@@ -893,6 +882,8 @@ Matt Shumer 做的网页游戏 Aftershock，用各种新奇武器造成大规模
 <a href="https://x.com/FEIlXIE">@FEIlXIE</a>
 <br><a href="https://x.com/FEIlXIE/status/2131706593469509779">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shenghouxuyao-719338"></a>
 <a href="https://x.com/shenghouxuyao/status/2131676496238719338"><img src="https://pbs.twimg.com/amplify_video_thumb/2131676418639835136/img/wxeTc1CPqklk9-Ko.jpg" width="240" alt="一句话做出的横版像素闯关游戏"></a><br>
@@ -911,8 +902,6 @@ Matt Shumer 做的网页游戏 Aftershock，用各种新奇武器造成大规模
 <a href="https://x.com/susanryanlin">@susanryanlin</a>
 <br><a href="https://x.com/susanryanlin/status/2131570231038669289">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="monegato16-469247"></a>
 <a href="https://x.com/Monegato16/status/2133482208174469247"><img src="https://pbs.twimg.com/amplify_video_thumb/2133482110988296192/img/Vrk4rLtEwchM1pRT.jpg" width="240" alt="Alpine Drive：网页驾驶体验"></a><br>
@@ -922,6 +911,8 @@ Alpine Drive 是一个打开链接就能在阿尔卑斯山景中开车的网站�
 <a href="https://x.com/Monegato16">@Monegato16</a>
 <br><a href="https://x.com/Monegato16/status/2133482208174469247">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="vibecreai-194189"></a>
 <a href="https://x.com/VibeCreAI/status/2133340122024194189"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133339880268664833/pu/img/A7xnPIOP6GBauTY1.jpg" width="240" alt="Great Tomorrow Astrocade：加上完整故事"></a><br>
@@ -940,8 +931,6 @@ Alpine Drive 是一个打开链接就能在阿尔卑斯山景中开车的网站�
 <a href="https://x.com/RafaCrackYT">@RafaCrackYT</a>
 <br><a href="https://x.com/RafaCrackYT/status/2133747003519652063">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="gamedonblog-352910"></a>
 <a href="https://x.com/gamedonblog/status/2134433778047352910"><img src="https://pbs.twimg.com/media/HZ8INXHbkAAsK2M.jpg" width="240" alt="RPG Maker MZ 里的自制图块地图"></a><br>
@@ -951,6 +940,8 @@ Alpine Drive 是一个打开链接就能在阿尔卑斯山景中开车的网站�
 <a href="https://x.com/gamedonblog">@gamedonblog</a>
 <br><a href="https://x.com/gamedonblog/status/2134433778047352910">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="iamtheonlyrat-305611"></a>
 <a href="https://x.com/iamtheonlyrat/status/2134372766837305611"><img src="https://pbs.twimg.com/amplify_video_thumb/2134372667213914112/img/vormn7TwpoLoEPxi.jpg" width="240" alt="Halfsy：把东西切成两半"></a><br>
@@ -969,8 +960,6 @@ Bench 是用 GPT-6.3 Astra 做的三维游戏，玩家经营修理店，把坏�
 <a href="https://x.com/tjelailah">@tjelailah</a>
 <br><a href="https://x.com/tjelailah/status/2134289618405384359">原帖</a> · <a href="https://bench-gg.netlify.app">演示</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="irinatoxi-800855"></a>
 <a href="https://x.com/irinatoxi/status/2134600052953800855"><img src="https://pbs.twimg.com/amplify_video_thumb/2134598028950413312/img/aW7VXYVYozhKRv5T.jpg" width="240" alt="三个图生三维模型做成的雪橇游戏"></a><br>
@@ -980,6 +969,8 @@ Bench 是用 GPT-6.3 Astra 做的三维游戏，玩家经营修理店，把坏�
 <a href="https://x.com/irinatoxi">@irinatoxi</a>
 <br><a href="https://x.com/irinatoxi/status/2134600052953800855">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sindakhenine-156761"></a>
 <a href="https://x.com/SindaKhenine/status/2134734414605156761"><img src="https://pbs.twimg.com/amplify_video_thumb/2134734113475006464/img/AEegniQQAtgKAm-K.jpg" width="240" alt="下午五点前的格子间潜行"></a><br>
@@ -998,8 +989,6 @@ Bench 是用 GPT-6.3 Astra 做的三维游戏，玩家经营修理店，把坏�
 <a href="https://x.com/patricklee90">@patricklee90</a>
 <br><a href="https://x.com/patricklee90/status/2134997275739103257">原帖</a> · <a href="https://gundam.sinkalan.com">演示</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="iamtheonlyrat-940653"></a>
 <a href="https://x.com/iamtheonlyrat/status/2135048616565940653"><img src="https://pbs.twimg.com/amplify_video_thumb/2135048387967733760/img/Y57C8ohalJzckAy5.jpg" width="240" alt="回声劫案"></a><br>
@@ -1009,6 +998,8 @@ Remix 上的游戏：每偷一颗钻石，就会出现一个复制你动作的�
 <a href="https://x.com/iamtheonlyrat">@iamtheonlyrat</a>
 <br><a href="https://x.com/iamtheonlyrat/status/2135048616565940653">原帖</a> · <a href="https://remix.gg/g/echo-heist-2">演示</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jonomatusky-601102"></a>
 <a href="https://x.com/jonomatusky/status/2135085251202601102"><img src="https://pbs.twimg.com/amplify_video_thumb/2135085188619366400/img/dt5aieHySG2od5h-.jpg" width="240" alt="Flutterby：画出来的莫奈世界"></a><br>
@@ -1027,8 +1018,6 @@ Remix 上的游戏：每偷一颗钻石，就会出现一个复制你动作的�
 <a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a>
 <br><a href="https://x.com/AYUSHKUMAR82274/status/2131521691935498669">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="matt321492814-381484"></a>
 <a href="https://x.com/Matt321492814/status/2131501810133381484"><img src="https://pbs.twimg.com/amplify_video_thumb/2131501723118145536/img/CvTJ3ftBPOvl-w1B.jpg" width="240" alt="Toshi 的赛车挑战"></a><br>
@@ -1038,6 +1027,8 @@ Remix 上的游戏：每偷一颗钻石，就会出现一个复制你动作的�
 <a href="https://x.com/Matt321492814">@Matt321492814</a>
 <br><a href="https://x.com/Matt321492814/status/2131501810133381484">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="themianoo-011954"></a>
 <a href="https://x.com/themianoo/status/2131498843045011954"><img src="https://pbs.twimg.com/amplify_video_thumb/2131498806353285120/img/v6fV91YB8M12VS4T.jpg" width="240" alt="一条需求做出的 3D 枪战游戏"></a><br>
@@ -1056,8 +1047,6 @@ Remix 上的游戏：每偷一颗钻石，就会出现一个复制你动作的�
 <a href="https://x.com/cosmintrica">@cosmintrica</a>
 <br><a href="https://x.com/cosmintrica/status/2131550492912128251">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sankakuten91256-072181"></a>
 <a href="https://x.com/sankakuten91256/status/2131546032807072181"><img src="https://pbs.twimg.com/amplify_video_thumb/2131544802877751296/img/Qr3ddLunxdYr9-I3.jpg" width="240" alt="由一张图做成的可操作角色演示"></a><br>
@@ -1067,6 +1056,8 @@ Remix 上的游戏：每偷一颗钻石，就会出现一个复制你动作的�
 <a href="https://x.com/sankakuten91256">@sankakuten91256</a>
 <br><a href="https://x.com/sankakuten91256/status/2131546032807072181">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="themianoo-041562"></a>
 <a href="https://x.com/themianoo/status/2131631886506041562"><img src="https://pbs.twimg.com/amplify_video_thumb/2131617072518250496/img/sxtFhwWjXt_3YoUD.jpg" width="240" alt="50 分钟做成、仅用 Pro 额度 2% 的游戏"></a><br>
@@ -1085,8 +1076,6 @@ Remix 上的游戏：每偷一颗钻石，就会出现一个复制你动作的�
 <a href="https://x.com/validatedev">@validatedev</a>
 <br><a href="https://x.com/validatedev/status/2131542126462751098">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="soya_da_yoot-672298"></a>
 <a href="https://x.com/soya_da_yoot/status/2132953595989672298"><img src="https://pbs.twimg.com/amplify_video_thumb/2132952963781902336/img/VP0pnH8naT5WLizR.jpg" width="240" alt="Tideway：约 130 MB 就能运行的游戏"></a><br>
@@ -1096,6 +1085,8 @@ Tideway 是一款游戏，自定义引擎用 GPT 6.3 Astra 持久模式构建。
 <a href="https://x.com/soya_da_yoot">@soya_da_yoot</a>
 <br><a href="https://x.com/soya_da_yoot/status/2132953595989672298">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="usecrayon-559714"></a>
 <a href="https://x.com/usecrayon/status/2133673686666559714"><img src="https://pbs.twimg.com/amplify_video_thumb/2133672383454330880/img/rnNGlSVYHFVT5Aqu.jpg" width="240" alt="Nightwire：Crayon 上的超级英雄故事游戏"></a><br>
@@ -1114,8 +1105,6 @@ Nightwire 是一款超级英雄故事游戏，玩家派遣英雄处理突发事�
 <a href="https://x.com/memefomo">@memefomo</a>
 <br><a href="https://x.com/memefomo/status/2133782725123301659">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nikolargine-500160"></a>
 <a href="https://x.com/nikolargine/status/2133948362311500160"><img src="https://pbs.twimg.com/amplify_video_thumb/2133948243432345600/img/Ehu85vC5RKpUhHgx.jpg" width="240" alt="ABYSSAL 海底 RPG"></a><br>
@@ -1125,6 +1114,8 @@ ABYSSAL 是用 Astra 6.3 一周内制作的海底 RPG，场景在海下 60 米�
 <a href="https://x.com/nikolargine">@nikolargine</a>
 <br><a href="https://x.com/nikolargine/status/2133948362311500160">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hzt889-028245"></a>
 <a href="https://x.com/hzt889/status/2134322209800028245"><img src="https://pbs.twimg.com/amplify_video_thumb/2134322142628237312/img/PpmcJwvIhINzEu7G.jpg" width="240" alt="一个 603 KB 的反重力赛车游戏"></a><br>
@@ -1143,8 +1134,6 @@ Pixel Isle 是用 GPT-6.3 Astra 做的浮空岛。作者说每座神龛都是可
 <a href="https://x.com/musen9527">@musen9527</a>
 <br><a href="https://x.com/musen9527/status/2134316818378752199">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vibecreai-198179"></a>
 <a href="https://x.com/VibeCreAI/status/2134211611959198179"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134211060273958912/pu/img/gNW2nzGUQUWTZsFG.jpg" width="240" alt="Mermaid Lagoon 及四条提示词"></a><br>
@@ -1154,6 +1143,8 @@ Mermaid Lagoon 是用 GPT-6.3 Astra 为 PlayAstrocade 创作大赛制作的游�
 <a href="https://x.com/VibeCreAI">@VibeCreAI</a>
 <br><a href="https://x.com/VibeCreAI/status/2134211611959198179">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="benbykovski-742204"></a>
 <a href="https://x.com/benbykovski/status/2134795751494742204"><img src="https://pbs.twimg.com/amplify_video_thumb/2134795663846051840/img/05msIXXr8-iIXGlm.jpg" width="240" alt="从很小的行星上揭下邮票寄给月亮"></a><br>
@@ -1172,7 +1163,16 @@ Mermaid Lagoon 是用 GPT-6.3 Astra 为 PlayAstrocade 创作大赛制作的游�
 <a href="https://x.com/Joinleeuk">@Joinleeuk</a>
 <br><a href="https://x.com/Joinleeuk/status/2135039322923606068">原帖</a> · 2026-12-21
 </td>
+<td width="33%" valign="top">
+<a id="gobed99k-669592"></a>
+<a href="https://x.com/gobed99k/status/2132875161334669592"><img src="https://pbs.twimg.com/amplify_video_thumb/2132875004639694848/img/iji6sUgg8OZ5ej6C.jpg" width="240" alt="12 小时做成的 GTA VI 与赛博朋克风格演示"></a><br>
+<b><a href="https://x.com/gobed99k/status/2132875161334669592">12 小时做成的 GTA VI 与赛博朋克风格演示</a></b><br>
+一个 GTA VI 和赛博朋克 2077 风格的演示，用 Unreal Engine 和 Blender 在 12 小时内做成，由 GPT-6.3 Astra 制作。<br>
+<sub>A GTA VI and Cyberpunk 2077 style demo made in 12 hours with Unreal Engine and Blender, made with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/gobed99k">@gobed99k</a>
+<br><a href="https://x.com/gobed99k/status/2132875161334669592">原帖</a> · 2026-12-16
+</td>
 </tr>
 </table>
 
-[上一页](games-3.zh-CN.md) · 4 / 7 · [下一页](games-5.zh-CN.md) · [English](games-4.md)
+[上一页](games-3.zh-CN.md) · 4 / 6 · [下一页](games-5.zh-CN.md) · [English](games-4.md)

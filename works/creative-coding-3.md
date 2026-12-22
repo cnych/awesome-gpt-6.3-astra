@@ -4,9 +4,9 @@
 
 Creative coding, plus code works that did not fit a narrower shelf.
 
-601 works. This page shows 120.
+600 works. This page shows 120.
 
-[Previous](creative-coding-2.md) · 3 / 6 · [Next](creative-coding-4.md) · [简体中文](creative-coding-3.zh-CN.md)
+[Previous](creative-coding-2.md) · 3 / 5 · [Next](creative-coding-4.md) · [简体中文](creative-coding-3.zh-CN.md)
 
 <table>
 <tr>
@@ -1173,4 +1173,4 @@ A 20-second video of a result the author says took 14 minutes and cost $5.45; th
 </tr>
 </table>
 
-[Previous](creative-coding-2.md) · 3 / 6 · [Next](creative-coding-4.md) · [简体中文](creative-coding-3.zh-CN.md)
+[Previous](creative-coding-2.md) · 3 / 5 · [Next](creative-coding-4.md) · [简体中文](creative-coding-3.zh-CN.md)

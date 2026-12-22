@@ -4,9 +4,9 @@
 
 Creative coding, plus code works that did not fit a narrower shelf.
 
-601 works. This page shows 120.
+600 works. This page shows 120.
 
-[Previous](creative-coding-3.md) · 4 / 6 · [Next](creative-coding-5.md) · [简体中文](creative-coding-4.zh-CN.md)
+[Previous](creative-coding-3.md) · 4 / 5 · [Next](creative-coding-5.md) · [简体中文](creative-coding-4.zh-CN.md)
 
 <table>
 <tr>
@@ -1174,4 +1174,4 @@ An anime clip of someone singing and playing, which the author says was made wit
 </tr>
 </table>
 
-[Previous](creative-coding-3.md) · 4 / 6 · [Next](creative-coding-5.md) · [简体中文](creative-coding-4.zh-CN.md)
+[Previous](creative-coding-3.md) · 4 / 5 · [Next](creative-coding-5.md) · [简体中文](creative-coding-4.zh-CN.md)

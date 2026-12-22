@@ -4,9 +4,9 @@
 
 创意编程，以及没有更窄分类的代码作品。
 
-共 601 条。本页 120 条。
+共 600 条。本页 120 条。
 
-[上一页](creative-coding.zh-CN.md) · 2 / 6 · [下一页](creative-coding-3.zh-CN.md) · [English](creative-coding-2.md)
+[上一页](creative-coding.zh-CN.md) · 2 / 5 · [下一页](creative-coding-3.zh-CN.md) · [English](creative-coding-2.md)
 
 <table>
 <tr>
@@ -1176,4 +1176,4 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 </tr>
 </table>
 
-[上一页](creative-coding.zh-CN.md) · 2 / 6 · [下一页](creative-coding-3.zh-CN.md) · [English](creative-coding-2.md)
+[上一页](creative-coding.zh-CN.md) · 2 / 5 · [下一页](creative-coding-3.zh-CN.md) · [English](creative-coding-2.md)
