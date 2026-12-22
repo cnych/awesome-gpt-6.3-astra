@@ -1003,7 +1003,7 @@ Downpour 是作者用 GPT-6.3 Astra 做的赛博朋克氛围波次射击，桌�
 只剩 1 点生命、直升机 0.70 秒后到的生存游戏。用 Codex 里的 GPT-6.3 Astra 做成，可免费玩。<br>
 <sub>A survival game with 1 HP and 0.70 seconds until the chopper arrives. Built with GPT-6.3 Astra in Codex, playable free.</sub><br>
 <a href="https://x.com/JohnLiangi6">@JohnLiangi6</a>
-<br><a href="https://x.com/JohnLiangi6/status/2135066919573365125">原帖</a> · <a href="https://www.gamepix.com/play/dustlift-zombie-survival">演示</a> · 2026-12-22
+<br><a href="https://x.com/JohnLiangi6/status/2135066919573365125">原帖</a> · 2026-12-22
 </td>
 <td width="33%" valign="top">
 <a id="kayf2010-903057"></a>

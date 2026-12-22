@@ -1003,7 +1003,7 @@ Downpour is a cyberpunk atmospheric wave shooter the author built with GPT-6.3 A
 A survival game with 1 HP and 0.70 seconds until the chopper arrives. Built with GPT-6.3 Astra in Codex, playable free.<br>
 <sub>只剩 1 点生命、直升机 0.70 秒后到的生存游戏。用 Codex 里的 GPT-6.3 Astra 做成，可免费玩。</sub><br>
 <a href="https://x.com/JohnLiangi6">@JohnLiangi6</a>
-<br><a href="https://x.com/JohnLiangi6/status/2135066919573365125">Post</a> · <a href="https://www.gamepix.com/play/dustlift-zombie-survival">Demo</a> · 2026-12-22
+<br><a href="https://x.com/JohnLiangi6/status/2135066919573365125">Post</a> · 2026-12-22
 </td>
 <td width="33%" valign="top">
 <a id="kayf2010-903057"></a>
