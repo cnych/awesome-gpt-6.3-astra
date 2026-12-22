@@ -4,9 +4,9 @@
 
 Games and other playable pieces.
 
-603 works. This page shows 120.
+721 works. This page shows 120.
 
-1 / 6 · [Next](games-2.md) · [简体中文](games.zh-CN.md)
+1 / 7 · [Next](games-2.md) · [简体中文](games.zh-CN.md)
 
 <table>
 <tr>
@@ -157,6 +157,15 @@ An open-world game set in a beach town, with missions, a minimap, people on the 
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="chaoyu62981-066973"></a>
+<a href="https://x.com/chaoyu62981/status/2135006843454066973"><img src="https://pbs.twimg.com/amplify_video_thumb/2135004799942963200/img/okMR4ltXtrGuGFme.jpg" width="240" alt="Dream of the Red Chamber as an AAA mystery RPG"></a><br>
+<b><a href="https://x.com/chaoyu62981/status/2135006843454066973">Dream of the Red Chamber as an AAA mystery RPG</a></b><br>
+A 23-day solo RPG of Dream of the Red Chamber: six chapters, 1,500 props, play as Jia Baoyu and investigate Lin Daiyu's death. Built with GPT-6.3 Astra, Blender, UE5 and Tripo.<br>
+<sub>作者独自用 23 天做的《红楼梦》RPG：六章、1500 件道具，扮演贾宝玉追查林黛玉之死。用 GPT-6.3 Astra、Blender、UE5 和 Tripo 做成。</sub><br>
+<a href="https://x.com/chaoyu62981">@chaoyu62981</a>
+<br><a href="https://x.com/chaoyu62981/status/2135006843454066973">Post</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
 <a id="simonxxoo-751977"></a>
 <a href="https://x.com/simonxxoo/status/2131821471932751977"><img src="https://pbs.twimg.com/media/HZW_g6dbAAAl1Y8.jpg" width="240" alt="A flying game built from Van Gogh scenes"></a><br>
 <b><a href="https://x.com/simonxxoo/status/2131821471932751977">A flying game built from Van Gogh scenes</a></b><br>
@@ -174,6 +183,8 @@ A 3.5-minute video of a map built from one photo of a Curse of Strahd book map; 
 <a href="https://x.com/theLazyLuigi">@theLazyLuigi</a>
 <br><a href="https://x.com/theLazyLuigi/status/2131795643161252294">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="angaisb-463558"></a>
 <a href="https://x.com/Angaisb_/status/2131488533055463558"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488419553452032/img/kIS0vNXuqkS3oVCh.jpg" width="240" alt="A Minecraft clone, one shot"></a><br>
@@ -183,8 +194,6 @@ A 13-second clip of a Minecraft-style game; the author says all of it came from 
 <a href="https://x.com/Angaisb_">@Angaisb_</a>
 <br><a href="https://x.com/Angaisb_/status/2131488533055463558">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pabloarroyoia-768891"></a>
 <a href="https://x.com/PabloArroyoIA/status/2131726887185768891"><img src="https://pbs.twimg.com/amplify_video_thumb/2131497902795026432/img/NB_Le-uG7qYqnPtq.jpg" width="240" alt="A village made from one paragraph overnight"></a><br>
@@ -203,6 +212,8 @@ A 41-second game clip with a demo link; the post only says the author was inspir
 <a href="https://x.com/gtsplayground">@gtsplayground</a>
 <br><a href="https://x.com/gtsplayground/status/2131813319468302489">Post</a> · <a href="https://arena.gtsfun.com/">Demo</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cagyjan1-688254"></a>
 <a href="https://x.com/cagyjan1/status/2131612331314688254"><img src="https://pbs.twimg.com/amplify_video_thumb/2131612298812997632/img/mxpZpxseF6p9bVol.jpg" width="240" alt="A Three.js game with Blender-made 3D models"></a><br>
@@ -212,8 +223,6 @@ A game on Three.js with 3D models made in Blender through Python; the author say
 <a href="https://x.com/cagyjan1">@cagyjan1</a>
 <br><a href="https://x.com/cagyjan1/status/2131612331314688254">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="neoriders-096740"></a>
 <a href="https://x.com/Neoriders_/status/2131746943626096740"><img src="https://pbs.twimg.com/amplify_video_thumb/2129854479952687104/img/le2td2Zl6DrS0IlJ.jpg" width="240" alt="A game in one HTML file under 15 MB"></a><br>
@@ -233,6 +242,8 @@ A 26-second video of a first-person shooter plus a trailer, from a prompt asking
 <br><a href="https://x.com/RezAIT00/status/2131490871396663501">Post</a> · 2026-12-11
 <details><summary>Prompt</summary><p>MAKE AN FPS, EVERYTHING ULTRA REALISTIC then make a beautiful trailer mp4</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="viktorkav-285560"></a>
 <a href="https://x.com/ViktorKav/status/2131534226776285560"><img src="https://pbs.twimg.com/media/HZS68JdW8AA2HUp.jpg" width="240" alt="A racing game in one 174 KB HTML file"></a><br>
@@ -242,8 +253,6 @@ A game in a single 174 KB HTML file with no engine, with engine sound and soundt
 <a href="https://x.com/ViktorKav">@ViktorKav</a>
 <br><a href="https://x.com/ViktorKav/status/2131534226776285560">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="emre1130-507604"></a>
 <a href="https://x.com/Emre1130/status/2131816970924507604"><img src="https://pbs.twimg.com/amplify_video_thumb/2131816633303732225/img/6i30rP9U3dyCPFCP.jpg" width="240" alt="A Three.js game, among many made with the model"></a><br>
@@ -262,6 +271,8 @@ An open-source flight simulator in the browser, built by GPT-6.3 Astra on three.
 <a href="https://x.com/gofelixpy">@gofelixpy</a>
 <br><a href="https://x.com/gofelixpy/status/2132500262023799267">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bosunatiklama-879528"></a>
 <a href="https://x.com/bosunatiklama/status/2131707919917879528"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546136460537856/img/5adVTRQ3ozlDhAUa.jpg" width="240" alt="A game said to be made in 50 minutes"></a><br>
@@ -271,8 +282,6 @@ A 43-second game clip described as made in 50 minutes with the model; shared by 
 <a href="https://x.com/bosunatiklama">@bosunatiklama</a>
 <br><a href="https://x.com/bosunatiklama/status/2131707919917879528">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sugurukun-ai-204072"></a>
 <a href="https://x.com/SuguruKun_ai/status/2131953259095204072"><img src="https://pbs.twimg.com/amplify_video_thumb/2131953215507927041/img/BcopvcAuiC-Wjs-5.jpg" width="240" alt="A Shibuya GTA-style game from one Persistent-mode prompt"></a><br>
@@ -292,6 +301,8 @@ A 30-second look at a WebGPU biking game whose visuals the model redid; the auth
 <a href="https://x.com/daradoescode">@daradoescode</a>
 <br><a href="https://x.com/daradoescode/status/2131632836381962518">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="op7418-888751"></a>
 <a href="https://x.com/op7418/status/2132077646934888751"><img src="https://pbs.twimg.com/amplify_video_thumb/2132077094800859136/img/ZtuP2EmbaA0MlGJB.jpg" width="240" alt="A mech flight game from a six-hour persistent run"></a><br>
@@ -301,8 +312,6 @@ A playable mech flying game; the author says it came from 6 hours in persistent 
 <a href="https://x.com/op7418">@op7418</a>
 <br><a href="https://x.com/op7418/status/2132077646934888751">Post</a> · <a href="https://changfeng-guizang.op7418.chatgpt.site/">Demo</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="badxstudio-371250"></a>
 <a href="https://x.com/badxstudio/status/2134598718972371250"><img src="https://pbs.twimg.com/amplify_video_thumb/2134596092222468096/img/r3E-PJ5d1aiZ_fXL.jpg" width="240" alt="A boss built in one day, game under AI video"></a><br>
@@ -321,6 +330,8 @@ A 3-minute look at a Diablo-like game, which the author says came from an aftern
 <a href="https://x.com/jaredpalmer">@jaredpalmer</a>
 <br><a href="https://x.com/jaredpalmer/status/2131972126441959773">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="blendibyl-402954"></a>
 <a href="https://x.com/BlendiByl/status/2131625330167402954"><img src="https://pbs.twimg.com/amplify_video_thumb/2131623495079792640/img/v01LVeeQWTeRAcKo.jpg" width="240" alt="A Howl's Moving Castle-inspired game, one shot"></a><br>
@@ -330,8 +341,6 @@ A 36-second game inspired by Howl's Moving Castle; the author says it came from 
 <a href="https://x.com/BlendiByl">@BlendiByl</a>
 <br><a href="https://x.com/BlendiByl/status/2131625330167402954">Post</a> · <a href="https://patch.gg/blendi/the-wandering-house">Demo</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sadalbert10-354793"></a>
 <a href="https://x.com/SadAlbert10/status/2131618042371354793"><img src="https://pbs.twimg.com/amplify_video_thumb/2131617733242757120/img/vwc61xoTWzS9rGe-.jpg" width="240" alt="A Forza Horizon-style racing game made overnight"></a><br>
@@ -350,6 +359,8 @@ A 38-second game clip; the post is only an exclamation and doesn't say what the 
 <a href="https://x.com/KrisLachance">@KrisLachance</a>
 <br><a href="https://x.com/KrisLachance/status/2131879754135408709">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="neoldu-569403"></a>
 <a href="https://x.com/neoldu/status/2131564694372569403"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510232807362560/img/smnmP2uaPb6Fg0aZ.jpg" width="240" alt="A game made with Astra"></a><br>
@@ -359,8 +370,6 @@ A 57-second clip of a game made with Astra; the post doesn't describe it.<br>
 <a href="https://x.com/neoldu">@neoldu</a>
 <br><a href="https://x.com/neoldu/status/2131564694372569403">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="looper-in-time-914763"></a>
 <a href="https://x.com/looper_in_time/status/2131687745214914763"><img src="https://pbs.twimg.com/amplify_video_thumb/2131687434974830592/img/8lXd3Sgi_zNQCrby.jpg" width="240" alt="A game made in 20 minutes with no image API"></a><br>
@@ -379,6 +388,17 @@ A 26-second look at a large new cruise ship map for the game Aftershock; a demo 
 <a href="https://x.com/mattshumer_">@mattshumer_</a>
 <br><a href="https://x.com/mattshumer_/status/2131579748094501333">Post</a> · <a href="https://www.spawn.co/@mattshumer/aftershock">Demo</a> · 2026-12-12
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="skunzu-905846"></a>
+<a href="https://x.com/skunzu/status/2135103248163905846"><img src="https://pbs.twimg.com/amplify_video_thumb/2135098984959983616/img/fjz2Uaih5_1_UXo5.jpg" width="240" alt="A Call of Duty-style shooter set in Paris"></a><br>
+<b><a href="https://x.com/skunzu/status/2135103248163905846">A Call of Duty-style shooter set in Paris</a></b><br>
+A Call of Duty-style shooter set in rainy Paris, which the author says GPT-6.3 Astra built in two hours, with rain, autumn leaves and a radio voice.<br>
+<sub>雨中巴黎的使命召唤风格射击；作者说 GPT-6.3 Astra 用两小时做成，有雨、落叶和无线电喊话。</sub><br>
+<a href="https://x.com/skunzu">@skunzu</a>
+<br><a href="https://x.com/skunzu/status/2135103248163905846">Post</a> · 2026-12-22
+</td>
 <td width="33%" valign="top">
 <a id="jl19831113-674588"></a>
 <a href="https://x.com/jl19831113/status/2131738884547674588"><img src="https://pbs.twimg.com/amplify_video_thumb/2131738854487216128/img/FpZ9W7-zupEN-KVQ.jpg" width="240" alt="A first-person war game concept"></a><br>
@@ -388,8 +408,6 @@ A 15-second AI-generated gameplay concept for a realistic first-person war game.
 <a href="https://x.com/jl19831113">@jl19831113</a>
 <br><a href="https://x.com/jl19831113/status/2131738884547674588">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="alin-zone-247986"></a>
 <a href="https://x.com/alin_zone/status/2131613273611247986"><img src="https://pbs.twimg.com/amplify_video_thumb/2131612695732572161/img/lTIIihDhev0zFl7Y.jpg" width="240" alt="A game re-rendered to look like real footage"></a><br>
@@ -399,6 +417,8 @@ A 60-second game video re-rendered with a realism prompt from another creator th
 <a href="https://x.com/alin_zone">@alin_zone</a>
 <br><a href="https://x.com/alin_zone/status/2131613273611247986">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="elsiomx-957134"></a>
 <a href="https://x.com/ElsiomX/status/2131721918780957134"><img src="https://pbs.twimg.com/amplify_video_thumb/2131720364421988352/img/8dH_h2BV27cD5Ofw.jpg" width="240" alt="A 3D zombie game with 80 coded models"></a><br>
@@ -417,8 +437,6 @@ A 30-second look at Mad Max-style desert wasteland convoy gameplay, which the au
 <a href="https://x.com/kodavid">@kodavid</a>
 <br><a href="https://x.com/kodavid/status/2131500124484653397">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="maxifirtman-655506"></a>
 <a href="https://x.com/maxifirtman/status/2131550554119655506"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549559415357441/img/ZRhtAWevHQeil_aQ.jpg" width="240" alt="A realistic FPS set in Buenos Aires"></a><br>
@@ -428,6 +446,8 @@ A first-person shooter set in Buenos Aires with a trailer and a demo link; the a
 <a href="https://x.com/maxifirtman">@maxifirtman</a>
 <br><a href="https://x.com/maxifirtman/status/2131550554119655506">Post</a> · <a href="https://sudestada.firt.chatgpt.site/">Demo</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="emmma___0-121601"></a>
 <a href="https://x.com/Emmma___0/status/2132737339395121601"><img src="https://pbs.twimg.com/amplify_video_thumb/2132737217105973248/img/4CsVTGdquI6HFRUe.jpg" width="240" alt="A stylized 3D mountain-village adventure game"></a><br>
@@ -446,8 +466,6 @@ A 30-second look at a new action RPG in 2D pixel art, built with the model.<br>
 <a href="https://x.com/Dimillian">@Dimillian</a>
 <br><a href="https://x.com/Dimillian/status/2131495034520297508">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jl19831113-496239"></a>
 <a href="https://x.com/jl19831113/status/2132051285155496239"><img src="https://pbs.twimg.com/amplify_video_thumb/2132051251106091008/img/UU74NNrXJBb1p5av.jpg" width="240" alt="A football video game concept"></a><br>
@@ -457,6 +475,8 @@ A 15-second AI-generated concept of a football video game, framed as what a Brit
 <a href="https://x.com/jl19831113">@jl19831113</a>
 <br><a href="https://x.com/jl19831113/status/2132051285155496239">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bella-artur-306414"></a>
 <a href="https://x.com/bella_artur/status/2131719671632306414"><img src="https://pbs.twimg.com/amplify_video_thumb/2131719543563137024/img/VitzQOX2C9AradYQ.jpg" width="240" alt="A game about the 1956 Hungarian revolution"></a><br>
@@ -475,8 +495,6 @@ A 52-second game clip; the author says it was built in one night on an RTX 5070 
 <a href="https://x.com/membergodflip">@membergodflip</a>
 <br><a href="https://x.com/membergodflip/status/2131893401150763393">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hakmgpt-838740"></a>
 <a href="https://x.com/hakmgpt/status/2131517044461838740"><img src="https://pbs.twimg.com/amplify_video_thumb/2131516922114007040/img/V8d-Fy6xDnC-sPjH.jpg" width="240" alt="An Attack on Titan game for iPad"></a><br>
@@ -486,6 +504,8 @@ A 25-second clip of an Attack on Titan game the author asked for to play on an i
 <a href="https://x.com/hakmgpt">@hakmgpt</a>
 <br><a href="https://x.com/hakmgpt/status/2131517044461838740">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kimmonismus-182490"></a>
 <a href="https://x.com/kimmonismus/status/2131531545668182490"><img src="https://pbs.twimg.com/amplify_video_thumb/2131530257274425344/img/BXjIaJUZzkBXY5dC.jpg" width="240" alt="A game from one prompt in Blender and Three.js"></a><br>
@@ -504,8 +524,6 @@ A 71-second look at a trial Trickal mini-game collection, some content and asset
 <a href="https://x.com/kouroid">@kouroid</a>
 <br><a href="https://x.com/kouroid/status/2132031088507941244">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="playastrocade-717930"></a>
 <a href="https://x.com/PlayAstrocade/status/2131949947163717930"><img src="https://pbs.twimg.com/amplify_video_thumb/2131948668605640704/img/RYjbxrtCR6xn0Q6E.jpg" width="240" alt="A game from one prompt and seven hours"></a><br>
@@ -515,6 +533,8 @@ A 21-second game clip; the author says it came from one prompt and 7 hours, and 
 <a href="https://x.com/PlayAstrocade">@PlayAstrocade</a>
 <br><a href="https://x.com/PlayAstrocade/status/2131949947163717930">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="alexcooldev-087001"></a>
 <a href="https://x.com/alexcooldev/status/2131840938893087001"><img src="https://pbs.twimg.com/amplify_video_thumb/2131838980983537664/img/zDNhE7AnAV4WMOgH.jpg" width="240" alt="A game built from scratch in Codex"></a><br>
@@ -533,8 +553,6 @@ A desert rally game with a truck model made in Tripo; the author says it took 25
 <a href="https://x.com/Jakeronthia_">@Jakeronthia_</a>
 <br><a href="https://x.com/Jakeronthia_/status/2131779788180242694">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="moisesajunior-689597"></a>
 <a href="https://x.com/MoisesAJunior/status/2134687614682689597"><img src="https://pbs.twimg.com/amplify_video_thumb/2134687224167837696/img/J23ujh8QbfrqxmNB.jpg" width="240" alt="An Unreal shooter after more than 50 hours"></a><br>
@@ -544,6 +562,8 @@ A first-person shooter in Unreal Engine 5.9, built with GPT-6.3 Astra. The autho
 <a href="https://x.com/MoisesAJunior">@MoisesAJunior</a>
 <br><a href="https://x.com/MoisesAJunior/status/2134687614682689597">Post</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bijanbowen-763219"></a>
 <a href="https://x.com/bijanbowen/status/2131933827689763219"><img src="https://pbs.twimg.com/amplify_video_thumb/2131933346804416512/img/VSmi0KjIlErjEGO6.jpg" width="240" alt="A 3D FPS built in 26 minutes"></a><br>
@@ -562,8 +582,6 @@ A 27-second look at a GTA-style game in one C++ file that has grown past 25,000 
 <a href="https://x.com/bijanbowen">@bijanbowen</a>
 <br><a href="https://x.com/bijanbowen/status/2131670723626152097">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tokengremlin-476096"></a>
 <a href="https://x.com/TokenGremlin/status/2131561586829476096"><img src="https://pbs.twimg.com/amplify_video_thumb/2131560740100132864/img/jLv01YTZQLHo4Bp0.jpg" width="240" alt="Three builds made with parallel subagents"></a><br>
@@ -573,6 +591,8 @@ A 48-second video of three builds; the author says it took about three hours and
 <a href="https://x.com/TokenGremlin">@TokenGremlin</a>
 <br><a href="https://x.com/TokenGremlin/status/2131561586829476096">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="takthegreat-525887"></a>
 <a href="https://x.com/TakTheGreat/status/2132891867767525887"><img src="https://pbs.twimg.com/amplify_video_thumb/2132890843878948864/img/_q_9hMjxkWYzi6E0.jpg" width="240" alt="A Daytona USA tribute in Three.js"></a><br>
@@ -581,6 +601,15 @@ A browser racing game in the style of the 90s arcade game Daytona USA, with 40 c
 <sub>致敬 90 年代街机游戏 Daytona USA 的浏览器赛车游戏，有 40 辆车和漂移，用 GPT-6.3 Astra 和 Three.js 制作。</sub><br>
 <a href="https://x.com/TakTheGreat">@TakTheGreat</a>
 <br><a href="https://x.com/TakTheGreat/status/2132891867767525887">Post</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="shiewichai-577666"></a>
+<a href="https://x.com/ShiewichAI/status/2135037962077577666"><img src="https://pbs.twimg.com/amplify_video_thumb/2135036942136045568/img/dQl0PNJ9DWnziuRi.jpg" width="240" alt="Pokémon fan game UI with a voiced Rotom"></a><br>
+<b><a href="https://x.com/ShiewichAI/status/2135037962077577666">Pokémon fan game UI with a voiced Rotom</a></b><br>
+A Pokémon fan game UI redesign with Rotom voiced in Japanese, Chinese and English. Made with GPT-6.3 Astra, Tripo and UE5.<br>
+<sub>宝可梦同人游戏的界面重做，洛托姆有日、中、英配音。用 GPT-6.3 Astra、Tripo 和 UE5 做成。</sub><br>
+<a href="https://x.com/ShiewichAI">@ShiewichAI</a>
+<br><a href="https://x.com/ShiewichAI/status/2135037962077577666">Post</a> · 2026-12-21
 </td>
 <td width="33%" valign="top">
 <a id="tokengremlin-364008"></a>
@@ -904,6 +933,17 @@ The author asked what human creativity will look like in 2027 and got a game cal
 <br><a href="https://x.com/alightinastorm/status/2131667152197583020">Post</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="aiqlee-616567"></a>
+<a href="https://x.com/AiQLee/status/2134967879250616567"><img src="https://pbs.twimg.com/amplify_video_thumb/2134967717702889472/img/yL8_4d4DvV4DQ4k3.jpg" width="240" alt="WHEEL RUSH FRONTLINE fight motion"></a><br>
+<b><a href="https://x.com/AiQLee/status/2134967879250616567">WHEEL RUSH FRONTLINE fight motion</a></b><br>
+The team had GPT-6.3 Astra watch reference video and rebuild fight motion in Blender, so the game's combat is less stiff.<br>
+<sub>团队让 GPT-6.3 Astra 看着参考视频，在 Blender 里重做打斗动作，游戏战斗不再那么僵。</sub><br>
+<a href="https://x.com/AiQLee">@AiQLee</a>
+<br><a href="https://x.com/AiQLee/status/2134967879250616567">Post</a> · <a href="https://makeplay.ai/p/dm3fyd794t">Demo</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="kzr-230725"></a>
 <a href="https://x.com/_kzr/status/2132026125111230725"><img src="https://pbs.twimg.com/amplify_video_thumb/2132021863375392768/img/geY1Hl1mYT9VGGWl.jpg" width="240" alt="The same prompt tested on Astra, with Unity assets"></a><br>
 <b><a href="https://x.com/_kzr/status/2132026125111230725">The same prompt tested on Astra, with Unity assets</a></b><br>
@@ -912,8 +952,6 @@ A 40-second Unity test using the same prompt as earlier model tests; assets come
 <a href="https://x.com/_kzr">@_kzr</a>
 <br><a href="https://x.com/_kzr/status/2132026125111230725">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aimuhendisim-677740"></a>
 <a href="https://x.com/AImuhendisim/status/2131634837857677740"><img src="https://pbs.twimg.com/amplify_video_thumb/2131634500706738176/img/Jo1qsAFXnT_0aGF5.jpg" width="240" alt="A game in a single HTML file"></a><br>
@@ -932,6 +970,8 @@ Code Name: SKY, a Three.js game built with GPT 6.3 Astra and Tripo MCP, shown ah
 <a href="https://x.com/Tee9ee">@Tee9ee</a>
 <br><a href="https://x.com/Tee9ee/status/2133655379687133259">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="korodesign-499938"></a>
 <a href="https://x.com/korodesign/status/2134173701348499938"><img src="https://pbs.twimg.com/amplify_video_thumb/2134172773115420672/img/C88GGtWVu9imlXaJ.jpg" width="240" alt="Steampunk browser game with a time-eating whale"></a><br>
@@ -941,8 +981,6 @@ A steampunk browser game in development with Three.js r180 and GPT-6.3 Astra, wi
 <a href="https://x.com/korodesign">@korodesign</a>
 <br><a href="https://x.com/korodesign/status/2134173701348499938">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="xingbugengming-690014"></a>
 <a href="https://x.com/xingbugengming/status/2131595275332690014"><img src="https://pbs.twimg.com/amplify_video_thumb/2131593839916032000/img/qRUDNf7f4pi2_0oQ.jpg" width="240" alt="Total Codex, a medieval battle game in Unreal"></a><br>
@@ -961,6 +999,8 @@ A 3D aquarium simulation game the author built with Astra, shown in a 90-second 
 <a href="https://x.com/DeryaTR_">@DeryaTR_</a>
 <br><a href="https://x.com/DeryaTR_/status/2131476340490580220">Post</a> · <a href="https://stillwater-aquarium.vercel.app/">Demo</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jl19831113-834275"></a>
 <a href="https://x.com/jl19831113/status/2131737329802834275"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737222303072256/img/HaoXQj8gMDEsjSNC.jpg" width="240" alt="An open-world game in the style of GTA"></a><br>
@@ -970,8 +1010,6 @@ A 15-second clip of an open-world game similar to Grand Theft Auto, which the au
 <a href="https://x.com/jl19831113">@jl19831113</a>
 <br><a href="https://x.com/jl19831113/status/2131737329802834275">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="fal-309803"></a>
 <a href="https://x.com/fal/status/2131547952401309803"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131547879193837568/pu/img/l0kTEMnol1SjYRj5.jpg" width="240" alt="A character modeled, rigged and animated through fal MCP"></a><br>
@@ -990,6 +1028,8 @@ A 15-second clip of an open-world racing game; the post frames it as what an Ita
 <a href="https://x.com/jl19831113">@jl19831113</a>
 <br><a href="https://x.com/jl19831113/status/2132045662791639098">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="adamholtererer-021889"></a>
 <a href="https://x.com/AdamHoltererer/status/2131485494903021889"><img src="https://pbs.twimg.com/amplify_video_thumb/2131485476045414400/img/BSgo-pDvqvB-oAub.jpg" width="240" alt="A game test"></a><br>
@@ -999,8 +1039,6 @@ A 41-second clip of a game test with Astra; the post doesn't say what the game i
 <a href="https://x.com/AdamHoltererer">@AdamHoltererer</a>
 <br><a href="https://x.com/AdamHoltererer/status/2131485494903021889">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vraserx-455851"></a>
 <a href="https://x.com/VraserX/status/2131466276329455851"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466002604933120/img/6P1ZXNxF5bkNcnhF.jpg" width="240" alt="A game scene lit with CC0 scans and panoramas"></a><br>
@@ -1019,6 +1057,8 @@ A 10-second game prototype made in Codex with its built-in image generator; the 
 <a href="https://x.com/p_rabtsevich">@p_rabtsevich</a>
 <br><a href="https://x.com/p_rabtsevich/status/2131502810151694730">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tjaichamp-771217"></a>
 <a href="https://x.com/tjaichamp/status/2131977241634771217"><img src="https://pbs.twimg.com/amplify_video_thumb/2131977082360176640/img/zA6A5FM4kn0zjiQj.jpg" width="240" alt="A game from one prompt, with its own gameplay video"></a><br>
@@ -1028,8 +1068,6 @@ A game from a single prompt in a 32-second clip; the author says Astra recorded 
 <a href="https://x.com/tjaichamp">@tjaichamp</a>
 <br><a href="https://x.com/tjaichamp/status/2131977241634771217">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="frewis-416987"></a>
 <a href="https://x.com/frewis/status/2131866025616416987"><img src="https://pbs.twimg.com/amplify_video_thumb/2131865127389442048/img/5XoBEcf8hxa-7ARr.jpg" width="240" alt="An iPad game from one prompt"></a><br>
@@ -1048,6 +1086,8 @@ A cyberpunk platformer with roguelike elements, shown in 76 seconds of play.<br>
 <a href="https://x.com/DeryaTR_">@DeryaTR_</a>
 <br><a href="https://x.com/DeryaTR_/status/2131489960997916872">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="masahirochaen-042049"></a>
 <a href="https://x.com/masahirochaen/status/2132057335657042049"><img src="https://pbs.twimg.com/amplify_video_thumb/2132057271043784704/img/He7wrHxjdtfuI1Jq.jpg" width="240" alt="A 3D game in 30 minutes with Astra Ultra"></a><br>
@@ -1057,8 +1097,6 @@ A 3D game made in Codex with Astra Ultra in about 30 minutes; the author says it
 <a href="https://x.com/masahirochaen">@masahirochaen</a>
 <br><a href="https://x.com/masahirochaen/status/2132057335657042049">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="superalesha-372839"></a>
 <a href="https://x.com/superalesha/status/2132651330653372839"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132650624630296576/pu/img/S9TR1mU4ktAusDMK.jpg" width="240" alt="A speedboat game that rides a wall of water"></a><br>
@@ -1077,6 +1115,8 @@ A 30-second clip of a Spider-Man style game that the author says GPT-6.3 Astra b
 <a href="https://x.com/Kairovth">@Kairovth</a>
 <br><a href="https://x.com/Kairovth/status/2131983737340449140">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="prtkydv-072141"></a>
 <a href="https://x.com/PrtkYdv/status/2131494080849072141"><img src="https://pbs.twimg.com/amplify_video_thumb/2131491977116176384/img/Ra7UE-oSJNytbBUL.jpg" width="240" alt="A real-terrain game with dancing buildings"></a><br>
@@ -1086,8 +1126,15 @@ A Codex and Mapbox game with real-world terrain, switchable vehicles, teleportin
 <a href="https://x.com/PrtkYdv">@PrtkYdv</a>
 <br><a href="https://x.com/PrtkYdv/status/2131494080849072141">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="dimillian-447560"></a>
+<a href="https://x.com/Dimillian/status/2135033572507447560"><img src="https://pbs.twimg.com/media/HaEpdW3X0AEkB08.jpg" width="240" alt="A game coming soon, made with Astra"></a><br>
+<b><a href="https://x.com/Dimillian/status/2135033572507447560">A game coming soon, made with Astra</a></b><br>
+Screenshots of a game the author says is coming soon and was made entirely with GPT-6.3 Astra. The post does not name the game.<br>
+<sub>作者贴出即将推出的游戏截图，并说整款游戏都由 GPT-6.3 Astra 做成。帖子没有写出游戏名字。</sub><br>
+<a href="https://x.com/Dimillian">@Dimillian</a>
+<br><a href="https://x.com/Dimillian/status/2135033572507447560">Post</a> · 2026-12-21
+</td>
 <td width="33%" valign="top">
 <a id="vib3coded-261602"></a>
 <a href="https://x.com/vib3coded/status/2132091411948261602"><img src="https://pbs.twimg.com/amplify_video_thumb/2132090638032101376/img/hOmkQrbnqiCzd_6Y.jpg" width="240" alt="A cozy 3D Japanese village at sunset"></a><br>
@@ -1097,6 +1144,8 @@ A cozy 3D game set in a Japanese village at sunset with reflective water; the au
 <a href="https://x.com/vib3coded">@vib3coded</a>
 <br><a href="https://x.com/vib3coded/status/2132091411948261602">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bennykokmusic-035043"></a>
 <a href="https://x.com/BennyKokMusic/status/2133925096914035043"><img src="https://pbs.twimg.com/amplify_video_thumb/2133922681972199424/img/kXlJxv0EXYbXAIqJ.jpg" width="240" alt="Sky Fall, a flying titan multiplayer game"></a><br>
@@ -1105,6 +1154,15 @@ Sky Fall, a browser multiplayer game inspired by Titanfall where the titan can f
 <sub>Sky Fall 是一款受 Titanfall 启发的浏览器多人游戏，泰坦可以飞行，用 Astra 6.3 花了 120 小时制作。</sub><br>
 <a href="https://x.com/BennyKokMusic">@BennyKokMusic</a>
 <br><a href="https://x.com/BennyKokMusic/status/2133925096914035043">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="tr3x3r-722654"></a>
+<a href="https://x.com/TR3x3r/status/2134928177839722654"><img src="https://pbs.twimg.com/amplify_video_thumb/2134927415621107712/img/EYtKDwVL7rS1OWkT.jpg" width="240" alt="A co-op sailing sim"></a><br>
+<b><a href="https://x.com/TR3x3r/status/2134928177839722654">A co-op sailing sim</a></b><br>
+A browser co-op sailing sim with weather, wind waves, buoyancy and a yacht you sail and repair together. Built in a week with GPT-6.3 Astra and Fable 5.2.<br>
+<sub>浏览器合作航海：天气、风浪、浮力，以及一起驾驶和修理的游艇。作者用一周、GPT-6.3 Astra 和 Fable 5.2 做成。</sub><br>
+<a href="https://x.com/TR3x3r">@TR3x3r</a>
+<br><a href="https://x.com/TR3x3r/status/2134928177839722654">Post</a> · 2026-12-21
 </td>
 <td width="33%" valign="top">
 <a id="looper-in-time-621077"></a>
@@ -1116,65 +1174,6 @@ The docking scene from Interstellar rebuilt as a 3D game, with no external APIs 
 <br><a href="https://x.com/looper_in_time/status/2132028190524621077">Post</a> · <a href="https://github.com/sepehr071/interstellar-tars">Demo</a> · 2026-12-13
 </td>
 </tr>
-<tr>
-<td width="33%" valign="top">
-<a id="looper-in-time-750960"></a>
-<a href="https://x.com/looper_in_time/status/2132014225790750960"><img src="https://pbs.twimg.com/amplify_video_thumb/2132013395599638528/img/Sbciscvl_3yY7uTN.jpg" width="240" alt="A sunflower-farm driving game, refined over many prompts"></a><br>
-<b><a href="https://x.com/looper_in_time/status/2132014225790750960">A sunflower-farm driving game, refined over many prompts</a></b><br>
-A 3D Three.js game of driving a car through a sunflower farm, made with code only; the author says it was improved over many more prompts.<br>
-<sub>一个 Three.js 的 3D 游戏，开车穿过向日葵农场，只用代码制作；作者说后来又用了很多轮提示改进。</sub><br>
-<a href="https://x.com/looper_in_time">@looper_in_time</a>
-<br><a href="https://x.com/looper_in_time/status/2132014225790750960">Post</a> · 2026-12-13
-<details><summary>Prompt</summary><p>create an satisfying game with 3d grapghic and three.js riding a car in a farm with lots of sundflower</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="finiyang-643910"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://x.com/FiniYang/status/2129611977307643910">Pokeable jelly pufferfish in pure code</a></b><br>
-A 594 KB single-file pufferfish with zero external textures running at 60 fps: it blinks its glossy eyes and, when poked, puffs up 2.5x into a crystal ball of 191 translucent jell…<br>
-<sub>GPT-6.3 Astra 纯代码做的 594 KB 单文件河豚，零外部贴图、60 帧：平时眨着水润大眼睛，一戳就气鼓成 2.5 倍大的水晶刺球，191 根半透明果冻软刺全部炸起，还会皱眉生闷气</sub><br>
-<a href="https://x.com/FiniYang">@FiniYang</a>
-<br><a href="https://x.com/FiniYang/status/2129611977307643910">Post</a> · 2026-12-06
-</td>
-<td width="33%" valign="top">
-<a id="yfeng2022-479267"></a>
-<a href="https://x.com/YFeng2022/status/2131673569138479267"><img src="https://pbs.twimg.com/amplify_video_thumb/2131673251663228928/img/A7FS1vA68tyWkdPD.jpg" width="240" alt="A game made with no external resources"></a><br>
-<b><a href="https://x.com/YFeng2022/status/2131673569138479267">A game made with no external resources</a></b><br>
-A 2-minute game that the author says took 2 hours 40 minutes and used no external resources.<br>
-<sub>一款游戏的 2 分钟演示，作者说用了 2 小时 40 分钟，没有用外部资源。</sub><br>
-<a href="https://x.com/YFeng2022">@YFeng2022</a>
-<br><a href="https://x.com/YFeng2022/status/2131673569138479267">Post</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="ithielix-032673"></a>
-<a href="https://x.com/Ithielix/status/2131737033643032673"><img src="https://pbs.twimg.com/amplify_video_thumb/2131736947819237376/img/YbMlKaVTOiX_id2t.jpg" width="240" alt="A Japanese-style game in one shot"></a><br>
-<b><a href="https://x.com/Ithielix/status/2131737033643032673">A Japanese-style game in one shot</a></b><br>
-A 60-second clip of a Japanese-style game that the author says was made in one shot.<br>
-<sub>一段 60 秒的日式风格游戏演示，作者说一次做成。</sub><br>
-<a href="https://x.com/Ithielix">@Ithielix</a>
-<br><a href="https://x.com/Ithielix/status/2131737033643032673">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="maymunakli-691853"></a>
-<a href="https://x.com/maymunakli/status/2131890146668691853"><img src="https://pbs.twimg.com/amplify_video_thumb/2131889727544438785/img/5tHgUBNAPte1HVvE.jpg" width="240" alt="A GTA-style Istanbul game in about ten minutes"></a><br>
-<b><a href="https://x.com/maymunakli/status/2131890146668691853">A GTA-style Istanbul game in about ten minutes</a></b><br>
-A 30-second clip of an open-world Istanbul game in the GTA mould; the author says it took about 10 minutes at High setting.<br>
-<sub>一段 30 秒的伊斯坦布尔开放世界游戏片段，风格类似 GTA；作者说用 High 档位大约 10 分钟。</sub><br>
-<a href="https://x.com/maymunakli">@maymunakli</a>
-<br><a href="https://x.com/maymunakli/status/2131890146668691853">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="ryma-jp-812953"></a>
-<a href="https://x.com/ryma_jp/status/2131788700996812953"><img src="https://pbs.twimg.com/amplify_video_thumb/2131786614091476992/img/svIjv0Rl9vz2naSB.jpg" width="240" alt="A Three.js browser game nearing the imagined quality"></a><br>
-<b><a href="https://x.com/ryma_jp/status/2131788700996812953">A Three.js browser game nearing the imagined quality</a></b><br>
-A 39-second browser game in Three.js; the author says it gets near the quality in their head much faster than before.<br>
-<sub>一款 Three.js 网页游戏的 39 秒演示；作者说接近脑中画质的速度比以前快得多。</sub><br>
-<a href="https://x.com/ryma_jp">@ryma_jp</a>
-<br><a href="https://x.com/ryma_jp/status/2131788700996812953">Post</a> · 2026-12-12
-</td>
-</tr>
 </table>
 
-1 / 6 · [Next](games-2.md) · [简体中文](games.zh-CN.md)
+1 / 7 · [Next](games-2.md) · [简体中文](games.zh-CN.md)

@@ -4,11 +4,98 @@
 
 动画、影像和带声音的作品。
 
-共 1096 条。本页 120 条。
+共 1147 条。本页 120 条。
 
 [上一页](animation-video-6.zh-CN.md) · 7 / 10 · [下一页](animation-video-8.zh-CN.md) · [English](animation-video-7.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="apexxxzz-415008"></a>
+<a href="https://x.com/Apexxxzz/status/2131844220990415008"><img src="https://pbs.twimg.com/amplify_video_thumb/2131844116409450496/img/Cmf63b0MbVEfm4PQ.jpg" width="240" alt="看采访视频的实时测谎器"></a><br>
+<b><a href="https://x.com/Apexxxzz/status/2131844220990415008">看采访视频的实时测谎器</a></b><br>
+一个测谎工具，输入采访视频后，分析表情、语气、重复用词和头部动作来判断是否说谎。<br>
+<sub>A tool that takes an interview video and analyzes facial expressions, tone of voice, repeated words and head movements to flag possible lies.</sub><br>
+<a href="https://x.com/Apexxxzz">@Apexxxzz</a>
+<br><a href="https://x.com/Apexxxzz/status/2131844220990415008">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="blcnyy-722486"></a>
+<a href="https://x.com/BLCNYY/status/2131753292300722486"><img src="https://pbs.twimg.com/amplify_video_thumb/2131753204463333376/img/Qd-pqoouOyU8fnCz.jpg" width="240" alt="Olivia Rodrigo《brutal》音乐视频"></a><br>
+<b><a href="https://x.com/BLCNYY/status/2131753292300722486">Olivia Rodrigo《brutal》音乐视频</a></b><br>
+Astra 为 Olivia Rodrigo 的歌曲 brutal 做的 15 秒音乐视频。<br>
+<sub>A 15-second music video for Olivia Rodrigo's song brutal, made by Astra.</sub><br>
+<a href="https://x.com/BLCNYY">@BLCNYY</a>
+<br><a href="https://x.com/BLCNYY/status/2131753292300722486">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="decisionos-072088"></a>
+<a href="https://x.com/DecisionOS/status/2131557339388072088"><img src="https://pbs.twimg.com/amplify_video_thumb/2131556268053782528/img/BpmikAtJT6Ytab2t.jpg" width="240" alt="一镜到底的 30 秒音乐视频"></a><br>
+<b><a href="https://x.com/DecisionOS/status/2131557339388072088">一镜到底的 30 秒音乐视频</a></b><br>
+一段 30 秒的连续镜头，音乐、音频分析和视频都在 ChatGPT 里完成；作者说 Max 档位只用了约 1% 额度。<br>
+<sub>A continuous 30-second take with music, audio analysis and video all done in ChatGPT; the author says Max used about 1% of their quota.</sub><br>
+<a href="https://x.com/DecisionOS">@DecisionOS</a>
+<br><a href="https://x.com/DecisionOS/status/2131557339388072088">原帖</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="februar-dd-307291"></a>
+<a href="https://x.com/Februar_dd/status/2131786064285307291"><img src="https://pbs.twimg.com/amplify_video_thumb/2131785761746042880/img/XBTsg9j6lk4Jv7OZ.jpg" width="240" alt="等等力优季的动画片头风短片"></a><br>
+<b><a href="https://x.com/Februar_dd/status/2131786064285307291">等等力优季的动画片头风短片</a></b><br>
+作者“一日一优季”系列的一期，用 GPT-6.3 Astra 生成的 40 秒动画片头风短片。<br>
+<sub>A 40-second anime opening-style video in the author's daily Todoroki Yuki series, generated with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/Februar_dd">@Februar_dd</a>
+<br><a href="https://x.com/Februar_dd/status/2131786064285307291">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="half-of-snow-566552"></a>
+<a href="https://x.com/half_of_snow/status/2131665905285566552"><img src="https://pbs.twimg.com/amplify_video_thumb/2131665734879318016/img/JuH1RkKK4XG6k1yc.jpg" width="240" alt="无提示词 23 分钟直出的视频"></a><br>
+<b><a href="https://x.com/half_of_snow/status/2131665905285566552">无提示词 23 分钟直出的视频</a></b><br>
+一段 28 秒的视频，作者说没给提示词，模型 23 分钟直接做出，帖子没说内容。<br>
+<sub>A 28-second video the author says the model produced in 23 minutes without any prompt; the post doesn't say what it shows.</sub><br>
+<a href="https://x.com/half_of_snow">@half_of_snow</a>
+<br><a href="https://x.com/half_of_snow/status/2131665905285566552">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="hx831126-347228"></a>
+<a href="https://x.com/hx831126/status/2131831583334347228"><img src="https://pbs.twimg.com/media/HZXI9_aa0AAlWLy.jpg" width="240" alt="改了一个词重做的短片《Echo》"></a><br>
+<b><a href="https://x.com/hx831126/status/2131831583334347228">改了一个词重做的短片《Echo》</a></b><br>
+短片《Echo》，作者说最初由一句提示词生成，后来要求把「释放」改成「抵达」后重做了一版。<br>
+<sub>A short film, Echo, which the author says first came from one prompt and was remade after asking that its idea of release become one of arrival.</sub><br>
+<a href="https://x.com/hx831126">@hx831126</a>
+<br><a href="https://x.com/hx831126/status/2131831583334347228">原帖</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="jan-volad-686348"></a>
+<a href="https://x.com/jan_volad/status/2131823650101686348"><img src="https://pbs.twimg.com/amplify_video_thumb/2131808725987889152/img/4pwM2WH2f7vPUKKh.jpg" width="240" alt="新版 Minecraft 更新的预告片"></a><br>
+<b><a href="https://x.com/jan_volad/status/2131823650101686348">新版 Minecraft 更新的预告片</a></b><br>
+为 Minecraft 新更新做的预告片，作者几乎没给指示，创意选择多由 Astra 决定；作者觉得不错但仍有改进空间。<br>
+<sub>A trailer for a new Minecraft update, made with very little direction so Astra chose most creative details; the author calls it good with room to improve.</sub><br>
+<a href="https://x.com/jan_volad">@jan_volad</a>
+<br><a href="https://x.com/jan_volad/status/2131823650101686348">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="jw-z1995-394810"></a>
+<a href="https://x.com/jw_z1995/status/2131620968439394810"><img src="https://pbs.twimg.com/amplify_video_thumb/2131620318112514048/img/y3SWXylJuCiPwONt.jpg" width="240" alt="一句话生成的 20 秒 Blender 视频"></a><br>
+<b><a href="https://x.com/jw_z1995/status/2131620968439394810">一句话生成的 20 秒 Blender 视频</a></b><br>
+GPT-6.3 控制 Blender、由一句话生成的 20 秒视频，作者说效果已追平 Fable 5.2 的作品。<br>
+<sub>A 20-second video made by GPT-6.3 controlling Blender from one sentence; the author says it matches what Fable 5.2 made.</sub><br>
+<a href="https://x.com/jw_z1995">@jw_z1995</a>
+<br><a href="https://x.com/jw_z1995/status/2131620968439394810">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="kshvbgde-240065"></a>
+<a href="https://x.com/kshvbgde/status/2131711826954240065"><img src="https://pbs.twimg.com/amplify_video_thumb/2131708361725161472/img/aQ2B-Z6PY0FLtvQz.jpg" width="240" alt="一次生成的游戏预告片"></a><br>
+<b><a href="https://x.com/kshvbgde/status/2131711826954240065">一次生成的游戏预告片</a></b><br>
+一支 39 秒的游戏预告片，作者说 Astra 一次就做成了。<br>
+<sub>A 39-second teaser for a video game, which the author says Astra produced in one shot.</sub><br>
+<a href="https://x.com/kshvbgde">@kshvbgde</a>
+<br><a href="https://x.com/kshvbgde/status/2131711826954240065">原帖</a> · 2026-12-12
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="ksudo-343017"></a>
@@ -1101,94 +1188,6 @@ FRAME 61 是一部 3.5 分钟的 4K 片子，讲 42 毫秒。作者说第 60 帧
 <sub>FRAME 61 is a 3.5-minute 4K film about 42 milliseconds. The author says at frame 60 a wave looms over her and at frame 61 she is gone, and a hidden city races to save her. They li…</sub><br>
 <a href="https://x.com/oguzsai">@oguzsai</a>
 <br><a href="https://x.com/oguzsai/status/2134752261649879415">原帖</a> · 2026-12-20
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="6eukaikyatsevfa-801111"></a>
-<a href="https://x.com/6EUkAiKYATSeVfA/status/2131221773173801111"><img src="https://pbs.twimg.com/amplify_video_thumb/2131220799633969152/img/43ZViuGxA-H4I4Bk.jpg" width="240" alt="用灰测版本做的视频"></a><br>
-<b><a href="https://x.com/6EUkAiKYATSeVfA/status/2131221773173801111">用灰测版本做的视频</a></b><br>
-一段 135 秒视频，作者说用 Astra 灰测版本做成；帖子主要是在说发布延期的消息。<br>
-<sub>A 135-second video the author says was made with the gray-test version of Astra; the post is mainly news that the release slipped.</sub><br>
-<a href="https://x.com/6EUkAiKYATSeVfA">@6EUkAiKYATSeVfA</a>
-<br><a href="https://x.com/6EUkAiKYATSeVfA/status/2131221773173801111">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="adikumarsaroj-508586"></a>
-<a href="https://x.com/AdiKumarSaroj/status/2131495488113508586"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493626345918464/img/ZwwXoAtr36KoPOsE.jpg" width="240" alt="UMBRA：一分钟的一次生成展示片"></a><br>
-<b><a href="https://x.com/AdiKumarSaroj/status/2131495488113508586">UMBRA：一分钟的一次生成展示片</a></b><br>
-一分钟的 1080p 视频，展示模型的设计、美术、声音和写实能力；作者说单次生成耗时 4 分 27 秒。<br>
-<sub>A one-minute 1080p video showing the model's design, art, sound and realism; the author says it took a single shot of 4 minutes 27 seconds.</sub><br>
-<a href="https://x.com/AdiKumarSaroj">@AdiKumarSaroj</a>
-<br><a href="https://x.com/AdiKumarSaroj/status/2131495488113508586">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="infernoxbt-538591"></a>
-<a href="https://x.com/infernoxbt/status/2131469306806538591"><img src="https://pbs.twimg.com/amplify_video_thumb/2131469257410060288/img/jWTv87PrZsfiF2at.jpg" width="240" alt="模型听着视频声音自己剪的片子"></a><br>
-<b><a href="https://x.com/infernoxbt/status/2131469306806538591">模型听着视频声音自己剪的片子</a></b><br>
-一段 14 秒的剪辑，作者说模型能听视频里的声音，自己动手剪了出来。<br>
-<sub>A 14-second edit the author says the model made on its own after listening to the sound in the source videos.</sub><br>
-<a href="https://x.com/infernoxbt">@infernoxbt</a>
-<br><a href="https://x.com/infernoxbt/status/2131469306806538591">原帖</a> · 2026-12-11
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="teonexcore-013441"></a>
-<a href="https://x.com/TeoNexcore/status/2131498584873013441"><img src="https://pbs.twimg.com/amplify_video_thumb/2131497527866216449/img/LqWGQbECcA30cPRX.jpg" width="240" alt="一段 30 秒的动态设计"></a><br>
-<b><a href="https://x.com/TeoNexcore/status/2131498584873013441">一段 30 秒的动态设计</a></b><br>
-一段 30 秒的动态设计短片，作者说没用任何技能包（skills），在这类活上胜过 Claude。<br>
-<sub>A 30-second motion design clip the author says was made without any skills and beats what Claude does in this kind of work.</sub><br>
-<a href="https://x.com/TeoNexcore">@TeoNexcore</a>
-<br><a href="https://x.com/TeoNexcore/status/2131498584873013441">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="ataikak-901863"></a>
-<a href="https://x.com/Ataikak/status/2131726327757901863"><img src="https://pbs.twimg.com/amplify_video_thumb/2131725830678315008/img/yyRm10Ty5IUIVN5z.jpg" width="240" alt="12 分钟 3D 彩色版清明上河图"></a><br>
-<b><a href="https://x.com/Ataikak/status/2131726327757901863">12 分钟 3D 彩色版清明上河图</a></b><br>
-12 分钟竖屏 3D 彩色版《清明上河图》，作者说只用了一句话：要 12 分钟、9:16、3D 彩色。<br>
-<sub>A 12-minute vertical 3D color take on the scroll Along the River During the Qingming Festival; the author says one sentence of prompt produced it.</sub><br>
-<a href="https://x.com/Ataikak">@Ataikak</a>
-<br><a href="https://x.com/Ataikak/status/2131726327757901863">原帖</a> · 2026-12-12
-<details><summary>提示词</summary><p>给我来一个清明上河图 12分钟，9:16  3D彩色版</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="browncatro1-950136"></a>
-<a href="https://x.com/browncatro1/status/2131786999631950136"><img src="https://pbs.twimg.com/amplify_video_thumb/2131786889946693632/img/Zv9PHM51txFzN7CJ.jpg" width="240" alt="分离混合音频，再做 Suno V6 翻唱"></a><br>
-<b><a href="https://x.com/browncatro1/status/2131786999631950136">分离混合音频，再做 Suno V6 翻唱</a></b><br>
-一段 23 秒片段；作者说 Astra 生成的配乐和音效叠得太厚，于是先由 Astra 分离，再用 Suno V6 翻唱重做。<br>
-<sub>A 23-second clip; the author says the background music and effects Astra generated were too layered, so Astra separated them and Suno V6 remade the music as a cover.</sub><br>
-<a href="https://x.com/browncatro1">@browncatro1</a>
-<br><a href="https://x.com/browncatro1/status/2131786999631950136">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="kongge-space-433201"></a>
-<a href="https://x.com/kongge_space/status/2131666117563433201"><img src="https://pbs.twimg.com/amplify_video_thumb/2131665024447815680/img/sH4HZMqULV3XlvIW.jpg" width="240" alt="一个前端项目的宣传视频"></a><br>
-<b><a href="https://x.com/kongge_space/status/2131666117563433201">一个前端项目的宣传视频</a></b><br>
-一支一分钟的宣传视频；作者觉得前端效果好了不少，与 Opus 5.5 持平；附有演示链接。<br>
-<sub>A one-minute promo video; the author finds the front-end look better and about level with Opus 5.5, and a demo link is included.</sub><br>
-<a href="https://x.com/kongge_space">@kongge_space</a>
-<br><a href="https://x.com/kongge_space/status/2131666117563433201">原帖</a> · <a href="https://spacedesign.art/">演示</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="lawery-rolin-354376"></a>
-<a href="https://x.com/lawery_rolin/status/2131599756598354376"><img src="https://pbs.twimg.com/amplify_video_thumb/2131598290781196288/img/cWzGJBW_5HVovJSw.jpg" width="240" alt="完全由代码生成的 45 秒视频"></a><br>
-<b><a href="https://x.com/lawery_rolin/status/2131599756598354376">完全由代码生成的 45 秒视频</a></b><br>
-一段 45 秒视频，作者说完全由代码生成，并认为代码视频与生成视频的界线正在变模糊。<br>
-<sub>A 45-second video the author says was generated entirely with code, arguing the line between code video and generated video is blurring.</sub><br>
-<a href="https://x.com/lawery_rolin">@lawery_rolin</a>
-<br><a href="https://x.com/lawery_rolin/status/2131599756598354376">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="leonyann777-918686"></a>
-<a href="https://x.com/leonyann777/status/2131713325339918686"><img src="https://pbs.twimg.com/amplify_video_thumb/2131712061109673984/img/hJSpD0VW0l4teVSm.jpg" width="240" alt="模型直出的汽车宣传片"></a><br>
-<b><a href="https://x.com/leonyann777/status/2131713325339918686">模型直出的汽车宣传片</a></b><br>
-一支 60 秒的汽车宣传片，作者说由 GPT-6.3 Astra 直出，并认为车企以后可以不找广告代理。<br>
-<sub>A 60-second car commercial the author says came straight out of GPT-6.3 Astra; they argue carmakers could skip ad agencies.</sub><br>
-<a href="https://x.com/leonyann777">@leonyann777</a>
-<br><a href="https://x.com/leonyann777/status/2131713325339918686">原帖</a> · 2026-12-12
 </td>
 </tr>
 </table>

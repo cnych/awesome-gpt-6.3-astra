@@ -4,12 +4,50 @@
 
 3D scenes, WebGL, and spatial work.
 
-690 works. This page shows 120.
+742 works. This page shows 120.
 
-[Previous](3d-webgl-2.md) · 3 / 6 · [Next](3d-webgl-4.md) · [简体中文](3d-webgl-3.zh-CN.md)
+[Previous](3d-webgl-2.md) · 3 / 7 · [Next](3d-webgl-4.md) · [简体中文](3d-webgl-3.zh-CN.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="vib3coded-072526"></a>
+<a href="https://x.com/vib3coded/status/2131563068262072526"><img src="https://pbs.twimg.com/amplify_video_thumb/2131562867207905280/img/szh3aE4dTJAAPJf2.jpg" width="240" alt="A Japanese ship scene"></a><br>
+<b><a href="https://x.com/vib3coded/status/2131563068262072526">A Japanese ship scene</a></b><br>
+A 20-second clip of a Japanese ship; the author says the run took 14 minutes and cost $6.26.<br>
+<sub>一段 20 秒的日本船视频；作者说这次运行用了 14 分钟、6.26 美元。</sub><br>
+<a href="https://x.com/vib3coded">@vib3coded</a>
+<br><a href="https://x.com/vib3coded/status/2131563068262072526">Post</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="zyphorrl-460834"></a>
+<a href="https://x.com/Zyphorrl/status/2132134089163460834"><img src="https://pbs.twimg.com/amplify_video_thumb/2132133641446637568/img/bmypH3OsB9LJIjR4.jpg" width="240" alt="A boarded-up house in Blender, 30 seconds in 4K"></a><br>
+<b><a href="https://x.com/Zyphorrl/status/2132134089163460834">A boarded-up house in Blender, 30 seconds in 4K</a></b><br>
+A 30-second 4K Blender scene of a house with plywood-covered windows; the author wonders who lived there.<br>
+<sub>一段 30 秒 4K 的 Blender 场景：窗户钉着胶合板的旧房子，作者想知道谁曾住在这里。</sub><br>
+<a href="https://x.com/Zyphorrl">@Zyphorrl</a>
+<br><a href="https://x.com/Zyphorrl/status/2132134089163460834">Post</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="mvkaran-312826"></a>
+<a href="https://x.com/mvkaran/status/2131589156279312826"><img src="https://pbs.twimg.com/amplify_video_thumb/2131588719673241600/img/eoNYHq_um3Dxjy3S.jpg" width="240" alt="The four Kempegowda towers of Bengaluru in 3D"></a><br>
+<b><a href="https://x.com/mvkaran/status/2131589156279312826">The four Kempegowda towers of Bengaluru in 3D</a></b><br>
+The model in Codex recreated the 4 Kempegowda towers said to mark Bengaluru's early boundaries, in 3D and entirely through code.<br>
+<sub>模型在 Codex 里用纯代码以 3D 重建了据说标示班加罗尔早期边界的四座肯佩戈达塔。</sub><br>
+<a href="https://x.com/mvkaran">@mvkaran</a>
+<br><a href="https://x.com/mvkaran/status/2131589156279312826">Post</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="piano-lullaby-278398"></a>
+<a href="https://x.com/piano_lullaby/status/2132061893867278398"><img src="https://pbs.twimg.com/amplify_video_thumb/2132061698932756480/img/Tiz9AE4NWaNB63zk.jpg" width="240" alt="A campus scene rebuilt in C++ and Metal"></a><br>
+<b><a href="https://x.com/piano_lullaby/status/2132061893867278398">A campus scene rebuilt in C++ and Metal</a></b><br>
+A 3D campus scene written in C++ and Metal on a MacBook Pro, based on a campus the author had earlier built in Three.js.<br>
+<sub>在 MacBook Pro 上用 C++ 和 Metal 写的 3D 校园场景，以作者之前用 Three.js 做的校园为蓝本。</sub><br>
+<a href="https://x.com/piano_lullaby">@piano_lullaby</a>
+<br><a href="https://x.com/piano_lullaby/status/2132061893867278398">Post</a> · 2026-12-13
+</td>
 <td width="33%" valign="top">
 <a id="pr0mptcat-431079"></a>
 <a href="https://x.com/pr0mptcat/status/2131467865983431079"><img src="https://pbs.twimg.com/amplify_video_thumb/2131467456090611712/img/UbS9JwM7X6cGuvY6.jpg" width="240" alt="A Tripo 3D model paired with the model"></a><br>
@@ -28,6 +66,8 @@ A 2:13 demo; the author says implementation took 2 min 59 s, faster than earlier
 <a href="https://x.com/ctgptlb">@ctgptlb</a>
 <br><a href="https://x.com/ctgptlb/status/2131551499302117844">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="masahirochaen-025589"></a>
 <a href="https://x.com/masahirochaen/status/2131649283263025589"><img src="https://pbs.twimg.com/amplify_video_thumb/2131649252904624128/img/Mx_H4suDU9HiJr20.jpg" width="240" alt="The Sutro Baths rebuilt in Blender"></a><br>
@@ -38,8 +78,6 @@ San Francisco's Sutro Baths, lost to fire in 1966, rebuilt in Blender from bluep
 <br><a href="https://x.com/masahirochaen/status/2131649283263025589">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>「再現して」「写実的になるまで改良し続けて」</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vib3coded-514657"></a>
 <a href="https://x.com/vib3coded/status/2130988305311514657"><img src="https://pbs.twimg.com/amplify_video_thumb/2130987856919240705/img/_HFpnpoPaXRWWyAv.jpg" width="240" alt="A great white shark made of jelly"></a><br>
@@ -58,6 +96,8 @@ A 40-second scene of a city built as a pinball machine; the author says it is wh
 <a href="https://x.com/RezAIT00">@RezAIT00</a>
 <br><a href="https://x.com/RezAIT00/status/2131486393125700094">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="abyzonn-536831"></a>
 <a href="https://x.com/Abyzonn/status/2131749351701536831"><img src="https://pbs.twimg.com/amplify_video_thumb/2131747363647549440/img/lDuo7dOlmpdxWPdI.jpg" width="240" alt="A living 3D island that changes seasons in real time"></a><br>
@@ -67,8 +107,6 @@ A 38-second 3D island whose seasons change live, drawn at 30 frames a second wit
 <a href="https://x.com/Abyzonn">@Abyzonn</a>
 <br><a href="https://x.com/Abyzonn/status/2131749351701536831">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="adilinthewild-401053"></a>
 <a href="https://x.com/adilinthewild/status/2131668873032401053"><img src="https://pbs.twimg.com/amplify_video_thumb/2131668684326486016/img/DzVUbow8TxkFvXYf.jpg" width="240" alt="A car shot built in code with Higgsfield"></a><br>
@@ -88,6 +126,8 @@ An original Three.js 3D piece where light and sound respond to input and the sea
 <br><a href="https://x.com/hajimetwi3/status/2131486529419964619">Post</a> · 2026-12-11
 <details><summary>Prompt</summary><p>凄さを最大限伝えるための何かを作って！！</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="doomdave-424718"></a>
 <a href="https://x.com/doomdave/status/2131814818164424718"><img src="https://pbs.twimg.com/amplify_video_thumb/2131809880172642304/img/GcVbawLELBlcbd3n.jpg" width="240" alt="A real-time scene for Apple Vision Pro"></a><br>
@@ -97,8 +137,6 @@ A scene made with Blender and Xcode that runs in real time on Apple Vision Pro; 
 <a href="https://x.com/doomdave">@doomdave</a>
 <br><a href="https://x.com/doomdave/status/2131814818164424718">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="harshithlucky3-338879"></a>
 <a href="https://x.com/HarshithLucky3/status/2131504703234338879"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504365408288768/img/zW0qKkzUTGoLDTzZ.jpg" width="240" alt="Jewel Changi in voxel art from one prompt"></a><br>
@@ -117,6 +155,8 @@ A 54-second recreation of Sigiriya that the author asked the model to bring back
 <a href="https://x.com/AkshikaW">@AkshikaW</a>
 <br><a href="https://x.com/AkshikaW/status/2131841432574886272">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ufo2002616-261344"></a>
 <a href="https://x.com/UFO2002616/status/2131621542480261344"><img src="https://pbs.twimg.com/amplify_video_thumb/2131597527770451968/img/8ElL8I7S_SXqOKc1.jpg" width="240" alt="A Coco scene recreated in 17 minutes"></a><br>
@@ -126,8 +166,6 @@ A famous scene from Coco recreated in 3D; the author says it took 17 minutes and
 <a href="https://x.com/UFO2002616">@UFO2002616</a>
 <br><a href="https://x.com/UFO2002616/status/2131621542480261344">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hm0429-842362"></a>
 <a href="https://x.com/hm0429/status/2131973866037842362"><img src="https://pbs.twimg.com/amplify_video_thumb/2131973750082146305/img/p1qWMt-_bmG5dkIp.jpg" width="240" alt="Chigasaki built as a walkable 3D town"></a><br>
@@ -146,6 +184,8 @@ A 26-second WebGL piece inspired by a visual shown from the model; the post does
 <a href="https://x.com/keviduk">@keviduk</a>
 <br><a href="https://x.com/keviduk/status/2132112061614215265">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="artisan-honest-070787"></a>
 <a href="https://x.com/Artisan_Honest/status/2131644073044070787"><img src="https://pbs.twimg.com/amplify_video_thumb/2131643949324619776/img/pTk3SbRQFbhMhoQF.jpg" width="240" alt="A 3D experiment that turned out startling"></a><br>
@@ -155,8 +195,6 @@ A 70-second 3D piece the author made while playing around after the release and 
 <a href="https://x.com/Artisan_Honest">@Artisan_Honest</a>
 <br><a href="https://x.com/Artisan_Honest/status/2131644073044070787">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="superalesha-573447"></a>
 <a href="https://x.com/superalesha/status/2131936067129573447"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131935933222256640/pu/img/NoqAWryXNCBBEJwU.jpg" width="240" alt="A SpaceX Raptor 3 engine cutaway commercial"></a><br>
@@ -175,6 +213,8 @@ A 45-second 3D world built in Blender, where the author says the model was given
 <a href="https://x.com/julianwhatif">@julianwhatif</a>
 <br><a href="https://x.com/julianwhatif/status/2131514770813751784">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="j4kcdq-026558"></a>
 <a href="https://x.com/j4kcdq/status/2131649968801026558"><img src="https://pbs.twimg.com/amplify_video_thumb/2131649867542052864/img/2vgEfEj3UkcTJ8PA.jpg" width="240" alt="A realistic-style 3D character"></a><br>
@@ -184,8 +224,6 @@ A 10-second clip of a 3D character modeled in a realistic style rather than anim
 <a href="https://x.com/j4kcdq">@j4kcdq</a>
 <br><a href="https://x.com/j4kcdq/status/2131649968801026558">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="krishnabuildsai-636147"></a>
 <a href="https://x.com/KrishnaBuildsAI/status/2131698233122636147"><img src="https://pbs.twimg.com/amplify_video_thumb/2131698073382567936/img/ahf9hn1a9qtLQrDb.jpg" width="240" alt="The Red Fort rebuilt in 3D through code"></a><br>
@@ -205,6 +243,8 @@ The author asked the model to make whatever it was most confident about in Three
 <br><a href="https://x.com/lucian__03/status/2131599875028730286">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>Three.js로 네가 가장 자신 있는 걸 만들어봐.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zyphorrl-921551"></a>
 <a href="https://x.com/Zyphorrl/status/2131781987471921551"><img src="https://pbs.twimg.com/amplify_video_thumb/2131781900184305664/img/fhTp0CBxqdXax_gE.jpg" width="240" alt="A wooden chair on a hill through four seasons"></a><br>
@@ -214,8 +254,6 @@ A 33-second scene of one wooden chair on a hill passing through four seasons; th
 <a href="https://x.com/Zyphorrl">@Zyphorrl</a>
 <br><a href="https://x.com/Zyphorrl/status/2131781987471921551">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xcortexl-655173"></a>
 <a href="https://x.com/0xCortexl/status/2131745735674655173"><img src="https://pbs.twimg.com/amplify_video_thumb/2131742415841103872/img/V9ltqcISe1yzjFib.jpg" width="240" alt="A mech cinematic from three sentences"></a><br>
@@ -234,6 +272,8 @@ The Yuanmingyuan Haiyantang zodiac fountain clock rebuilt in Blender; the author
 <a href="https://x.com/nicekate8888">@nicekate8888</a>
 <br><a href="https://x.com/nicekate8888/status/2131605609774793036">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="safinazelhadry-638582"></a>
 <a href="https://x.com/Safinazelhadry/status/2131540408186638582"><img src="https://pbs.twimg.com/amplify_video_thumb/2131540154192125952/img/Tc5eNykVf_8TMk53.jpg" width="240" alt="A Blender scene driven by the model"></a><br>
@@ -243,8 +283,6 @@ An 80-second Blender piece; the author was surprised the model could use Blender
 <a href="https://x.com/Safinazelhadry">@Safinazelhadry</a>
 <br><a href="https://x.com/Safinazelhadry/status/2131540408186638582">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hajimetwi3-308997"></a>
 <a href="https://x.com/hajimetwi3/status/2131995460676308997"><img src="https://pbs.twimg.com/amplify_video_thumb/2131993027854106624/img/mB-MTBxc9e2IFgyL.jpg" width="240" alt="A 3D avatar from SVG, 3D plugin and Blender"></a><br>
@@ -254,6 +292,17 @@ A 23-second 3D avatar, second attempt, made in Codex on Max with OpenAI's free S
 <a href="https://x.com/hajimetwi3">@hajimetwi3</a>
 <br><a href="https://x.com/hajimetwi3/status/2131995460676308997">Post</a> · 2026-12-13
 </td>
+<td width="33%" valign="top">
+<a id="pvyyu42928466-886992"></a>
+<a href="https://x.com/pvyyu42928466/status/2134959347616886992"><img src="https://pbs.twimg.com/amplify_video_thumb/2134958742663999488/img/LCdVckwOyDr8v7UA.jpg" width="240" alt="Neon Harbor"></a><br>
+<b><a href="https://x.com/pvyyu42928466/status/2134959347616886992">Neon Harbor</a></b><br>
+A cyberpunk city of 36 blocks that you can walk, fly, and switch between day, night and weather, packed as one HTML file. Built with GPT-6.3 Astra.<br>
+<sub>有 36 个街区的赛博朋克城，可以走、可以飞、可以切换昼夜和天气，打包成一个 HTML 文件。用 GPT-6.3 Astra 做成。</sub><br>
+<a href="https://x.com/pvyyu42928466">@pvyyu42928466</a>
+<br><a href="https://x.com/pvyyu42928466/status/2134959347616886992">Post</a> · 2026-12-21
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="leviwoyun-994372"></a>
 <a href="https://x.com/Leviwoyun/status/2131620077044994372"><img src="https://pbs.twimg.com/amplify_video_thumb/2131619987563659264/img/kthDKgM2cqQ9Kx4u.jpg" width="240" alt="A rainy-night Suzhou lake pavilion in 998 lines of Python"></a><br>
@@ -272,8 +321,6 @@ The author asked the model to rebuild him as a 3D model and jokes that the close
 <a href="https://x.com/npceo_">@npceo_</a>
 <br><a href="https://x.com/npceo_/status/2131960215453225234">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hajimetwi3-981154"></a>
 <a href="https://x.com/hajimetwi3/status/2131760961291981154"><img src="https://pbs.twimg.com/amplify_video_thumb/2131759330764726273/img/Ju7b1Z1n00nD8cvP.jpg" width="240" alt="A cute dance animation file for a VRM"></a><br>
@@ -283,6 +330,8 @@ A 37-second dance animation file in VRMA format for a VRM made earlier with Code
 <a href="https://x.com/hajimetwi3">@hajimetwi3</a>
 <br><a href="https://x.com/hajimetwi3/status/2131760961291981154">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0x-vetra-995250"></a>
 <a href="https://x.com/0X_Vetra/status/2132130748630995250"><img src="https://pbs.twimg.com/amplify_video_thumb/2132130596721664000/img/5X0STKFZMcnCx7LK.jpg" width="240" alt="A rope swing at sunrise in first person, in Blender"></a><br>
@@ -301,8 +350,6 @@ Two rifles, one with a tan magazine and iron sights, one all black with a red do
 <a href="https://x.com/0xpeepai">@0xpeepai</a>
 <br><a href="https://x.com/0xpeepai/status/2132111561002983758">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="eianlu-633532"></a>
 <a href="https://x.com/EianLu/status/2131667270367633532"><img src="https://pbs.twimg.com/media/HZU0CZ2asAARMj8.jpg" width="240" alt="A Ford Mustang GTD built in code and Blender"></a><br>
@@ -312,6 +359,8 @@ A 25-second video of a car based on the 2025 Ford Mustang GTD; engine, tachomete
 <a href="https://x.com/EianLu">@EianLu</a>
 <br><a href="https://x.com/EianLu/status/2131667270367633532">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="maidaboii-532981"></a>
 <a href="https://x.com/Maidaboii/status/2131640162723532981"><img src="https://pbs.twimg.com/amplify_video_thumb/2131640092233977856/img/i6l7OsQj9gNUBPr1.jpg" width="240" alt="A 3D tourbillon watch you can take apart"></a><br>
@@ -330,8 +379,6 @@ A 25-second Blender piece; the author says Astra took 24 minutes and 9% of the l
 <a href="https://x.com/maxt3chno">@maxt3chno</a>
 <br><a href="https://x.com/maxt3chno/status/2131496336981635400">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mmaxfan-227372"></a>
 <a href="https://x.com/MMaxFan/status/2131762477323227372"><img src="https://pbs.twimg.com/amplify_video_thumb/2131701645067382784/img/8C_eIoBCtGcZ-yP1.jpg" width="240" alt="An interactive 3D village in pure code"></a><br>
@@ -340,6 +387,17 @@ A 3D game village generated in pure code in which every element can be interacte
 <sub>纯代码生成的 3D 游戏村庄，每个元素都能互动，附有试玩链接。</sub><br>
 <a href="https://x.com/MMaxFan">@MMaxFan</a>
 <br><a href="https://x.com/MMaxFan/status/2131762477323227372">Post</a> · <a href="https://mossmere.netlify.app/">Demo</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="zer0point_eth-069493"></a>
+<a href="https://x.com/zer0point_eth/status/2135004863738069493"><img src="https://pbs.twimg.com/amplify_video_thumb/2135004721349791744/img/pBiH1BdoVTb42I3z.jpg" width="240" alt="A rigged 3D avatar from one image"></a><br>
+<b><a href="https://x.com/zer0point_eth/status/2135004863738069493">A rigged 3D avatar from one image</a></b><br>
+A rigged 3D avatar built from a single image: GPT-6.3 Astra writes Blender geometry code, then the asset is exported as a VRM for VRChat.<br>
+<sub>从一张图做出绑定好的三维角色：GPT-6.3 Astra 写 Blender 几何代码，再导出成可用于 VRChat 的 VRM。</sub><br>
+<a href="https://x.com/zer0point_eth">@zer0point_eth</a>
+<br><a href="https://x.com/zer0point_eth/status/2135004863738069493">Post</a> · 2026-12-21
 </td>
 <td width="33%" valign="top">
 <a id="zrymiller-663107"></a>
@@ -467,6 +525,17 @@ An 11-second clip of a working orrery, a clockwork model of the solar system, bu
 <br><a href="https://x.com/amypretzel/status/2131640382660427815">Post</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="rahmanbarik-284040"></a>
+<a href="https://x.com/Rahmanbarik/status/2134929368531284040"><img src="https://pbs.twimg.com/amplify_video_thumb/2134903401549078528/img/QHfIW08YW2Rbgsq1.jpg" width="240" alt="A snowy Seoul alley in Three.js"></a><br>
+<b><a href="https://x.com/Rahmanbarik/status/2134929368531284040">A snowy Seoul alley in Three.js</a></b><br>
+A real-time snowy Seoul alley in the browser, with falling snow, street lights and tire tracks. The author says GPT-6.3 Astra built it in Three.js.<br>
+<sub>浏览器里实时的首尔雪巷，有落雪、路灯和车辙。作者说由 GPT-6.3 Astra 用 Three.js 做成。</sub><br>
+<a href="https://x.com/Rahmanbarik">@Rahmanbarik</a>
+<br><a href="https://x.com/Rahmanbarik/status/2134929368531284040">Post</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="qingzhoucloud-852788"></a>
 <a href="https://x.com/qingzhoucloud/status/2129488949894852788"><img src="https://pbs.twimg.com/amplify_video_thumb/2129488865723596800/img/6ZwHYMjxQzpkIEHp.jpg" width="240" alt="The Eiffel Tower under construction"></a><br>
 <b><a href="https://x.com/qingzhoucloud/status/2129488949894852788">The Eiffel Tower under construction</a></b><br>
@@ -475,8 +544,6 @@ A 14-second preview of the Eiffel Tower being built in Paris, with small figures
 <a href="https://x.com/qingzhoucloud">@qingzhoucloud</a>
 <br><a href="https://x.com/qingzhoucloud/status/2129488949894852788">Post</a> · 2026-12-06
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sahilpanhotra-117595"></a>
 <a href="https://x.com/SahilPanhotra/status/2131706622993117595"><img src="https://pbs.twimg.com/amplify_video_thumb/2131705854038863872/img/oozVBGQRQz-17L8x.jpg" width="240" alt="A universe on the back of a cosmic turtle"></a><br>
@@ -495,6 +562,8 @@ A 28-second clip where, from one camera view plus the sound of each racket hit, 
 <a href="https://x.com/NFT_Chen">@NFT_Chen</a>
 <br><a href="https://x.com/NFT_Chen/status/2131474037880811787">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dave392750-368783"></a>
 <a href="https://x.com/dave392750/status/2131635488050368783"><img src="https://pbs.twimg.com/amplify_video_thumb/2131635174517686272/img/pwNIR7YJbTYCnlSi.jpg" width="240" alt="A five-minute Everest climb in Blender"></a><br>
@@ -504,8 +573,6 @@ A 5-minute climber's-view 3D animation of Everest in one cut, which the author s
 <a href="https://x.com/dave392750">@dave392750</a>
 <br><a href="https://x.com/dave392750/status/2131635488050368783">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="robinebers-726327"></a>
 <a href="https://x.com/robinebers/status/2131542467845726327"><img src="https://pbs.twimg.com/amplify_video_thumb/2131542380931395584/img/_jlgziqBY2ndYmuM.jpg" width="240" alt="A walkable, realistic Dubai"></a><br>
@@ -525,6 +592,8 @@ A 25-second set of nature scenes: flower petals with pollen, a lotus pond with r
 <a href="https://x.com/0xDeliriumm">@0xDeliriumm</a>
 <br><a href="https://x.com/0xDeliriumm/status/2132049088673689845">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="izharhussan53-786950"></a>
 <a href="https://x.com/IzharHussan53/status/2131961106595786950"><img src="https://pbs.twimg.com/amplify_video_thumb/2131960984030056448/img/_MiANnxJ5sfHWTkJ.jpg" width="240" alt="A 16-second clip made only in code"></a><br>
@@ -534,8 +603,6 @@ A 16-second video the author says was made using only code; the post doesn't say
 <a href="https://x.com/IzharHussan53">@IzharHussan53</a>
 <br><a href="https://x.com/IzharHussan53/status/2131961106595786950">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="evanpunk2077-794332"></a>
 <a href="https://x.com/evanpunk2077/status/2133433508026794332"><img src="https://pbs.twimg.com/amplify_video_thumb/2132662580200267776/img/JToioqqjbHYOclLp.jpg" width="240" alt="Snowy West Lake, Hangzhou, in the browser"></a><br>
@@ -554,6 +621,8 @@ A 62-second 3D recreation of Kedarnath temple in Uttarakhand; the author says th
 <a href="https://x.com/HimUpreti">@HimUpreti</a>
 <br><a href="https://x.com/HimUpreti/status/2131766026706526423">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="trentct-420682"></a>
 <a href="https://x.com/trentct/status/2131689800948420682"><img src="https://pbs.twimg.com/amplify_video_thumb/2131688884493012992/img/yJjECDeyuqy7uxos.jpg" width="240" alt="Yuanmingyuan's Fanghu Shengjing rebuilt in Blender"></a><br>
@@ -564,8 +633,6 @@ Fanghu Shengjing, a Yuanmingyuan scene, rebuilt in Blender and pushed to look li
 <br><a href="https://x.com/trentct/status/2131689800948420682">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>让画面真正摆脱游戏感，接近真实摄影。自己研究如何让场景更加真实</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="maxt3chno-433486"></a>
 <a href="https://x.com/maxt3chno/status/2131172317036433486"><img src="https://pbs.twimg.com/amplify_video_thumb/2131171987900760064/img/vRwWOi3H_TIOJXC5.jpg" width="240" alt="A cyberpunk bike in Blender, tested on GPT-6.2"></a><br>
@@ -584,6 +651,8 @@ A 3D PS5 controller you can interact with, which ImagineArt says the model built
 <a href="https://x.com/ImagineArt_X">@ImagineArt_X</a>
 <br><a href="https://x.com/ImagineArt_X/status/2131518868980183072">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lucian-03-819034"></a>
 <a href="https://x.com/lucian__03/status/2131695712278819034"><img src="https://pbs.twimg.com/amplify_video_thumb/2131695590614687745/img/YrtoeuSvzqJ8VEK9.jpg" width="240" alt="A Three.js 3D web animation in 20 minutes"></a><br>
@@ -593,8 +662,6 @@ A 3D web animation made with Astra at xhigh in Three.js; the author says 20 minu
 <a href="https://x.com/lucian__03">@lucian__03</a>
 <br><a href="https://x.com/lucian__03/status/2131695712278819034">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="thebuggeddev-682219"></a>
 <a href="https://x.com/thebuggeddev/status/2131791788654682219"><img src="https://pbs.twimg.com/amplify_video_thumb/2131790377749483520/img/Y5hO8EzosSplt8AY.jpg" width="240" alt="A one-minute 3D demo with a link"></a><br>
@@ -613,6 +680,8 @@ A single HTML file that turns a photo of a rainy Tokyo street into a 3D scene yo
 <a href="https://x.com/argofowl">@argofowl</a>
 <br><a href="https://x.com/argofowl/status/2131788938046246978">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lemomo-ai-948433"></a>
 <a href="https://x.com/lemomo_ai/status/2131968231044948433"><img src="https://pbs.twimg.com/amplify_video_thumb/2131967518382477312/img/xFp6BRN5nxgUa0JC.jpg" width="240" alt="A transition demo with a self-written Metal renderer"></a><br>
@@ -622,8 +691,6 @@ The author asked for a transition demo showing the model's understanding of tran
 <a href="https://x.com/lemomo_ai">@lemomo_ai</a>
 <br><a href="https://x.com/lemomo_ai/status/2131968231044948433">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="irs-mcvr-754171"></a>
 <a href="https://x.com/irs_mcvr/status/2132000836515754171"><img src="https://pbs.twimg.com/amplify_video_thumb/2132000742190051328/img/RJfkUW_jwhvFxqxe.jpg" width="240" alt="A Blender scene made with Astra"></a><br>
@@ -642,6 +709,8 @@ A 3D cat kneading. The author says the model compared 135 real video frames one 
 <a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a>
 <br><a href="https://x.com/KanaWorks_AI/status/2132079941500252534">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="midori-tatsuta-305510"></a>
 <a href="https://x.com/midori_tatsuta/status/2131536175278305510"><img src="https://pbs.twimg.com/amplify_video_thumb/2131535802689806337/img/ODx6apUotTut3MeW.jpg" width="240" alt="An aquarium built with Astra and Blender"></a><br>
@@ -651,8 +720,6 @@ A 17-second Blender scene of an aquarium, built with Astra.<br>
 <a href="https://x.com/midori_tatsuta">@midori_tatsuta</a>
 <br><a href="https://x.com/midori_tatsuta/status/2131536175278305510">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="timjayas-104667"></a>
 <a href="https://x.com/TimJayas/status/2131494412199104667"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493717102280705/img/eTIYREw22oRUar1H.jpg" width="240" alt="A magma monster built purely in code"></a><br>
@@ -671,6 +738,17 @@ A 36-second one-take of a camera repair shop in 1981 Tokyo. The author says C++ 
 <a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a>
 <br><a href="https://x.com/KanaWorks_AI/status/2132125489657794954">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="lievancool-203424"></a>
+<a href="https://x.com/LiEvancool/status/2134938156248203424"><img src="https://pbs.twimg.com/amplify_video_thumb/2134933262900551680/img/djgVHyUwB9yYXLwJ.jpg" width="240" alt="The Yingxian Wooden Pagoda"></a><br>
+<b><a href="https://x.com/LiEvancool/status/2134938156248203424">The Yingxian Wooden Pagoda</a></b><br>
+The author had GPT-6.3 Astra script Blender to build the Yingxian pagoda, then showed modeling, bracket sets, and a walk from morning to moon.<br>
+<sub>作者让 GPT-6.3 Astra 写脚本操作 Blender 搭应县木塔，并展示建模、斗拱，以及从晨光走到月下。</sub><br>
+<a href="https://x.com/LiEvancool">@LiEvancool</a>
+<br><a href="https://x.com/LiEvancool/status/2134938156248203424">Post</a> · 2026-12-21
+</td>
 <td width="33%" valign="top">
 <a id="alina-aalx-406069"></a>
 <a href="https://x.com/alina_aalx/status/2131513993315406069"><img src="https://pbs.twimg.com/amplify_video_thumb/2131513413763239936/img/aSsMaDsUJH3cNAMc.jpg" width="240" alt="A scene recreated as an interactive 3D world"></a><br>
@@ -680,8 +758,6 @@ A 12-second clip of an interactive 3D world built with Three.js, recreating a re
 <a href="https://x.com/alina_aalx">@alina_aalx</a>
 <br><a href="https://x.com/alina_aalx/status/2131513993315406069">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="andreysuperior-905929"></a>
 <a href="https://x.com/andreysuperior/status/2131892022847905929"><img src="https://pbs.twimg.com/amplify_video_thumb/2131887991509458944/img/xKC_s1738yJ5me-Y.jpg" width="240" alt="A mushroom wizard painted in Blender"></a><br>
@@ -691,6 +767,8 @@ A 25-second clip of a mushroom wizard that started as an untextured grey model; 
 <a href="https://x.com/andreysuperior">@andreysuperior</a>
 <br><a href="https://x.com/andreysuperior/status/2131892022847905929">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="liuhua-663524"></a>
 <a href="https://x.com/Liuhua/status/2131767279247663524"><img src="https://pbs.twimg.com/amplify_video_thumb/2131760878727172096/img/k0pt4Qu9rgIi57tM.jpg" width="240" alt="A Three.js animation the author found worse than before"></a><br>
@@ -709,8 +787,6 @@ A 30-second test of Astra driving Blender through Codex over MCP, starting from 
 <a href="https://x.com/AIiswonder">@AIiswonder</a>
 <br><a href="https://x.com/AIiswonder/status/2132037140984860883">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="gavinpurcell-911318"></a>
 <a href="https://x.com/gavinpurcell/status/2131545110831911318"><img src="https://pbs.twimg.com/amplify_video_thumb/2131544800595959808/img/BxDRN1kCHstsQFNu.jpg" width="240" alt="A Blender scene from a shared prompt, headless"></a><br>
@@ -720,6 +796,8 @@ A 90-second Blender scene; the author says it ran fully headless in one shot, 90
 <a href="https://x.com/gavinpurcell">@gavinpurcell</a>
 <br><a href="https://x.com/gavinpurcell/status/2131545110831911318">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ohmahahm-224214"></a>
 <a href="https://x.com/ohmahahm/status/2131602523828224214"><img src="https://pbs.twimg.com/amplify_video_thumb/2131602337592668160/img/WeRjNnadstI0D4aC.jpg" width="240" alt="A 3D animation of a dental drill at work"></a><br>
@@ -738,8 +816,6 @@ A 39-second clip of a cozy Christmas cottage the model made for the author.<br>
 <a href="https://x.com/princess414141">@princess414141</a>
 <br><a href="https://x.com/princess414141/status/2131771811931238722">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sahilpanhotra-925516"></a>
 <a href="https://x.com/SahilPanhotra/status/2131803875627925516"><img src="https://pbs.twimg.com/amplify_video_thumb/2131802945360674816/img/Nqdm7v78G36G3XRa.jpg" width="240" alt="An anamorphic mural across a 3D plaza"></a><br>
@@ -749,6 +825,8 @@ A 3D plaza where, the author says, the model worked out the perspective so a mur
 <a href="https://x.com/SahilPanhotra">@SahilPanhotra</a>
 <br><a href="https://x.com/SahilPanhotra/status/2131803875627925516">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kanaworks-ai-950264"></a>
 <a href="https://x.com/KanaWorks_AI/status/2131946503723950264"><img src="https://pbs.twimg.com/amplify_video_thumb/2131946309871706112/img/5eYDtsCkylpjw9NA.jpg" width="240" alt="A 24-second car chase built entirely in code"></a><br>
@@ -767,8 +845,6 @@ A 43-second zombie city that someone else is said to have built in 50 minutes; t
 <a href="https://x.com/neil_xbt">@neil_xbt</a>
 <br><a href="https://x.com/neil_xbt/status/2132131931617907196">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nft-chen-144816"></a>
 <p><em>No still preview</em></p>
@@ -778,6 +854,8 @@ An ancient Chinese town scene with upturned eaves, red pillars and grey tiles, l
 <a href="https://x.com/NFT_Chen">@NFT_Chen</a>
 <br><a href="https://x.com/NFT_Chen/status/2129661460620144816">Post</a> · 2026-12-06
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="anikacodes-753782"></a>
 <a href="https://x.com/AnikaCodes/status/2131977596644753782"><img src="https://pbs.twimg.com/media/HZZOUW6bgAA9d7p.jpg" width="240" alt="Landscapes from Blender and Unreal Engine 5"></a><br>
@@ -796,8 +874,6 @@ A 24-second 3D scene of a flooded station where the last train stops and a small
 <a href="https://x.com/Jackson77li">@Jackson77li</a>
 <br><a href="https://x.com/Jackson77li/status/2131969865795674217">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="positronx-618058"></a>
 <a href="https://x.com/positronx_/status/2132041537068618058"><img src="https://pbs.twimg.com/amplify_video_thumb/2132036540050378752/img/nnoZJQpBseIXPzM4.jpg" width="240" alt="A route rebuilt in Blender over 15 hours"></a><br>
@@ -807,6 +883,8 @@ A route rebuilt as a Blender scene, made in Capy with a repository linked; the a
 <a href="https://x.com/positronx_">@positronx_</a>
 <br><a href="https://x.com/positronx_/status/2132041537068618058">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xclodex-349983"></a>
 <a href="https://x.com/0xClodex/status/2134355054660349983"><img src="https://pbs.twimg.com/amplify_video_thumb/2134354480724410368/img/idn9rdJ8uYU_2sIe.jpg" width="240" alt="A watch crushed by a hydraulic press, two prompts"></a><br>
@@ -825,8 +903,6 @@ A cinematic 3D scene with sound of a lone figure in a canoe holding a lantern on
 <a href="https://x.com/mylesBaiM">@mylesBaiM</a>
 <br><a href="https://x.com/mylesBaiM/status/2129841902631751797">Post</a> · 2026-12-07
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aprilzz423-354217"></a>
 <a href="https://x.com/Aprilzz423/status/2131662439364354217"><img src="https://pbs.twimg.com/amplify_video_thumb/2131661363693105153/img/SD1fonRjJA_E77JT.jpg" width="240" alt="A pure-code 3D scene in the browser with sound"></a><br>
@@ -836,6 +912,8 @@ A 16-second 3D scene in Three.js that the author says is pure code with no Blend
 <a href="https://x.com/Aprilzz423">@Aprilzz423</a>
 <br><a href="https://x.com/Aprilzz423/status/2131662439364354217">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="earl-med-tw-989453"></a>
 <a href="https://x.com/EARL_med_tw/status/2131750697611989453"><img src="https://pbs.twimg.com/amplify_video_thumb/2131750539675545600/img/4ERrrzjekD-rvHwY.jpg" width="240" alt="A one-shot 3D CG introduction clip"></a><br>
@@ -854,8 +932,6 @@ A 40-second Three.js scene of a rocket launching and landing.<br>
 <a href="https://x.com/AnikaCodes">@AnikaCodes</a>
 <br><a href="https://x.com/AnikaCodes/status/2131720984864682072">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="liyue-ai-921218"></a>
 <a href="https://x.com/liyue_ai/status/2131612240549921218"><img src="https://pbs.twimg.com/amplify_video_thumb/2131611192821182464/img/vP1HQMa4EgsQgVaI.jpg" width="240" alt="The Great Wall defending against attack, in 3D"></a><br>
@@ -865,6 +941,8 @@ A 20-second 3D animation of the Great Wall repelling an attack.<br>
 <a href="https://x.com/liyue_ai">@liyue_ai</a>
 <br><a href="https://x.com/liyue_ai/status/2131612240549921218">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tabrodi-833108"></a>
 <a href="https://x.com/TAbrodi/status/2131858945832833108"><img src="https://pbs.twimg.com/amplify_video_thumb/2131858798394363904/img/_r64KIofl2iiklym.jpg" width="240" alt="A bodycam gas station robbery simulator"></a><br>
@@ -883,8 +961,6 @@ A basic, stylized Three.js scene of a wooden cabin near mountains and a lake; th
 <a href="https://x.com/ItsmeAjayKV">@ItsmeAjayKV</a>
 <br><a href="https://x.com/ItsmeAjayKV/status/2131581467738456556">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="n1njacodex-290747"></a>
 <a href="https://x.com/N1njaCodex/status/2131789493057290747"><img src="https://pbs.twimg.com/amplify_video_thumb/2131789406579089408/img/whdcqrVXWqbGORId.jpg" width="240" alt="An underwater world inside a tiny planet"></a><br>
@@ -893,6 +969,17 @@ A 20-second scene of an underwater world inside a tiny planet, which the author 
 <sub>一段 20 秒的场景，一个小行星里的水下世界，作者说花费 3.65 美元。</sub><br>
 <a href="https://x.com/N1njaCodex">@N1njaCodex</a>
 <br><a href="https://x.com/N1njaCodex/status/2131789493057290747">Post</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="bratdotai-161302"></a>
+<a href="https://x.com/BratDotAI/status/2134939431543161302"><img src="https://pbs.twimg.com/amplify_video_thumb/2134867558037667840/img/4BQNIyQcitr5ckA4.jpg" width="240" alt="A childhood in one HTML file"></a><br>
+<b><a href="https://x.com/BratDotAI/status/2134939431543161302">A childhood in one HTML file</a></b><br>
+A banyan tree, a rope and a river in a single HTML file, which the author says GPT-6.3 Astra built from childhood.<br>
+<sub>一个 HTML 文件里的榕树、绳子和河，作者说是 GPT-6.3 Astra 按童年做成的。</sub><br>
+<a href="https://x.com/BratDotAI">@BratDotAI</a>
+<br><a href="https://x.com/BratDotAI/status/2134939431543161302">Post</a> · 2026-12-21
 </td>
 <td width="33%" valign="top">
 <a id="mtrx-225414"></a>
@@ -973,6 +1060,15 @@ A 2-minute voxel build that the author calls their best result among more than 1
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="skynet_tiantian-605708"></a>
+<a href="https://x.com/skynet_tiantian/status/2134956795294605708"><img src="https://pbs.twimg.com/amplify_video_thumb/2134943782626017280/img/Zj9w5n8UMUvnRNmv.jpg" width="240" alt="West Lake in snow"></a><br>
+<b><a href="https://x.com/skynet_tiantian/status/2134956795294605708">West Lake in snow</a></b><br>
+A snow scene of Hangzhou's West Lake, modeled with GPT-6.3 Astra and rendered in Blender 4.5.<br>
+<sub>杭州西湖的雪景，用 GPT-6.3 Astra 建模，Blender 4.5 渲染。</sub><br>
+<a href="https://x.com/skynet_tiantian">@skynet_tiantian</a>
+<br><a href="https://x.com/skynet_tiantian/status/2134956795294605708">Post</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
 <a id="finiyang-940443"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://x.com/FiniYang/status/2129777795957940443">DeepSeek whale jelly figurine in pure code</a></b><br>
@@ -990,6 +1086,8 @@ A 19-second 3D cyclist animation built in Three.js, the author's first test of G
 <a href="https://x.com/AI_Screening">@AI_Screening</a>
 <br><a href="https://x.com/AI_Screening/status/2131476818129789149">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gogofly23-462602"></a>
 <a href="https://x.com/GoGoFly23/status/2131638864691462602"><img src="https://pbs.twimg.com/amplify_video_thumb/2131638451842002944/img/CH1RhtDNmBi4624Y.jpg" width="240" alt="3D modeling in Blender"></a><br>
@@ -999,8 +1097,6 @@ A 46-second video showing the model's 3D modeling, tagged Blender; the post only
 <a href="https://x.com/GoGoFly23">@GoGoFly23</a>
 <br><a href="https://x.com/GoGoFly23/status/2131638864691462602">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="leviwoyun-836545"></a>
 <a href="https://x.com/Leviwoyun/status/2131683780322836545"><img src="https://pbs.twimg.com/amplify_video_thumb/2131683272400969728/img/hCegfORisxqZ3VtL.jpg" width="240" alt="A Swiss tourbillon watch in pure Python"></a><br>
@@ -1019,6 +1115,8 @@ A 19-second clip built from the author's earlier Blender video, reusing the truc
 <a href="https://x.com/virgilerietsch">@virgilerietsch</a>
 <br><a href="https://x.com/virgilerietsch/status/2131767113584967729">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cfenghub-362688"></a>
 <a href="https://x.com/cfenghub/status/2131982334375362688"><img src="https://pbs.twimg.com/amplify_video_thumb/2131980387647995904/img/wY0PQpFtbaDgVk9T.jpg" width="240" alt="The Yuanmingyuan zodiac fountain rebuilt in 3D"></a><br>
@@ -1028,8 +1126,6 @@ A 19-second look at a 1:1 rebuild of three Yuanmingyuan landmarks from Palace Mu
 <a href="https://x.com/cfenghub">@cfenghub</a>
 <br><a href="https://x.com/cfenghub/status/2131982334375362688">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cfenghub-919373"></a>
 <a href="https://x.com/cfenghub/status/2131969611901919373"><img src="https://pbs.twimg.com/amplify_video_thumb/2131761552344899584/img/MY28ExqkbIuy9fOo.jpg" width="240" alt="A real-time Three.js scene built in one meal"></a><br>
@@ -1048,6 +1144,8 @@ LUNE, a walkable manga world built with GPT-6.3 Astra where ink turns to color, 
 <a href="https://x.com/manganow_ai">@manganow_ai</a>
 <br><a href="https://x.com/manganow_ai/status/2134244685619274094">Post</a> · <a href="https://manganow.ai/lune">Demo</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zdz4vr-826188"></a>
 <p><em>No still preview</em></p>
@@ -1057,8 +1155,6 @@ A calm tropical island under a rainbow with clear turquoise water and the sound 
 <a href="https://x.com/DZDZDZP">@DZDZDZP</a>
 <br><a href="https://x.com/DZDZDZP/status/2130543688522826188">Post</a> · 2026-12-09
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="justin1219666-491426"></a>
 <a href="https://x.com/Justin1219666/status/2131615137572491426"><img src="https://pbs.twimg.com/amplify_video_thumb/2131614283893223424/img/edvUOiKqK6VPkKzc.jpg" width="240" alt="A spaceship with Earth and deep space"></a><br>
@@ -1077,105 +1173,7 @@ A 30-second scene; the author says the visuals are purely code-generated with no
 <a href="https://x.com/mylesBaiM">@mylesBaiM</a>
 <br><a href="https://x.com/mylesBaiM/status/2131539529534173449">Post</a> · 2026-12-12
 </td>
-<td width="33%" valign="top">
-<a id="mrtacticalx-657193"></a>
-<a href="https://x.com/MrTacticalX/status/2131506959748657193"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506552427175936/img/gzKnPyKz8JzoM_1n.jpg" width="240" alt="A pirate ship built in Blender"></a><br>
-<b><a href="https://x.com/MrTacticalX/status/2131506959748657193">A pirate ship built in Blender</a></b><br>
-A pirate ship scene in Blender. The author says it took 19 minutes and cost $3.57.<br>
-<sub>Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 美元。</sub><br>
-<a href="https://x.com/MrTacticalX">@MrTacticalX</a>
-<br><a href="https://x.com/MrTacticalX/status/2131506959748657193">Post</a> · 2026-12-11
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="0xfflock-496796"></a>
-<a href="https://x.com/0xfflock/status/2131608774448496796"><img src="https://pbs.twimg.com/amplify_video_thumb/2131607693563748352/img/uERSqKLA8lKJWaqJ.jpg" width="240" alt="A relativistic black hole ray tracer"></a><br>
-<b><a href="https://x.com/0xfflock/status/2131608774448496796">A relativistic black hole ray tracer</a></b><br>
-The author's Thorne's hole benchmark: given Kip Thorne's papers, the model wrote a relativistic ray tracer that renders a black hole, with the math on the GPU.<br>
-<sub>作者的 Thorne's hole 测试：把 Kip Thorne 的论文全交给模型，它写出相对论光线追踪器，在 GPU 上计算并渲染黑洞。</sub><br>
-<a href="https://x.com/0xfflock">@0xfflock</a>
-<br><a href="https://x.com/0xfflock/status/2131608774448496796">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="axultan-669087"></a>
-<a href="https://x.com/axultan/status/2131671043475669087"><img src="https://pbs.twimg.com/amplify_video_thumb/2131670964924768256/img/gm5HbGdCPwJZwIwJ.jpg" width="240" alt="Ferry wake simulated in code"></a><br>
-<b><a href="https://x.com/axultan/status/2131671043475669087">Ferry wake simulated in code</a></b><br>
-A 23-second shot of a ferry whose wake spreads like real water. The author says every wave is written in code, using GPT-6.3 Astra with Higgsfield.<br>
-<sub>一段 23 秒的渡轮镜头，尾波像真实水波一样扩散。作者说每一道浪都由代码写成，用了 GPT-6.3 Astra 和 Higgsfield。</sub><br>
-<a href="https://x.com/axultan">@axultan</a>
-<br><a href="https://x.com/axultan/status/2131671043475669087">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="cagkankantarci-670977"></a>
-<a href="https://x.com/cagkankantarci/status/2131752683010670977"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737512221487105/img/AoW2HbOZyR4ePUGd.jpg" width="240" alt="A Bosphorus ferry captain scene from one sentence"></a><br>
-<b><a href="https://x.com/cagkankantarci/status/2131752683010670977">A Bosphorus ferry captain scene from one sentence</a></b><br>
-A Bosphorus ferry scene with Maiden's Tower, the bridge and gulls snatching simit; the author says it took one sentence, no code and 15 minutes.<br>
-<sub>博斯普鲁斯海峡上的渡轮场景，有少女塔、大桥和抢食面包圈的海鸥；作者说只写了一句话、没写代码，15 分钟做好。</sub><br>
-<a href="https://x.com/cagkankantarci">@cagkankantarci</a>
-<br><a href="https://x.com/cagkankantarci/status/2131752683010670977">Post</a> · 2026-12-12
-<details><summary>Prompt</summary><p>Boğaz'da vapur kaptanıyım, martılar peşimde, yolcular simit atıyor.</p></details>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="nalltama-289774"></a>
-<a href="https://x.com/nalltama/status/2131600377439289774"><img src="https://pbs.twimg.com/amplify_video_thumb/2131600176079056896/img/wRP326GYTIo2x4c1.jpg" width="240" alt="A Blender clip made in a cloud-only environment"></a><br>
-<b><a href="https://x.com/nalltama/status/2131600377439289774">A Blender clip made in a cloud-only environment</a></b><br>
-A 12-second 3D clip made in ChatGPT Work, a fully cloud environment; the author argues that driving a local Blender isn't the raw model.<br>
-<sub>一段 12 秒的 3D 视频，在全云端的 ChatGPT Work 里完成；作者认为操作本地 Blender 并不是原生模型的能力。</sub><br>
-<a href="https://x.com/nalltama">@nalltama</a>
-<br><a href="https://x.com/nalltama/status/2131600377439289774">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="sahilpanhotra-051558"></a>
-<a href="https://x.com/SahilPanhotra/status/2131692053038051558"><img src="https://pbs.twimg.com/amplify_video_thumb/2131691489663254528/img/HanXwSZw4khXi1M7.jpg" width="240" alt="A close-up of feathers in HTML and Three.js"></a><br>
-<b><a href="https://x.com/SahilPanhotra/status/2131692053038051558">A close-up of feathers in HTML and Three.js</a></b><br>
-A 66-second 3D piece; the author says a single shot with only HTML and Three.js produced it, and the feathers hold up in close-up.<br>
-<sub>一段 66 秒的 3D 作品，作者说只用 HTML 和 Three.js 一次生成，近看羽毛依然细致。</sub><br>
-<a href="https://x.com/SahilPanhotra">@SahilPanhotra</a>
-<br><a href="https://x.com/SahilPanhotra/status/2131692053038051558">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="taiyo-ai-gakuse-853617"></a>
-<a href="https://x.com/taiyo_ai_gakuse/status/2131774738657853617"><img src="https://pbs.twimg.com/amplify_video_thumb/2131774549851250688/img/eVyNMRnV29pQcXOx.jpg" width="240" alt="Sea, waves and dolphins in C++ and Metal"></a><br>
-<b><a href="https://x.com/taiyo_ai_gakuse/status/2131774738657853617">Sea, waves and dolphins in C++ and Metal</a></b><br>
-A 21-second render of sea, waves and dolphins made with C++ and Metal.<br>
-<sub>一段 21 秒的渲染，内容是海、波浪和海豚，用 C++ 和 Metal 做成。</sub><br>
-<a href="https://x.com/taiyo_ai_gakuse">@taiyo_ai_gakuse</a>
-<br><a href="https://x.com/taiyo_ai_gakuse/status/2131774738657853617">Post</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="soraaoi138882-353933"></a>
-<a href="https://x.com/soraaoi138882/status/2132114954522353933"><img src="https://pbs.twimg.com/amplify_video_thumb/2132114829456629760/img/2_Zub_chVmxcWbJe.jpg" width="240" alt="Tokyo Tower and Tokyo Skytree in 3D"></a><br>
-<b><a href="https://x.com/soraaoi138882/status/2132114954522353933">Tokyo Tower and Tokyo Skytree in 3D</a></b><br>
-A 3D video of Tokyo Tower and Skytree; the author says the tower came out in one shot, Skytree needed one fix, and the model reported 20,859 parts and original music.<br>
-<sub>东京塔和晴空塔的 3D 影像；作者说东京塔一次成型，晴空塔改了一次，模型报告共 20,859 个结构部件，还配了原创 BGM。</sub><br>
-<a href="https://x.com/soraaoi138882">@soraaoi138882</a>
-<br><a href="https://x.com/soraaoi138882/status/2132114954522353933">Post</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="imagineart-x-536404"></a>
-<a href="https://x.com/ImagineArt_X/status/2131715784577536404"><img src="https://pbs.twimg.com/amplify_video_thumb/2131715375343476736/img/J9azeSGT7vlmIKiQ.jpg" width="240" alt="Earth built from scratch in Cycles"></a><br>
-<b><a href="https://x.com/ImagineArt_X/status/2131715784577536404">Earth built from scratch in Cycles</a></b><br>
-A 30-second Earth scene; the author says the model couldn't reach NASA photos so it built its own Earth, with 2,430 objects, 495,922 polygons, one camera move and no video model.<br>
-<sub>一段 30 秒的地球场景；作者说模型拿不到 NASA 照片，就自己造了地球，有 2430 个物体、495,922 个多边形、一次运镜，没用视频模型。</sub><br>
-<a href="https://x.com/ImagineArt_X">@ImagineArt_X</a>
-<br><a href="https://x.com/ImagineArt_X/status/2131715784577536404">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="kunal-twts-711037"></a>
-<a href="https://x.com/kunal_twts/status/2131724956014711037"><img src="https://pbs.twimg.com/amplify_video_thumb/2131724541898674176/img/ulE8N4V6C3JFTe48.jpg" width="240" alt="Cinematic flight over a 1909 mining headframe site"></a><br>
-<b><a href="https://x.com/kunal_twts/status/2131724956014711037">Cinematic flight over a 1909 mining headframe site</a></b><br>
-An 18-second cinematic shot of the twin headframes at Loos-en-Gohelle, intact as built in 1909, then flown through wartime destruction to the restored site.<br>
-<sub>一段 18 秒的电影式镜头：卢斯昂戈埃勒的双塔架，先是 1909 年建成时的样子，再低飞穿过战时毁损，最后推近修复后的现场。</sub><br>
-<a href="https://x.com/kunal_twts">@kunal_twts</a>
-<br><a href="https://x.com/kunal_twts/status/2131724956014711037">Post</a> · 2026-12-12
-<details><summary>Prompt</summary><p>The twin 75 m lattice headframes of Fosse no 15-15 bis at Loos-en-Gohelle, first intact as built in 1909</p></details>
-</td>
 </tr>
 </table>
 
-[Previous](3d-webgl-2.md) · 3 / 6 · [Next](3d-webgl-4.md) · [简体中文](3d-webgl-3.zh-CN.md)
+[Previous](3d-webgl-2.md) · 3 / 7 · [Next](3d-webgl-4.md) · [简体中文](3d-webgl-3.zh-CN.md)
