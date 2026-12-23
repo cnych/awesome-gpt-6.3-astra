@@ -4,7 +4,7 @@
 
 智能体和自动化流程。
 
-共 110 条。本页 110 条。
+共 113 条。本页 113 条。
 
 <table>
 <tr>
@@ -1027,6 +1027,15 @@ Box 让模型读取存放在 Box 里的交易资料室，以账簿和发票为�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="valleyredcrypto-424666"></a>
+<a href="https://x.com/ValleyRedcrypto/status/2135065588376424666"><img src="https://pbs.twimg.com/amplify_video_thumb/2135065301649657856/img/KLw3uFYaLJ5qEakS.jpg" width="240" alt="Astra 与 Grok Bot 的自动交易系统"></a><br>
+<b><a href="https://x.com/ValleyRedcrypto/status/2135065588376424666">Astra 与 Grok Bot 的自动交易系统</a></b><br>
+作者说用 GPT-6.3 Astra 和 Grok Bot 搭的自动交易系统，并报告了在 Hyperliquid 上的首次隔夜运行结果。<br>
+<sub>An automated trading system the author says they built with GPT-6.3 Astra and Grok Bot, with a reported first overnight run on Hyperliquid.</sub><br>
+<a href="https://x.com/ValleyRedcrypto">@ValleyRedcrypto</a>
+<br><a href="https://x.com/ValleyRedcrypto/status/2135065588376424666">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="diptohq-858493"></a>
 <a href="https://x.com/diptohq/status/2133241571004858493"><img src="https://pbs.twimg.com/amplify_video_thumb/2133241300996493312/img/el7ls3Pz7DMQQgcI.jpg" width="240" alt="Mirage：在房间里和 Codex 对话"></a><br>
 <b><a href="https://x.com/diptohq/status/2133241571004858493">Mirage：在房间里和 Codex 对话</a></b><br>
@@ -1044,6 +1053,17 @@ Box 让模型读取存放在 Box 里的交易资料室，以账簿和发票为�
 <a href="https://x.com/BrandonWie">@BrandonWie</a>
 <br><a href="https://x.com/BrandonWie/status/2134423433501122853">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="0xai42exe-406571"></a>
+<a href="https://x.com/0xAI42exe/status/2135437714388406571"><img src="https://pbs.twimg.com/amplify_video_thumb/2135196370210336770/img/gOpyQRbdVWxWBqAy.jpg" width="240" alt="手机 NPU 上的离线编程引擎"></a><br>
+<b><a href="https://x.com/0xAI42exe/status/2135437714388406571">手机 NPU 上的离线编程引擎</a></b><br>
+GPT-6.3 Astra 编写的纯 C 推理引擎，运行在手机 Hexagon NPU 上，用于在飞行途中离线跑本地模型。<br>
+<sub>A custom inference engine in pure C for a phone's Hexagon NPU, coded by GPT-6.3 Astra, used to run a local model offline on a flight.</sub><br>
+<a href="https://x.com/0xAI42exe">@0xAI42exe</a>
+<br><a href="https://x.com/0xAI42exe/status/2135437714388406571">原帖</a> · 2026-12-23
+</td>
 <td width="33%" valign="top">
 <a id="cd_10001-125953"></a>
 <a href="https://x.com/Cd_10001/status/2134336458832125953"><img src="https://pbs.twimg.com/amplify_video_thumb/2134334698348564481/img/EUkHy7ypZjiKmLT6.jpg" width="240" alt="Lie Studio：从代码到音乐的工作站"></a><br>
@@ -1052,6 +1072,15 @@ Lie Studio 是开源工作站：智能体听参考音频，写出能编译成多
 <sub>Lie Studio is an open-source workstation where an agent listens to reference audio and writes a score that compiles to multitrack MIDI and studio effects. The author lists bar-lev…</sub><br>
 <a href="https://x.com/Cd_10001">@Cd_10001</a>
 <br><a href="https://x.com/Cd_10001/status/2134336458832125953">原帖</a> · <a href="https://lie-landingpage.vercel.app">演示</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="stoyanbuilds-442115"></a>
+<a href="https://x.com/StoyanBuilds/status/2135318194298442115"><img src="https://pbs.twimg.com/media/HaIslCJW8AAat_3.jpg" width="240" alt="同步三星手机和 Garmin 手表"></a><br>
+<b><a href="https://x.com/StoyanBuilds/status/2135318194298442115">同步三星手机和 Garmin 手表</a></b><br>
+GPT-6.3 Astra 搭建安卓运动记录与 Garmin 手表之间的连接，安装两端并完成端到端测试。<br>
+<sub>GPT-6.3 Astra builds the connection between an Android workout log and a Garmin watch, installs both sides and runs the end-to-end test.</sub><br>
+<a href="https://x.com/StoyanBuilds">@StoyanBuilds</a>
+<br><a href="https://x.com/StoyanBuilds/status/2135318194298442115">原帖</a> · 2026-12-22
 </td>
 </tr>
 <tr>

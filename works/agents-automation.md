@@ -4,7 +4,7 @@
 
 Agents and automation.
 
-110 works. This page shows 110.
+113 works. This page shows 113.
 
 <table>
 <tr>
@@ -1027,6 +1027,15 @@ From one prompt in persistent mode, the model wrote its own 3D renderer instead 
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="valleyredcrypto-424666"></a>
+<a href="https://x.com/ValleyRedcrypto/status/2135065588376424666"><img src="https://pbs.twimg.com/amplify_video_thumb/2135065301649657856/img/KLw3uFYaLJ5qEakS.jpg" width="240" alt="An automated trading system with Astra and Grok Bot"></a><br>
+<b><a href="https://x.com/ValleyRedcrypto/status/2135065588376424666">An automated trading system with Astra and Grok Bot</a></b><br>
+An automated trading system the author says they built with GPT-6.3 Astra and Grok Bot, with a reported first overnight run on Hyperliquid.<br>
+<sub>作者说用 GPT-6.3 Astra 和 Grok Bot 搭的自动交易系统，并报告了在 Hyperliquid 上的首次隔夜运行结果。</sub><br>
+<a href="https://x.com/ValleyRedcrypto">@ValleyRedcrypto</a>
+<br><a href="https://x.com/ValleyRedcrypto/status/2135065588376424666">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="diptohq-858493"></a>
 <a href="https://x.com/diptohq/status/2133241571004858493"><img src="https://pbs.twimg.com/amplify_video_thumb/2133241300996493312/img/el7ls3Pz7DMQQgcI.jpg" width="240" alt="Mirage, talking to a Codex thread in a room"></a><br>
 <b><a href="https://x.com/diptohq/status/2133241571004858493">Mirage, talking to a Codex thread in a room</a></b><br>
@@ -1044,6 +1053,17 @@ A Relay app the author built after seeing another person's post. They say it put
 <a href="https://x.com/BrandonWie">@BrandonWie</a>
 <br><a href="https://x.com/BrandonWie/status/2134423433501122853">Post</a> · 2026-12-19
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="0xai42exe-406571"></a>
+<a href="https://x.com/0xAI42exe/status/2135437714388406571"><img src="https://pbs.twimg.com/amplify_video_thumb/2135196370210336770/img/gOpyQRbdVWxWBqAy.jpg" width="240" alt="An offline coding engine on a phone NPU"></a><br>
+<b><a href="https://x.com/0xAI42exe/status/2135437714388406571">An offline coding engine on a phone NPU</a></b><br>
+A custom inference engine in pure C for a phone's Hexagon NPU, coded by GPT-6.3 Astra, used to run a local model offline on a flight.<br>
+<sub>GPT-6.3 Astra 编写的纯 C 推理引擎，运行在手机 Hexagon NPU 上，用于在飞行途中离线跑本地模型。</sub><br>
+<a href="https://x.com/0xAI42exe">@0xAI42exe</a>
+<br><a href="https://x.com/0xAI42exe/status/2135437714388406571">Post</a> · 2026-12-23
+</td>
 <td width="33%" valign="top">
 <a id="cd_10001-125953"></a>
 <a href="https://x.com/Cd_10001/status/2134336458832125953"><img src="https://pbs.twimg.com/amplify_video_thumb/2134334698348564481/img/EUkHy7ypZjiKmLT6.jpg" width="240" alt="Lie Studio, a code-to-music workstation"></a><br>
@@ -1052,6 +1072,15 @@ Lie Studio is an open-source workstation where an agent listens to reference aud
 <sub>Lie Studio 是开源工作站：智能体听参考音频，写出能编译成多轨 MIDI 和效果器的乐谱。作者列出按小节修改、8 槽效果链、A/B 对比，以及导出 MIDI、WAV、PDF 和 MusicXML。</sub><br>
 <a href="https://x.com/Cd_10001">@Cd_10001</a>
 <br><a href="https://x.com/Cd_10001/status/2134336458832125953">Post</a> · <a href="https://lie-landingpage.vercel.app">Demo</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="stoyanbuilds-442115"></a>
+<a href="https://x.com/StoyanBuilds/status/2135318194298442115"><img src="https://pbs.twimg.com/media/HaIslCJW8AAat_3.jpg" width="240" alt="Syncing a Galaxy phone and a Garmin watch"></a><br>
+<b><a href="https://x.com/StoyanBuilds/status/2135318194298442115">Syncing a Galaxy phone and a Garmin watch</a></b><br>
+GPT-6.3 Astra builds the connection between an Android workout log and a Garmin watch, installs both sides and runs the end-to-end test.<br>
+<sub>GPT-6.3 Astra 搭建安卓运动记录与 Garmin 手表之间的连接，安装两端并完成端到端测试。</sub><br>
+<a href="https://x.com/StoyanBuilds">@StoyanBuilds</a>
+<br><a href="https://x.com/StoyanBuilds/status/2135318194298442115">Post</a> · 2026-12-22
 </td>
 </tr>
 <tr>

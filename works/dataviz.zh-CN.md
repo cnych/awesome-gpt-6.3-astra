@@ -4,7 +4,7 @@
 
 数据可视化。
 
-共 15 条。本页 15 条。
+共 19 条。本页 19 条。
 
 <table>
 <tr>
@@ -151,5 +151,47 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 <a href="https://x.com/MCharles55230">@MCharles55230</a>
 <br><a href="https://x.com/MCharles55230/status/2135172456235348106">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="lixf888-306894"></a>
+<a href="https://x.com/lixf888/status/2135226315322306894"><img src="https://pbs.twimg.com/amplify_video_thumb/2135226121553862656/img/P3tBOIOUTaQGUstT.jpg" width="240" alt="MH370 海底地形与声呐仿真"></a><br>
+<b><a href="https://x.com/lixf888/status/2135226315322306894">MH370 海底地形与声呐仿真</a></b><br>
+用 GPT-6.3 Astra 重建三维海底地形并模拟声呐扫描，探讨 MH370 的搜寻。<br>
+<sub>A 3D reconstruction of seabed terrain with a simulated sonar scan, made with GPT-6.3 Astra, looking at the search for MH370.</sub><br>
+<a href="https://x.com/lixf888">@lixf888</a>
+<br><a href="https://x.com/lixf888/status/2135226315322306894">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="shraunak1422-986741"></a>
+<a href="https://x.com/Shraunak1422/status/2135305754831986741"><img src="https://pbs.twimg.com/amplify_video_thumb/2135305703342661632/img/9NKtyfEXCfVsdDcj.jpg" width="240" alt="APEX 光纤数据动态图形"></a><br>
+<b><a href="https://x.com/Shraunak1422/status/2135305754831986741">APEX 光纤数据动态图形</a></b><br>
+用 Codex 和 GPT-6.3 Astra 在 8GB 内存笔记本上做的动态图形引擎 APEX，展示信息如何在光纤中传输。<br>
+<sub>A motion graphics engine called APEX, built with Codex and GPT-6.3 Astra on an 8GB laptop, visualizing texts traveling through glass fiber.</sub><br>
+<a href="https://x.com/Shraunak1422">@Shraunak1422</a>
+<br><a href="https://x.com/Shraunak1422/status/2135305754831986741">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="itscuthulhu-876159"></a>
+<a href="https://x.com/ItsCuthulhu/status/2135469389960876159"><img src="https://pbs.twimg.com/amplify_video_thumb/2135468619165310977/img/ZmbOFSVcCdktZbGk.jpg" width="240" alt="各州与宪法"></a><br>
+<b><a href="https://x.com/ItsCuthulhu/status/2135469389960876159">各州与宪法</a></b><br>
+GPT-6.3 Astra 做的作品，比较哪些州与宪法最一致、哪些州权利最多。<br>
+<sub>A piece created by GPT-6.3 Astra asking which states align most with the constitution and which have the most rights.</sub><br>
+<a href="https://x.com/ItsCuthulhu">@ItsCuthulhu</a>
+<br><a href="https://x.com/ItsCuthulhu/status/2135469389960876159">原帖</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="farbodfjavan-071273"></a>
+<a href="https://x.com/Farbodfjavan/status/2135266227539071273"><img src="https://pbs.twimg.com/amplify_video_thumb/2135265613312663552/img/JaJypkjeNW-7Lzzu.jpg" width="240" alt="University Beside University"></a><br>
+<b><a href="https://x.com/Farbodfjavan/status/2135266227539071273">University Beside University</a></b><br>
+用 GPT-6.3 Astra 做的对比项目，把一所美国高校与另外 25 所大学比较，梳理了 77 个角色。<br>
+<sub>A comparison of one U.S. campus with 25 other universities, mapping 77 roles, built with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/Farbodfjavan">@Farbodfjavan</a>
+<br><a href="https://x.com/Farbodfjavan/status/2135266227539071273">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

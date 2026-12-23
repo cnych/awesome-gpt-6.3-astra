@@ -4,9 +4,9 @@
 
 创意编程，以及没有更窄分类的代码作品。
 
-共 600 条。本页 120 条。
+共 625 条。本页 120 条。
 
-[上一页](creative-coding.zh-CN.md) · 2 / 5 · [下一页](creative-coding-3.zh-CN.md) · [English](creative-coding-2.md)
+[上一页](creative-coding.zh-CN.md) · 2 / 6 · [下一页](creative-coding-3.zh-CN.md) · [English](creative-coding-2.md)
 
 <table>
 <tr>
@@ -582,6 +582,17 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/N1njaCodex/status/2131540678094061802">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="deryatr_-652189"></a>
+<a href="https://x.com/DeryaTR_/status/2135479133702652189"><img src="https://pbs.twimg.com/media/HaK-9AiXcAABsO0.jpg" width="240" alt="每日 AI 作品"></a><br>
+<b><a href="https://x.com/DeryaTR_/status/2135479133702652189">每日 AI 作品</a></b><br>
+作者作为每日 AI 作品发布的一件作品，由 GPT-6.3 Astra 创作。<br>
+<sub>A piece the author posted as AI art of the day, created by GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/DeryaTR_">@DeryaTR_</a>
+<br><a href="https://x.com/DeryaTR_/status/2135479133702652189">原帖</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="ivanainai-998072"></a>
 <a href="https://x.com/ivanainai/status/2131746050108998072"><img src="https://pbs.twimg.com/amplify_video_thumb/2131734704831307776/img/qEH9HA2mJvPZYDHZ.jpg" width="240" alt="人类理想世界的想象画面"></a><br>
 <b><a href="https://x.com/ivanainai/status/2131746050108998072">人类理想世界的想象画面</a></b><br>
@@ -590,8 +601,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/ivanainai">@ivanainai</a>
 <br><a href="https://x.com/ivanainai/status/2131746050108998072">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rezait00-668126"></a>
 <a href="https://x.com/RezAIT00/status/2132648174791668126"><img src="https://pbs.twimg.com/amplify_video_thumb/2132648064393281536/img/HU8n6sgqpPaZOJJx.jpg" width="240" alt="40 秒无限循环：每个像素都是一个 3D 世界"></a><br>
@@ -610,6 +619,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/aymanemsi">@aymanemsi</a>
 <br><a href="https://x.com/aymanemsi/status/2131822029649084886">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="finiyang-706037"></a>
 <a href="https://x.com/FiniYang/status/2131974820321706037"><img src="https://pbs.twimg.com/amplify_video_thumb/2131973574693130240/img/55_4OMtM1sndWOBQ.jpg" width="240" alt="一滴墨落入茶盏的水墨短片"></a><br>
@@ -620,8 +631,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/FiniYang/status/2131974820321706037">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>请用纯代码创作一支 20 秒的中国水墨艺术短片《山河入盏》</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="adrianabelarde-748359"></a>
 <a href="https://x.com/adrianabelarde/status/2131485717620748359"><img src="https://pbs.twimg.com/amplify_video_thumb/2131485575115116544/img/S-EFq4FkC_29ci6l.jpg" width="240" alt="用 Astra 做的一分钟视频"></a><br>
@@ -640,6 +649,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/AI_Orfevre">@AI_Orfevre</a>
 <br><a href="https://x.com/AI_Orfevre/status/2131546953221894309">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gadi-neelesh-307445"></a>
 <a href="https://x.com/gadi_neelesh/status/2131710842773307445"><img src="https://pbs.twimg.com/amplify_video_thumb/2131710478930096128/img/dBo3tNfIETx46eC4.jpg" width="240" alt="由 10 万个字母组成的动画"></a><br>
@@ -649,8 +660,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/gadi_neelesh">@gadi_neelesh</a>
 <br><a href="https://x.com/gadi_neelesh/status/2131710842773307445">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="teddyaisi-389352"></a>
 <a href="https://x.com/teddyaisi/status/2134317068665389352"><img src="https://pbs.twimg.com/amplify_video_thumb/2134314049433460736/img/XKIrgC9PR8nERDbB.jpg" width="240" alt="C++ 城市里的平安夜"></a><br>
@@ -669,6 +678,17 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/Lummox_eth">@Lummox_eth</a>
 <br><a href="https://x.com/Lummox_eth/status/2134693804632420726">原帖</a> · <a href="http://github.com/mathLab/PyGeM">演示</a> · 2026-12-20
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tuannguyen_6789-308116"></a>
+<a href="https://x.com/TuanNguyen_6789/status/2135163039729308116"><img src="https://pbs.twimg.com/amplify_video_thumb/2135163014898950144/img/Mzwr-QbjoW9wx6vk.jpg" width="240" alt="测谎概念演示"></a><br>
+<b><a href="https://x.com/TuanNguyen_6789/status/2135163039729308116">测谎概念演示</a></b><br>
+用 GPT-6.3 Astra 做的 AI 生物特征测谎概念演示，分析一段采访。<br>
+<sub>A concept demo made with GPT-6.3 Astra of an AI biometric lie detector analyzing an interview.</sub><br>
+<a href="https://x.com/TuanNguyen_6789">@TuanNguyen_6789</a>
+<br><a href="https://x.com/TuanNguyen_6789/status/2135163039729308116">原帖</a> · 2026-12-22
+</td>
 <td width="33%" valign="top">
 <a id="0x_vetra-654804"></a>
 <a href="https://x.com/0X_Vetra/status/2134652576343654804"><img src="https://pbs.twimg.com/amplify_video_thumb/2134652032740913152/img/PG5Q1j75LgShVlce.jpg" width="240" alt="雨巷、便当，和一滴雨"></a><br>
@@ -678,8 +698,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/0X_Vetra">@0X_Vetra</a>
 <br><a href="https://x.com/0X_Vetra/status/2134652576343654804">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jamesmalsawm-256242"></a>
 <a href="https://x.com/JamesMalsawm/status/2131592379694256242"><img src="https://pbs.twimg.com/amplify_video_thumb/2131586131556974592/img/VbGCLPsfYNnOd3QT.jpg" width="240" alt="一段 57 秒的作品，并对比与 6.2 的价格"></a><br>
@@ -689,6 +707,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/JamesMalsawm">@JamesMalsawm</a>
 <br><a href="https://x.com/JamesMalsawm/status/2131592379694256242">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="linlin454136-038613"></a>
 <a href="https://x.com/linlin454136/status/2131742257846038613"><img src="https://pbs.twimg.com/amplify_video_thumb/2131742087746043904/img/BnxsI1ep9tlB7Hfg.jpg" width="240" alt="被模型补全创作的九寨沟照片"></a><br>
@@ -707,8 +727,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/ChaseBrowe32432">@ChaseBrowe32432</a>
 <br><a href="https://x.com/ChaseBrowe32432/status/2131836992593985663">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jason23818126-489442"></a>
 <a href="https://x.com/Jason23818126/status/2131738622248489442"><img src="https://pbs.twimg.com/amplify_video_thumb/2131736873601249280/img/Az348d16S-OmEPvM.jpg" width="240" alt="十分钟左右完成的纯代码像素动画"></a><br>
@@ -718,6 +736,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/Jason23818126">@Jason23818126</a>
 <br><a href="https://x.com/Jason23818126/status/2131738622248489442">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rezait00-952483"></a>
 <a href="https://x.com/RezAIT00/status/2132828176459952483"><img src="https://pbs.twimg.com/amplify_video_thumb/2132828097107943424/img/Stv1QE8cukX-MUSQ.jpg" width="240" alt="Anima：单 HTML 文件的弓弦演奏场景"></a><br>
@@ -736,8 +756,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/Awed_Urshy">@Awed_Urshy</a>
 <br><a href="https://x.com/Awed_Urshy/status/2131552175704928475">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="naoki-gpt-199739"></a>
 <a href="https://x.com/Naoki_GPT/status/2132109511490199739"><img src="https://pbs.twimg.com/amplify_video_thumb/2132108819371294720/img/dDioNYj_6rhI21IF.jpg" width="240" alt="一粒光孕育出的宇宙"></a><br>
@@ -746,6 +764,17 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <sub>A 24-second piece the model made to its own idea; in its words, it shows a world where even one grain of light can create a universe.</sub><br>
 <a href="https://x.com/Naoki_GPT">@Naoki_GPT</a>
 <br><a href="https://x.com/Naoki_GPT/status/2132109511490199739">原帖</a> · 2026-12-13
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="pradeepxkapoor-506474"></a>
+<a href="https://x.com/pradeepXkapoor/status/2135028792607506474"><img src="https://pbs.twimg.com/amplify_video_thumb/2135027933320527872/img/2zaKKCHYicawFD7Y.jpg" width="240" alt="材质研究 1"></a><br>
+<b><a href="https://x.com/pradeepXkapoor/status/2135028792607506474">材质研究 1</a></b><br>
+用 GPT-6.3 Astra 做的材质实验，作者表示开源供他人改编使用。<br>
+<sub>Material experiments made with GPT-6.3 Astra, which the author is open sourcing for remixing.</sub><br>
+<a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a>
+<br><a href="https://x.com/pradeepXkapoor/status/2135028792607506474">原帖</a> · 2026-12-21
 </td>
 <td width="33%" valign="top">
 <a id="piazzzzzz-719981"></a>
@@ -1060,6 +1089,15 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="0xsero-100631"></a>
+<a href="https://x.com/0xSero/status/2135384642933100631"><img src="https://pbs.twimg.com/amplify_video_thumb/2135384508643868672/img/WIXEWmiSoEP9gZgy.jpg" width="240" alt="12 小时做的 12 小时以上体验"></a><br>
+<b><a href="https://x.com/0xSero/status/2135384642933100631">12 小时做的 12 小时以上体验</a></b><br>
+作者说 GPT-6.3 Astra 用 12 小时做出的一个 12 小时以上的体验。<br>
+<sub>An experience of more than 12 hours that the author says GPT-6.3 Astra made in 12 hours.</sub><br>
+<a href="https://x.com/0xSero">@0xSero</a>
+<br><a href="https://x.com/0xSero/status/2135384642933100631">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="korodesign-646435"></a>
 <a href="https://x.com/korodesign/status/2131897286309646435"><img src="https://pbs.twimg.com/amplify_video_thumb/2131893516070723585/img/niCWaY7fIdJKHx2e.jpg" width="240" alt="配 Lyria 3.5 歌曲的动画短片"></a><br>
 <b><a href="https://x.com/korodesign/status/2131897286309646435">配 Lyria 3.5 歌曲的动画短片</a></b><br>
@@ -1077,6 +1115,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/leonyann777">@leonyann777</a>
 <br><a href="https://x.com/leonyann777/status/2131563045885514203">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="michaellee009-207217"></a>
 <a href="https://x.com/MichaelLee009/status/2131592226841207217"><img src="https://pbs.twimg.com/amplify_video_thumb/2131575072498577408/img/_JkP-W622K56PxAe.jpg" width="240" alt="一段像 3A 游戏画面的一分钟视频"></a><br>
@@ -1086,8 +1126,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/MichaelLee009">@MichaelLee009</a>
 <br><a href="https://x.com/MichaelLee009/status/2131592226841207217">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="zhodonx-774308"></a>
 <a href="https://x.com/zhodonx/status/2131734429789774308"><img src="https://pbs.twimg.com/amplify_video_thumb/2131733193795547136/img/4WHefGh1WxctOXfn.jpg" width="240" alt="在手机上几分钟做出的作品"></a><br>
@@ -1106,6 +1144,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/imjustnewatai">@imjustnewatai</a>
 <br><a href="https://x.com/imjustnewatai/status/2131995029388329461">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="alexmichael-502278"></a>
 <a href="https://x.com/alexmichael/status/2131469768821502278"><img src="https://pbs.twimg.com/amplify_video_thumb/2131469736131141632/img/5cNmJIGTAeGseHWP.jpg" width="240" alt="电路板布局与布线"></a><br>
@@ -1115,8 +1155,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/alexmichael">@alexmichael</a>
 <br><a href="https://x.com/alexmichael/status/2131469768821502278">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="arvin010717-290499"></a>
 <a href="https://x.com/Arvin010717/status/2131585888954290499"><img src="https://pbs.twimg.com/amplify_video_thumb/2131585187545022464/img/P2bx3ely6_PDVdYp.jpg" width="240" alt="在 startvoyager 工作台做的 1 分钟作品"></a><br>
@@ -1135,45 +1173,7 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/echoscarrie">@echoscarrie</a>
 <br><a href="https://x.com/echoscarrie/status/2131803475428405434">原帖</a> · 2026-12-12
 </td>
-<td width="33%" valign="top">
-<a id="givros-554371"></a>
-<a href="https://x.com/givros/status/2131780195845554371"><img src="https://pbs.twimg.com/amplify_video_thumb/2131779827623395329/img/T8-utrsBxHO2JqfN.jpg" width="240" alt="一小时内做出的作品"></a><br>
-<b><a href="https://x.com/givros/status/2131780195845554371">一小时内做出的作品</a></b><br>
-一段 60 秒的视频，作者说模型不到一小时做出来，帖子没说是什么。<br>
-<sub>A 60-second video of something the author says the model made in under an hour; the post doesn't say what it is.</sub><br>
-<a href="https://x.com/givros">@givros</a>
-<br><a href="https://x.com/givros/status/2131780195845554371">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="liuhua-071435"></a>
-<a href="https://x.com/Liuhua/status/2131557015009071435"><img src="https://pbs.twimg.com/amplify_video_thumb/2131555934124253187/img/uHwOj5kCmDKFhkEN.jpg" width="240" alt="Max 档位生成的纯代码效果"></a><br>
-<b><a href="https://x.com/Liuhua/status/2131557015009071435">Max 档位生成的纯代码效果</a></b><br>
-一段 20 秒的效果视频，作者说是纯代码生成；并说 Max 档位用掉了 Plus 五小时额度的 45%。<br>
-<sub>A 20-second clip of an effect the author says is pure code; they say the Max setting used 45% of a Plus plan's 5-hour quota.</sub><br>
-<a href="https://x.com/Liuhua">@Liuhua</a>
-<br><a href="https://x.com/Liuhua/status/2131557015009071435">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="givros-249567"></a>
-<a href="https://x.com/givros/status/2132067302124249567"><img src="https://pbs.twimg.com/amplify_video_thumb/2132067045122465792/img/O4_NkQ-5DoZOPygD.jpg" width="240" alt="Astra Ultra 做的一分钟作品"></a><br>
-<b><a href="https://x.com/givros/status/2132067302124249567">Astra Ultra 做的一分钟作品</a></b><br>
-用 Astra Ultra 做的一分钟作品，帖子没说内容。<br>
-<sub>A one-minute piece made with Astra Ultra; the post doesn't say what it shows.</sub><br>
-<a href="https://x.com/givros">@givros</a>
-<br><a href="https://x.com/givros/status/2132067302124249567">原帖</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="toshi-nyaruo-ai-814782"></a>
-<a href="https://x.com/Toshi_nyaruo_AI/status/2132054454572814782"><img src="https://pbs.twimg.com/amplify_video_thumb/2132053061078290433/img/Zm8P9gRz-KymFqbm.jpg" width="240" alt="用 C++、CUDA 与 Watershed 做的船迹模拟"></a><br>
-<b><a href="https://x.com/Toshi_nyaruo_AI/status/2132054454572814782">用 C++、CUDA 与 Watershed 做的船迹模拟</a></b><br>
-一段 30 秒的海面场景，展示船行轨迹，用 C++、CUDA 和 Watershed 做成，起因是听说 Astra 擅长表现船迹。<br>
-<sub>A 30-second ocean scene showing a ship's wake, built with C++, CUDA and Watershed after hearing Astra handles wakes well.</sub><br>
-<a href="https://x.com/Toshi_nyaruo_AI">@Toshi_nyaruo_AI</a>
-<br><a href="https://x.com/Toshi_nyaruo_AI/status/2132054454572814782">原帖</a> · 2026-12-13
-</td>
 </tr>
 </table>
 
-[上一页](creative-coding.zh-CN.md) · 2 / 5 · [下一页](creative-coding-3.zh-CN.md) · [English](creative-coding-2.md)
+[上一页](creative-coding.zh-CN.md) · 2 / 6 · [下一页](creative-coding-3.zh-CN.md) · [English](creative-coding-2.md)

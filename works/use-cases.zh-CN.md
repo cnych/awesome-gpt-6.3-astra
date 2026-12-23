@@ -4,7 +4,7 @@
 
 用这个模型讲清楚一件事：讲解、模拟、课程。
 
-共 57 条。本页 57 条。
+共 59 条。本页 59 条。
 
 <table>
 <tr>
@@ -456,6 +456,15 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 <br><a href="https://x.com/mylifcc/status/2131647357578289598">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="theteknosaur-277895"></a>
+<a href="https://x.com/theteknosaur/status/2135084134515277895"><img src="https://pbs.twimg.com/amplify_video_thumb/2135048464757362688/img/gYYJ60H6LHnxeYqr.jpg" width="240" alt="从咖啡液面振动识别歌曲"></a><br>
+<b><a href="https://x.com/theteknosaur/status/2135084134515277895">从咖啡液面振动识别歌曲</a></b><br>
+一项实验：让 GPT-6.3 Astra 根据一杯咖啡被音乐引起的细微振动，判断房间里正在播放的歌曲，视频去掉了声音。<br>
+<sub>An experiment in which GPT-6.3 Astra tries to identify the song playing in a room from the vibrations it causes in a cup of coffee, filmed without audio.</sub><br>
+<a href="https://x.com/theteknosaur">@theteknosaur</a>
+<br><a href="https://x.com/theteknosaur/status/2135084134515277895">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="abhineetbiju-536963"></a>
 <a href="https://x.com/AbhineetBiju/status/2131507483747536963"><img src="https://pbs.twimg.com/amplify_video_thumb/2131494166647738368/img/fUcIClywt8Oq0Ez3.jpg" width="240" alt="红黑树的电影感讲解片"></a><br>
 <b><a href="https://x.com/AbhineetBiju/status/2131507483747536963">红黑树的电影感讲解片</a></b><br>
@@ -464,6 +473,8 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 <a href="https://x.com/AbhineetBiju">@AbhineetBiju</a>
 <br><a href="https://x.com/AbhineetBiju/status/2131507483747536963">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="norabestai-207784"></a>
 <a href="https://x.com/NoraBestAI/status/2131688516191207784"><img src="https://pbs.twimg.com/amplify_video_thumb/2131688028137721856/img/FxlJH2rQHeNh7whD.jpg" width="240" alt="学而思风格的猫咪科普视频"></a><br>
@@ -473,8 +484,6 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 <a href="https://x.com/NoraBestAI">@NoraBestAI</a>
 <br><a href="https://x.com/NoraBestAI/status/2131688516191207784">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="decoded08-289091"></a>
 <a href="https://x.com/Decoded08/status/2132076811538289091"><img src="https://pbs.twimg.com/amplify_video_thumb/2132076787983081472/img/E9jTpyymMdldFe3N.jpg" width="240" alt="带故障按钮的重试风暴模拟器"></a><br>
@@ -494,6 +503,8 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 <a href="https://x.com/santi_">@santi_</a>
 <br><a href="https://x.com/santi_/status/2134056010658767222">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="okbinnie-818797"></a>
 <a href="https://x.com/okbinnie/status/2131504412111818797"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504209774403584/img/Ab1MM7I-kpwUtJdH.jpg" width="240" alt="在 Codex 里做的 Transformer 讲解"></a><br>
@@ -503,8 +514,6 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 <a href="https://x.com/okbinnie">@okbinnie</a>
 <br><a href="https://x.com/okbinnie/status/2131504412111818797">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pierrebarreau05-503555"></a>
 <a href="https://x.com/pierrebarreau05/status/2133629398301503555"><img src="https://pbs.twimg.com/amplify_video_thumb/2133626689213063168/img/NNrXekja6K3-8fOv.jpg" width="240" alt="Harambot：开源 3D 打印机器猴"></a><br>
@@ -523,6 +532,8 @@ Harambot 是一个开源的 3D 打印机器猴，由 Raspberry Pi 3 A+ 驱动，
 <a href="https://x.com/nolan_thinks">@nolan_thinks</a>
 <br><a href="https://x.com/nolan_thinks/status/2135009198891311348">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="djriddler-152049"></a>
 <a href="https://x.com/djriddler/status/2135163267505152049"><img src="https://pbs.twimg.com/amplify_video_thumb/2135163143240159232/img/prZ3XnIJneFYL3Yy.jpg" width="240" alt="和儿子一起让 ChatGPT 操作 Ableton"></a><br>
@@ -532,8 +543,6 @@ Harambot 是一个开源的 3D 打印机器猴，由 Raspberry Pi 3 A+ 驱动，
 <a href="https://x.com/djriddler">@djriddler</a>
 <br><a href="https://x.com/djriddler/status/2135163267505152049">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="iamjoao117-989559"></a>
 <a href="https://x.com/iamjoao117/status/2133950924917989559"><img src="https://pbs.twimg.com/amplify_video_thumb/2133950807816986624/img/j0ybrpBr4JILzNpV.jpg" width="240" alt="爵士钢琴教学应用"></a><br>
@@ -552,6 +561,8 @@ Harambot 是一个开源的 3D 打印机器猴，由 Raspberry Pi 3 A+ 驱动，
 <a href="https://x.com/samhinson_">@samhinson_</a>
 <br><a href="https://x.com/samhinson_/status/2134030223901331938">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jewerlyyu-732930"></a>
 <a href="https://x.com/JewerlyYu/status/2134985434006732930"><img src="https://pbs.twimg.com/amplify_video_thumb/2134985019450109953/img/9ODT0J0cY6zlFo-2.jpg" width="240" alt="用 Blender 讲晶体生长"></a><br>
@@ -561,5 +572,15 @@ Harambot 是一个开源的 3D 打印机器猴，由 Raspberry Pi 3 A+ 驱动，
 <a href="https://x.com/JewerlyYu">@JewerlyYu</a>
 <br><a href="https://x.com/JewerlyYu/status/2134985434006732930">原帖</a> · 2026-12-21
 </td>
+<td width="33%" valign="top">
+<a id="denniscanter-619728"></a>
+<a href="https://x.com/denniscanter/status/2135047764962619728"><img src="https://pbs.twimg.com/media/HaE2cgJXgAEfNOY.jpg" width="240" alt="在公开数据中寻找未知小行星"></a><br>
+<b><a href="https://x.com/denniscanter/status/2135047764962619728">在公开数据中寻找未知小行星</a></b><br>
+作者用 GPT-6.3 Astra 在公开数据中寻找未知小行星，目前报告找到四个候选。<br>
+<sub>The author uses GPT-6.3 Astra to search publicly available data for unknown asteroids and reports four candidates so far.</sub><br>
+<a href="https://x.com/denniscanter">@denniscanter</a>
+<br><a href="https://x.com/denniscanter/status/2135047764962619728">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

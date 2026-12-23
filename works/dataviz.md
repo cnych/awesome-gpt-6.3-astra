@@ -4,7 +4,7 @@
 
 Data visualization.
 
-15 works. This page shows 15.
+19 works. This page shows 19.
 
 <table>
 <tr>
@@ -151,5 +151,47 @@ A 30-second video the author made with GPT-6.3 Astra, showing Starship's positio
 <a href="https://x.com/MCharles55230">@MCharles55230</a>
 <br><a href="https://x.com/MCharles55230/status/2135172456235348106">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="lixf888-306894"></a>
+<a href="https://x.com/lixf888/status/2135226315322306894"><img src="https://pbs.twimg.com/amplify_video_thumb/2135226121553862656/img/P3tBOIOUTaQGUstT.jpg" width="240" alt="MH370 seabed and sonar simulation"></a><br>
+<b><a href="https://x.com/lixf888/status/2135226315322306894">MH370 seabed and sonar simulation</a></b><br>
+A 3D reconstruction of seabed terrain with a simulated sonar scan, made with GPT-6.3 Astra, looking at the search for MH370.<br>
+<sub>用 GPT-6.3 Astra 重建三维海底地形并模拟声呐扫描，探讨 MH370 的搜寻。</sub><br>
+<a href="https://x.com/lixf888">@lixf888</a>
+<br><a href="https://x.com/lixf888/status/2135226315322306894">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="shraunak1422-986741"></a>
+<a href="https://x.com/Shraunak1422/status/2135305754831986741"><img src="https://pbs.twimg.com/amplify_video_thumb/2135305703342661632/img/9NKtyfEXCfVsdDcj.jpg" width="240" alt="APEX motion graphics of data in fiber"></a><br>
+<b><a href="https://x.com/Shraunak1422/status/2135305754831986741">APEX motion graphics of data in fiber</a></b><br>
+A motion graphics engine called APEX, built with Codex and GPT-6.3 Astra on an 8GB laptop, visualizing texts traveling through glass fiber.<br>
+<sub>用 Codex 和 GPT-6.3 Astra 在 8GB 内存笔记本上做的动态图形引擎 APEX，展示信息如何在光纤中传输。</sub><br>
+<a href="https://x.com/Shraunak1422">@Shraunak1422</a>
+<br><a href="https://x.com/Shraunak1422/status/2135305754831986741">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="itscuthulhu-876159"></a>
+<a href="https://x.com/ItsCuthulhu/status/2135469389960876159"><img src="https://pbs.twimg.com/amplify_video_thumb/2135468619165310977/img/ZmbOFSVcCdktZbGk.jpg" width="240" alt="States and the constitution"></a><br>
+<b><a href="https://x.com/ItsCuthulhu/status/2135469389960876159">States and the constitution</a></b><br>
+A piece created by GPT-6.3 Astra asking which states align most with the constitution and which have the most rights.<br>
+<sub>GPT-6.3 Astra 做的作品，比较哪些州与宪法最一致、哪些州权利最多。</sub><br>
+<a href="https://x.com/ItsCuthulhu">@ItsCuthulhu</a>
+<br><a href="https://x.com/ItsCuthulhu/status/2135469389960876159">Post</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="farbodfjavan-071273"></a>
+<a href="https://x.com/Farbodfjavan/status/2135266227539071273"><img src="https://pbs.twimg.com/amplify_video_thumb/2135265613312663552/img/JaJypkjeNW-7Lzzu.jpg" width="240" alt="University Beside University"></a><br>
+<b><a href="https://x.com/Farbodfjavan/status/2135266227539071273">University Beside University</a></b><br>
+A comparison of one U.S. campus with 25 other universities, mapping 77 roles, built with GPT-6.3 Astra.<br>
+<sub>用 GPT-6.3 Astra 做的对比项目，把一所美国高校与另外 25 所大学比较，梳理了 77 个角色。</sub><br>
+<a href="https://x.com/Farbodfjavan">@Farbodfjavan</a>
+<br><a href="https://x.com/Farbodfjavan/status/2135266227539071273">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
