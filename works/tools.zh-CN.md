@@ -4,7 +4,7 @@
 
 客户端、SDK 和集成。
 
-共 23 条。本页 23 条。
+共 28 条。本页 28 条。
 
 <table>
 <tr>
@@ -38,6 +38,15 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="crazykaomei-588418"></a>
+<a href="https://x.com/CrazyKaomei/status/2135201323985588418"><img src="https://pbs.twimg.com/amplify_video_thumb/2135200989313716225/img/fKRGwC3q3MoeXuc1.jpg" width="240" alt="复刻三维火柴人频道"></a><br>
+<b><a href="https://x.com/CrazyKaomei/status/2135201323985588418">复刻三维火柴人频道</a></b><br>
+用 GPT-6.3 Astra 和作者的火柴人 Skill 复刻 YouTube 频道 Ricks Clips 的三维火柴人风格，无需安装 Blender。<br>
+<sub>A recreation of the 3D stick-figure style of the YouTube channel Ricks Clips, made with GPT-6.3 Astra and the author's stick-figure skill, without installing Blender.</sub><br>
+<a href="https://x.com/CrazyKaomei">@CrazyKaomei</a>
+<br><a href="https://x.com/CrazyKaomei/status/2135201323985588418">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="beyondctx-368430"></a>
 <a href="https://x.com/BeyondCtx/status/2132664442106368430"><img src="https://pbs.twimg.com/amplify_video_thumb/2132578542668136448/img/YO_wQYEudnn1W70d.jpg" width="240" alt="live2D-creator：把插画变成 Live2D 模型的 Skill"></a><br>
 <b><a href="https://x.com/BeyondCtx/status/2132664442106368430">live2D-creator：把插画变成 Live2D 模型的 Skill</a></b><br>
@@ -46,6 +55,17 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <a href="https://x.com/BeyondCtx">@BeyondCtx</a>
 <br><a href="https://x.com/BeyondCtx/status/2132664442106368430">原帖</a> · 2026-12-15
 </td>
+<td width="33%" valign="top">
+<a id="maxescu-072885"></a>
+<a href="https://x.com/maxescu/status/2135373852226072885"><img src="https://pbs.twimg.com/amplify_video_thumb/2135371602220998656/img/-toOR_15nELQ_Ib6.jpg" width="240" alt="AI 歌曲混剪 Skill"></a><br>
+<b><a href="https://x.com/maxescu/status/2135373852226072885">AI 歌曲混剪 Skill</a></b><br>
+在 Codex 里用 GPT-6.3 Astra 做的一个 Skill，以一首歌为输入，呼应 Spotify 计划中的 AI 混音。<br>
+<sub>A skill made in Codex with GPT-6.3 Astra that works from a song, ahead of Spotify's planned AI mixes.</sub><br>
+<a href="https://x.com/maxescu">@maxescu</a>
+<br><a href="https://x.com/maxescu/status/2135373852226072885">原帖</a> · 2026-12-22
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zynexsol-362305"></a>
 <a href="https://x.com/zynexsol/status/2133937231165362305"><img src="https://pbs.twimg.com/amplify_video_thumb/2133936873437347840/img/eWJnvQRaHelfenVl.jpg" width="240" alt="Unsaid：唇读审阅台"></a><br>
@@ -64,8 +84,6 @@ Unsaid 是一个用于无声片段的唇读审阅台，包含放大的嘴部检�
 <a href="https://x.com/CyphrGM">@CyphrGM</a>
 <br><a href="https://x.com/CyphrGM/status/2133899848172601676">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hakimieiqbal-457941"></a>
 <a href="https://x.com/hakimieiqbal/status/2133897369737457941"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133897339282542592/pu/img/AFZPVwUVtn50AGqt.jpg" width="240" alt="用文字提示编辑的音乐混音工作室"></a><br>
@@ -74,6 +92,17 @@ Unsaid 是一个用于无声片段的唇读审阅台，包含放大的嘴部检�
 <sub>An interactive music production studio built with GPT-6.3 Astra, with 8 tracks, mute and solo, version history and WAV export, where the arrangement can be edited in natural langu…</sub><br>
 <a href="https://x.com/hakimieiqbal">@hakimieiqbal</a>
 <br><a href="https://x.com/hakimieiqbal/status/2133897369737457941">原帖</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="yukangchen_-021830"></a>
+<a href="https://x.com/yukangchen_/status/2135042655877021830"><img src="https://pbs.twimg.com/amplify_video_thumb/2135017950277165056/img/XWgcRePKxJlo8meI.jpg" width="240" alt="鹈鹕骑车：用与不用 nano-skill"></a><br>
+<b><a href="https://x.com/yukangchen_/status/2135042655877021830">鹈鹕骑车：用与不用 nano-skill</a></b><br>
+GPT-6.3 Astra 把鹈鹕骑自行车做成视频，对比用与不用作者的 nano-skill，并给出二维和三维的代码量与 token 节省。<br>
+<sub>GPT-6.3 Astra makes the pelican-on-a-bicycle scene as a video, with and without the author's nano-skill, with code and token savings reported for 2D and 3D.</sub><br>
+<a href="https://x.com/yukangchen_">@yukangchen_</a>
+<br><a href="https://x.com/yukangchen_/status/2135042655877021830">原帖</a> · 2026-12-22
 </td>
 <td width="33%" valign="top">
 <a id="xinyao27-278435"></a>
@@ -85,6 +114,17 @@ Unsaid 是一个用于无声片段的唇读审阅台，包含放大的嘴部检�
 <br><a href="https://x.com/xinyao27/status/2132840601259278435">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="saifcodes_exe-075584"></a>
+<a href="https://x.com/saifcodes_exe/status/2135272286639075584"><img src="https://pbs.twimg.com/amplify_video_thumb/2135272144213028864/img/dA8krD11NHq0zhNK.jpg" width="240" alt="Wirepane 速度测试"></a><br>
+<b><a href="https://x.com/saifcodes_exe/status/2135272286639075584">Wirepane 速度测试</a></b><br>
+在 Wirepane 中用 GPT-6.3 Astra high 跑同一提示词，报告用时 169.1 秒、33 万 token。<br>
+<sub>The same prompt run in Wirepane with GPT-6.3 Astra high, reported at 169.1 seconds and 330k tokens.</sub><br>
+<a href="https://x.com/saifcodes_exe">@saifcodes_exe</a>
+<br><a href="https://x.com/saifcodes_exe/status/2135272286639075584">原帖</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="kof97ai-012383"></a>
 <a href="https://x.com/KOF97AI/status/2134664334400012383"><img src="https://pbs.twimg.com/media/HZ_Zt2TboAAOMar.jpg" width="240" alt="给 Astra 打包的十六套 Codex 技能"></a><br>
 <b><a href="https://x.com/KOF97AI/status/2134664334400012383">给 Astra 打包的十六套 Codex 技能</a></b><br>
@@ -93,8 +133,6 @@ Unsaid 是一个用于无声片段的唇读审阅台，包含放大的嘴部检�
 <a href="https://x.com/KOF97AI">@KOF97AI</a>
 <br><a href="https://x.com/KOF97AI/status/2134664334400012383">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="codewithoreanu-026130"></a>
 <a href="https://x.com/codewithoreanu/status/2133941003489026130"><img src="https://pbs.twimg.com/amplify_video_thumb/2133940981804277761/img/eqnvhVf4-M76GlJi.jpg" width="240" alt="把任意网站变成 3D 游戏的工具"></a><br>
@@ -113,6 +151,8 @@ Unsaid 是一个用于无声片段的唇读审阅台，包含放大的嘴部检�
 @jvogan
 <br><a href="https://github.com/jvogan/a-fable-of-codexes">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="antigravity-codex-worker"></a>
 <p><em>无静帧预览</em></p>
@@ -122,8 +162,6 @@ Unsaid 是一个用于无声片段的唇读审阅台，包含放大的嘴部检�
 @lbc9168
 <br><a href="https://github.com/lbc9168/antigravity-codex-worker">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chatgpt"></a>
 <p><em>无静帧预览</em></p>
@@ -142,6 +180,8 @@ ChatGPT 中的 Codex 产品页。<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/codex">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="math-to-manim"></a>
 <p><em>无静帧预览</em></p>
@@ -151,8 +191,6 @@ ChatGPT 中的 Codex 产品页。<br>
 @HarleyCoops
 <br><a href="https://github.com/HarleyCoops/Math-To-Manim">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-codex-cli"></a>
 <p><em>无静帧预览</em></p>
@@ -171,6 +209,8 @@ API 示例使用的官方 Node.js SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-node">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="openai-python"></a>
 <p><em>无静帧预览</em></p>
@@ -180,8 +220,6 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-python">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rezait00-agent-demos"></a>
 <p><em>无静帧预览</em></p>
@@ -200,6 +238,8 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="herozazhang-265482"></a>
 <a href="https://x.com/HerozaZhang/status/2133878849872265482"><img src="https://pbs.twimg.com/amplify_video_thumb/2133878657773096960/img/Qbm2t4uBGmKhu2v7.jpg" width="240" alt="用代码演奏乐器的 AI 智能体"></a><br>
@@ -209,8 +249,6 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://x.com/HerozaZhang">@HerozaZhang</a>
 <br><a href="https://x.com/HerozaZhang/status/2133878849872265482">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="meowtastic77547-280272"></a>
 <a href="https://x.com/Meowtastic77547/status/2133879975820280272"><img src="https://pbs.twimg.com/amplify_video_thumb/2133395305257451520/img/-G-qjXlEri8434Sg.jpg" width="240" alt="Meow-O 桌面猫咪"></a><br>
@@ -229,6 +267,18 @@ Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以�
 <a href="https://x.com/oTheomiranda">@oTheomiranda</a>
 <br><a href="https://x.com/oTheomiranda/status/2133992400444076409">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="cyberj0605-659337"></a>
+<a href="https://x.com/CyberJ0605/status/2135178518564659337"><img src="https://pbs.twimg.com/amplify_video_thumb/2135010450563813377/img/brNiAtO_1wrBzgud.jpg" width="240" alt="「电影感视频提示词工程师」2.0"></a><br>
+<b><a href="https://x.com/CyberJ0605/status/2135178518564659337">「电影感视频提示词工程师」2.0</a></b><br>
+作者的「电影感视频提示词工程师」Skill 2.0 版，配合 GPT-6.3 Astra 使用，把一句剧情拆成分镜并为每镜写提示词。<br>
+<sub>Version 2.0 of the author's cinematic video prompt engineer skill, used with GPT-6.3 Astra, which splits a story line into shots and writes a prompt for each.</sub><br>
+<a href="https://x.com/CyberJ0605">@CyberJ0605</a>
+<br><a href="https://x.com/CyberJ0605/status/2135178518564659337">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,11 +4,42 @@
 
 动画、影像和带声音的作品。
 
-共 1096 条。本页 120 条。
+共 1150 条。本页 120 条。
 
 [上一页](animation-video.zh-CN.md) · 2 / 10 · [下一页](animation-video-3.zh-CN.md) · [English](animation-video-2.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="kdnbmb-213388"></a>
+<a href="https://x.com/kdnbmb/status/2131493724316213388"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493506392707073/img/ilToOk7B08fX7VoA.jpg" width="240" alt="不用图像生成做的 3D 动画"></a><br>
+<b><a href="https://x.com/kdnbmb/status/2131493724316213388">不用图像生成做的 3D 动画</a></b><br>
+一段 20 秒的 3D 动画，提示是不借助图像生成，在 3D 和动画上做出惊人效果。<br>
+<sub>A 20-second 3D animation from the prompt asking for something shocking in 3D and animation without image generation.</sub><br>
+<a href="https://x.com/kdnbmb">@kdnbmb</a>
+<br><a href="https://x.com/kdnbmb/status/2131493724316213388">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>Shock me in 3D and Animation without imagegen</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="midori-tatsuta-446262"></a>
+<a href="https://x.com/midori_tatsuta/status/2132086464129446262"><img src="https://pbs.twimg.com/amplify_video_thumb/2132086152744288256/img/PDeaWXTIgCBbvcFz.jpg" width="240" alt="纯代码剪辑的 MV"></a><br>
+<b><a href="https://x.com/midori_tatsuta/status/2132086464129446262">纯代码剪辑的 MV</a></b><br>
+一支 32 秒的 MV，只用代码剪辑、没用 After Effects，用的是原本为 Claude 写的技能，歌曲来自 Suno。<br>
+<sub>A 32-second music video edited only with code and no After Effects, using a skill first built for Claude; the song was made in Suno.</sub><br>
+<a href="https://x.com/midori_tatsuta">@midori_tatsuta</a>
+<br><a href="https://x.com/midori_tatsuta/status/2132086464129446262">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="0xbenniee-509107"></a>
+<a href="https://x.com/0xBenniee/status/2131980677218509107"><img src="https://pbs.twimg.com/amplify_video_thumb/2131980503150690304/img/YXIB9Z5j9p8RGuDZ.jpg" width="240" alt="15 分钟做出的苹果发布会视频"></a><br>
+<b><a href="https://x.com/0xBenniee/status/2131980677218509107">15 分钟做出的苹果发布会视频</a></b><br>
+一支 34 秒的苹果产品发布视频，只用一句提示词，作者说用了 15 分钟。<br>
+<sub>A 34-second launch video for Apple made from a one-line prompt; the author says it took 15 minutes.</sub><br>
+<a href="https://x.com/0xBenniee">@0xBenniee</a>
+<br><a href="https://x.com/0xBenniee/status/2131980677218509107">原帖</a> · 2026-12-13
+<details><summary>提示词</summary><p>Create a launch video for @Apple.Make no mistakes.</p></details>
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="turingou-456097"></a>
@@ -998,6 +1029,17 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <br><a href="https://x.com/marmaduke091/status/2131795862346940447">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="yumzlef-820684"></a>
+<a href="https://x.com/Yumzlef/status/2135081913626820684"><img src="https://pbs.twimg.com/amplify_video_thumb/2134698641730248704/img/BCVbIiCux-HPRLJc.jpg" width="240" alt="肯尼迪车队旁的伞"></a><br>
+<b><a href="https://x.com/Yumzlef/status/2135081913626820684">肯尼迪车队旁的伞</a></b><br>
+作者用 GPT-6.3 Astra 围绕扎普鲁德影片第 224 帧做的概念作品，探讨肯尼迪车队经过时为何有人打开伞。<br>
+<sub>A concept the author built with GPT-6.3 Astra around frame 224 of the Zapruder film, asking why an umbrella was opened as JFK drove by.</sub><br>
+<a href="https://x.com/Yumzlef">@Yumzlef</a>
+<br><a href="https://x.com/Yumzlef/status/2135081913626820684">原帖</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="turingou-147342"></a>
 <a href="https://x.com/turingou/status/2131500866461147342"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500822760738816/img/CZPFg_E7p4d3iOIU.jpg" width="240" alt="为 Tuwa 做的宣传视频"></a><br>
 <b><a href="https://x.com/turingou/status/2131500866461147342">为 Tuwa 做的宣传视频</a></b><br>
@@ -1006,8 +1048,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/turingou">@turingou</a>
 <br><a href="https://x.com/turingou/status/2131500866461147342">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="yijiahe1019-004254"></a>
 <a href="https://x.com/YijiaHE1019/status/2131745854919004254"><img src="https://pbs.twimg.com/amplify_video_thumb/2131745009124978689/img/-M8FQbY4fDGvM81Z.jpg" width="240" alt="只凭音频做出的视频"></a><br>
@@ -1026,6 +1066,8 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/codestantine">@codestantine</a>
 <br><a href="https://x.com/codestantine/status/2131469231460106556">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="leviwoyun-911845"></a>
 <a href="https://x.com/Leviwoyun/status/2131737716085911845"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737129772630016/img/S97NixriyIMmxZwD.jpg" width="240" alt="动漫舞蹈 MV 的大肥鱼版本"></a><br>
@@ -1035,8 +1077,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/Leviwoyun">@Leviwoyun</a>
 <br><a href="https://x.com/Leviwoyun/status/2131737716085911845">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tuyetloanp81840-125440"></a>
 <a href="https://x.com/TuyetloanP81840/status/2131968360615125440"><img src="https://pbs.twimg.com/amplify_video_thumb/2131965636897370112/img/84AfU9vGeeifOlrH.jpg" width="240" alt="《如果鲸鱼会飞》：纯代码一镜到底"></a><br>
@@ -1055,6 +1095,8 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/lucent0x">@lucent0x</a>
 <br><a href="https://x.com/lucent0x/status/2131865004224000268">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="norbertdragan-436365"></a>
 <a href="https://x.com/NorbertDragan/status/2131762762791436365"><img src="https://pbs.twimg.com/amplify_video_thumb/2131757894357925888/img/Z4Zgd-9gvXdkXNfW.jpg" width="240" alt="在 VCV Rack 里复刻采样包循环"></a><br>
@@ -1064,8 +1106,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/NorbertDragan">@NorbertDragan</a>
 <br><a href="https://x.com/NorbertDragan/status/2131762762791436365">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ramztd-274693"></a>
 <a href="https://x.com/ramztd/status/2131655747285274693"><img src="https://pbs.twimg.com/amplify_video_thumb/2131577026293415936/img/MQXaePC_u3crbFq8.jpg" width="240" alt="参考视频 5 分钟复刻出的新视频"></a><br>
@@ -1084,6 +1124,8 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/juancopi81">@juancopi81</a>
 <br><a href="https://x.com/juancopi81/status/2131611519880139019">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="khajochi-702494"></a>
 <a href="https://x.com/khajochi/status/2131992222027702494"><img src="https://pbs.twimg.com/amplify_video_thumb/2131992048639365120/img/yKvkCbmsLb8MeLAE.jpg" width="240" alt="从舞蹈视频里读出舞步"></a><br>
@@ -1093,8 +1135,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/khajochi">@khajochi</a>
 <br><a href="https://x.com/khajochi/status/2131992222027702494">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="clairevo-613952"></a>
 <a href="https://x.com/clairevo/status/2131489546206613952"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483335394537472/img/Df8_NFF4lxVAOOf5.jpg" width="240" alt="Blender 里的 10 分钟节日故事"></a><br>
@@ -1113,6 +1153,8 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/aiusamam">@aiusamam</a>
 <br><a href="https://x.com/aiusamam/status/2131896997028499504">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="leviwoyun-330105"></a>
 <a href="https://x.com/Leviwoyun/status/2131649573152330105"><img src="https://pbs.twimg.com/amplify_video_thumb/2131648299912560640/img/8ZJNU6bCOuV9pwsw.jpg" width="240" alt="不用剪辑软件的舞蹈视频改风格"></a><br>
@@ -1122,8 +1164,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/Leviwoyun">@Leviwoyun</a>
 <br><a href="https://x.com/Leviwoyun/status/2131649573152330105">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="iclju7znpj-064065"></a>
 <a href="https://x.com/iCLJU7znpJ/status/2132006240373064065"><img src="https://pbs.twimg.com/amplify_video_thumb/2132006199419965440/img/pI5AKUWUG_Q7Etu6.jpg" width="240" alt="配合视频的数学摇滚鼓点"></a><br>
@@ -1141,44 +1181,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <sub>A 63-second video based on the painting A Thousand Li of Rivers and Mountains, generated with GPT-6.3 Astra.</sub><br>
 <a href="https://x.com/xkingasi">@xkingasi</a>
 <br><a href="https://x.com/xkingasi/status/2133927299296964791">原帖</a> · 2026-12-18
-</td>
-<td width="33%" valign="top">
-<a id="xbquan-290785"></a>
-<a href="https://x.com/xbquan/status/2131595489288290785"><img src="https://pbs.twimg.com/amplify_video_thumb/2131594987209191424/img/1ZJRjp7AMYHIy47v.jpg" width="240" alt="画面与声音全由代码生成的短片"></a><br>
-<b><a href="https://x.com/xbquan/status/2131595489288290785">画面与声音全由代码生成的短片</a></b><br>
-一段 28 秒的作品，画面和声音全由代码生成；作者说 Max 档跑了 50 分钟，用掉 Plus 5 小时额度的 90%。<br>
-<sub>A 28-second piece whose visuals and sound are all code; the author says Max effort ran 50 minutes and used 90% of the 5-hour Plus quota.</sub><br>
-<a href="https://x.com/xbquan">@xbquan</a>
-<br><a href="https://x.com/xbquan/status/2131595489288290785">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="midori-tatsuta-795481"></a>
-<a href="https://x.com/midori_tatsuta/status/2131529582683795481"><img src="https://pbs.twimg.com/amplify_video_thumb/2131518730236788736/img/HhlJBRtMJjzDq3qA.jpg" width="240" alt="一次生成的动态图形视频"></a><br>
-<b><a href="https://x.com/midori_tatsuta/status/2131529582683795481">一次生成的动态图形视频</a></b><br>
-作者试用时一次生成的 14 秒动态图形视频。<br>
-<sub>A 14-second motion graphics video the author made as a first try, saying it came out in one go.</sub><br>
-<a href="https://x.com/midori_tatsuta">@midori_tatsuta</a>
-<br><a href="https://x.com/midori_tatsuta/status/2131529582683795481">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="rosoai-309584"></a>
-<a href="https://x.com/RosoAI/status/2131753839271309584"><img src="https://pbs.twimg.com/amplify_video_thumb/2131753542914396161/img/I00W-iQ_HJnfHQqC.jpg" width="240" alt="作者认为最好的视频及免费教程"></a><br>
-<b><a href="https://x.com/RosoAI/status/2131753839271309584">作者认为最好的视频及免费教程</a></b><br>
-一段 27 秒的视频，作者认为是自己做得最好的，特效和细节都很多；并附一份免费教程教人复现。<br>
-<sub>A 27-second video the author rates as their best, with effects and details; they also offer a free guide to reproduce it.</sub><br>
-<a href="https://x.com/RosoAI">@RosoAI</a>
-<br><a href="https://x.com/RosoAI/status/2131753839271309584">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="lepadphone-314319"></a>
-<a href="https://x.com/lepadphone/status/2131492057311314319"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490625912721408/img/0fYZPfIsmC5Qx91f.jpg" width="240" alt="不到 4 分钟做出的 16 秒短片"></a><br>
-<b><a href="https://x.com/lepadphone/status/2131492057311314319">不到 4 分钟做出的 16 秒短片</a></b><br>
-一段 16 秒的视频，作者说只用了 3 分 46 秒，帖子没说内容。<br>
-<sub>A 16-second video the author says took 3 minutes 46 seconds to make; the post doesn't say what it shows.</sub><br>
-<a href="https://x.com/lepadphone">@lepadphone</a>
-<br><a href="https://x.com/lepadphone/status/2131492057311314319">原帖</a> · 2026-12-11
 </td>
 </tr>
 </table>

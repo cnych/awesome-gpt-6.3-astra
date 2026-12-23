@@ -4,9 +4,9 @@
 
 Creative coding, plus code works that did not fit a narrower shelf.
 
-582 works. This page shows 120.
+607 works. This page shows 120.
 
-[Previous](creative-coding.md) · 2 / 5 · [Next](creative-coding-3.md) · [简体中文](creative-coding-2.zh-CN.md)
+[Previous](creative-coding.md) · 2 / 6 · [Next](creative-coding-3.md) · [简体中文](creative-coding-2.zh-CN.md)
 
 <table>
 <tr>
@@ -564,6 +564,15 @@ A 20-second piece the author says took 12 minutes and $4.65; the post does not s
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="deryatr_-652189"></a>
+<a href="https://x.com/DeryaTR_/status/2135479133702652189"><img src="https://pbs.twimg.com/media/HaK-9AiXcAABsO0.jpg" width="240" alt="AI art of the day"></a><br>
+<b><a href="https://x.com/DeryaTR_/status/2135479133702652189">AI art of the day</a></b><br>
+A piece the author posted as AI art of the day, created by GPT-6.3 Astra.<br>
+<sub>作者作为每日 AI 作品发布的一件作品，由 GPT-6.3 Astra 创作。</sub><br>
+<a href="https://x.com/DeryaTR_">@DeryaTR_</a>
+<br><a href="https://x.com/DeryaTR_/status/2135479133702652189">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="ivanainai-998072"></a>
 <a href="https://x.com/ivanainai/status/2131746050108998072"><img src="https://pbs.twimg.com/amplify_video_thumb/2131734704831307776/img/qEH9HA2mJvPZYDHZ.jpg" width="240" alt="A vision of an ideal world for humans"></a><br>
 <b><a href="https://x.com/ivanainai/status/2131746050108998072">A vision of an ideal world for humans</a></b><br>
@@ -581,6 +590,8 @@ A 40-second infinite loop in which every pixel is a living 3D world, made in one
 <a href="https://x.com/RezAIT00">@RezAIT00</a>
 <br><a href="https://x.com/RezAIT00/status/2132648174791668126">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aymanemsi-084886"></a>
 <a href="https://x.com/aymanemsi/status/2131822029649084886"><img src="https://pbs.twimg.com/amplify_video_thumb/2131822000104431616/img/l_LUQh7y79Yez5dy.jpg" width="240" alt="A coded design piece from one prompt"></a><br>
@@ -590,8 +601,6 @@ A 10-second clip of a design the author says is 100% code from one prompt at med
 <a href="https://x.com/aymanemsi">@aymanemsi</a>
 <br><a href="https://x.com/aymanemsi/status/2131822029649084886">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="finiyang-706037"></a>
 <a href="https://x.com/FiniYang/status/2131974820321706037"><img src="https://pbs.twimg.com/amplify_video_thumb/2131973574693130240/img/55_4OMtM1sndWOBQ.jpg" width="240" alt="An ink-wash short with a drop of ink in a teacup"></a><br>
@@ -611,6 +620,8 @@ A one-minute video made with GPT-6.3 Astra; the post doesn't say what it shows.<
 <a href="https://x.com/adrianabelarde">@adrianabelarde</a>
 <br><a href="https://x.com/adrianabelarde/status/2131485717620748359">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ai-orfevre-894309"></a>
 <a href="https://x.com/AI_Orfevre/status/2131546953221894309"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546633922105344/img/CmkkTBsLnhqsl2Xs.jpg" width="240" alt="A 9-second clip from a very short prompt"></a><br>
@@ -620,8 +631,6 @@ A 9-second clip that the author says came from a prompt of only a few dozen char
 <a href="https://x.com/AI_Orfevre">@AI_Orfevre</a>
 <br><a href="https://x.com/AI_Orfevre/status/2131546953221894309">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="gadi-neelesh-307445"></a>
 <a href="https://x.com/gadi_neelesh/status/2131710842773307445"><img src="https://pbs.twimg.com/amplify_video_thumb/2131710478930096128/img/dBo3tNfIETx46eC4.jpg" width="240" alt="An animation built from 100,000 letters"></a><br>
@@ -640,6 +649,8 @@ A Christmas Eve scene in a city built and refined with GPT-6.3 Astra in pure C++
 <a href="https://x.com/teddyaisi">@teddyaisi</a>
 <br><a href="https://x.com/teddyaisi/status/2134317068665389352">Post</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lummox_eth-420726"></a>
 <a href="https://x.com/Lummox_eth/status/2134693804632420726"><img src="https://pbs.twimg.com/amplify_video_thumb/2134693731089399809/img/aNpH-PNbhbVuHaLX.jpg" width="240" alt="An underwater city, broken into open-source steps"></a><br>
@@ -649,8 +660,15 @@ The author walks through an underwater civilization built in C++ with GPT-6.3 As
 <a href="https://x.com/Lummox_eth">@Lummox_eth</a>
 <br><a href="https://x.com/Lummox_eth/status/2134693804632420726">Post</a> · <a href="http://github.com/mathLab/PyGeM">Demo</a> · 2026-12-20
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="tuannguyen_6789-308116"></a>
+<a href="https://x.com/TuanNguyen_6789/status/2135163039729308116"><img src="https://pbs.twimg.com/amplify_video_thumb/2135163014898950144/img/Mzwr-QbjoW9wx6vk.jpg" width="240" alt="A lie-detector concept demo"></a><br>
+<b><a href="https://x.com/TuanNguyen_6789/status/2135163039729308116">A lie-detector concept demo</a></b><br>
+A concept demo made with GPT-6.3 Astra of an AI biometric lie detector analyzing an interview.<br>
+<sub>用 GPT-6.3 Astra 做的 AI 生物特征测谎概念演示，分析一段采访。</sub><br>
+<a href="https://x.com/TuanNguyen_6789">@TuanNguyen_6789</a>
+<br><a href="https://x.com/TuanNguyen_6789/status/2135163039729308116">Post</a> · 2026-12-22
+</td>
 <td width="33%" valign="top">
 <a id="0x_vetra-654804"></a>
 <a href="https://x.com/0X_Vetra/status/2134652576343654804"><img src="https://pbs.twimg.com/amplify_video_thumb/2134652032740913152/img/PG5Q1j75LgShVlce.jpg" width="240" alt="A rainy alley, a bento, and one raindrop"></a><br>
@@ -660,6 +678,8 @@ A short fight made with GPT-6.3 Astra and Kling 4.5. The author describes a man 
 <a href="https://x.com/0X_Vetra">@0X_Vetra</a>
 <br><a href="https://x.com/0X_Vetra/status/2134652576343654804">Post</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jamesmalsawm-256242"></a>
 <a href="https://x.com/JamesMalsawm/status/2131592379694256242"><img src="https://pbs.twimg.com/amplify_video_thumb/2131586131556974592/img/VbGCLPsfYNnOd3QT.jpg" width="240" alt="A 57-second piece, with pricing compared to 6.2"></a><br>
@@ -678,8 +698,6 @@ The author sent a photo taken in Jiuzhaigou, drew a box and let the model fill i
 <a href="https://x.com/linlin454136">@linlin454136</a>
 <br><a href="https://x.com/linlin454136/status/2131742257846038613">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chasebrowe32432-985663"></a>
 <a href="https://x.com/ChaseBrowe32432/status/2131836992593985663"><img src="https://pbs.twimg.com/amplify_video_thumb/2131836895051321344/img/0xAgRgn67GbKxo6H.jpg" width="240" alt="What the model gives you when you ask for water"></a><br>
@@ -689,6 +707,8 @@ A 3-second clip showing what the author says the model produced when asked for w
 <a href="https://x.com/ChaseBrowe32432">@ChaseBrowe32432</a>
 <br><a href="https://x.com/ChaseBrowe32432/status/2131836992593985663">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jason23818126-489442"></a>
 <a href="https://x.com/Jason23818126/status/2131738622248489442"><img src="https://pbs.twimg.com/amplify_video_thumb/2131736873601249280/img/Az348d16S-OmEPvM.jpg" width="240" alt="A pure-code pixel animation in about ten minutes"></a><br>
@@ -707,8 +727,6 @@ A 91 KB HTML file called Anima, built by GPT-6.3 Astra in one 78-minute run, tha
 <a href="https://x.com/RezAIT00">@RezAIT00</a>
 <br><a href="https://x.com/RezAIT00/status/2132828176459952483">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="awed-urshy-928475"></a>
 <a href="https://x.com/Awed_Urshy/status/2131552175704928475"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551799752773632/img/_cSqC91GOgIazyZR.jpg" width="240" alt="A deliberately hard request, over eight minutes"></a><br>
@@ -718,6 +736,8 @@ An 8.5-minute result for a request the author made deliberately hard; the post d
 <a href="https://x.com/Awed_Urshy">@Awed_Urshy</a>
 <br><a href="https://x.com/Awed_Urshy/status/2131552175704928475">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="naoki-gpt-199739"></a>
 <a href="https://x.com/Naoki_GPT/status/2132109511490199739"><img src="https://pbs.twimg.com/amplify_video_thumb/2132108819371294720/img/dDioNYj_6rhI21IF.jpg" width="240" alt="A single grain of light that gives birth to a universe"></a><br>
@@ -726,6 +746,15 @@ A 24-second piece the model made to its own idea; in its words, it shows a world
 <sub>模型按自己的构想做的 24 秒作品，用它的话说，表现的是一粒光也能孕育出宇宙的世界。</sub><br>
 <a href="https://x.com/Naoki_GPT">@Naoki_GPT</a>
 <br><a href="https://x.com/Naoki_GPT/status/2132109511490199739">Post</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="pradeepxkapoor-506474"></a>
+<a href="https://x.com/pradeepXkapoor/status/2135028792607506474"><img src="https://pbs.twimg.com/amplify_video_thumb/2135027933320527872/img/2zaKKCHYicawFD7Y.jpg" width="240" alt="Material Studies 1"></a><br>
+<b><a href="https://x.com/pradeepXkapoor/status/2135028792607506474">Material Studies 1</a></b><br>
+Material experiments made with GPT-6.3 Astra, which the author is open sourcing for remixing.<br>
+<sub>用 GPT-6.3 Astra 做的材质实验，作者表示开源供他人改编使用。</sub><br>
+<a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a>
+<br><a href="https://x.com/pradeepXkapoor/status/2135028792607506474">Post</a> · 2026-12-21
 </td>
 <td width="33%" valign="top">
 <a id="piazzzzzz-719981"></a>
@@ -1040,6 +1069,15 @@ A 20-second visual about one bitcoin payment moving between Satoshi's phone and 
 <br><a href="https://x.com/nickbrutyan/status/2132110822298321154">Post</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="0xsero-100631"></a>
+<a href="https://x.com/0xSero/status/2135384642933100631"><img src="https://pbs.twimg.com/amplify_video_thumb/2135384508643868672/img/WIXEWmiSoEP9gZgy.jpg" width="240" alt="A 12-hour experience made in 12 hours"></a><br>
+<b><a href="https://x.com/0xSero/status/2135384642933100631">A 12-hour experience made in 12 hours</a></b><br>
+An experience of more than 12 hours that the author says GPT-6.3 Astra made in 12 hours.<br>
+<sub>作者说 GPT-6.3 Astra 用 12 小时做出的一个 12 小时以上的体验。</sub><br>
+<a href="https://x.com/0xSero">@0xSero</a>
+<br><a href="https://x.com/0xSero/status/2135384642933100631">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="korodesign-646435"></a>
 <a href="https://x.com/korodesign/status/2131897286309646435"><img src="https://pbs.twimg.com/amplify_video_thumb/2131893516070723585/img/niCWaY7fIdJKHx2e.jpg" width="240" alt="An anime short with a Lyria 3.5 song"></a><br>
 <b><a href="https://x.com/korodesign/status/2131897286309646435">An anime short with a Lyria 3.5 song</a></b><br>
@@ -1048,6 +1086,8 @@ A roughly one-minute anime piece. The author says the song was made with Lyria 3
 <a href="https://x.com/korodesign">@korodesign</a>
 <br><a href="https://x.com/korodesign/status/2131897286309646435">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="leonyann777-514203"></a>
 <a href="https://x.com/leonyann777/status/2131563045885514203"><img src="https://pbs.twimg.com/amplify_video_thumb/2131561945623093248/img/at_6R50LdENPFiEq.jpg" width="240" alt="Ink-wash Hangzhou in pure code"></a><br>
@@ -1057,8 +1097,6 @@ A 42-second ink-wash style Hangzhou scene output directly in pure code, which th
 <a href="https://x.com/leonyann777">@leonyann777</a>
 <br><a href="https://x.com/leonyann777/status/2131563045885514203">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="michaellee009-207217"></a>
 <a href="https://x.com/MichaelLee009/status/2131592226841207217"><img src="https://pbs.twimg.com/amplify_video_thumb/2131575072498577408/img/_JkP-W622K56PxAe.jpg" width="240" alt="A one-minute video with game-like graphics"></a><br>
@@ -1077,6 +1115,8 @@ A 30-second video of something the author says was built in minutes from a mobil
 <a href="https://x.com/zhodonx">@zhodonx</a>
 <br><a href="https://x.com/zhodonx/status/2131734429789774308">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="imjustnewatai-329461"></a>
 <a href="https://x.com/imjustnewatai/status/2131995029388329461"><img src="https://pbs.twimg.com/amplify_video_thumb/2131968703180746752/img/aA96yOxYbyvrJwgz.jpg" width="240" alt="100 apartments"></a><br>
@@ -1086,8 +1126,6 @@ A 36-second video showing 100 apartments the author made with the model; the pos
 <a href="https://x.com/imjustnewatai">@imjustnewatai</a>
 <br><a href="https://x.com/imjustnewatai/status/2131995029388329461">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="alexmichael-502278"></a>
 <a href="https://x.com/alexmichael/status/2131469768821502278"><img src="https://pbs.twimg.com/amplify_video_thumb/2131469736131141632/img/5cNmJIGTAeGseHWP.jpg" width="240" alt="Circuit board layout and routing"></a><br>
@@ -1106,6 +1144,8 @@ A 60-second piece made on the startvoyager workbench; the post is just an exclam
 <a href="https://x.com/Arvin010717">@Arvin010717</a>
 <br><a href="https://x.com/Arvin010717/status/2131585888954290499">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="echoscarrie-405434"></a>
 <a href="https://x.com/echoscarrie/status/2131803475428405434"><img src="https://pbs.twimg.com/amplify_video_thumb/2131803396491665408/img/HK7SFXTFznHTv1b4.jpg" width="240" alt="GPT-6.3 imagines being the main character"></a><br>
@@ -1115,8 +1155,6 @@ An 18-second video from asking GPT-6.3 what it would do as the main character; t
 <a href="https://x.com/echoscarrie">@echoscarrie</a>
 <br><a href="https://x.com/echoscarrie/status/2131803475428405434">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="givros-554371"></a>
 <a href="https://x.com/givros/status/2131780195845554371"><img src="https://pbs.twimg.com/amplify_video_thumb/2131779827623395329/img/T8-utrsBxHO2JqfN.jpg" width="240" alt="An unnamed build made in under an hour"></a><br>
@@ -1135,45 +1173,7 @@ A 20-second clip of an effect the author says is pure code; they say the Max set
 <a href="https://x.com/Liuhua">@Liuhua</a>
 <br><a href="https://x.com/Liuhua/status/2131557015009071435">Post</a> · 2026-12-12
 </td>
-<td width="33%" valign="top">
-<a id="givros-249567"></a>
-<a href="https://x.com/givros/status/2132067302124249567"><img src="https://pbs.twimg.com/amplify_video_thumb/2132067045122465792/img/O4_NkQ-5DoZOPygD.jpg" width="240" alt="A one-minute piece from Astra Ultra"></a><br>
-<b><a href="https://x.com/givros/status/2132067302124249567">A one-minute piece from Astra Ultra</a></b><br>
-A one-minute piece made with Astra Ultra; the post doesn't say what it shows.<br>
-<sub>用 Astra Ultra 做的一分钟作品，帖子没说内容。</sub><br>
-<a href="https://x.com/givros">@givros</a>
-<br><a href="https://x.com/givros/status/2132067302124249567">Post</a> · 2026-12-13
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="toshi-nyaruo-ai-814782"></a>
-<a href="https://x.com/Toshi_nyaruo_AI/status/2132054454572814782"><img src="https://pbs.twimg.com/amplify_video_thumb/2132053061078290433/img/Zm8P9gRz-KymFqbm.jpg" width="240" alt="A ship wake simulation with C++, CUDA and Watershed"></a><br>
-<b><a href="https://x.com/Toshi_nyaruo_AI/status/2132054454572814782">A ship wake simulation with C++, CUDA and Watershed</a></b><br>
-A 30-second ocean scene showing a ship's wake, built with C++, CUDA and Watershed after hearing Astra handles wakes well.<br>
-<sub>一段 30 秒的海面场景，展示船行轨迹，用 C++、CUDA 和 Watershed 做成，起因是听说 Astra 擅长表现船迹。</sub><br>
-<a href="https://x.com/Toshi_nyaruo_AI">@Toshi_nyaruo_AI</a>
-<br><a href="https://x.com/Toshi_nyaruo_AI/status/2132054454572814782">Post</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="0xnormal-282099"></a>
-<a href="https://x.com/0xnormal_/status/2131359743134282099"><img src="https://pbs.twimg.com/amplify_video_thumb/2131336490646904832/img/u_owTAJaNDc3GHXW.jpg" width="240" alt="A teaser before the launch"></a><br>
-<b><a href="https://x.com/0xnormal_/status/2131359743134282099">A teaser before the launch</a></b><br>
-An 11-second clip posted before launch with the note that the author can smell the model coming; the post doesn't say what it shows.<br>
-<sub>一段 11 秒的视频，发布前所发，作者说感觉模型快来了；帖子没说内容。</sub><br>
-<a href="https://x.com/0xnormal_">@0xnormal_</a>
-<br><a href="https://x.com/0xnormal_/status/2131359743134282099">Post</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="elizaveta-ai-457058"></a>
-<a href="https://x.com/Elizaveta_ai/status/2131509416885457058"><img src="https://pbs.twimg.com/amplify_video_thumb/2131509291806855168/img/yc8eXGdrRZtou5Zu.jpg" width="240" alt="A shared 34-second clip, no description"></a><br>
-<b><a href="https://x.com/Elizaveta_ai/status/2131509416885457058">A shared 34-second clip, no description</a></b><br>
-A 34-second video by someone else, shared to mark the release; the post doesn't say what it shows.<br>
-<sub>一段别人做的 34 秒视频，借模型发布转发，帖子没说内容。</sub><br>
-<a href="https://x.com/Elizaveta_ai">@Elizaveta_ai</a>
-<br><a href="https://x.com/Elizaveta_ai/status/2131509416885457058">Post</a> · 2026-12-11
-</td>
 </tr>
 </table>
 
-[Previous](creative-coding.md) · 2 / 5 · [Next](creative-coding-3.md) · [简体中文](creative-coding-2.zh-CN.md)
+[Previous](creative-coding.md) · 2 / 6 · [Next](creative-coding-3.md) · [简体中文](creative-coding-2.zh-CN.md)

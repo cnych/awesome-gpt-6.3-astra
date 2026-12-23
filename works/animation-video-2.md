@@ -4,11 +4,42 @@
 
 Animation, video, and pieces with sound.
 
-1096 works. This page shows 120.
+1150 works. This page shows 120.
 
 [Previous](animation-video.md) · 2 / 10 · [Next](animation-video-3.md) · [简体中文](animation-video-2.zh-CN.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="kdnbmb-213388"></a>
+<a href="https://x.com/kdnbmb/status/2131493724316213388"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493506392707073/img/ilToOk7B08fX7VoA.jpg" width="240" alt="A 3D animation made without image generation"></a><br>
+<b><a href="https://x.com/kdnbmb/status/2131493724316213388">A 3D animation made without image generation</a></b><br>
+A 20-second 3D animation from the prompt asking for something shocking in 3D and animation without image generation.<br>
+<sub>一段 20 秒的 3D 动画，提示是不借助图像生成，在 3D 和动画上做出惊人效果。</sub><br>
+<a href="https://x.com/kdnbmb">@kdnbmb</a>
+<br><a href="https://x.com/kdnbmb/status/2131493724316213388">Post</a> · 2026-12-11
+<details><summary>Prompt</summary><p>Shock me in 3D and Animation without imagegen</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="midori-tatsuta-446262"></a>
+<a href="https://x.com/midori_tatsuta/status/2132086464129446262"><img src="https://pbs.twimg.com/amplify_video_thumb/2132086152744288256/img/PDeaWXTIgCBbvcFz.jpg" width="240" alt="A music video edited entirely in code"></a><br>
+<b><a href="https://x.com/midori_tatsuta/status/2132086464129446262">A music video edited entirely in code</a></b><br>
+A 32-second music video edited only with code and no After Effects, using a skill first built for Claude; the song was made in Suno.<br>
+<sub>一支 32 秒的 MV，只用代码剪辑、没用 After Effects，用的是原本为 Claude 写的技能，歌曲来自 Suno。</sub><br>
+<a href="https://x.com/midori_tatsuta">@midori_tatsuta</a>
+<br><a href="https://x.com/midori_tatsuta/status/2132086464129446262">Post</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="0xbenniee-509107"></a>
+<a href="https://x.com/0xBenniee/status/2131980677218509107"><img src="https://pbs.twimg.com/amplify_video_thumb/2131980503150690304/img/YXIB9Z5j9p8RGuDZ.jpg" width="240" alt="An Apple launch video in 15 minutes"></a><br>
+<b><a href="https://x.com/0xBenniee/status/2131980677218509107">An Apple launch video in 15 minutes</a></b><br>
+A 34-second launch video for Apple made from a one-line prompt; the author says it took 15 minutes.<br>
+<sub>一支 34 秒的苹果产品发布视频，只用一句提示词，作者说用了 15 分钟。</sub><br>
+<a href="https://x.com/0xBenniee">@0xBenniee</a>
+<br><a href="https://x.com/0xBenniee/status/2131980677218509107">Post</a> · 2026-12-13
+<details><summary>Prompt</summary><p>Create a launch video for @Apple.Make no mistakes.</p></details>
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="turingou-456097"></a>
@@ -998,6 +1029,17 @@ A 24-second edit-style clip that the author says shows Astra is good at edits; t
 <br><a href="https://x.com/marmaduke091/status/2131795862346940447">Post</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="yumzlef-820684"></a>
+<a href="https://x.com/Yumzlef/status/2135081913626820684"><img src="https://pbs.twimg.com/amplify_video_thumb/2134698641730248704/img/BCVbIiCux-HPRLJc.jpg" width="240" alt="The umbrella at the JFK motorcade"></a><br>
+<b><a href="https://x.com/Yumzlef/status/2135081913626820684">The umbrella at the JFK motorcade</a></b><br>
+A concept the author built with GPT-6.3 Astra around frame 224 of the Zapruder film, asking why an umbrella was opened as JFK drove by.<br>
+<sub>作者用 GPT-6.3 Astra 围绕扎普鲁德影片第 224 帧做的概念作品，探讨肯尼迪车队经过时为何有人打开伞。</sub><br>
+<a href="https://x.com/Yumzlef">@Yumzlef</a>
+<br><a href="https://x.com/Yumzlef/status/2135081913626820684">Post</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="turingou-147342"></a>
 <a href="https://x.com/turingou/status/2131500866461147342"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500822760738816/img/CZPFg_E7p4d3iOIU.jpg" width="240" alt="A promo video for Tuwa"></a><br>
 <b><a href="https://x.com/turingou/status/2131500866461147342">A promo video for Tuwa</a></b><br>
@@ -1006,8 +1048,6 @@ A 60-second promotional video for Tuwa; the author says it took a single sentenc
 <a href="https://x.com/turingou">@turingou</a>
 <br><a href="https://x.com/turingou/status/2131500866461147342">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="yijiahe1019-004254"></a>
 <a href="https://x.com/YijiaHE1019/status/2131745854919004254"><img src="https://pbs.twimg.com/amplify_video_thumb/2131745009124978689/img/-M8FQbY4fDGvM81Z.jpg" width="240" alt="A video made from audio only"></a><br>
@@ -1026,6 +1066,8 @@ The author gave the model a silent jiu-jitsu clip and asked it to explain the po
 <a href="https://x.com/codestantine">@codestantine</a>
 <br><a href="https://x.com/codestantine/status/2131469231460106556">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="leviwoyun-911845"></a>
 <a href="https://x.com/Leviwoyun/status/2131737716085911845"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737129772630016/img/S97NixriyIMmxZwD.jpg" width="240" alt="An anime dance MV with a fat-fish version"></a><br>
@@ -1035,8 +1077,6 @@ A 20-second anime dance music video, a fish version of an earlier one; the autho
 <a href="https://x.com/Leviwoyun">@Leviwoyun</a>
 <br><a href="https://x.com/Leviwoyun/status/2131737716085911845">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tuyetloanp81840-125440"></a>
 <a href="https://x.com/TuyetloanP81840/status/2131968360615125440"><img src="https://pbs.twimg.com/amplify_video_thumb/2131965636897370112/img/84AfU9vGeeifOlrH.jpg" width="240" alt="If Whales Could Fly, a one-take film in code"></a><br>
@@ -1055,6 +1095,8 @@ A 22-second code-generated video of a race; the author says the entire race is c
 <a href="https://x.com/lucent0x">@lucent0x</a>
 <br><a href="https://x.com/lucent0x/status/2131865004224000268">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="norbertdragan-436365"></a>
 <a href="https://x.com/NorbertDragan/status/2131762762791436365"><img src="https://pbs.twimg.com/amplify_video_thumb/2131757894357925888/img/Z4Zgd-9gvXdkXNfW.jpg" width="240" alt="Sample-pack loops recreated in VCV Rack"></a><br>
@@ -1064,8 +1106,6 @@ A 8-second clip of audio loops from a sample pack recreated in VCV Rack, with 3D
 <a href="https://x.com/NorbertDragan">@NorbertDragan</a>
 <br><a href="https://x.com/NorbertDragan/status/2131762762791436365">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ramztd-274693"></a>
 <a href="https://x.com/ramztd/status/2131655747285274693"><img src="https://pbs.twimg.com/amplify_video_thumb/2131577026293415936/img/MQXaePC_u3crbFq8.jpg" width="240" alt="A copied video made in 5 minutes from a reference"></a><br>
@@ -1084,6 +1124,8 @@ An 80-second video made with GPT-6.3; the post doesn't say what it shows.<br>
 <a href="https://x.com/juancopi81">@juancopi81</a>
 <br><a href="https://x.com/juancopi81/status/2131611519880139019">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="khajochi-702494"></a>
 <a href="https://x.com/khajochi/status/2131992222027702494"><img src="https://pbs.twimg.com/amplify_video_thumb/2131992048639365120/img/yKvkCbmsLb8MeLAE.jpg" width="240" alt="Reading dance moves from music clips"></a><br>
@@ -1093,8 +1135,6 @@ A 28-second demo in which the model watches dance clips, shows the moves on a bo
 <a href="https://x.com/khajochi">@khajochi</a>
 <br><a href="https://x.com/khajochi/status/2131992222027702494">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="clairevo-613952"></a>
 <a href="https://x.com/clairevo/status/2131489546206613952"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483335394537472/img/Df8_NFF4lxVAOOf5.jpg" width="240" alt="A 10-minute holiday story in Blender"></a><br>
@@ -1113,6 +1153,8 @@ A 34-second video of a character the author likes watching; the prompt for gener
 <a href="https://x.com/aiusamam">@aiusamam</a>
 <br><a href="https://x.com/aiusamam/status/2131896997028499504">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="leviwoyun-330105"></a>
 <a href="https://x.com/Leviwoyun/status/2131649573152330105"><img src="https://pbs.twimg.com/amplify_video_thumb/2131648299912560640/img/8ZJNU6bCOuV9pwsw.jpg" width="240" alt="A dance video restyled with no editing software"></a><br>
@@ -1122,8 +1164,6 @@ The author gave a raw dance video and a style reference to Astra, which listened
 <a href="https://x.com/Leviwoyun">@Leviwoyun</a>
 <br><a href="https://x.com/Leviwoyun/status/2131649573152330105">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="iclju7znpj-064065"></a>
 <a href="https://x.com/iCLJU7znpJ/status/2132006240373064065"><img src="https://pbs.twimg.com/amplify_video_thumb/2132006199419965440/img/pI5AKUWUG_Q7Etu6.jpg" width="240" alt="A math-rock drum part matched to a video"></a><br>
@@ -1141,44 +1181,6 @@ A 63-second video based on the painting A Thousand Li of Rivers and Mountains, g
 <sub>用 GPT-6.3 Astra 生成的一段 63 秒《千里江山图》视频。</sub><br>
 <a href="https://x.com/xkingasi">@xkingasi</a>
 <br><a href="https://x.com/xkingasi/status/2133927299296964791">Post</a> · 2026-12-18
-</td>
-<td width="33%" valign="top">
-<a id="xbquan-290785"></a>
-<a href="https://x.com/xbquan/status/2131595489288290785"><img src="https://pbs.twimg.com/amplify_video_thumb/2131594987209191424/img/1ZJRjp7AMYHIy47v.jpg" width="240" alt="A 28-second piece with code-made visuals and sound"></a><br>
-<b><a href="https://x.com/xbquan/status/2131595489288290785">A 28-second piece with code-made visuals and sound</a></b><br>
-A 28-second piece whose visuals and sound are all code; the author says Max effort ran 50 minutes and used 90% of the 5-hour Plus quota.<br>
-<sub>一段 28 秒的作品，画面和声音全由代码生成；作者说 Max 档跑了 50 分钟，用掉 Plus 5 小时额度的 90%。</sub><br>
-<a href="https://x.com/xbquan">@xbquan</a>
-<br><a href="https://x.com/xbquan/status/2131595489288290785">Post</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="midori-tatsuta-795481"></a>
-<a href="https://x.com/midori_tatsuta/status/2131529582683795481"><img src="https://pbs.twimg.com/amplify_video_thumb/2131518730236788736/img/HhlJBRtMJjzDq3qA.jpg" width="240" alt="A one-shot motion graphics video"></a><br>
-<b><a href="https://x.com/midori_tatsuta/status/2131529582683795481">A one-shot motion graphics video</a></b><br>
-A 14-second motion graphics video the author made as a first try, saying it came out in one go.<br>
-<sub>作者试用时一次生成的 14 秒动态图形视频。</sub><br>
-<a href="https://x.com/midori_tatsuta">@midori_tatsuta</a>
-<br><a href="https://x.com/midori_tatsuta/status/2131529582683795481">Post</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="rosoai-309584"></a>
-<a href="https://x.com/RosoAI/status/2131753839271309584"><img src="https://pbs.twimg.com/amplify_video_thumb/2131753542914396161/img/I00W-iQ_HJnfHQqC.jpg" width="240" alt="A video the author rates as their best, plus a free guide"></a><br>
-<b><a href="https://x.com/RosoAI/status/2131753839271309584">A video the author rates as their best, plus a free guide</a></b><br>
-A 27-second video the author rates as their best, with effects and details; they also offer a free guide to reproduce it.<br>
-<sub>一段 27 秒的视频，作者认为是自己做得最好的，特效和细节都很多；并附一份免费教程教人复现。</sub><br>
-<a href="https://x.com/RosoAI">@RosoAI</a>
-<br><a href="https://x.com/RosoAI/status/2131753839271309584">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="lepadphone-314319"></a>
-<a href="https://x.com/lepadphone/status/2131492057311314319"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490625912721408/img/0fYZPfIsmC5Qx91f.jpg" width="240" alt="A 16-second clip made in under four minutes"></a><br>
-<b><a href="https://x.com/lepadphone/status/2131492057311314319">A 16-second clip made in under four minutes</a></b><br>
-A 16-second video the author says took 3 minutes 46 seconds to make; the post doesn't say what it shows.<br>
-<sub>一段 16 秒的视频，作者说只用了 3 分 46 秒，帖子没说内容。</sub><br>
-<a href="https://x.com/lepadphone">@lepadphone</a>
-<br><a href="https://x.com/lepadphone/status/2131492057311314319">Post</a> · 2026-12-11
 </td>
 </tr>
 </table>
