@@ -557,7 +557,7 @@ Downpour 是作者用 GPT-6.3 Astra 做的赛博朋克氛围波次射击，桌�
 一款短游戏：七年后第一次登录，服务器午夜关闭，地图上先有一个绿点，随后出现第二个。用 GPT-6.3 Astra 做成。<br>
 <sub>A short game: you log in after seven years, the server shuts down at midnight, and a second green dot appears on the map. Made with GPT-6.3 Astra.</sub><br>
 <a href="https://x.com/Ramune085590684">@Ramune085590684</a>
-<br><a href="https://x.com/Ramune085590684/status/2135089237431382477">原帖</a> · <a href="https://last-online-dusk-bay.business-4158.chatgpt.site">演示</a> · 2026-12-22
+<br><a href="https://x.com/Ramune085590684/status/2135089237431382477">原帖</a> · 2026-12-22
 </td>
 </tr>
 <tr>

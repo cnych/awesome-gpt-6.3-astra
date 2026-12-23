@@ -557,7 +557,7 @@ A survival game set 12,000 years ago: you are with a wolf pup and have two night
 A short game: you log in after seven years, the server shuts down at midnight, and a second green dot appears on the map. Made with GPT-6.3 Astra.<br>
 <sub>一款短游戏：七年后第一次登录，服务器午夜关闭，地图上先有一个绿点，随后出现第二个。用 GPT-6.3 Astra 做成。</sub><br>
 <a href="https://x.com/Ramune085590684">@Ramune085590684</a>
-<br><a href="https://x.com/Ramune085590684/status/2135089237431382477">Post</a> · <a href="https://last-online-dusk-bay.business-4158.chatgpt.site">Demo</a> · 2026-12-22
+<br><a href="https://x.com/Ramune085590684/status/2135089237431382477">Post</a> · 2026-12-22
 </td>
 </tr>
 <tr>
