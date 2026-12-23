@@ -4,9 +4,9 @@
 
 同一任务、多个模型的对照。
 
-共 479 条。本页 120 条。
+共 483 条。本页 120 条。
 
-1 / 4 · [下一页](comparisons-2.zh-CN.md) · [English](comparisons.md)
+1 / 5 · [下一页](comparisons-2.zh-CN.md) · [English](comparisons.md)
 
 <table>
 <tr>
@@ -1183,4 +1183,4 @@ Fable 5.2、GPT-6.3 Astra 和 Opus 5.6 用同一提示词分别用纯代码做 U
 </tr>
 </table>
 
-1 / 4 · [下一页](comparisons-2.zh-CN.md) · [English](comparisons.md)
+1 / 5 · [下一页](comparisons-2.zh-CN.md) · [English](comparisons.md)

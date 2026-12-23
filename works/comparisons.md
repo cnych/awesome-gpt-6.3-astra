@@ -4,9 +4,9 @@
 
 The same task across more than one model.
 
-479 works. This page shows 120.
+483 works. This page shows 120.
 
-1 / 4 · [Next](comparisons-2.md) · [简体中文](comparisons.zh-CN.md)
+1 / 5 · [Next](comparisons-2.md) · [简体中文](comparisons.zh-CN.md)
 
 <table>
 <tr>
@@ -1183,4 +1183,4 @@ The same prompt the author earlier ran on GPT-6.2 Astra and Fable 5.2, a sailing
 </tr>
 </table>
 
-1 / 4 · [Next](comparisons-2.md) · [简体中文](comparisons.zh-CN.md)
+1 / 5 · [Next](comparisons-2.md) · [简体中文](comparisons.zh-CN.md)
