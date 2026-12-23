@@ -4,9 +4,9 @@
 
 三维场景、WebGL 和空间作品。
 
-共 690 条。本页 120 条。
+共 740 条。本页 120 条。
 
-[上一页](3d-webgl.zh-CN.md) · 2 / 6 · [下一页](3d-webgl-3.zh-CN.md) · [English](3d-webgl-2.md)
+[上一页](3d-webgl.zh-CN.md) · 2 / 7 · [下一页](3d-webgl-3.zh-CN.md) · [English](3d-webgl-2.md)
 
 <table>
 <tr>
@@ -623,6 +623,15 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="hamidoai1-012552"></a>
+<a href="https://x.com/HamidoAI1/status/2134915729422012552"><img src="https://pbs.twimg.com/amplify_video_thumb/2134915432565915648/img/HlHSmHOeuqegvl3j.jpg" width="240" alt="8STAR HOTEL 虚拟参观"></a><br>
+<b><a href="https://x.com/HamidoAI1/status/2134915729422012552">8STAR HOTEL 虚拟参观</a></b><br>
+可交互的三维酒店参观：等距剖切、行走模式、灯光开关、小地图和订房弹窗。用 GPT-6.3 Astra 做成。<br>
+<sub>An interactive 3D hotel tour: isometric cutaway, walk mode, lighting toggles, a minimap and a booking popup. Built with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/HamidoAI1">@HamidoAI1</a>
+<br><a href="https://x.com/HamidoAI1/status/2134915729422012552">原帖</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
 <a id="estebandiba-178256"></a>
 <a href="https://x.com/estebandiba/status/2131736931218178256"><img src="https://pbs.twimg.com/amplify_video_thumb/2131734123983126528/img/opgnjoe0f5olpTHc.jpg" width="240" alt="没有用视频生成器的 Blender 作品"></a><br>
 <b><a href="https://x.com/estebandiba/status/2131736931218178256">没有用视频生成器的 Blender 作品</a></b><br>
@@ -640,6 +649,8 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/notjazii">@notjazii</a>
 <br><a href="https://x.com/notjazii/status/2131715277297787129">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zstmfhy-254348"></a>
 <a href="https://x.com/zstmfhy/status/2132027529884254348"><img src="https://pbs.twimg.com/amplify_video_thumb/2132021702175719424/img/Ez-rpb-mBX_Gbwoh.jpg" width="240" alt="用真实地图数据在 Blender 里建的城市"></a><br>
@@ -649,8 +660,6 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/zstmfhy">@zstmfhy</a>
 <br><a href="https://x.com/zstmfhy/status/2132027529884254348">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="badboyfoxy-334323"></a>
 <a href="https://x.com/badboyfoxy/status/2134255688721334323"><img src="https://pbs.twimg.com/amplify_video_thumb/2134255287225724928/img/C8J8COJTMdt7zvV0.jpg" width="240" alt="Three.js 写实废弃酒店，7.5 MB"></a><br>
@@ -669,6 +678,8 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/Haleeeemahh">@Haleeeemahh</a>
 <br><a href="https://x.com/Haleeeemahh/status/2130963240272179233">原帖</a> · 2026-12-10
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hemi3ai-573418"></a>
 <a href="https://x.com/Hemi3AI/status/2131864004381573418"><img src="https://pbs.twimg.com/amplify_video_thumb/2131863608464494593/img/TzORz6kx8cxRGzkl.jpg" width="240" alt="Python 写的废弃地铁站"></a><br>
@@ -678,8 +689,6 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/Hemi3AI">@Hemi3AI</a>
 <br><a href="https://x.com/Hemi3AI/status/2131864004381573418">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kumo0x-116103"></a>
 <a href="https://x.com/kumo0x/status/2134695094775116103"><img src="https://pbs.twimg.com/amplify_video_thumb/2134442072186777600/img/NJDOAng1UpqEtibF.jpg" width="240" alt="对着饥饿游戏采访的视线追踪"></a><br>
@@ -698,6 +707,8 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/BlendiByl">@BlendiByl</a>
 <br><a href="https://x.com/BlendiByl/status/2131872051397062794">原帖</a> · <a href="https://patch.gg/blendi/hydro">演示</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="notjazii-443802"></a>
 <a href="https://x.com/notjazii/status/2131748752247443802"><img src="https://pbs.twimg.com/amplify_video_thumb/2131748151954653184/img/804AwUh1T2aQeVcu.jpg" width="240" alt="Blender 里搭的王国城堡"></a><br>
@@ -707,8 +718,6 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/notjazii">@notjazii</a>
 <br><a href="https://x.com/notjazii/status/2131748752247443802">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="liuhua-400302"></a>
 <a href="https://x.com/Liuhua/status/2131613927377400302"><img src="https://pbs.twimg.com/amplify_video_thumb/2131612638002176000/img/lw7wwBhS1DHxk1GF.jpg" width="240" alt="没达到“一句话出效果”的 3D 动画"></a><br>
@@ -727,6 +736,8 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/andreysuperior">@andreysuperior</a>
 <br><a href="https://x.com/andreysuperior/status/2131513461654036866">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="layton-gott-786527"></a>
 <a href="https://x.com/Layton_Gott/status/2131790647367786527"><img src="https://pbs.twimg.com/amplify_video_thumb/2131789511843524608/img/e5_WEkRH7O_J2Mkk.jpg" width="240" alt="在 Blender 里重建白宫"></a><br>
@@ -736,8 +747,6 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/Layton_Gott">@Layton_Gott</a>
 <br><a href="https://x.com/Layton_Gott/status/2131790647367786527">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hemi3ai-058565"></a>
 <a href="https://x.com/Hemi3AI/status/2132030546046058565"><img src="https://pbs.twimg.com/amplify_video_thumb/2132029859904008192/img/w-pfwbY6KNRKFc18.jpg" width="240" alt="废弃商场 SOLANA GALLERIA"></a><br>
@@ -756,6 +765,8 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/keshan_07">@keshan_07</a>
 <br><a href="https://x.com/keshan_07/status/2133927588682961199">原帖</a> · <a href="https://kandy-3d.vercel.app/">演示</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="op7418-841943"></a>
 <a href="https://x.com/op7418/status/2131614998304841943"><img src="https://pbs.twimg.com/amplify_video_thumb/2131614640635596800/img/ozrRrsXC-u_GFNyY.jpg" width="240" alt="体素风《西游记》东海龙宫"></a><br>
@@ -765,8 +776,6 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/op7418">@op7418</a>
 <br><a href="https://x.com/op7418/status/2131614998304841943">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ivanainai-751965"></a>
 <a href="https://x.com/ivanainai/status/2131527191854751965"><img src="https://pbs.twimg.com/amplify_video_thumb/2131526565284507648/img/n6holbEGMSkjIdv2.jpg" width="240" alt="一个提示词做出的纯代码 3D 作品"></a><br>
@@ -785,6 +794,8 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/since1795">@since1795</a>
 <br><a href="https://x.com/since1795/status/2131619860924994023">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="haileyailabs-505923"></a>
 <a href="https://x.com/HaileyAILabs/status/2131968506891505923"><img src="https://pbs.twimg.com/amplify_video_thumb/2131966960875503616/img/3rMdu0t2b0bOxRLL.jpg" width="240" alt="纯代码造的《哈尔的移动城堡》"></a><br>
@@ -794,8 +805,15 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/HaileyAILabs">@HaileyAILabs</a>
 <br><a href="https://x.com/HaileyAILabs/status/2131968506891505923">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="i_trust_bitcoin-321405"></a>
+<a href="https://x.com/i_trust_bitcoin/status/2134834213736321405"><img src="https://pbs.twimg.com/amplify_video_thumb/2134833887998283776/img/892AIlQUjSjNKzB5.jpg" width="240" alt="受《瓦拉纳西》启发的三维世界"></a><br>
+<b><a href="https://x.com/i_trust_bitcoin/status/2134834213736321405">受《瓦拉纳西》启发的三维世界</a></b><br>
+从楞伽战场到迦尸街头的可交互三维世界，受 SS Rajamouli 的《瓦拉纳西》启发。用 GPT-6.3 Astra 做成。<br>
+<sub>An interactive 3D world from a Lanka battlefield to the streets of Kashi, inspired by SS Rajamouli's Varanasi. Built with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/i_trust_bitcoin">@i_trust_bitcoin</a>
+<br><a href="https://x.com/i_trust_bitcoin/status/2134834213736321405">原帖</a> · 2026-12-21
+</td>
 <td width="33%" valign="top">
 <a id="notjazii-399324"></a>
 <a href="https://x.com/notjazii/status/2131788331474399324"><img src="https://pbs.twimg.com/amplify_video_thumb/2131788288394416129/img/UvNnD3lk1VjaHOHQ.jpg" width="240" alt="可交互的 3D 餐厅"></a><br>
@@ -805,6 +823,8 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/notjazii">@notjazii</a>
 <br><a href="https://x.com/notjazii/status/2131788331474399324">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="noirconseil-600903"></a>
 <a href="https://x.com/NoirConseil/status/2130654049204600903"><img src="https://pbs.twimg.com/amplify_video_thumb/2130652879224446976/img/3yoM-u4wesiC9woe.jpg" width="240" alt="调好提示词后重做的圣诞列车"></a><br>
@@ -823,8 +843,6 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/gadi_neelesh">@gadi_neelesh</a>
 <br><a href="https://x.com/gadi_neelesh/status/2131672916047917237">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="yildizdikme-057476"></a>
 <a href="https://x.com/YildizDikme/status/2131815048704057476"><img src="https://pbs.twimg.com/amplify_video_thumb/2131813377462657025/img/VOQ9OVSN2qFByuh1.jpg" width="240" alt="响指就开裂的雕像"></a><br>
@@ -834,6 +852,8 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/YildizDikme">@YildizDikme</a>
 <br><a href="https://x.com/YildizDikme/status/2131815048704057476">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mengto-346559"></a>
 <a href="https://x.com/MengTo/status/2133991809546346559"><img src="https://pbs.twimg.com/amplify_video_thumb/2133989493355245570/img/1mMV8uubcHGHRpmA.jpg" width="240" alt="高精度角色与怪物绑定"></a><br>
@@ -852,8 +872,6 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/aidoga_lab">@aidoga_lab</a>
 <br><a href="https://x.com/aidoga_lab/status/2134475285362016728">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="danikkk-wqs-127208"></a>
 <a href="https://x.com/danikkk_wqs/status/2131799712676127208"><img src="https://pbs.twimg.com/amplify_video_thumb/2131799109036118016/img/5LWyPwpbn2p64qP4.jpg" width="240" alt="用 Three.js 从零搭出的东京车站"></a><br>
@@ -863,6 +881,8 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/danikkk_wqs">@danikkk_wqs</a>
 <br><a href="https://x.com/danikkk_wqs/status/2131799712676127208">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lifeofc-724851"></a>
 <a href="https://x.com/lifeofc/status/2131867638330724851"><img src="https://pbs.twimg.com/amplify_video_thumb/2131864519924486144/img/4aNVEaO6abd_Pe4h.jpg" width="240" alt="由一张地点图生成的 3D 模型"></a><br>
@@ -881,8 +901,6 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <a href="https://x.com/Psythor">@Psythor</a>
 <br><a href="https://x.com/Psythor/status/2131533997901517224">原帖</a> · <a href="https://toys.jamesomalley.co.uk/conwayhall3d">演示</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="eliott-mogenet-310793"></a>
 <a href="https://x.com/eliott__mogenet/status/2131839966053310793"><img src="https://pbs.twimg.com/amplify_video_thumb/2131839771664134145/img/WSEOt5Q8OG0GjRNB.jpg" width="240" alt="三小时搭出的短片布景"></a><br>
@@ -891,6 +909,17 @@ GPT-6.3 Astra 应要求创建并制作动画的 SpaceX 星舰 QD 臂模型。<br
 <sub>The author says they built the whole set for their next short film in 3 hours, then fed set angles into generations; the video runs 34 seconds.</sub><br>
 <a href="https://x.com/eliott__mogenet">@eliott__mogenet</a>
 <br><a href="https://x.com/eliott__mogenet/status/2131839966053310793">原帖</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="teddyaisi-985428"></a>
+<a href="https://x.com/teddyaisi/status/2134989767292985428"><img src="https://pbs.twimg.com/amplify_video_thumb/2134972119150985216/img/kHmdRWriScyqe-j0.jpg" width="240" alt="云上的天空船坞"></a><br>
+<b><a href="https://x.com/teddyaisi/status/2134989767292985428">云上的天空船坞</a></b><br>
+云上的天空船坞，从骨架到起飞，用虚幻引擎 5.9 和 GPT-6.3 Astra 做成，纯代码，含音乐和声音。<br>
+<sub>A sky shipyard above the clouds, from bare frame to liftoff, made in Unreal Engine 5.9 with GPT-6.3 Astra, in pure code with music and sound.</sub><br>
+<a href="https://x.com/teddyaisi">@teddyaisi</a>
+<br><a href="https://x.com/teddyaisi/status/2134989767292985428">原帖</a> · 2026-12-21
 </td>
 <td width="33%" valign="top">
 <a id="mvkaran-871139"></a>
@@ -1146,35 +1175,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <br><a href="https://x.com/vib3coded/status/2131563068262072526">原帖</a> · 2026-12-12
 </td>
 </tr>
-<tr>
-<td width="33%" valign="top">
-<a id="zyphorrl-460834"></a>
-<a href="https://x.com/Zyphorrl/status/2132134089163460834"><img src="https://pbs.twimg.com/amplify_video_thumb/2132133641446637568/img/bmypH3OsB9LJIjR4.jpg" width="240" alt="Blender 里的封板旧屋，30 秒 4K"></a><br>
-<b><a href="https://x.com/Zyphorrl/status/2132134089163460834">Blender 里的封板旧屋，30 秒 4K</a></b><br>
-一段 30 秒 4K 的 Blender 场景：窗户钉着胶合板的旧房子，作者想知道谁曾住在这里。<br>
-<sub>A 30-second 4K Blender scene of a house with plywood-covered windows; the author wonders who lived there.</sub><br>
-<a href="https://x.com/Zyphorrl">@Zyphorrl</a>
-<br><a href="https://x.com/Zyphorrl/status/2132134089163460834">原帖</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="mvkaran-312826"></a>
-<a href="https://x.com/mvkaran/status/2131589156279312826"><img src="https://pbs.twimg.com/amplify_video_thumb/2131588719673241600/img/eoNYHq_um3Dxjy3S.jpg" width="240" alt="班加罗尔四座肯佩戈达塔的 3D 重建"></a><br>
-<b><a href="https://x.com/mvkaran/status/2131589156279312826">班加罗尔四座肯佩戈达塔的 3D 重建</a></b><br>
-模型在 Codex 里用纯代码以 3D 重建了据说标示班加罗尔早期边界的四座肯佩戈达塔。<br>
-<sub>The model in Codex recreated the 4 Kempegowda towers said to mark Bengaluru's early boundaries, in 3D and entirely through code.</sub><br>
-<a href="https://x.com/mvkaran">@mvkaran</a>
-<br><a href="https://x.com/mvkaran/status/2131589156279312826">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="piano-lullaby-278398"></a>
-<a href="https://x.com/piano_lullaby/status/2132061893867278398"><img src="https://pbs.twimg.com/amplify_video_thumb/2132061698932756480/img/Tiz9AE4NWaNB63zk.jpg" width="240" alt="用 C++ 和 Metal 重做的校园场景"></a><br>
-<b><a href="https://x.com/piano_lullaby/status/2132061893867278398">用 C++ 和 Metal 重做的校园场景</a></b><br>
-在 MacBook Pro 上用 C++ 和 Metal 写的 3D 校园场景，以作者之前用 Three.js 做的校园为蓝本。<br>
-<sub>A 3D campus scene written in C++ and Metal on a MacBook Pro, based on a campus the author had earlier built in Three.js.</sub><br>
-<a href="https://x.com/piano_lullaby">@piano_lullaby</a>
-<br><a href="https://x.com/piano_lullaby/status/2132061893867278398">原帖</a> · 2026-12-13
-</td>
-</tr>
 </table>
 
-[上一页](3d-webgl.zh-CN.md) · 2 / 6 · [下一页](3d-webgl-3.zh-CN.md) · [English](3d-webgl-2.md)
+[上一页](3d-webgl.zh-CN.md) · 2 / 7 · [下一页](3d-webgl-3.zh-CN.md) · [English](3d-webgl-2.md)

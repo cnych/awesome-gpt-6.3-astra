@@ -4,7 +4,7 @@
 
 Creative coding, plus code works that did not fit a narrower shelf.
 
-582 works. This page shows 120.
+600 works. This page shows 120.
 
 1 / 5 · [Next](creative-coding-2.md) · [简体中文](creative-coding.zh-CN.md)
 

@@ -4,7 +4,7 @@
 
 创意编程，以及没有更窄分类的代码作品。
 
-共 582 条。本页 120 条。
+共 600 条。本页 120 条。
 
 1 / 5 · [下一页](creative-coding-2.zh-CN.md) · [English](creative-coding.md)
 

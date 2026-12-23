@@ -4,12 +4,30 @@
 
 创意编程，以及没有更窄分类的代码作品。
 
-共 582 条。本页 102 条。
+共 600 条。本页 120 条。
 
 [上一页](creative-coding-4.zh-CN.md) · 5 / 5 · [English](creative-coding-5.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="starkhodl-545143"></a>
+<a href="https://x.com/StarkHODL/status/2134645649123545143"><img src="https://pbs.twimg.com/amplify_video_thumb/2134645612935258112/img/NUXyL4tuUXVmwqrx.jpg" width="240" alt="Ice Road Trucker：在冻湖上拉货"></a><br>
+<b><a href="https://x.com/StarkHODL/status/2134645649123545143">Ice Road Trucker：在冻湖上拉货</a></b><br>
+在 Remix 里用 GPT-6.3 Astra 做的 Ice Road Trucker。作者写了在无尽冻湖上拉货、卡车操控和打滑、冰面压力表，以及黄昏时开裂的冰。<br>
+<sub>Ice Road Trucker, built in Remix with GPT-6.3 Astra. The author describes hauling cargo across an endless frozen lake, truck handling and sliding, an ice stress meter, and crackin…</sub><br>
+<a href="https://x.com/StarkHODL">@StarkHODL</a>
+<br><a href="https://x.com/StarkHODL/status/2134645649123545143">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="ayushkumar82274-916087"></a>
+<a href="https://x.com/AYUSHKUMAR82274/status/2131505031228916087"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504136176992256/img/bQKxkvX0hdu4yYRr.jpg" width="240" alt="一段没有说明的 73 秒视频"></a><br>
+<b><a href="https://x.com/AYUSHKUMAR82274/status/2131505031228916087">一段没有说明的 73 秒视频</a></b><br>
+一段 73 秒的视频，帖子只是感叹，没说内容。<br>
+<sub>A 73-second video made with GPT-6.3 Astra; the post is a reaction and doesn't say what it shows.</sub><br>
+<a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a>
+<br><a href="https://x.com/AYUSHKUMAR82274/status/2131505031228916087">原帖</a> · 2026-12-11
+</td>
 <td width="33%" valign="top">
 <a id="staley-leo-082400"></a>
 <a href="https://x.com/staley_leo/status/2131522675982082400"><img src="https://pbs.twimg.com/amplify_video_thumb/2131522493659914240/img/uQbamPuOjKS9r0mY.jpg" width="240" alt="一段没有说明的 2.5 分钟视频"></a><br>
@@ -19,6 +37,8 @@
 <a href="https://x.com/staley_leo">@staley_leo</a>
 <br><a href="https://x.com/staley_leo/status/2131522675982082400">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shangdu2005-377781"></a>
 <a href="https://x.com/shangdu2005/status/2131577279650377781"><img src="https://pbs.twimg.com/amplify_video_thumb/2131575645239123968/img/b-Swz2ZWjFSeFf7C.jpg" width="240" alt="几分钟生成的短片"></a><br>
@@ -37,8 +57,6 @@
 <a href="https://x.com/dilemma017">@dilemma017</a>
 <br><a href="https://x.com/dilemma017/status/2133239845623578880">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ivinay-982108"></a>
 <a href="https://x.com/iVinay/status/2134416037449982108"><img src="https://pbs.twimg.com/amplify_video_thumb/2134412647911346176/img/4j2DKboyNov1N3xO.jpg" width="240" alt="Paperfold Worlds：在纸做的旧金山比赛"></a><br>
@@ -48,6 +66,8 @@
 <a href="https://x.com/iVinay">@iVinay</a>
 <br><a href="https://x.com/iVinay/status/2134416037449982108">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aj_dev_smith-771054"></a>
 <a href="https://x.com/aj_dev_smith/status/2134732651810771054"><img src="https://pbs.twimg.com/amplify_video_thumb/2134727589323472896/img/1Ior_vQnhF4GvCIL.jpg" width="240" alt="Eclipse：把谐波列做成复合节奏"></a><br>
@@ -65,6 +85,15 @@
 <sub>A VTuber-like figure the author says GPT-6.3 Astra made with leftover credit. The post does not describe the figure beyond that.</sub><br>
 <a href="https://x.com/panta0427007">@panta0427007</a>
 <br><a href="https://x.com/panta0427007/status/2134546344341848366">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="uzume_otaku-261412"></a>
+<a href="https://x.com/uzume_otaku/status/2134833270089261412"><img src="https://pbs.twimg.com/media/HaBzixTaAAAALdi.jpg" width="240" alt="演艺圈 BL 剧的主视觉"></a><br>
+<b><a href="https://x.com/uzume_otaku/status/2134833270089261412">演艺圈 BL 剧的主视觉</a></b><br>
+作者在 Reverie 游玩中，让 GPT-6.3 Astra 为一部演艺圈 BL 剧生成的主视觉。<br>
+<sub>A key visual the author had GPT-6.3 Astra generate for a show-business BL drama inside a Reverie playthrough.</sub><br>
+<a href="https://x.com/uzume_otaku">@uzume_otaku</a>
+<br><a href="https://x.com/uzume_otaku/status/2134833270089261412">原帖</a> · 2026-12-21
 </td>
 </tr>
 <tr>
@@ -359,6 +388,24 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="cedar_0x-251133"></a>
+<a href="https://x.com/Cedar_0x/status/2135045859440251133"><img src="https://pbs.twimg.com/amplify_video_thumb/2135045689784799232/img/nuRJnzhz2k379n8G.jpg" width="240" alt="SCROLL：外面的你好"></a><br>
+<b><a href="https://x.com/Cedar_0x/status/2135045859440251133">SCROLL：外面的你好</a></b><br>
+一个只能左右移动的点，从一维走到二维、三维，最后来敲你的屏幕。用 GPT-6.3 Astra 做成。<br>
+<sub>A dot that can only move left or right travels from 1D to 2D to 3D and finally knocks on the screen. Built with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/Cedar_0x">@Cedar_0x</a>
+<br><a href="https://x.com/Cedar_0x/status/2135045859440251133">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="nasimlabs-382262"></a>
+<a href="https://x.com/nasimlabs/status/2135099093865382262"><img src="https://pbs.twimg.com/amplify_video_thumb/2135098854601363456/img/dTpcn4KrGdRzE_qr.jpg" width="240" alt="Pelagia：浏览器里的一小片海"></a><br>
+<b><a href="https://x.com/nasimlabs/status/2135099093865382262">Pelagia：浏览器里的一小片海</a></b><br>
+浏览器里的一片海，可以引导水母、向水里送出脉冲，用 Codex CLI 和 GPT-6.3 Astra 做成，附源码。<br>
+<sub>A browser ocean where you guide jellyfish and send pulses through the water, built with Codex CLI and GPT-6.3 Astra. Source is linked.</sub><br>
+<a href="https://x.com/nasimlabs">@nasimlabs</a>
+<br><a href="https://x.com/nasimlabs/status/2135099093865382262">原帖</a> · <a href="https://github.com/nasimlabs/Pelagia">演示</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="wzzzynk-203163"></a>
 <a href="https://x.com/wzzzynk/status/2129269136480203163"><img src="https://pbs.twimg.com/amplify_video_thumb/2129268494009237504/img/9K8FRr_3kEs3DLFR.jpg" width="240" alt="灰度测试的 5 秒片段"></a><br>
 <b><a href="https://x.com/wzzzynk/status/2129269136480203163">灰度测试的 5 秒片段</a></b><br>
@@ -367,6 +414,8 @@
 <a href="https://x.com/wzzzynk">@wzzzynk</a>
 <br><a href="https://x.com/wzzzynk/status/2129269136480203163">原帖</a> · 2026-12-05
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ddgx28-544121"></a>
 <a href="https://x.com/DDGX28/status/2131519452709544121"><img src="https://pbs.twimg.com/amplify_video_thumb/2131517784672661504/img/SyR4n864UKhioGRl.jpg" width="240" alt="14 分钟做成的 61 秒作品"></a><br>
@@ -385,8 +434,6 @@
 <a href="https://x.com/eichiyorozu">@eichiyorozu</a>
 <br><a href="https://x.com/eichiyorozu/status/2133224311012106533">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hudashuaige1-610987"></a>
 <a href="https://x.com/hudashuaige1/status/2133348031743610987"><img src="https://pbs.twimg.com/amplify_video_thumb/2133347917390135296/img/hx7GFInruhJ2G1K2.jpg" width="240" alt="在浏览器里实时渲染的直播重构"></a><br>
@@ -396,6 +443,8 @@
 <a href="https://x.com/hudashuaige1">@hudashuaige1</a>
 <br><a href="https://x.com/hudashuaige1/status/2133348031743610987">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="buffet63987417-223967"></a>
 <a href="https://x.com/buffet63987417/status/2134398001368223967"><img src="https://pbs.twimg.com/amplify_video_thumb/2134397848800419840/img/n3FOFeUxdd0vWh-p.jpg" width="240" alt="《昨日僚机》：倒带后和昨天的自己一起飞"></a><br>
@@ -414,8 +463,6 @@
 <a href="https://x.com/memefomo">@memefomo</a>
 <br><a href="https://x.com/memefomo/status/2134377025137954905">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="agamemnyan-245750"></a>
 <a href="https://x.com/Agamemnyan/status/2134676559659245750"><img src="https://pbs.twimg.com/amplify_video_thumb/2134675993092661249/img/FNvnV75oVC2tfPml.jpg" width="240" alt="海底的装饰艺术城市"></a><br>
@@ -425,6 +472,8 @@
 <a href="https://x.com/Agamemnyan">@Agamemnyan</a>
 <br><a href="https://x.com/Agamemnyan/status/2134676559659245750">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aimusheng-371699"></a>
 <a href="https://x.com/aimusheng/status/2134506580297371699"><img src="https://pbs.twimg.com/amplify_video_thumb/2134483327847706625/img/CaMCclMQaJqlN_44.jpg" width="240" alt="快门里藏着日落的相机"></a><br>
@@ -443,8 +492,6 @@
 <a href="https://x.com/b__stanford">@b__stanford</a>
 <br><a href="https://x.com/b__stanford/status/2134475894370484660">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="buftio-705249"></a>
 <a href="https://x.com/buftio/status/2134625621980705249"><img src="https://pbs.twimg.com/amplify_video_thumb/2134625013156188160/img/kx__OCvLN8FJjACo.jpg" width="240" alt="GPT-6.3 Astra 做的多元宇宙"></a><br>
@@ -454,6 +501,8 @@
 <a href="https://x.com/buftio">@buftio</a>
 <br><a href="https://x.com/buftio/status/2134625621980705249">原帖</a> · <a href="https://buft.io/play/multiverse">演示</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="geodesic712-324800"></a>
 <a href="https://x.com/geodesic712/status/2134654028101324800"><img src="https://pbs.twimg.com/amplify_video_thumb/2134653156684345344/img/zft8nRcEnXMrmR0j.jpg" width="240" alt="Borrow Fire：绑在行走巨人身上的房子"></a><br>
@@ -472,8 +521,6 @@
 <a href="https://x.com/jaydenwu99">@jaydenwu99</a>
 <br><a href="https://x.com/jaydenwu99/status/2134571350580957267">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kahubig6873-735508"></a>
 <a href="https://x.com/KahuBig6873/status/2134527936430735508"><img src="https://pbs.twimg.com/amplify_video_thumb/2134527812057104385/img/vZB1khNppOOvivtk.jpg" width="240" alt="Orbitale Rift：Roblox 流程演示"></a><br>
@@ -483,6 +530,8 @@
 <a href="https://x.com/KahuBig6873">@KahuBig6873</a>
 <br><a href="https://x.com/KahuBig6873/status/2134527936430735508">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="meliana_aps-825297"></a>
 <a href="https://x.com/Meliana_aps/status/2134694378379825297"><img src="https://pbs.twimg.com/media/HZ_0lwoboAARE_5.jpg" width="240" alt="ZipZipPipe：Astra 建模，Unity 渲染"></a><br>
@@ -501,8 +550,6 @@
 <a href="https://x.com/mrc_748">@mrc_748</a>
 <br><a href="https://x.com/mrc_748/status/2134753684697542993">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nuthoac1-345021"></a>
 <a href="https://x.com/nuthoac1/status/2134673917688345021"><img src="https://pbs.twimg.com/amplify_video_thumb/2134673791125180417/img/fGNLrzFJOACxIJX9.jpg" width="240" alt="《一羽六梦》"></a><br>
@@ -511,6 +558,46 @@
 <sub>A playable dream made with GPT-6.3 Astra. The author describes a white swallow flying to a whale carrying mountains, becoming a koi that strikes an underwater bell, passing an ups…</sub><br>
 <a href="https://x.com/nuthoac1">@nuthoac1</a>
 <br><a href="https://x.com/nuthoac1/status/2134673917688345021">原帖</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="borq_10-717598"></a>
+<a href="https://x.com/Borq_10/status/2135033479800717598"><img src="https://pbs.twimg.com/amplify_video_thumb/2135032416733470722/img/1jqInPx-FGW8h6Av.jpg" width="240" alt="AEGIS：浏览器里的结构工程"></a><br>
+<b><a href="https://x.com/Borq_10/status/2135033479800717598">AEGIS：浏览器里的结构工程</a></b><br>
+浏览器里的工具：模拟荷载、看共振、拆掉构件，并看力如何重新分配。用 GPT-6.3 Astra 做成。<br>
+<sub>A browser tool to simulate loads, explore resonance, remove structural elements and watch forces redistribute. Built with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/Borq_10">@Borq_10</a>
+<br><a href="https://x.com/Borq_10/status/2135033479800717598">原帖</a> · <a href="https://aegis.dovetailcode.com/">演示</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="16_shazeb-997261"></a>
+<a href="https://x.com/16_shazeb/status/2135079557501997261"><img src="https://pbs.twimg.com/amplify_video_thumb/2135079111047651328/img/0c6lDfLkJIfpeSyp.jpg" width="240" alt="GPT-6.3 Astra 做出来的一段"></a><br>
+<b><a href="https://x.com/16_shazeb/status/2135079557501997261">GPT-6.3 Astra 做出来的一段</a></b><br>
+作者说这段是 GPT-6.3 Astra 做的。帖子没有描述画面。<br>
+<sub>A clip the author says GPT-6.3 Astra built. The post does not describe the scene.</sub><br>
+<a href="https://x.com/16_shazeb">@16_shazeb</a>
+<br><a href="https://x.com/16_shazeb/status/2135079557501997261">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="aiwithme0001-370443"></a>
+<a href="https://x.com/aiwithme0001/status/2135058477345370443"><img src="https://pbs.twimg.com/amplify_video_thumb/2135058274668171264/img/PhYiQHh4spTAR456.jpg" width="240" alt="没有参考图的一段场景"></a><br>
+<b><a href="https://x.com/aiwithme0001/status/2135058477345370443">没有参考图的一段场景</a></b><br>
+作者说 GPT-6.3 Astra 在没有参考、没有外部工具的情况下做了这段。帖子没有描述画面。<br>
+<sub>A clip the author says GPT-6.3 Astra made with no references and no external tools. The post does not describe the scene.</sub><br>
+<a href="https://x.com/aiwithme0001">@aiwithme0001</a>
+<br><a href="https://x.com/aiwithme0001/status/2135058477345370443">原帖</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="oddbatch-642030"></a>
+<a href="https://x.com/oddbatch/status/2135071285478642030"><img src="https://pbs.twimg.com/amplify_video_thumb/2135071153668411393/img/DpbATcihEqrRrdYf.jpg" width="240" alt="Vertige：折进 50 KB 的城市"></a><br>
+<b><a href="https://x.com/oddbatch/status/2135071285478642030">Vertige：折进 50 KB 的城市</a></b><br>
+一个浏览器实验：想把整座城塞进 50 KB，最后只好把它折起来。用 GPT-6.3 Astra 做成。<br>
+<sub>A browser experiment that tried to fit a whole city in 50 KB and ended up folding it. Made with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/oddbatch">@oddbatch</a>
+<br><a href="https://x.com/oddbatch/status/2135071285478642030">原帖</a> · 2026-12-22
 </td>
 <td width="33%" valign="top">
 <a id="aiislove666-315953"></a>
@@ -977,6 +1064,44 @@ Astra Vale — Astral Archives 是用 GPT-6.3 Astra 为 Astra Worlds 做的第�
 <br><a href="https://x.com/i_trust_bitcoin/status/2134814457448800365">原帖</a> · <a href="https://globetrotter-varanasi.vercel.app">演示</a> · 2026-12-21
 </td>
 <td width="33%" valign="top">
+<a id="karanwithai-698328"></a>
+<a href="https://x.com/karanwithai/status/2134957805039698328"><img src="https://pbs.twimg.com/media/HaDky25WoAAO4LZ.jpg" width="240" alt="会叫的萌宠光栅卡"></a><br>
+<b><a href="https://x.com/karanwithai/status/2134957805039698328">会叫的萌宠光栅卡</a></b><br>
+用 GPT-6.3 Astra 做的萌宠光栅卡：轻轻一捏表情就变，捏得越狠叫得越响。<br>
+<sub>A lenticular pet card made with GPT-6.3 Astra: pinch it and the face changes, and a harder pinch makes a louder squeak.</sub><br>
+<a href="https://x.com/karanwithai">@karanwithai</a>
+<br><a href="https://x.com/karanwithai/status/2134957805039698328">原帖</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="lolgg166-356672"></a>
+<a href="https://x.com/lolgg166/status/2134979498873356672"><img src="https://pbs.twimg.com/amplify_video_thumb/2134978587535003648/img/B5ZCN-E0ZmFAVezn.jpg" width="240" alt="用 20 美元 ChatGPT 套餐做的作品"></a><br>
+<b><a href="https://x.com/lolgg166/status/2134979498873356672">用 20 美元 ChatGPT 套餐做的作品</a></b><br>
+作者说用 20 美元的 ChatGPT 订阅和 GPT-6.3 Astra 做的作品。帖子没有描述画面。<br>
+<sub>A piece the author says they built with GPT-6.3 Astra on a $20 ChatGPT subscription. The post does not describe the scene.</sub><br>
+<a href="https://x.com/lolgg166">@lolgg166</a>
+<br><a href="https://x.com/lolgg166/status/2134979498873356672">原帖</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="milkteatimee-801185"></a>
+<a href="https://x.com/milkteatimee/status/2134961801674801185"><img src="https://pbs.twimg.com/amplify_video_thumb/2134961670464393216/img/-IILaPou70u8c6o7.jpg" width="240" alt="共鸣"></a><br>
+<b><a href="https://x.com/milkteatimee/status/2134961801674801185">共鸣</a></b><br>
+用 GPT-6.3 Astra 做的作品：听开头三个音和蝠鲼的回应，再试自己的调子。<br>
+<sub>A piece built with GPT-6.3 Astra: listen for the first three notes and the manta's reply, then try your own tune.</sub><br>
+<a href="https://x.com/milkteatimee">@milkteatimee</a>
+<br><a href="https://x.com/milkteatimee/status/2134961801674801185">原帖</a> · <a href="https://resonance.comet.systems">演示</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="nagihei_isono-919659"></a>
+<a href="https://x.com/Nagihei_isono/status/2135034133885919659"><img src="https://pbs.twimg.com/amplify_video_thumb/2135032525617807360/img/uIwEPWr1KQPLTVcV.jpg" width="240" alt="触摸海"></a><br>
+<b><a href="https://x.com/Nagihei_isono/status/2135034133885919659">触摸海</a></b><br>
+用数字黏土做的一小片海：按下、拖动、松开，六分钟过完一整天。用 Codex 里的 GPT-6.3 Astra 做成。<br>
+<sub>A little ocean made of digital clay: press, drag, let go, and a whole day passes in six minutes. Built with GPT-6.3 Astra in Codex.</sub><br>
+<a href="https://x.com/Nagihei_isono">@Nagihei_isono</a>
+<br><a href="https://x.com/Nagihei_isono/status/2135034133885919659">原帖</a> · <a href="https://touch-the-sea-world.yosuke-t.chatgpt.site/">演示</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
 <a id="quoctra52902655-813817"></a>
 <a href="https://x.com/QuocTra52902655/status/2134809474250813817"><img src="https://pbs.twimg.com/amplify_video_thumb/2134809406483427328/img/YRLXAf5xjJhBqSKg.jpg" width="240" alt="Nacre 1.1：外星生命沙盒"></a><br>
 <b><a href="https://x.com/QuocTra52902655/status/2134809474250813817">Nacre 1.1：外星生命沙盒</a></b><br>
@@ -985,6 +1110,8 @@ Nacre 1.1 是用 GPT-6.3 Astra 做的免费外星生命沙盒。作者说可以�
 <a href="https://x.com/QuocTra52902655">@QuocTra52902655</a>
 <br><a href="https://x.com/QuocTra52902655/status/2134809474250813817">原帖</a> · <a href="https://chaos536.itch.io/nacre">演示</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="seangold8888-033514"></a>
 <a href="https://x.com/seangold8888/status/2134811310840033514"><img src="https://pbs.twimg.com/amplify_video_thumb/2134805063268958208/img/920MQNqAIfQ6rs7F.jpg" width="240" alt="Nose Town：离地 40 厘米看一条韩国小巷"></a><br>
@@ -993,6 +1120,53 @@ Nose Town 是用 GPT-6.3 Astra 做的黄昏韩国小巷，视点离地 40 厘米
 <sub>Nose Town is a Korean alley at dusk, seen from 40 cm up, made with GPT-6.3 Astra. The author names four real dogs — Dough, Roni, Olive and Cheddar — and says holding E shows smell…</sub><br>
 <a href="https://x.com/seangold8888">@seangold8888</a>
 <br><a href="https://x.com/seangold8888/status/2134811310840033514">原帖</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="vertexdevlab-509702"></a>
+<a href="https://x.com/VertexDevLab/status/2134885563354509702"><img src="https://pbs.twimg.com/media/HaCi1pdWIAAiVbH.jpg" width="240" alt="归途之光"></a><br>
+<b><a href="https://x.com/VertexDevLab/status/2134885563354509702">归途之光</a></b><br>
+用 GPT-6.3 Astra 以代码做成的圣诞故事：雪中的阿尔卑斯、音乐，以及决定音乐盒音栓位置的 26 个音。<br>
+<sub>A Christmas story made through code with GPT-6.3 Astra: snowy Alps, music, and 26 notes that set the pins of a music box.</sub><br>
+<a href="https://x.com/VertexDevLab">@VertexDevLab</a>
+<br><a href="https://x.com/VertexDevLab/status/2134885563354509702">原帖</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="zachlisko-283951"></a>
+<a href="https://x.com/zachlisko/status/2134862909033283951"><img src="https://pbs.twimg.com/amplify_video_thumb/2134862094402994176/img/qAGwqRDi0T2mtTxh.jpg" width="240" alt="框中世界"></a><br>
+<b><a href="https://x.com/zachlisko/status/2134862909033283951">框中世界</a></b><br>
+一组免费的、会动的互动画，把屏幕变成艺术品。用 GPT-6.3 Astra 做成。<br>
+<sub>A free collection of living, interactive paintings that turn a screen into art. Built with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/zachlisko">@zachlisko</a>
+<br><a href="https://x.com/zachlisko/status/2134862909033283951">原帖</a> · <a href="https://framedworlds.app">演示</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="caffeineandapps-622619"></a>
+<a href="https://x.com/CaffeineAndApps/status/2135075065238622619"><img src="https://pbs.twimg.com/amplify_video_thumb/2135072317239701504/img/BYRn_pjASKWvOBjO.jpg" width="240" alt="现实织机"></a><br>
+<b><a href="https://x.com/CaffeineAndApps/status/2135075065238622619">现实织机</a></b><br>
+没有分数的创作场：做机械发明、做音乐、用机器画画。用 GPT-6.3 Astra 做成。<br>
+<sub>A creative playground with no scores: build mechanical inventions, make music and draw with machines. Built with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/CaffeineAndApps">@CaffeineAndApps</a>
+<br><a href="https://x.com/CaffeineAndApps/status/2135075065238622619">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="rim001x-589895"></a>
+<a href="https://x.com/rim001x/status/2135131203833589895"><img src="https://pbs.twimg.com/amplify_video_thumb/2135131164973142017/img/zq1gJzgaPKUHhEjS.jpg" width="240" alt="一段用 GPT-6.3 Astra 做的片子"></a><br>
+<b><a href="https://x.com/rim001x/status/2135131203833589895">一段用 GPT-6.3 Astra 做的片子</a></b><br>
+作者说用 GPT-6.3 Astra 做的一段片子。帖子没有说明画面内容。<br>
+<sub>A clip the authors say they made with GPT-6.3 Astra. The post does not describe what it shows.</sub><br>
+<a href="https://x.com/rim001x">@rim001x</a>
+<br><a href="https://x.com/rim001x/status/2135131203833589895">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="spirkovskizoran-657784"></a>
+<a href="https://x.com/SpirkovskiZoran/status/2135173278880657784"><img src="https://pbs.twimg.com/amplify_video_thumb/2135173217878728704/img/CxfhyMAgcmTl5Zde.jpg" width="240" alt="厕纸朝上还是朝下，猫来裁决"></a><br>
+<b><a href="https://x.com/SpirkovskiZoran/status/2135173278880657784">厕纸朝上还是朝下，猫来裁决</a></b><br>
+作者用 GPT-6.3 Astra 做了 4096 次模拟，看厕纸该朝上还是朝下，最后交给一只猫来定。<br>
+<sub>A GPT-6.3 Astra simulation the author ran 4,096 times on whether toilet paper should hang over or under, ending with a cat.</sub><br>
+<a href="https://x.com/SpirkovskiZoran">@SpirkovskiZoran</a>
+<br><a href="https://x.com/SpirkovskiZoran/status/2135173278880657784">原帖</a> · 2026-12-22
 </td>
 </tr>
 </table>

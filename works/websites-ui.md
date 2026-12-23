@@ -4,7 +4,7 @@
 
 Sites, interfaces, and front-end work.
 
-112 works. This page shows 112.
+118 works. This page shows 118.
 
 <table>
 <tr>
@@ -865,6 +865,16 @@ An interactive storybook built with GPT-6.3 Astra where clicking a button brings
 <br><a href="https://x.com/Buildwahab/status/2133897874702471489">Post</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="blcnyy-210527"></a>
+<a href="https://x.com/BLCNYY/status/2135090985982210527"><img src="https://pbs.twimg.com/media/HaFdrPKXUAApByF.jpg" width="240" alt="An Arc-inspired browser landing page"></a><br>
+<b><a href="https://x.com/BLCNYY/status/2135090985982210527">An Arc-inspired browser landing page</a></b><br>
+A landing page for a concept browser, Arc-inspired and minimal, made while trying the Arego design tool with GPT-6.3 Astra.<br>
+<sub>一个概念浏览器的落地页，受 Arc 启发、风格简洁，是作者试用 Arego 设计工具并配合 GPT-6.3 Astra 做的。</sub><br>
+<a href="https://x.com/BLCNYY">@BLCNYY</a>
+<br><a href="https://x.com/BLCNYY/status/2135090985982210527">Post</a> · 2026-12-22
+<details><summary>Prompt</summary><p>Design a landing page for a concept, Arc-inspired, modern yet minimalist browser.</p></details>
+</td>
+<td width="33%" valign="top">
 <a id="kureakurea01-000928"></a>
 <a href="https://x.com/kureakurea01/status/2131538314843000928"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538286971895808/img/T3x6FLPWZVcLZtM-.jpg" width="240" alt="A shooter game UI and HUD set"></a><br>
 <b><a href="https://x.com/kureakurea01/status/2131538314843000928">A shooter game UI and HUD set</a></b><br>
@@ -874,6 +884,8 @@ A 20-second demo of a full shooter-stage UI set, with health and mana bars, skil
 <br><a href="https://x.com/kureakurea01/status/2131538314843000928">Post</a> · 2026-12-11
 <details><summary>Prompt</summary><p>シューティングゲームのステージ用のゲームUI一式</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="michal-gren-166906"></a>
 <a href="https://x.com/michal_gren/status/2131531894374166906"><img src="https://pbs.twimg.com/amplify_video_thumb/2131531595211292672/img/csK90bUSgI5Xn-SZ.jpg" width="240" alt="A website concept built in 10 minutes"></a><br>
@@ -883,8 +895,6 @@ An 11-second look at a website concept the author tested on the model; they say 
 <a href="https://x.com/michal_gren">@michal_gren</a>
 <br><a href="https://x.com/michal_gren/status/2131531894374166906">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="theadnaankhan-056318"></a>
 <a href="https://x.com/theadnaankhan/status/2131524364034056318"><img src="https://pbs.twimg.com/amplify_video_thumb/2131518199103451136/img/KhHOlQ2kkEcanWNc.jpg" width="240" alt="An interactive wallpaper app"></a><br>
@@ -903,6 +913,8 @@ The author shows a 3D website they say GPT-6.3 Astra made from one prompt, and l
 <a href="https://x.com/marconoiz">@marconoiz</a>
 <br><a href="https://x.com/marconoiz/status/2134590884809478230">Post</a> · <a href="https://sceneai.art">Demo</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gladikoss-587526"></a>
 <a href="https://x.com/Gladikoss/status/2134671328552587526"><img src="https://pbs.twimg.com/amplify_video_thumb/2134670307155644418/img/CVOeNMXLoNT9Zw4Z.jpg" width="240" alt="A website the author says took 52 seconds"></a><br>
@@ -912,8 +924,6 @@ A website the author says GPT-6.3 Astra built in 52 seconds from one prompt, wit
 <a href="https://x.com/Gladikoss">@Gladikoss</a>
 <br><a href="https://x.com/Gladikoss/status/2134671328552587526">Post</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ayushkumar82274-570631"></a>
 <a href="https://x.com/AYUSHKUMAR82274/status/2131510756663570631"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510446377295872/img/cCDQRDEQvo4UM9Do.jpg" width="240" alt="An interactive furniture store"></a><br>
@@ -932,6 +942,8 @@ A 3D scroll-driven website made with GPT-6.3 Astra. The author offers to share t
 <a href="https://x.com/Phatlines_">@Phatlines_</a>
 <br><a href="https://x.com/Phatlines_/status/2133269197517922749">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="juanjosc-676667"></a>
 <a href="https://x.com/JuanjoSC/status/2131496757951676667"><img src="https://pbs.twimg.com/amplify_video_thumb/2131496068030308352/img/dpCWmMZH_VPOKfC8.jpg" width="240" alt="A padel-themed demo"></a><br>
@@ -941,8 +953,6 @@ A 15-second demo with a link, the author's first test of Astra, aimed at settlin
 <a href="https://x.com/JuanjoSC">@JuanjoSC</a>
 <br><a href="https://x.com/JuanjoSC/status/2131496757951676667">Post</a> · <a href="https://que-pareja-padel.juanjosc.chatgpt.site/">Demo</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xkaiai-808130"></a>
 <a href="https://x.com/0xkaiai/status/2133354571774808130"><img src="https://pbs.twimg.com/amplify_video_thumb/2133354374327898112/img/HWfi4R2puMU0G1Wl.jpg" width="240" alt="A 3D Supra MK4 site from one prompt"></a><br>
@@ -961,6 +971,8 @@ An interactive 3D plumbing website called Wavely Plumbing Co., built with GPT-6.
 <a href="https://x.com/engrmejbaahmed">@engrmejbaahmed</a>
 <br><a href="https://x.com/engrmejbaahmed/status/2133367290121121985">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aljndrmrc-454565"></a>
 <a href="https://x.com/aljndrmrc/status/2134004798756454565"><img src="https://pbs.twimg.com/media/HZ2B_XNW0AEm_Eh.jpg" width="240" alt="A real-life Pokédex"></a><br>
@@ -970,8 +982,6 @@ A real-life Pokédex built with Astra 6.3, with the demo video also made by Code
 <a href="https://x.com/aljndrmrc">@aljndrmrc</a>
 <br><a href="https://x.com/aljndrmrc/status/2134004798756454565">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="riottersdesign-118798"></a>
 <a href="https://x.com/riottersdesign/status/2134010786859118798"><img src="https://pbs.twimg.com/amplify_video_thumb/2134010460970135552/img/oXCAQ47KZ1aCA_RK.jpg" width="240" alt="riotthand, a webcam hand-controlled site"></a><br>
@@ -990,6 +1000,8 @@ A website the author made where GPT 6.3 Astra connects you with a looks match. T
 <a href="https://x.com/ceolympics">@ceolympics</a>
 <br><a href="https://x.com/ceolympics/status/2134671300237078992">Post</a> · <a href="https://looksmatch.you">Demo</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tricko3d-007262"></a>
 <a href="https://x.com/tricko3D/status/2134638774395007262"><img src="https://pbs.twimg.com/amplify_video_thumb/2134637764251361280/img/dT5fq--wuo1S7pJz.jpg" width="240" alt="A toy OS inside a personal website"></a><br>
@@ -998,6 +1010,24 @@ A toy operating system inside the author's personal website, built over one week
 <sub>作者个人网站里的玩具操作系统，用一周时间，借助 GPT 6.3 Astra、Blender、Python、Qwen Image 2.1 和本地 ComfyUI 做成。</sub><br>
 <a href="https://x.com/tricko3D">@tricko3D</a>
 <br><a href="https://x.com/tricko3D/status/2134638774395007262">Post</a> · <a href="https://space.rodriguespatrick.com">Demo</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="07divij-158272"></a>
+<a href="https://x.com/07Divij/status/2134906871505158272"><img src="https://pbs.twimg.com/media/HaC2LrcbAAAAKAM.jpg" width="240" alt="FLT Hunt, a Bangalore food trail"></a><br>
+<b><a href="https://x.com/07Divij/status/2134906871505158272">FLT Hunt, a Bangalore food trail</a></b><br>
+A free fan guide to more than 600 eateries visited by Kripal Amanna, searchable by dish or area. Built with GPT-6.3 Astra in one prompt.<br>
+<sub>免费的粉丝指南，收录 Kripal Amanna 去过的 600 多家店，可按菜或地区搜索。作者说用 GPT-6.3 Astra 一条提示做成。</sub><br>
+<a href="https://x.com/07Divij">@07Divij</a>
+<br><a href="https://x.com/07Divij/status/2134906871505158272">Post</a> · <a href="https://dmv.is-a.dev/flt-hunt/">Demo</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="yangonchain-310874"></a>
+<a href="https://x.com/YangOnchain/status/2134948248641310874"><img src="https://pbs.twimg.com/amplify_video_thumb/2134947987826884608/img/JURpTnLMnUAs7aJl.jpg" width="240" alt="A sentence hidden in fireworks"></a><br>
+<b><a href="https://x.com/YangOnchain/status/2134948248641310874">A sentence hidden in fireworks</a></b><br>
+A webpage that hides a deleted sentence in fireworks; the hint is the place they first met. Made with GPT-6.3 Astra.<br>
+<sub>一个把删掉的话藏进烟花里的网页，提示是“我们第一次见面的地方”。用 GPT-6.3 Astra 做成。</sub><br>
+<a href="https://x.com/YangOnchain">@YangOnchain</a>
+<br><a href="https://x.com/YangOnchain/status/2134948248641310874">Post</a> · 2026-12-21
 </td>
 </tr>
 <tr>
@@ -1096,6 +1126,35 @@ A redesigned site for the author's voice app, made with GPT-6.3 Astra at Max rea
 <sub>作者用 GPT-6.3 Astra、Max 推理重做的语音应用官网。作者说整个站点连同特效和交互只有 300 多 KB，并且只用 JavaScript、WebGL 和 SVG 这类代码来做。</sub><br>
 <a href="https://x.com/smardio">@smardio</a>
 <br><a href="https://x.com/smardio/status/2134668519795306919">Post</a> · <a href="https://aecoo.co/">Demo</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="nicolaipalmk-921467"></a>
+<a href="https://x.com/Nicolaipalmk/status/2134956828026921467"><img src="https://pbs.twimg.com/amplify_video_thumb/2134955659271516160/img/-SuUp2yrcw_ec3UN.jpg" width="240" alt="A ScrollTrigger website"></a><br>
+<b><a href="https://x.com/Nicolaipalmk/status/2134956828026921467">A ScrollTrigger website</a></b><br>
+A website the author built with GPT-6.3 Astra and ScrollTrigger, with the process shown in a YouTube video.<br>
+<sub>作者用 GPT-6.3 Astra 和 ScrollTrigger 做的网站，制作过程放在 YouTube 视频里。</sub><br>
+<a href="https://x.com/Nicolaipalmk">@Nicolaipalmk</a>
+<br><a href="https://x.com/Nicolaipalmk/status/2134956828026921467">Post</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="tempura0oc-606386"></a>
+<a href="https://x.com/tempura0oc/status/2134977878848606386"><img src="https://pbs.twimg.com/media/HaD2gkTXAAEqUMm.jpg" width="240" alt="Pipit, postcards from stolen fries"></a><br>
+<b><a href="https://x.com/tempura0oc/status/2134977878848606386">Pipit, postcards from stolen fries</a></b><br>
+A brand-design set for Pipit, a fictional service that mails photos as postcards, made with GPT-6.3 Astra in Codex.<br>
+<sub>为虚构服务 Pipit 做的品牌设计：把照片寄成明信片。用 Codex 里的 GPT-6.3 Astra 做成。</sub><br>
+<a href="https://x.com/tempura0oc">@tempura0oc</a>
+<br><a href="https://x.com/tempura0oc/status/2134977878848606386">Post</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="turnfeed-594650"></a>
+<a href="https://x.com/Turnfeed/status/2134974004280594650"><img src="https://pbs.twimg.com/amplify_video_thumb/2134973912442195969/img/w_2haud7hFgSfetE.jpg" width="240" alt="Turnfeed, a social network you walk through"></a><br>
+<b><a href="https://x.com/Turnfeed/status/2134974004280594650">Turnfeed, a social network you walk through</a></b><br>
+A social network whose town square is the feed; replies make characters meet even if the author is offline. Built with GPT-6.3 Astra.<br>
+<sub>广场就是信息流的社交网络；即使作者不在线，回复也会让角色见面。用 GPT-6.3 Astra 做成。</sub><br>
+<a href="https://x.com/Turnfeed">@Turnfeed</a>
+<br><a href="https://x.com/Turnfeed/status/2134974004280594650">Post</a> · <a href="https://turnfeed.theodornengoy.chatgpt.site/spaces?post=post-37">Demo</a> · 2026-12-21
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
