@@ -1139,7 +1139,7 @@ Planetary Lander 里可以降落的几颗卫星画面。作者说这个应用用
 作者说用 GPT-6.3 Astra 做了五款浏览器游戏，并放进 CrazyGames 的 Basic Launch。帖子细写了 Pizza or Panic，包括 392 次自动测试订单，以及教程期间披萨不能烤焦的规则。<br>
 <sub>Five browser games the authors say they built with GPT-6.3 Astra and put in Basic Launch on CrazyGames. The post details Pizza or Panic, including 392 automated test orders and a…</sub><br>
 <a href="https://x.com/bariswha">@bariswha</a>
-<br><a href="https://x.com/bariswha/status/2134538890186752267">原帖</a> · <a href="https://www.crazygames.com/game/pizza-or-panic-pizza-shop">演示</a> · 2026-12-20
+<br><a href="https://x.com/bariswha/status/2134538890186752267">原帖</a> · 2026-12-20
 </td>
 </tr>
 <tr>

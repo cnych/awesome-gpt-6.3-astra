@@ -4,12 +4,21 @@
 
 Games and other playable pieces.
 
-867 works. This page shows 27.
+868 works. This page shows 28.
 
 [Previous](games-7.md) · 8 / 8 · [简体中文](games-8.zh-CN.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="wortharunai-686470"></a>
+<a href="https://x.com/WorthARunAI/status/2135282259829686470"><img src="https://pbs.twimg.com/amplify_video_thumb/2134611305503842304/img/fhw8QFZDKmxubddD.jpg" width="240" alt="A driving game with tornadoes"></a><br>
+<b><a href="https://x.com/WorthARunAI/status/2135282259829686470">A driving game with tornadoes</a></b><br>
+A driving game built with GPT-6.3 Astra where a tornado can chase your car, weather changes and objects break in real time.<br>
+<sub>用 GPT-6.3 Astra 做的驾驶游戏，龙卷风会追车，天气会变，物体可实时破坏。</sub><br>
+<a href="https://x.com/WorthARunAI">@WorthARunAI</a>
+<br><a href="https://x.com/WorthARunAI/status/2135282259829686470">Post</a> · 2026-12-22
+</td>
 <td width="33%" valign="top">
 <a id="xmusfk-631464"></a>
 <a href="https://x.com/xmusfk/status/2135085029361631464"><img src="https://pbs.twimg.com/amplify_video_thumb/2135081966911586304/img/mM_YSSIcl8kIqpnw.jpg" width="240" alt="Quantum World"></a><br>
@@ -28,6 +37,8 @@ A browser 3D game about a stray cat, made in 2 days with GPT-6.3 Astra writing t
 <a href="https://x.com/Zhanyuan0701">@Zhanyuan0701</a>
 <br><a href="https://x.com/Zhanyuan0701/status/2135206273956315645">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zickoxcool-020666"></a>
 <a href="https://x.com/Zickoxcool/status/2135088800733020666"><img src="https://pbs.twimg.com/amplify_video_thumb/2135088702644768768/img/8GVgIXyiyZrvx1fT.jpg" width="240" alt="Codex Ascendant, from 2D to 3D"></a><br>
@@ -37,8 +48,6 @@ The author's RPG on a custom C++ engine, taken from 2D to 3D with GPT-6.3 Astra 
 <a href="https://x.com/Zickoxcool">@Zickoxcool</a>
 <br><a href="https://x.com/Zickoxcool/status/2135088800733020666">Post</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="alexlunder-369953"></a>
 <a href="https://x.com/AlexLunder/status/2135684210245369953"><img src="https://pbs.twimg.com/amplify_video_thumb/2135684188128837632/img/D8FRYr4TwDS6pvqU.jpg" width="240" alt="Playable Bonestorm level built for Christmas"></a><br>
@@ -57,6 +66,8 @@ A browser-based mystery game set around Room 201's 4:10 AM wake-up call, built w
 <a href="https://x.com/cryptocjj">@cryptocjj</a>
 <br><a href="https://x.com/cryptocjj/status/2135626653665820947">Post</a> · <a href="https://aigame.xiajuan.app/en/games/yegui/">Demo</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ctrlaltdwayne-985666"></a>
 <a href="https://x.com/CtrlAltDwayne/status/2135482092305985666"><img src="https://pbs.twimg.com/amplify_video_thumb/2135482003810291712/img/3Ebl6B8o9hP4QaQ2.jpg" width="240" alt="Turfwars"></a><br>
@@ -66,8 +77,6 @@ Turfwars, a mowing game with several modes including mowercross, built with GPT-
 <a href="https://x.com/CtrlAltDwayne">@CtrlAltDwayne</a>
 <br><a href="https://x.com/CtrlAltDwayne/status/2135482092305985666">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="domsquared17-103304"></a>
 <a href="https://x.com/domsquared17/status/2135461609179103304"><img src="https://pbs.twimg.com/amplify_video_thumb/2135461563939409920/img/2ywWO818OeO40zl0.jpg" width="240" alt="FIFA Street in Roblox"></a><br>
@@ -86,6 +95,8 @@ A custom snowboarding game featuring the author as the playable character, built
 <a href="https://x.com/FarzinNasirii">@FarzinNasirii</a>
 <br><a href="https://x.com/FarzinNasirii/status/2135725377364369778">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="grokerspaniel-110482"></a>
 <a href="https://x.com/Grokerspaniel/status/2135480502052110482"><img src="https://pbs.twimg.com/amplify_video_thumb/2134090375111512064/img/HWYsnyzzjVQ_RfTE.jpg" width="240" alt="A holiday family game show"></a><br>
@@ -95,8 +106,6 @@ A family game show for holiday night built by GPT-6.3 Astra: tap a square, pick 
 <a href="https://x.com/Grokerspaniel">@Grokerspaniel</a>
 <br><a href="https://x.com/Grokerspaniel/status/2135480502052110482">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="gucci_hz-254068"></a>
 <a href="https://x.com/GUCCI_HZ/status/2135711591979254068"><img src="https://pbs.twimg.com/amplify_video_thumb/2135711520088887296/img/oQrH_4TWwnMDnJP0.jpg" width="240" alt="Browser flight sim over the Faroe Islands"></a><br>
@@ -115,6 +124,8 @@ An interactive roller coaster scenario in Riftfall asking GPT-6.3 Astra to choos
 <a href="https://x.com/he_hejy">@he_hejy</a>
 <br><a href="https://x.com/he_hejy/status/2135752981178175622">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="johndauphine-929985"></a>
 <a href="https://x.com/johndauphine/status/2135576362823929985"><img src="https://pbs.twimg.com/amplify_video_thumb/2135576250403938304/img/ViJLrR1q406SQMnZ.jpg" width="240" alt="Irontide Three.js browser FPS"></a><br>
@@ -124,8 +135,6 @@ A Three.js first-person shooter called Irontide started with Claude Opus 5.6 and
 <a href="https://x.com/johndauphine">@johndauphine</a>
 <br><a href="https://x.com/johndauphine/status/2135576362823929985">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jubayer_iarc-719815"></a>
 <a href="https://x.com/jubayer_iarc/status/2135696579323719815"><img src="https://pbs.twimg.com/amplify_video_thumb/2135696463493734400/img/LjNmGc26RAmVMOD8.jpg" width="240" alt="Bangladesh hill-road mountain racing game"></a><br>
@@ -144,6 +153,8 @@ A guppy breeding game built with GPT-6.3 Astra where pairing Glass Tail with Cob
 <a href="https://x.com/PIRLO_JIANG">@PIRLO_JIANG</a>
 <br><a href="https://x.com/PIRLO_JIANG/status/2135556935110046159">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="play4mph-951330"></a>
 <a href="https://x.com/play4mph/status/2135458576646951330"><img src="https://pbs.twimg.com/amplify_video_thumb/2135457547884625920/img/ah4ADc-vvJGkLa05.jpg" width="240" alt="A British narrowboat simulator"></a><br>
@@ -153,8 +164,6 @@ A British narrowboat simulator where 5 mph counts as speeding, built with GPT-6.
 <a href="https://x.com/play4mph">@play4mph</a>
 <br><a href="https://x.com/play4mph/status/2135458576646951330">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="realfedeuru-970709"></a>
 <a href="https://x.com/RealFedeURU/status/2135684584477970709"><img src="https://pbs.twimg.com/amplify_video_thumb/2135327097929572352/img/n2iptYLYgsniDSFL.jpg" width="240" alt="First-person downhill game with Meshy Agent"></a><br>
@@ -173,6 +182,8 @@ A game built with GPT-6.3 Astra for a hackathon challenge submission.<br>
 <a href="https://x.com/theihtishaam">@theihtishaam</a>
 <br><a href="https://x.com/theihtishaam/status/2135696619974840794">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="williamyang-437318"></a>
 <a href="https://x.com/williamyang/status/2135415294445437318"><img src="https://pbs.twimg.com/amplify_video_thumb/2135414918031814657/img/km0Cs451fdw4ns3e.jpg" width="240" alt="A 3D Battle City"></a><br>
@@ -182,8 +193,6 @@ A 3D version of Battle City made by GPT-6.3 Astra from one prompt.<br>
 <a href="https://x.com/williamyang">@williamyang</a>
 <br><a href="https://x.com/williamyang/status/2135415294445437318">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="yt_yutong_1-342208"></a>
 <a href="https://x.com/yt_yutong_1/status/2135761751371342208"><img src="https://pbs.twimg.com/media/HaO_-7XaEAAYzsV.jpg" width="240" alt="Masocore browser game made with GPT-6.3 Astra"></a><br>
@@ -202,6 +211,8 @@ A fighter jet flight simulator running in a single HTML file with zero external 
 <a href="https://x.com/0xModsley">@0xModsley</a>
 <br><a href="https://x.com/0xModsley/status/2135861530969411927">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="blindspotnet-154618"></a>
 <a href="https://x.com/blindspotnet/status/2135873256813154618"><img src="https://pbs.twimg.com/media/HaQk6ioWYAAyVJb.jpg" width="240" alt="Zombie White House mission game work-in-progress"></a><br>
@@ -211,8 +222,6 @@ A work-in-progress Zombie White House game mission being built with GPT-6.3 Astr
 <a href="https://x.com/blindspotnet">@blindspotnet</a>
 <br><a href="https://x.com/blindspotnet/status/2135873256813154618">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="inversicio-544673"></a>
 <a href="https://x.com/inversicio/status/2135841933398544673"><img src="https://pbs.twimg.com/amplify_video_thumb/2135840972344791041/img/x5ebROBR4IuifzFC.jpg" width="240" alt="Vesper synthwave solo racing game"></a><br>
@@ -231,6 +240,8 @@ A personal 3D space sandbox game being built with GPT-6.3 Astra.<br>
 <a href="https://x.com/JamesOrbit12">@JamesOrbit12</a>
 <br><a href="https://x.com/JamesOrbit12/status/2135831146038722692">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nfonjeannoel1-878496"></a>
 <a href="https://x.com/nfonjeannoel1/status/2135809176139878496"><img src="https://pbs.twimg.com/amplify_video_thumb/2135808659728822272/img/tq7c0f9F7FqJQZAJ.jpg" width="240" alt="Kia K5 GT1 interactive 3D customizer &amp; track racer"></a><br>
@@ -240,8 +251,6 @@ An interactive 3D car customizer and track demo called K5 Studio featuring the a
 <a href="https://x.com/nfonjeannoel1">@nfonjeannoel1</a>
 <br><a href="https://x.com/nfonjeannoel1/status/2135809176139878496">Post</a> · <a href="https://k5-race-05.jeannoelnfon.chatgpt.site/">Demo</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="secretseoul-157776"></a>
 <a href="https://x.com/SecretSeoul/status/2135830005536157776"><img src="https://pbs.twimg.com/amplify_video_thumb/2135829545324568576/img/P4PjnvbSOk74BraA.jpg" width="240" alt="CHAGEE Connoisseur interactive tea barista game"></a><br>
@@ -260,6 +269,8 @@ A cozy management game about cleaning dirty plushies, running a toy factory, and
 <a href="https://x.com/shellishack">@shellishack</a>
 <br><a href="https://x.com/shellishack/status/2135827502232973815">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yinglong_zhao-989909"></a>
 <p><em>No still preview</em></p>
@@ -269,6 +280,8 @@ A YouTube devlog documenting the development of the skiing game Drop In using GP
 <a href="https://x.com/yinglong_zhao">@yinglong_zhao</a>
 <br><a href="https://x.com/yinglong_zhao/status/2135773177745989909">Post</a> · <a href="https://youtu.be/G6l7tvyUAc8">Demo</a> · 2026-12-24
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 

@@ -3,7 +3,7 @@
 [README](../README.zh-CN.md)
 
 - [网站与界面](websites-ui.zh-CN.md) (135，2 页)
-- [游戏](games.zh-CN.md) (867，8 页)
+- [游戏](games.zh-CN.md) (868，8 页)
 - [3D 与 WebGL](3d-webgl.zh-CN.md) (878，8 页)
 - [动画与视频](animation-video.zh-CN.md) (1297，11 页)
 - [数据可视化](dataviz.zh-CN.md) (28)

@@ -182,7 +182,7 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 
 ### 游戏
 
-游戏和可玩的交互。 这里先列 9 条，共 867 条。
+游戏和可玩的交互。 这里先列 9 条，共 868 条。
 
 <table>
 <tr>
@@ -275,7 +275,7 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 867 条](works/games.zh-CN.md)
+[全部 868 条](works/games.zh-CN.md)
 
 <a id="3d-webgl"></a>
 

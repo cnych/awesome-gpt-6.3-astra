@@ -4,12 +4,21 @@
 
 游戏和可玩的交互。
 
-共 867 条。本页 27 条。
+共 868 条。本页 28 条。
 
 [上一页](games-7.zh-CN.md) · 8 / 8 · [English](games-8.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="wortharunai-686470"></a>
+<a href="https://x.com/WorthARunAI/status/2135282259829686470"><img src="https://pbs.twimg.com/amplify_video_thumb/2134611305503842304/img/fhw8QFZDKmxubddD.jpg" width="240" alt="有龙卷风的驾驶游戏"></a><br>
+<b><a href="https://x.com/WorthARunAI/status/2135282259829686470">有龙卷风的驾驶游戏</a></b><br>
+用 GPT-6.3 Astra 做的驾驶游戏，龙卷风会追车，天气会变，物体可实时破坏。<br>
+<sub>A driving game built with GPT-6.3 Astra where a tornado can chase your car, weather changes and objects break in real time.</sub><br>
+<a href="https://x.com/WorthARunAI">@WorthARunAI</a>
+<br><a href="https://x.com/WorthARunAI/status/2135282259829686470">原帖</a> · 2026-12-22
+</td>
 <td width="33%" valign="top">
 <a id="xmusfk-631464"></a>
 <a href="https://x.com/xmusfk/status/2135085029361631464"><img src="https://pbs.twimg.com/amplify_video_thumb/2135081966911586304/img/mM_YSSIcl8kIqpnw.jpg" width="240" alt="量子世界"></a><br>
@@ -28,6 +37,8 @@
 <a href="https://x.com/Zhanyuan0701">@Zhanyuan0701</a>
 <br><a href="https://x.com/Zhanyuan0701/status/2135206273956315645">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zickoxcool-020666"></a>
 <a href="https://x.com/Zickoxcool/status/2135088800733020666"><img src="https://pbs.twimg.com/amplify_video_thumb/2135088702644768768/img/8GVgIXyiyZrvx1fT.jpg" width="240" alt="Codex Ascendant：从 2D 做到 3D"></a><br>
@@ -37,8 +48,6 @@
 <a href="https://x.com/Zickoxcool">@Zickoxcool</a>
 <br><a href="https://x.com/Zickoxcool/status/2135088800733020666">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="alexlunder-369953"></a>
 <a href="https://x.com/AlexLunder/status/2135684210245369953"><img src="https://pbs.twimg.com/amplify_video_thumb/2135684188128837632/img/D8FRYr4TwDS6pvqU.jpg" width="240" alt="圣诞节复刻可游玩版《辛普森一家》Bonestorm 关卡"></a><br>
@@ -57,6 +66,8 @@
 <a href="https://x.com/cryptocjj">@cryptocjj</a>
 <br><a href="https://x.com/cryptocjj/status/2135626653665820947">原帖</a> · <a href="https://aigame.xiajuan.app/en/games/yegui/">演示</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ctrlaltdwayne-985666"></a>
 <a href="https://x.com/CtrlAltDwayne/status/2135482092305985666"><img src="https://pbs.twimg.com/amplify_video_thumb/2135482003810291712/img/3Ebl6B8o9hP4QaQ2.jpg" width="240" alt="Turfwars"></a><br>
@@ -66,8 +77,6 @@ Turfwars，一款有多种模式（包括割草越野）的割草游戏，用 GP
 <a href="https://x.com/CtrlAltDwayne">@CtrlAltDwayne</a>
 <br><a href="https://x.com/CtrlAltDwayne/status/2135482092305985666">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="domsquared17-103304"></a>
 <a href="https://x.com/domsquared17/status/2135461609179103304"><img src="https://pbs.twimg.com/amplify_video_thumb/2135461563939409920/img/2ywWO818OeO40zl0.jpg" width="240" alt="Roblox 里的 FIFA Street"></a><br>
@@ -86,6 +95,8 @@ Turfwars，一款有多种模式（包括割草越野）的割草游戏，用 GP
 <a href="https://x.com/FarzinNasirii">@FarzinNasirii</a>
 <br><a href="https://x.com/FarzinNasirii/status/2135725377364369778">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="grokerspaniel-110482"></a>
 <a href="https://x.com/Grokerspaniel/status/2135480502052110482"><img src="https://pbs.twimg.com/amplify_video_thumb/2134090375111512064/img/HWYsnyzzjVQ_RfTE.jpg" width="240" alt="节日家庭问答节目"></a><br>
@@ -95,8 +106,6 @@ GPT-6.3 Astra 做的节日家庭问答游戏：点一个格子、选答案，答
 <a href="https://x.com/Grokerspaniel">@Grokerspaniel</a>
 <br><a href="https://x.com/Grokerspaniel/status/2135480502052110482">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="gucci_hz-254068"></a>
 <a href="https://x.com/GUCCI_HZ/status/2135711591979254068"><img src="https://pbs.twimg.com/amplify_video_thumb/2135711520088887296/img/oQrH_4TWwnMDnJP0.jpg" width="240" alt="法罗群岛浏览器 3D 飞行模拟游戏"></a><br>
@@ -115,6 +124,8 @@ GPT-6.3 Astra 做的节日家庭问答游戏：点一个格子、选答案，答
 <a href="https://x.com/he_hejy">@he_hejy</a>
 <br><a href="https://x.com/he_hejy/status/2135752981178175622">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="johndauphine-929985"></a>
 <a href="https://x.com/johndauphine/status/2135576362823929985"><img src="https://pbs.twimg.com/amplify_video_thumb/2135576250403938304/img/ViJLrR1q406SQMnZ.jpg" width="240" alt="Irontide 网页版 Three.js 第一人称射击游戏"></a><br>
@@ -124,8 +135,6 @@ GPT-6.3 Astra 做的节日家庭问答游戏：点一个格子、选答案，答
 <a href="https://x.com/johndauphine">@johndauphine</a>
 <br><a href="https://x.com/johndauphine/status/2135576362823929985">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jubayer_iarc-719815"></a>
 <a href="https://x.com/jubayer_iarc/status/2135696579323719815"><img src="https://pbs.twimg.com/amplify_video_thumb/2135696463493734400/img/LjNmGc26RAmVMOD8.jpg" width="240" alt="孟加拉真实山路竞速网页游戏"></a><br>
@@ -144,6 +153,8 @@ GPT-6.3 Astra 做的节日家庭问答游戏：点一个格子、选答案，答
 <a href="https://x.com/PIRLO_JIANG">@PIRLO_JIANG</a>
 <br><a href="https://x.com/PIRLO_JIANG/status/2135556935110046159">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="play4mph-951330"></a>
 <a href="https://x.com/play4mph/status/2135458576646951330"><img src="https://pbs.twimg.com/amplify_video_thumb/2135457547884625920/img/ah4ADc-vvJGkLa05.jpg" width="240" alt="英国窄船模拟"></a><br>
@@ -153,8 +164,6 @@ GPT-6.3 Astra 做的节日家庭问答游戏：点一个格子、选答案，答
 <a href="https://x.com/play4mph">@play4mph</a>
 <br><a href="https://x.com/play4mph/status/2135458576646951330">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="realfedeuru-970709"></a>
 <a href="https://x.com/RealFedeURU/status/2135684584477970709"><img src="https://pbs.twimg.com/amplify_video_thumb/2135327097929572352/img/n2iptYLYgsniDSFL.jpg" width="240" alt="Astra + Meshy Agent 第一人称速降游戏"></a><br>
@@ -173,6 +182,8 @@ GPT-6.3 Astra 做的节日家庭问答游戏：点一个格子、选答案，答
 <a href="https://x.com/theihtishaam">@theihtishaam</a>
 <br><a href="https://x.com/theihtishaam/status/2135696619974840794">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="williamyang-437318"></a>
 <a href="https://x.com/williamyang/status/2135415294445437318"><img src="https://pbs.twimg.com/amplify_video_thumb/2135414918031814657/img/km0Cs451fdw4ns3e.jpg" width="240" alt="三维版坦克大战"></a><br>
@@ -182,8 +193,6 @@ GPT-6.3 Astra 用一条提示词做的三维版坦克大战。<br>
 <a href="https://x.com/williamyang">@williamyang</a>
 <br><a href="https://x.com/williamyang/status/2135415294445437318">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="yt_yutong_1-342208"></a>
 <a href="https://x.com/yt_yutong_1/status/2135761751371342208"><img src="https://pbs.twimg.com/media/HaO_-7XaEAAYzsV.jpg" width="240" alt="用 GPT-6.3 Astra 制作的网页受苦向“死にゲー”"></a><br>
@@ -202,6 +211,8 @@ GPT-6.3 Astra 用一条提示词做的三维版坦克大战。<br>
 <a href="https://x.com/0xModsley">@0xModsley</a>
 <br><a href="https://x.com/0xModsley/status/2135861530969411927">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="blindspotnet-154618"></a>
 <a href="https://x.com/blindspotnet/status/2135873256813154618"><img src="https://pbs.twimg.com/media/HaQk6ioWYAAyVJb.jpg" width="240" alt="《僵尸白宫》关卡任务游戏开发中展示"></a><br>
@@ -211,8 +222,6 @@ GPT-6.3 Astra 用一条提示词做的三维版坦克大战。<br>
 <a href="https://x.com/blindspotnet">@blindspotnet</a>
 <br><a href="https://x.com/blindspotnet/status/2135873256813154618">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="inversicio-544673"></a>
 <a href="https://x.com/inversicio/status/2135841933398544673"><img src="https://pbs.twimg.com/amplify_video_thumb/2135840972344791041/img/x5ebROBR4IuifzFC.jpg" width="240" alt="《Vesper》赛博夜城复古配乐单人赛车游戏"></a><br>
@@ -231,6 +240,8 @@ GPT-6.3 Astra 用一条提示词做的三维版坦克大战。<br>
 <a href="https://x.com/JamesOrbit12">@JamesOrbit12</a>
 <br><a href="https://x.com/JamesOrbit12/status/2135831146038722692">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nfonjeannoel1-878496"></a>
 <a href="https://x.com/nfonjeannoel1/status/2135809176139878496"><img src="https://pbs.twimg.com/amplify_video_thumb/2135808659728822272/img/tq7c0f9F7FqJQZAJ.jpg" width="240" alt="起亚 K5 GT1 互动 3D 改装与赛道驾驶网页应用"></a><br>
@@ -240,8 +251,6 @@ GPT-6.3 Astra 用一条提示词做的三维版坦克大战。<br>
 <a href="https://x.com/nfonjeannoel1">@nfonjeannoel1</a>
 <br><a href="https://x.com/nfonjeannoel1/status/2135809176139878496">原帖</a> · <a href="https://k5-race-05.jeannoelnfon.chatgpt.site/">演示</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="secretseoul-157776"></a>
 <a href="https://x.com/SecretSeoul/status/2135830005536157776"><img src="https://pbs.twimg.com/amplify_video_thumb/2135829545324568576/img/P4PjnvbSOk74BraA.jpg" width="240" alt="霸王茶姬茶艺师模拟互动游戏《CHAGEE Connoisseur》"></a><br>
@@ -260,6 +269,8 @@ GPT-6.3 Astra 用一条提示词做的三维版坦克大战。<br>
 <a href="https://x.com/shellishack">@shellishack</a>
 <br><a href="https://x.com/shellishack/status/2135827502232973815">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yinglong_zhao-989909"></a>
 <p><em>无静帧预览</em></p>
@@ -269,6 +280,8 @@ GPT-6.3 Astra 用一条提示词做的三维版坦克大战。<br>
 <a href="https://x.com/yinglong_zhao">@yinglong_zhao</a>
 <br><a href="https://x.com/yinglong_zhao/status/2135773177745989909">原帖</a> · <a href="https://youtu.be/G6l7tvyUAc8">演示</a> · 2026-12-24
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
