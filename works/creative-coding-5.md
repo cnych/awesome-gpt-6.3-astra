@@ -1139,7 +1139,7 @@ A Jupiter cloud scene the author says GPT 6.3 Astra made at an extremely high th
 Five browser games the authors say they built with GPT-6.3 Astra and put in Basic Launch on CrazyGames. The post details Pizza or Panic, including 392 automated test orders and a…<br>
 <sub>作者说用 GPT-6.3 Astra 做了五款浏览器游戏，并放进 CrazyGames 的 Basic Launch。帖子细写了 Pizza or Panic，包括 392 次自动测试订单，以及教程期间披萨不能烤焦的规则。</sub><br>
 <a href="https://x.com/bariswha">@bariswha</a>
-<br><a href="https://x.com/bariswha/status/2134538890186752267">Post</a> · <a href="https://www.crazygames.com/game/pizza-or-panic-pizza-shop">Demo</a> · 2026-12-20
+<br><a href="https://x.com/bariswha/status/2134538890186752267">Post</a> · 2026-12-20
 </td>
 </tr>
 <tr>
