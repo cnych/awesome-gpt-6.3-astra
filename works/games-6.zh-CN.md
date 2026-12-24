@@ -4,7 +4,7 @@
 
 游戏和可玩的交互。
 
-共 867 条。本页 120 条。
+共 868 条。本页 120 条。
 
 [上一页](games-5.zh-CN.md) · 6 / 8 · [下一页](games-7.zh-CN.md) · [English](games-6.md)
 
@@ -523,6 +523,17 @@ Stillfall 是用 GPT-6.3 Astra 做的单键帆船游戏，一天只有 108 秒�
 <br><a href="https://x.com/itsfinidi/status/2134566080601293151">原帖</a> · 2026-12-20
 </td>
 <td width="33%" valign="top">
+<a id="oakfilm-344697"></a>
+<a href="https://x.com/oakfilm/status/2134565513934344697"><img src="https://pbs.twimg.com/amplify_video_thumb/2134564391760928768/img/qTI7Dess_PwuFGH5.jpg" width="240" alt="电龙赛车"></a><br>
+<b><a href="https://x.com/oakfilm/status/2134565513934344697">电龙赛车</a></b><br>
+开中国电动车的浏览器赛车游戏，从小米 SU7 Ultra 到外卖电动车都能上场，有七条赛道、电视转播视角和拍照模式。两位影片作者用 GPT-6.3 Astra 做成。<br>
+<sub>A browser racing game with Chinese electric vehicles, from a Xiaomi SU7 Ultra to a delivery scooter, across seven circuits, with TV-style race cameras and a photo mode. Built by t…</sub><br>
+<a href="https://x.com/oakfilm">@oakfilm</a>
+<br><a href="https://x.com/oakfilm/status/2134565513934344697">原帖</a> · <a href="https://evloong.crdc95k4nj.chatgpt.site/?lang=en">演示</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="yuppe1-828196"></a>
 <a href="https://x.com/YUPPE1/status/2134635050964828196"><img src="https://pbs.twimg.com/amplify_video_thumb/2134634965656903680/img/xi0KuLor5x2csM7I.jpg" width="240" alt="赛车游戏的城区，支持 DLSS 和 FSR"></a><br>
 <b><a href="https://x.com/YUPPE1/status/2134635050964828196">赛车游戏的城区，支持 DLSS 和 FSR</a></b><br>
@@ -531,8 +542,6 @@ Stillfall 是用 GPT-6.3 Astra 做的单键帆船游戏，一天只有 108 秒�
 <a href="https://x.com/YUPPE1">@YUPPE1</a>
 <br><a href="https://x.com/YUPPE1/status/2134635050964828196">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chc238377-870341"></a>
 <a href="https://x.com/chc238377/status/2135008862482870341"><img src="https://pbs.twimg.com/amplify_video_thumb/2135008744337756160/img/7GoQoSXjqrH23zwJ.jpg" width="240" alt="感谢观看"></a><br>
@@ -551,6 +560,8 @@ Stillfall 是用 GPT-6.3 Astra 做的单键帆船游戏，一天只有 108 秒�
 <a href="https://x.com/Daisy_achun">@Daisy_achun</a>
 <br><a href="https://x.com/Daisy_achun/status/2134829934728421551">原帖</a> · <a href="http://millennium-home.vercel.app">演示</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kkdev92_dev-103254"></a>
 <a href="https://x.com/kkdev92_dev/status/2134922462186103254"><img src="https://pbs.twimg.com/amplify_video_thumb/2134922271785725952/img/5ftqP5y7Dn3iFy5J.jpg" width="240" alt="Tisilia：连起星星"></a><br>
@@ -560,8 +571,6 @@ Stillfall 是用 GPT-6.3 Astra 做的单键帆船游戏，一天只有 108 秒�
 <a href="https://x.com/kkdev92_dev">@kkdev92_dev</a>
 <br><a href="https://x.com/kkdev92_dev/status/2134922462186103254">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lansbetv-381914"></a>
 <a href="https://x.com/lansbetv/status/2134899577094381914"><img src="https://pbs.twimg.com/amplify_video_thumb/2134899375700672512/img/8D2Fblp1YsUpPwPi.jpg" width="240" alt="Rust 引擎里的天气"></a><br>
@@ -580,6 +589,8 @@ Stillfall 是用 GPT-6.3 Astra 做的单键帆船游戏，一天只有 108 秒�
 <a href="https://x.com/Lukas_Jud">@Lukas_Jud</a>
 <br><a href="https://x.com/Lukas_Jud/status/2135014214146097268">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nelgossem_-921337"></a>
 <a href="https://x.com/nelgossem_/status/2134868072271921337"><img src="https://pbs.twimg.com/amplify_video_thumb/2134867940319055872/img/pxnsIQzMUbXo20k5.jpg" width="240" alt="Sillage：滑雪游戏"></a><br>
@@ -589,8 +600,6 @@ Stillfall 是用 GPT-6.3 Astra 做的单键帆船游戏，一天只有 108 秒�
 <a href="https://x.com/nelgossem_">@nelgossem_</a>
 <br><a href="https://x.com/nelgossem_/status/2134868072271921337">原帖</a> · <a href="https://sillage-snowboard.beadedgranola32.chatgpt.site">演示</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="securitystack-988290"></a>
 <a href="https://x.com/securitystack/status/2135007499056988290"><img src="https://pbs.twimg.com/media/HaER-QHWcAE6uev.jpg" width="240" alt="基于 OpenStreetMap 的驾驶游戏"></a><br>
@@ -609,6 +618,8 @@ Stillfall 是用 GPT-6.3 Astra 做的单键帆船游戏，一天只有 108 秒�
 <a href="https://x.com/sohailmehra">@sohailmehra</a>
 <br><a href="https://x.com/sohailmehra/status/2134958174624948599">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="thejoebroe-631389"></a>
 <a href="https://x.com/TheJoeBroe/status/2135031641898631389"><img src="https://pbs.twimg.com/amplify_video_thumb/2135029293562437632/img/UooPMXILP1RjVXAD.jpg" width="240" alt="用 Nilo 做的山路赛车游戏"></a><br>
@@ -618,8 +629,6 @@ Stillfall 是用 GPT-6.3 Astra 做的单键帆船游戏，一天只有 108 秒�
 <a href="https://x.com/TheJoeBroe">@TheJoeBroe</a>
 <br><a href="https://x.com/TheJoeBroe/status/2135031641898631389">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="uthgames-870273"></a>
 <a href="https://x.com/uthgames/status/2134988993611870273"><img src="https://pbs.twimg.com/amplify_video_thumb/2134988306773368832/img/AyN4wbJwH80oZ6Tc.jpg" width="240" alt="带游戏内语音的赌场"></a><br>
@@ -638,6 +647,8 @@ Stillfall 是用 GPT-6.3 Astra 做的单键帆船游戏，一天只有 108 秒�
 <a href="https://x.com/Ziyu0523">@Ziyu0523</a>
 <br><a href="https://x.com/Ziyu0523/status/2134917483471737232">原帖</a> · <a href="https://forsaken-sky-city.epicplume512.chatgpt.site">演示</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aaacat666-097932"></a>
 <a href="https://x.com/aaacat666/status/2135057860858097932"><img src="https://pbs.twimg.com/amplify_video_thumb/2135057062359101440/img/bkPtwehkiap4qFcI.jpg" width="240" alt="龙翼宝库"></a><br>
@@ -647,8 +658,6 @@ Stillfall 是用 GPT-6.3 Astra 做的单键帆船游戏，一天只有 108 秒�
 <a href="https://x.com/aaacat666">@aaacat666</a>
 <br><a href="https://x.com/aaacat666/status/2135057860858097932">原帖</a> · <a href="https://demo.trovebench.com/?lang=en">演示</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ailovedirector-037739"></a>
 <a href="https://x.com/ailovedirector/status/2135068717944037739"><img src="https://pbs.twimg.com/amplify_video_thumb/2135068664760311808/img/mQBUMucDx808SgQT.jpg" width="240" alt="蒸汽九龙城寨"></a><br>
@@ -667,6 +676,8 @@ Stillfall 是用 GPT-6.3 Astra 做的单键帆船游戏，一天只有 108 秒�
 <a href="https://x.com/AlexisNexusGray">@AlexisNexusGray</a>
 <br><a href="https://x.com/AlexisNexusGray/status/2135102261420585399">原帖</a> · <a href="https://alexisgraystrategy.com">演示</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="charlesleft-329977"></a>
 <a href="https://x.com/CharlesLeft/status/2135077540939329977"><img src="https://pbs.twimg.com/amplify_video_thumb/2135077362480128000/img/LlpvOBtDKW0-HZIf.jpg" width="240" alt="Upstream：红鲑洄游"></a><br>
@@ -676,8 +687,6 @@ Stillfall 是用 GPT-6.3 Astra 做的单键帆船游戏，一天只有 108 秒�
 <a href="https://x.com/CharlesLeft">@CharlesLeft</a>
 <br><a href="https://x.com/CharlesLeft/status/2135077540939329977">原帖</a> · <a href="https://upstream-sockeye.vercel.app">演示</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="iamkgn-356476"></a>
 <a href="https://x.com/iamkgn/status/2135087190749356476"><img src="https://pbs.twimg.com/amplify_video_thumb/2135085828946960384/img/uyJdbKvfBaiAqsqy.jpg" width="240" alt="孩子画的长牙冰箱"></a><br>
@@ -696,6 +705,8 @@ Stillfall 是用 GPT-6.3 Astra 做的单键帆船游戏，一天只有 108 秒�
 <a href="https://x.com/KysanLab">@KysanLab</a>
 <br><a href="https://x.com/KysanLab/status/2135098574937751892">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lbh806337-848525"></a>
 <a href="https://x.com/lbh806337/status/2135302307562848525"><img src="https://pbs.twimg.com/media/HaIeDRlaEAAVg_u.jpg" width="240" alt="百人游戏里的一根手指"></a><br>
@@ -705,8 +716,6 @@ Stillfall 是用 GPT-6.3 Astra 做的单键帆船游戏，一天只有 108 秒�
 <a href="https://x.com/lbh806337">@lbh806337</a>
 <br><a href="https://x.com/lbh806337/status/2135302307562848525">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nateshreffler-137686"></a>
 <a href="https://x.com/nateshreffler/status/2135125469557137686"><img src="https://pbs.twimg.com/amplify_video_thumb/2135125362845560832/img/t4L0-rh14-Ave-1I.jpg" width="240" alt="单 HTML 文件三维奇幻 RPG 第 13 版"></a><br>
@@ -725,6 +734,8 @@ GPT-6.3 Astra 做的单 HTML 文件三维奇幻 RPG 第 13 版，没用游戏引
 <a href="https://x.com/oakfilm">@oakfilm</a>
 <br><a href="https://x.com/oakfilm/status/2135073884642897985">原帖</a> · <a href="https://evloong-dongchuan.crdc95k4nj.chatgpt.site/?lang=en">演示</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="priyaltweets-818822"></a>
 <a href="https://x.com/PriyalTweets/status/2135215906355818822"><img src="https://pbs.twimg.com/amplify_video_thumb/2135215810520166400/img/2MoJM4WjNIQeLCVL.jpg" width="240" alt="班加罗尔外卖员游戏"></a><br>
@@ -734,8 +745,6 @@ GPT-6.3 Astra 做的单 HTML 文件三维奇幻 RPG 第 13 版，没用游戏引
 <a href="https://x.com/PriyalTweets">@PriyalTweets</a>
 <br><a href="https://x.com/PriyalTweets/status/2135215906355818822">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pxstudiogg-762749"></a>
 <a href="https://x.com/pxstudiogg/status/2135091730424762749"><img src="https://pbs.twimg.com/amplify_video_thumb/2135089962345242625/img/_10OcwmZnkzPWItN.jpg" width="240" alt="AERODOTS：六个世界的点点竞速"></a><br>
@@ -754,6 +763,8 @@ GPT-6.3 Astra 做的单 HTML 文件三维奇幻 RPG 第 13 版，没用游戏引
 <a href="https://x.com/regegrrddc">@regegrrddc</a>
 <br><a href="https://x.com/regegrrddc/status/2135095752850284778">原帖</a> · <a href="https://play-backroads.vercel.app">演示</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="screenslaver-006206"></a>
 <a href="https://x.com/screenslaver/status/2135102906450006206"><img src="https://pbs.twimg.com/amplify_video_thumb/2135102734588395520/img/GM4F7b3PBAOwLMSw.jpg" width="240" alt="沙克尔顿：洋营"></a><br>
@@ -763,8 +774,6 @@ GPT-6.3 Astra 做的单 HTML 文件三维奇幻 RPG 第 13 版，没用游戏引
 <a href="https://x.com/screenslaver">@screenslaver</a>
 <br><a href="https://x.com/screenslaver/status/2135102906450006206">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="stellaeai099-887889"></a>
 <a href="https://x.com/stellaeai099/status/2135174622907887889"><img src="https://pbs.twimg.com/amplify_video_thumb/2135168063414951936/img/yPPGw1soS0wxmVMf.jpg" width="240" alt="《星夜旅人》第一章：三星堆"></a><br>
@@ -783,6 +792,8 @@ GPT-6.3 Astra 做的单 HTML 文件三维奇幻 RPG 第 13 版，没用游戏引
 <a href="https://x.com/TefloNNas">@TefloNNas</a>
 <br><a href="https://x.com/TefloNNas/status/2135099246575509523">原帖</a> · <a href="https://areawars.vercel.app">演示</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="thehuanghunyinz-940058"></a>
 <a href="https://x.com/TheHuangHunYinZ/status/2135080156498940058"><img src="https://pbs.twimg.com/amplify_video_thumb/2135067836909510656/img/s5Bkt_LI1YAwVC81.jpg" width="240" alt="《2027，乘龙赴岁》"></a><br>
@@ -792,8 +803,6 @@ GPT-6.3 Astra 做的单 HTML 文件三维奇幻 RPG 第 13 版，没用游戏引
 <a href="https://x.com/TheHuangHunYinZ">@TheHuangHunYinZ</a>
 <br><a href="https://x.com/TheHuangHunYinZ/status/2135080156498940058">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="therealzhigmi-236631"></a>
 <a href="https://x.com/therealzhigmi/status/2135042914598236631"><img src="https://pbs.twimg.com/amplify_video_thumb/2135039827384864768/img/u27nYJZtYGMtNs41.jpg" width="240" alt="怪奇假期"></a><br>
@@ -812,6 +821,8 @@ GPT-6.3 Astra 做的单 HTML 文件三维奇幻 RPG 第 13 版，没用游戏引
 <a href="https://x.com/FeiniaoL33">@FeiniaoL33</a>
 <br><a href="https://x.com/FeiniaoL33/status/2135683089854795979">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jinyang765764-636167"></a>
 <a href="https://x.com/jinyang765764/status/2135689401598636167"><img src="https://pbs.twimg.com/amplify_video_thumb/2135687970904760320/img/UBtnTWg5ooDJdfi3.jpg" width="240" alt="Meshy Agent + Astra 海滩寻宝 3D 小游戏"></a><br>
@@ -821,8 +832,6 @@ GPT-6.3 Astra 做的单 HTML 文件三维奇幻 RPG 第 13 版，没用游戏引
 <a href="https://x.com/jinyang765764">@jinyang765764</a>
 <br><a href="https://x.com/jinyang765764/status/2135689401598636167">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="question_false-188629"></a>
 <a href="https://x.com/question_false/status/2135551614329188629"><img src="https://pbs.twimg.com/amplify_video_thumb/2135550858616348672/img/Fg2yHetVgZ9B_LJM.jpg" width="240" alt="持续模式 JS 渲染 RPG 演示视频"></a><br>
@@ -841,6 +850,8 @@ GPT-6.3 Astra 做的单 HTML 文件三维奇幻 RPG 第 13 版，没用游戏引
 <a href="https://x.com/shahid_for_you">@shahid_for_you</a>
 <br><a href="https://x.com/shahid_for_you/status/2135432781371232721">原帖</a> · <a href="https://play.google.com/store/apps/details?id=com.nexumbyte.motorush">演示</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="carlos__li-362977"></a>
 <a href="https://x.com/Carlos__li/status/2135796427125362977"><img src="https://pbs.twimg.com/media/HaPfg13bYAAp4L_.jpg" width="240" alt="把单机 RTS 改造成多人联机 Mod 的开发实践"></a><br>
@@ -850,8 +861,6 @@ GPT-6.3 Astra 做的单 HTML 文件三维奇幻 RPG 第 13 版，没用游戏引
 <a href="https://x.com/Carlos__li">@Carlos__li</a>
 <br><a href="https://x.com/Carlos__li/status/2135796427125362977">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="dan_li_vibes-995520"></a>
 <a href="https://x.com/Dan_LI_Vibes/status/2135853248711995520"><img src="https://pbs.twimg.com/amplify_video_thumb/2135853151248932864/img/t4cbTRZOS9RYm3HX.jpg" width="240" alt="三小时打造的纸片骑士剑斗小游戏（Claude 对战 OpenAI）"></a><br>
@@ -870,6 +879,8 @@ GPT-6.3 Astra 做的单 HTML 文件三维奇幻 RPG 第 13 版，没用游戏引
 <a href="https://x.com/marinemaxim">@marinemaxim</a>
 <br><a href="https://x.com/marinemaxim/status/2135867542799634640">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="serbilas-782663"></a>
 <a href="https://x.com/serbilas/status/2135842772288782663"><img src="https://pbs.twimg.com/amplify_video_thumb/2135809779582779395/img/63Z-GDijesB7uYjb.jpg" width="240" alt="13 秒致敬经典 PC 游戏《盟军敢死队》预览短片"></a><br>
@@ -879,8 +890,6 @@ GPT-6.3 Astra 做的单 HTML 文件三维奇幻 RPG 第 13 版，没用游戏引
 <a href="https://x.com/serbilas">@serbilas</a>
 <br><a href="https://x.com/serbilas/status/2135842772288782663">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="abyssalld-718344"></a>
 <a href="https://x.com/abyssallD/status/2132866553783718344"><img src="https://pbs.twimg.com/amplify_video_thumb/2132833032969072640/img/sdcd3TCabacv3blk.jpg" width="240" alt="瓶中世界·日本：最后的灯塔"></a><br>
@@ -899,6 +908,8 @@ GPT-6.3 Astra 做的单 HTML 文件三维奇幻 RPG 第 13 版，没用游戏引
 <a href="https://x.com/axnAxenos">@axnAxenos</a>
 <br><a href="https://x.com/axnAxenos/status/2133255134490874095">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jinghengan-088799"></a>
 <a href="https://x.com/jinghengAn/status/2133010329475088799"><img src="https://pbs.twimg.com/media/HZn5iUNbQAA515S.jpg" width="240" alt="午夜公路上与五名对手的自行车竞速"></a><br>
@@ -908,8 +919,6 @@ GPT-6.3 Astra 做的单 HTML 文件三维奇幻 RPG 第 13 版，没用游戏引
 <a href="https://x.com/jinghengAn">@jinghengAn</a>
 <br><a href="https://x.com/jinghengAn/status/2133010329475088799">原帖</a> · <a href="https://nightline-zero-sprint.loyalball65.chatgpt.site">演示</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lgblissed-963263"></a>
 <a href="https://x.com/LGblissed/status/2132959893027963263"><img src="https://pbs.twimg.com/amplify_video_thumb/2132959684483059712/img/sCyskKZVy8E9Da3N.jpg" width="240" alt="AETHERA：第一轮开发的实机画面"></a><br>
@@ -928,6 +937,8 @@ AETHERA 第一轮开发的实机画面，用 GPT-6.3 Astra 持久模式制作。
 <a href="https://x.com/qaisertri">@qaisertri</a>
 <br><a href="https://x.com/qaisertri/status/2132966497073139813">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xgatiti-463966"></a>
 <a href="https://x.com/0xGatiti/status/2133367322509463966"><img src="https://pbs.twimg.com/amplify_video_thumb/2133348521763913728/img/57SDkaMGx2-V25Ka.jpg" width="240" alt="用一张图库照片做的开放世界海洋游戏"></a><br>
@@ -937,8 +948,6 @@ AETHERA 第一轮开发的实机画面，用 GPT-6.3 Astra 持久模式制作。
 <a href="https://x.com/0xGatiti">@0xGatiti</a>
 <br><a href="https://x.com/0xGatiti/status/2133367322509463966">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="_leonardoalves_-317294"></a>
 <a href="https://x.com/_LeonardoAlves_/status/2133358524491317294"><img src="https://pbs.twimg.com/media/HZs0biaWsAAjTJB.jpg" width="240" alt="开发中的恐龙危机风格银河恶魔城"></a><br>
@@ -957,6 +966,8 @@ AEROSTRIKE 是一款太空战斗游戏，有两架定制星际战机，用 GPT-6
 <a href="https://x.com/ada_oddbuilds">@ada_oddbuilds</a>
 <br><a href="https://x.com/ada_oddbuilds/status/2133661931798139010">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="alexmmmmichael-759123"></a>
 <a href="https://x.com/alexmmmmichael/status/2133713439436759123"><img src="https://pbs.twimg.com/amplify_video_thumb/2133711924902944768/img/mLuUSC6ZwSyoVJeX.jpg" width="240" alt="五台合体机甲"></a><br>
@@ -966,8 +977,6 @@ AEROSTRIKE 是一款太空战斗游戏，有两架定制星际战机，用 GPT-6
 <a href="https://x.com/alexmmmmichael">@alexmmmmichael</a>
 <br><a href="https://x.com/alexmmmmichael/status/2133713439436759123">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="citizenwarwick-093743"></a>
 <a href="https://x.com/CitizenWarwick/status/2133688426348093743"><img src="https://pbs.twimg.com/amplify_video_thumb/2133688146130829312/img/LgGnxOEtuWydlWWw.jpg" width="240" alt="《Sci-Fi Space Battle》0.4.0 开发预告"></a><br>
@@ -986,6 +995,8 @@ AEROSTRIKE 是一款太空战斗游戏，有两架定制星际战机，用 GPT-6
 <a href="https://x.com/Feifeiuo">@Feifeiuo</a>
 <br><a href="https://x.com/Feifeiuo/status/2133535076973785188">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="itsvariance-311723"></a>
 <a href="https://x.com/itsvariance/status/2133315500302311723"><img src="https://pbs.twimg.com/amplify_video_thumb/2133312782846349312/img/wItRBA2rGYuZ_mQz.jpg" width="240" alt="KRAMPUSNACHT：合作生存恐怖游戏"></a><br>
@@ -995,8 +1006,6 @@ KRAMPUSNACHT 是一款浏览器合作生存恐怖游戏，可单人或最多 3 �
 <a href="https://x.com/itsvariance">@itsvariance</a>
 <br><a href="https://x.com/itsvariance/status/2133315500302311723">原帖</a> · <a href="https://playkrampus.com">演示</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jdpeterson-333289"></a>
 <a href="https://x.com/jdpeterson/status/2133683049783333289"><img src="https://pbs.twimg.com/amplify_video_thumb/2133683005625712640/img/RjFrDvGUmFQaSLZF.jpg" width="240" alt="Kumite：武道馆风格格斗游戏"></a><br>
@@ -1015,6 +1024,8 @@ Kumite 是 DOS 格斗游戏 Budokan 的精神续作，用 Astra 6.3 制作，采
 <a href="https://x.com/MatthewVDev">@MatthewVDev</a>
 <br><a href="https://x.com/MatthewVDev/status/2133632069469421735">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="misztersoul-627427"></a>
 <a href="https://x.com/MiszterSoul/status/2133616140152627427"><img src="https://pbs.twimg.com/media/HZwgeNLWIAAYzCe.jpg" width="240" alt="BayHem 城市建设游戏"></a><br>
@@ -1024,8 +1035,6 @@ BayHem 是用 GPT-6.3 Astra 在 Codex 中制作的游戏，玩家以市长身份
 <a href="https://x.com/MiszterSoul">@MiszterSoul</a>
 <br><a href="https://x.com/MiszterSoul/status/2133616140152627427">原帖</a> · <a href="https://bayhem.top/">演示</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mrc_748-725292"></a>
 <a href="https://x.com/mrc_748/status/2133498354105725292"><img src="https://pbs.twimg.com/amplify_video_thumb/2133498140565090304/img/SLGBVUMwp6WpT2NN.jpg" width="240" alt="华沙上空的 F-35 飞行模拟"></a><br>
@@ -1044,6 +1053,8 @@ BayHem 是用 GPT-6.3 Astra 在 Codex 中制作的游戏，玩家以市长身份
 <a href="https://x.com/nitininit">@nitininit</a>
 <br><a href="https://x.com/nitininit/status/2133649671642096099">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="omedvibecodes-582085"></a>
 <a href="https://x.com/OmedVibeCodes/status/2133696966798582085"><img src="https://pbs.twimg.com/amplify_video_thumb/2133696598156660737/img/QUrB27PmplPIPQ6e.jpg" width="240" alt="制作中的恐怖 FPS"></a><br>
@@ -1053,8 +1064,6 @@ BayHem 是用 GPT-6.3 Astra 在 Codex 中制作的游戏，玩家以市长身份
 <a href="https://x.com/OmedVibeCodes">@OmedVibeCodes</a>
 <br><a href="https://x.com/OmedVibeCodes/status/2133696966798582085">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pajama_studio-426875"></a>
 <a href="https://x.com/pajama_studio/status/2133713043192426875"><img src="https://pbs.twimg.com/amplify_video_thumb/2133711782866817024/img/LGvoDgyMoKgpJNGL.jpg" width="240" alt="Storm Follower 武士动作游戏"></a><br>
@@ -1073,6 +1082,8 @@ Office Raid 是用 Astra 6.3 制作的免费合作游戏，办公室被老鼠占
 <a href="https://x.com/PlayInkRush">@PlayInkRush</a>
 <br><a href="https://x.com/PlayInkRush/status/2133620655342092646">原帖</a> · <a href="https://inkrush.fun">演示</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tempura0oc-945173"></a>
 <a href="https://x.com/tempura0oc/status/2133580476916945173"><img src="https://pbs.twimg.com/amplify_video_thumb/2133488874932273152/img/xlEIEJnup0yy73vO.jpg" width="240" alt="AMAYA：72 秒影片变成游戏"></a><br>
@@ -1082,8 +1093,6 @@ AMAYA 是一段 72 秒的实时 3D 影片，飞过黑洞进入雨夜市集，然
 <a href="https://x.com/tempura0oc">@tempura0oc</a>
 <br><a href="https://x.com/tempura0oc/status/2133580476916945173">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="thehourbrief-524907"></a>
 <a href="https://x.com/Thehourbrief/status/2133628743260524907"><img src="https://pbs.twimg.com/amplify_video_thumb/2133628537685106688/img/v-oblRV35QI9y3D5.jpg" width="240" alt="单个离线 HTML 文件里的 3D 跑酷游戏"></a><br>
@@ -1102,6 +1111,8 @@ Aether Vivus 是用 GPT-6.3 Astra 制作的谜题游戏，开局有 18 个琥珀
 <a href="https://x.com/0xAell">@0xAell</a>
 <br><a href="https://x.com/0xAell/status/2134048589294772586">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ash700461187134-134165"></a>
 <a href="https://x.com/Ash700461187134/status/2133807657375134165"><img src="https://pbs.twimg.com/media/HZzOuoDbUAA2IHw.jpg" width="240" alt="涩谷开放世界浏览器游戏"></a><br>
@@ -1111,8 +1122,6 @@ Aether Vivus 是用 GPT-6.3 Astra 制作的谜题游戏，开局有 18 个琥珀
 <a href="https://x.com/Ash700461187134">@Ash700461187134</a>
 <br><a href="https://x.com/Ash700461187134/status/2133807657375134165">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="bakurovyurii-487864"></a>
 <a href="https://x.com/BakurovYurii/status/2133730361578487864"><img src="https://pbs.twimg.com/amplify_video_thumb/2133730093746774016/img/Nn0PoUIZKKnGr9g4.jpg" width="240" alt="Lanternwake：灯塔救援游戏"></a><br>
@@ -1131,6 +1140,8 @@ Lanternwake 是一款浏览器游戏，玩家操控灯塔在 100 秒内救起 12
 <a href="https://x.com/byvellum">@byvellum</a>
 <br><a href="https://x.com/byvellum/status/2134052791073345733">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="followshalev-032723"></a>
 <a href="https://x.com/FollowShalev/status/2134045518024032723"><img src="https://pbs.twimg.com/amplify_video_thumb/2134045272523083777/img/VDhMmdo9-uYT97Y1.jpg" width="240" alt="云端耶路撒冷"></a><br>
@@ -1140,8 +1151,6 @@ Jerusalem Above the Clouds 用 GPT-6.3 Astra 制作，在日落时飞越漂浮�
 <a href="https://x.com/FollowShalev">@FollowShalev</a>
 <br><a href="https://x.com/FollowShalev/status/2134045518024032723">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kriskogergo-292546"></a>
 <a href="https://x.com/kriskogergo/status/2133933004221292546"><img src="https://pbs.twimg.com/amplify_video_thumb/2133932918217003008/img/4BhFZir0fr-TnY9a.jpg" width="240" alt="Adrift：鼓励放下手机的海盗游戏"></a><br>
@@ -1159,15 +1168,6 @@ Adrift 是一位电影人用 GPT-6.3 Astra 制作的海盗游戏，鼓励玩家�
 <sub>A small game about a Hyderabad junction, made with GPT-6.3 Astra in Hyperagent, where you pair opposite roads and clear a red lane before it honks.</sub><br>
 <a href="https://x.com/LakshOnline">@LakshOnline</a>
 <br><a href="https://x.com/LakshOnline/status/2133880688256680016">原帖</a> · <a href="https://directingbusiness.in/traffic-cop-game/">演示</a> · 2026-12-18
-</td>
-<td width="33%" valign="top">
-<a id="melanepro-599024"></a>
-<a href="https://x.com/MelanePro/status/2133888581332599024"><img src="https://pbs.twimg.com/amplify_video_thumb/2133888407046615040/img/QZrHX8F9R9Mn6xHo.jpg" width="240" alt="Space Jump：浏览器高空跳伞"></a><br>
-<b><a href="https://x.com/MelanePro/status/2133888581332599024">Space Jump：浏览器高空跳伞</a></b><br>
-Space Jump 是用 GPT-6.3 Astra 和 Google Maps 制作的浏览器游戏，灵感来自 Red Bull Stratos，从 40 公里高空跳下，通过本地语音 AI 与休斯顿通话，并尝试落在家附近。<br>
-<sub>Space Jump, a browser game built with GPT-6.3 Astra and Google Maps, inspired by Red Bull Stratos, where you jump from 40 km, talk to Houston via local voice AI and try to land ne…</sub><br>
-<a href="https://x.com/MelanePro">@MelanePro</a>
-<br><a href="https://x.com/MelanePro/status/2133888581332599024">原帖</a> · 2026-12-18
 </td>
 </tr>
 </table>

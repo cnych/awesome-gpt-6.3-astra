@@ -182,7 +182,7 @@ A 14-second design from one prompt in the motion_so harness; the author says Ast
 
 ### Games
 
-Games and other playable pieces. Showing 9 of 867.
+Games and other playable pieces. Showing 9 of 868.
 
 <table>
 <tr>
@@ -275,7 +275,7 @@ A Three.js game in which pirate ships trade cannon fire, built from a one-line r
 </tr>
 </table>
 
-[All 867](works/games.md)
+[All 868](works/games.md)
 
 <a id="3d-webgl"></a>
 

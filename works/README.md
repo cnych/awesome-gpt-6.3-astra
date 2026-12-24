@@ -3,7 +3,7 @@
 [README](../README.md)
 
 - [Websites & UI](websites-ui.md) (135, 2 pages)
-- [Games](games.md) (867, 8 pages)
+- [Games](games.md) (868, 8 pages)
 - [3D & WebGL](3d-webgl.md) (878, 8 pages)
 - [Animation & Video](animation-video.md) (1297, 11 pages)
 - [Data viz](dataviz.md) (28)
