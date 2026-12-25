@@ -4,7 +4,7 @@
 
 同一任务、多个模型的对照。
 
-共 603 条。本页 120 条。
+共 629 条。本页 120 条。
 
 1 / 6 · [下一页](comparisons-2.zh-CN.md) · [English](comparisons.md)
 
@@ -1025,6 +1025,17 @@ GPT-6.3 Astra 和 Claude Opus 5.6 用同一提示词做巨型发光水母上的�
 <br><a href="https://x.com/pradeepXkapoor/status/2131883041786409423">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="BR4ted-124903"></a>
+<a href="https://x.com/BR4ted/status/2135765715538124903"><img src="https://pbs.twimg.com/amplify_video_thumb/2135764903915073536/img/LpGFxqAl1p2Nlsv1.jpg" width="240" alt="用 Fwog 头像重做 Inner Child"></a><br>
+<b><a href="https://x.com/BR4ted/status/2135765715538124903">用 Fwog 头像重做 Inner Child</a></b><br>
+将收藏的 deekaymotion 作品，与作者用 ChatGPT Astra 6.3、以自己的 Fwog 头像生成的 Inner Child 版本并置对比。<br>
+<sub>A side-by-side of collected deekaymotion art against a version of Inner Child that the author generated with ChatGPT Astra 6.3 using their own Fwog profile picture.</sub><br>
+<a href="https://x.com/BR4ted">@BR4ted</a>
+<br><a href="https://x.com/BR4ted/status/2135765715538124903">原帖</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="vikktorrrre-013699"></a>
 <a href="https://x.com/vikktorrrre/status/2135358567465013699"><img src="https://pbs.twimg.com/amplify_video_thumb/2135147642653216768/img/K1mv_53L8f-FHS6A.jpg" width="240" alt="三个模型的 UI 设计"></a><br>
 <b><a href="https://x.com/vikktorrrre/status/2135358567465013699">三个模型的 UI 设计</a></b><br>
@@ -1033,8 +1044,6 @@ Fable 5.2、GPT-6.3 Astra 和 Opus 5.6 用同一提示词分别用纯代码做 U
 <a href="https://x.com/vikktorrrre">@vikktorrrre</a>
 <br><a href="https://x.com/vikktorrrre/status/2135358567465013699">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vib3coded-986729"></a>
 <p><em>无静帧预览</em></p>
@@ -1053,6 +1062,8 @@ Fable 5.2、GPT-6.3 Astra 和 Opus 5.6 用同一提示词分别用纯代码做 U
 <a href="https://x.com/AYi_AInotes">@AYi_AInotes</a>
 <br><a href="https://x.com/AYi_AInotes/status/2132071512983384521">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="noclipepe-204886"></a>
 <a href="https://x.com/noclipepe/status/2130749005462204886"><img src="https://pbs.twimg.com/amplify_video_thumb/2130748859865329664/img/WHlunoB4kwUFIuDZ.jpg" width="240" alt="柠檬里的水上乐园：Astra 对比 Opus"></a><br>
@@ -1063,8 +1074,6 @@ Fable 5.2、GPT-6.3 Astra 和 Opus 5.6 用同一提示词分别用纯代码做 U
 <br><a href="https://x.com/noclipepe/status/2130749005462204886">原帖</a> · 2026-12-09
 <details><summary>提示词</summary><p>slice a lemon open and reveal a miniature water park inside, with tiny people riding the slides.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="n1njacodex-814263"></a>
 <p><em>无静帧预览</em></p>
@@ -1083,6 +1092,8 @@ Fable 5.2、GPT-6.3 Astra 和 Opus 5.6 用同一提示词分别用纯代码做 U
 <a href="https://x.com/zuvexxx">@zuvexxx</a>
 <br><a href="https://x.com/zuvexxx/status/2130339384364876007">原帖</a> · 2026-12-08
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="n1njacodex-539864"></a>
 <a href="https://x.com/N1njaCodex/status/2131097449972539864"><img src="https://pbs.twimg.com/amplify_video_thumb/2131097378304208896/img/BWlPn_pzcSVeUhnr.jpg" width="240" alt="对比 Claude Opus 5.6 的测试"></a><br>
@@ -1092,8 +1103,6 @@ Fable 5.2、GPT-6.3 Astra 和 Opus 5.6 用同一提示词分别用纯代码做 U
 <a href="https://x.com/N1njaCodex">@N1njaCodex</a>
 <br><a href="https://x.com/N1njaCodex/status/2131097449972539864">原帖</a> · 2026-12-10
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="roundtablespace-572549"></a>
 <a href="https://x.com/RoundtableSpace/status/2135650365890572549"><img src="https://pbs.twimg.com/amplify_video_thumb/2135571029745340416/img/lWklSX_8L1ud1NdV.jpg" width="240" alt="4 张静图纯代码转电影：Astra 对比 Opus 5.6"></a><br>
@@ -1112,6 +1121,8 @@ Fable 5.2、GPT-6.3 Astra 和 Opus 5.6 用同一提示词分别用纯代码做 U
 <a href="https://x.com/RezAIT00">@RezAIT00</a>
 <br><a href="https://x.com/RezAIT00/status/2131368810745655561">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="independenteco-081238"></a>
 <a href="https://x.com/IndependentEco/status/2131485588503081238"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484728502910976/img/Z0-DrdwzKgS8hOVn.jpg" width="240" alt="限时任务：Astra 对比 Fable 5.2"></a><br>
@@ -1121,8 +1132,6 @@ Fable 5.2、GPT-6.3 Astra 和 Opus 5.6 用同一提示词分别用纯代码做 U
 <a href="https://x.com/IndependentEco">@IndependentEco</a>
 <br><a href="https://x.com/IndependentEco/status/2131485588503081238">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kurodatech-764708"></a>
 <a href="https://x.com/KurodaTech/status/2134593827352764708"><img src="https://pbs.twimg.com/amplify_video_thumb/2134592995723038720/img/huto_tU6OI46urIx.jpg" width="240" alt="体素星球：Astra High 对 Muse Glimmer"></a><br>
@@ -1141,6 +1150,8 @@ Fable 5.2、GPT-6.3 Astra 和 Opus 5.6 用同一提示词分别用纯代码做 U
 <a href="https://x.com/vib3coded">@vib3coded</a>
 <br><a href="https://x.com/vib3coded/status/2130349898570826036">原帖</a> · 2026-12-08
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kulichrs-956039"></a>
 <a href="https://x.com/kulichRS/status/2135717067084956039"><img src="https://pbs.twimg.com/amplify_video_thumb/2135717020012343296/img/9pHczAsbUYa1Yuw_.jpg" width="240" alt="维也纳一镜到底：Fable 5.2 对比 GPT-6.3 Astra"></a><br>
@@ -1150,8 +1161,6 @@ Fable 5.2、GPT-6.3 Astra 和 Opus 5.6 用同一提示词分别用纯代码做 U
 <a href="https://x.com/kulichRS">@kulichRS</a>
 <br><a href="https://x.com/kulichRS/status/2135717067084956039">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-2129305583815729182"></a>
 <p><em>无静帧预览</em></p>
@@ -1169,15 +1178,6 @@ Fable 5.2、GPT-6.3 Astra 和 Opus 5.6 用同一提示词分别用纯代码做 U
 <sub>Same task, a supercar driving through a lit tunnel; Opus 5.6 (routed) cost $17.33 and took 1h13m, GPT-6.3 Astra (routed) $14.33 and 26 minutes, both on XHigh.</sub><br>
 <a href="https://x.com/pr0mptcat">@pr0mptcat</a>
 <br><a href="https://x.com/pr0mptcat/status/2130421837179806111">原帖</a> · 2026-12-08
-</td>
-<td width="33%" valign="top">
-<a id="envoldev-877938"></a>
-<a href="https://x.com/EnvolDev/status/2134410330956877938"><img src="https://pbs.twimg.com/amplify_video_thumb/2134410268889509888/img/4QesCWX_ELHtqOjb.jpg" width="240" alt="空中花园：Astra、Fable 与 Opus"></a><br>
-<b><a href="https://x.com/EnvolDev/status/2134410330956877938">空中花园：Astra、Fable 与 Opus</a></b><br>
-同一段空中花园提示，一次出图，只用代码。作者列出 GPT-6.3 Astra 花费 10.22 美元、54 分钟，Fable 5.2 花费 171.79 美元，Opus 5.5 花费 103.19 美元，并说 Fable 和 Opus 还拿到了三张参考图。<br>
-<sub>Same Hanging Gardens prompt, one shot, code only. The author lists GPT-6.3 Astra at $10.22 and 54 minutes, Fable 5.2 at $171.79, and Opus 5.5 at $103.19, and says Fable and Opus a…</sub><br>
-<a href="https://x.com/EnvolDev">@EnvolDev</a>
-<br><a href="https://x.com/EnvolDev/status/2134410330956877938">原帖</a> · 2026-12-19
 </td>
 </tr>
 </table>
