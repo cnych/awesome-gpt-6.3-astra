@@ -386,7 +386,7 @@ SUNBEARER 是一部 66 秒动画短片，用 Astra 6.3 在 Unreal Engine 5.7 中
 作者看过别人的鸟类作品后，在青岛海边拍了 10 秒海鸥，并用 GPT 6.3 Astra 做了自己的版本。画一条线，鸟会落上去。<br>
 <sub>After seeing another person's bird piece, the author filmed 10 seconds of seagulls on the Qingdao coast and made their own version with GPT 6.3 Astra. Draw a line and the birds la…</sub><br>
 <a href="https://x.com/Adragon021">@Adragon021</a>
-<br><a href="https://x.com/Adragon021/status/2134331518684422330">原帖</a> · <a href="https://birds-coast-v6.boxybug8.chatgpt.site">演示</a> · 2026-12-19
+<br><a href="https://x.com/Adragon021/status/2134331518684422330">原帖</a> · 2026-12-19
 </td>
 </tr>
 <tr>

@@ -11,6 +11,15 @@ The same task across more than one model.
 <table>
 <tr>
 <td width="33%" valign="top">
+<a id="mohamedlarjx-256199"></a>
+<a href="https://x.com/mohamedlarjx/status/2135741085188256199"><img src="https://pbs.twimg.com/amplify_video_thumb/2135740745873080320/img/j8ERHE1Bdax1VxtR.jpg" width="240" alt="15s code-only 3D film: Opus 5.6 vs Opus 5.5 vs Astra"></a><br>
+<b><a href="https://x.com/mohamedlarjx/status/2135741085188256199">15s code-only 3D film: Opus 5.6 vs Opus 5.5 vs Astra</a></b><br>
+A same-prompt comparison of Opus 5.6, Opus 5.5, and GPT-6.3 Astra creating a 15-second 3D film purely with code, logging time and spend.<br>
+<sub>记录耗时与花费，用同一提示词对比 Opus 5.6、Opus 5.5 与 GPT-6.3 Astra 纯代码制作 15 秒 3D 短片。</sub><br>
+<a href="https://x.com/mohamedlarjx">@mohamedlarjx</a>
+<br><a href="https://x.com/mohamedlarjx/status/2135741085188256199">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="niaoshubaba-037569"></a>
 <a href="https://x.com/Niaoshubaba/status/2135737424945037569"><img src="https://pbs.twimg.com/amplify_video_thumb/2135735497574289408/img/Dm5PmZv_2ysWMEVW.jpg" width="240" alt="Three 3D challenges: DeepSeek 1214 vs GPT-6.3 Astra"></a><br>
 <b><a href="https://x.com/Niaoshubaba/status/2135737424945037569">Three 3D challenges: DeepSeek 1214 vs GPT-6.3 Astra</a></b><br>
@@ -28,6 +37,8 @@ A side-by-side pure-code 10-second video comparison of Claude Opus 5.6 and GPT-6
 <a href="https://x.com/octopusaia">@octopusaia</a>
 <br><a href="https://x.com/octopusaia/status/2135597745557971318">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="prateek_koxy-670253"></a>
 <a href="https://x.com/prateek_koxy/status/2135684502005670253"><img src="https://pbs.twimg.com/amplify_video_thumb/2135683080618983424/img/eSgmi3TZ4l5_n8Gi.jpg" width="240" alt="5 visual challenges: Opus 5.6 vs GPT-6.3 Astra"></a><br>
@@ -37,8 +48,6 @@ A blind five-challenge visual comparison between Claude Opus 5.6 and GPT-6.3 Ast
 <a href="https://x.com/prateek_koxy">@prateek_koxy</a>
 <br><a href="https://x.com/prateek_koxy/status/2135684502005670253">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="prismwise_x-044913"></a>
 <a href="https://x.com/prismwise_x/status/2135737601722044913"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135737578007519232/pu/img/6vhuK4Uy0iEJvc8-.jpg" width="240" alt="3-prompt one-shot test: Opus 5.6 vs GPT-6.3 Astra"></a><br>
@@ -57,6 +66,8 @@ A comparison showing a promo video originally created with GPT-6.3 Astra alongsi
 <a href="https://x.com/RaplsWorks">@RaplsWorks</a>
 <br><a href="https://x.com/RaplsWorks/status/2135710949583819241">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tomtechai-816807"></a>
 <a href="https://x.com/TomTechAI/status/2135660672851816807"><img src="https://pbs.twimg.com/amplify_video_thumb/2135659377315254272/img/tLieBglvn68LtJQB.jpg" width="240" alt="Tokyo rainy night 3D driving game: Astra vs Opus 5.6"></a><br>
@@ -66,8 +77,6 @@ A same-prompt comparison of GPT-6.3 Astra and Claude Opus 5.6 building a 3D rain
 <a href="https://x.com/TomTechAI">@TomTechAI</a>
 <br><a href="https://x.com/TomTechAI/status/2135660672851816807">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vital1y__-788832"></a>
 <a href="https://x.com/vital1y__/status/2135590975250788832"><img src="https://pbs.twimg.com/amplify_video_thumb/2135480077106196480/img/N_fzaxUG5vGJdNvN.jpg" width="240" alt="Same-prompt realism comparison: Astra vs Opus 5.6"></a><br>
@@ -86,6 +95,8 @@ A one-try comparison of Claude Opus 5.6 and GPT-6.3 Astra generating a 20-second
 <a href="https://x.com/Wayjetaiall">@Wayjetaiall</a>
 <br><a href="https://x.com/Wayjetaiall/status/2135676790471282810">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="xfengii-393063"></a>
 <a href="https://x.com/xfengii/status/2135650451450393063"><img src="https://pbs.twimg.com/amplify_video_thumb/2135643345204776960/img/_lyajL1jL5GhicE3.jpg" width="240" alt="Late-night police station pure-code short: Opus vs Astra"></a><br>
@@ -95,8 +106,6 @@ A pure-code video and audio comparison of Claude Opus 5.6 and GPT-6.3 Astra anim
 <a href="https://x.com/xfengii">@xfengii</a>
 <br><a href="https://x.com/xfengii/status/2135650451450393063">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xever4k-280469"></a>
 <a href="https://x.com/0xEver4k/status/2135789369533280469"><img src="https://pbs.twimg.com/amplify_video_thumb/2135789272560996352/img/O6FJWXrxX3MPDube.jpg" width="240" alt="Blender Christmas snow globe: Opus 5.6 vs Astra vs Gemini Neon"></a><br>
@@ -115,6 +124,8 @@ A blind same-prompt website design comparison asking viewers to distinguish betw
 <a href="https://x.com/adityagoswami">@adityagoswami</a>
 <br><a href="https://x.com/adityagoswami/status/2135873568621646331">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="alvinguagua-818586"></a>
 <a href="https://x.com/alvinguagua/status/2136029479973818586"><img src="https://pbs.twimg.com/amplify_video_thumb/2136029330136514560/img/qJ0h1mMFE-esI4SR.jpg" width="240" alt="A 3D snowball fort duel between two models"></a><br>
@@ -124,8 +135,6 @@ Gemini 4 Neon and GPT-6.3 Astra each built the same snow wall and then fought a 
 <a href="https://x.com/alvinguagua">@alvinguagua</a>
 <br><a href="https://x.com/alvinguagua/status/2136029479973818586">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="d18real-423459"></a>
 <a href="https://x.com/D18Real/status/2135856117729423459"><img src="https://pbs.twimg.com/amplify_video_thumb/2135856033582948353/img/yUC2BIXPJ67Z7IWX.jpg" width="240" alt="3D SpaceX rocket challenge: GPT-6.3 Astra vs Opus 5.6"></a><br>
@@ -145,6 +154,8 @@ Claude Opus 5.6 and GPT-6.3 Astra each drew and animated a thirsty crow in pure 
 <br><a href="https://x.com/dao_leno/status/2135976598264570285">Post</a> · 2026-12-24
 <details><summary>Prompt</summary><p>thirsty, gives up, sees a pebble, changes its mind. Each one drew and animated it with pure code in about 10 minutes.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dean_deploy-382045"></a>
 <a href="https://x.com/Dean_Deploy/status/2135816460052382045"><img src="https://pbs.twimg.com/amplify_video_thumb/2135799757645721600/img/T3GPNF7dqnsexig3.jpg" width="240" alt="5-minute one-shot game: Kimi K3.2 Flash vs GPT-6.3 Astra"></a><br>
@@ -154,8 +165,6 @@ A one-attempt, zero-fix comparison of Kimi K3.2 Flash (~5 min) and GPT-6.3 Astra
 <a href="https://x.com/Dean_Deploy">@Dean_Deploy</a>
 <br><a href="https://x.com/Dean_Deploy/status/2135816460052382045">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="devhe4d-755534"></a>
 <a href="https://x.com/devhe4d/status/2135795621537755534"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135795600247377920/pu/img/gPZgrl6LCCo_AdJR.jpg" width="240" alt="Recursive train-in-a-snow-globe loop: Opus 5.6 vs Astra"></a><br>
@@ -173,15 +182,6 @@ A same-prompt comparison measuring token usage and animation quality between Cla
 <sub>用同一提示词实测对比 Claude Opus 5.6（消耗 1,358.6 万 Token）与 GPT-6.3 Astra（345 万 Token）的动画表现。</sub><br>
 <a href="https://x.com/Easonyan80">@Easonyan80</a>
 <br><a href="https://x.com/Easonyan80/status/2135787041220919486">Post</a> · 2026-12-24
-</td>
-<td width="33%" valign="top">
-<a id="filicroval-285501"></a>
-<a href="https://x.com/filicroval/status/2135846393105285501"><img src="https://pbs.twimg.com/amplify_video_thumb/2135846148766072832/img/QKSggq5Qz6_hrhkn.jpg" width="240" alt="Levi Versus Zeke Recreated in Code"></a><br>
-<b><a href="https://x.com/filicroval/status/2135846393105285501">Levi Versus Zeke Recreated in Code</a></b><br>
-An Attack on Titan recreation of Levi versus Zeke made entirely through code with Astra 6.3, covering 3,700 frames with no image or video generation.<br>
-<sub>用 Astra 6.3 纯代码重现《进击的巨人》中利威尔对战吉克，共 3700 帧，未使用图像或视频生成。</sub><br>
-<a href="https://x.com/filicroval">@filicroval</a>
-<br><a href="https://x.com/filicroval/status/2135846393105285501">Post</a> · 2026-12-24
 </td>
 </tr>
 <tr>

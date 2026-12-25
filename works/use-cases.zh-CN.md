@@ -548,8 +548,8 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a id="AI__Brain-196915"></a>
 <a href="https://x.com/AI__Brain/status/2136112040213196915"><img src="https://pbs.twimg.com/amplify_video_thumb/2136111736956530688/img/wcKbgszNq-6cEXo5.jpg" width="240" alt="Opus 与 Astra 交易台"></a><br>
 <b><a href="https://x.com/AI__Brain/status/2136112040213196915">Opus 与 Astra 交易台</a></b><br>
-一套自动交易台：Opus 5.6 综合五项市场信号给出判断，Astra 6.3 必须复核后才入场，作者称首晚从 3140 美元做到 5962 美元。<br>
-<sub>An automated trading desk in which Opus 5.6 scores five market signals and Astra 6.3 must cross-check before entry, with a claimed first night from $3,140 to $5,962.</sub><br>
+一套自动交易台：Opus 5.6 综合订单流、波动、订单簿、巨鲸动向和资金费率给出判断，Astra 6.3 必须复核后才入场。<br>
+<sub>An automated trading desk in which Opus 5.6 scores order flow, volatility, the order book, whale moves, and funding, and Astra 6.3 must cross-check before entry.</sub><br>
 <a href="https://x.com/AI__Brain">@AI__Brain</a>
 <br><a href="https://x.com/AI__Brain/status/2136112040213196915">原帖</a> · 2026-12-24
 </td>

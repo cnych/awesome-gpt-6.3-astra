@@ -11,6 +11,24 @@
 <table>
 <tr>
 <td width="33%" valign="top">
+<a id="densitylucky-832345"></a>
+<a href="https://x.com/Densitylucky/status/2132020808440832345"><img src="https://pbs.twimg.com/amplify_video_thumb/2131933820328738817/img/n543BNQa6PFFFHuI.jpg" width="240" alt="Astra 6.3 对 Gemini 4 的擂台一战"></a><br>
+<b><a href="https://x.com/Densitylucky/status/2132020808440832345">Astra 6.3 对 Gemini 4 的擂台一战</a></b><br>
+一段 50 秒的擂台对比，作者说 Astra 在第 04 号擂台守住了位置，对手是 Gemini 4 Carbon 和 Neon。<br>
+<sub>A 50-second showdown in which the author says Astra holds its place in round 04 against Gemini 4 Carbon and Neon.</sub><br>
+<a href="https://x.com/Densitylucky">@Densitylucky</a>
+<br><a href="https://x.com/Densitylucky/status/2132020808440832345">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="benjamindekr-947521"></a>
+<a href="https://x.com/BenjaminDEKR/status/2135147014341947521"><img src="https://pbs.twimg.com/media/HaGQ1EuWQAANTgP.jpg" width="240" alt="角色建模：Astra 与 Opus 5.6"></a><br>
+<b><a href="https://x.com/BenjaminDEKR/status/2135147014341947521">角色建模：Astra 与 Opus 5.6</a></b><br>
+GPT-6.3 Astra 和 Claude Opus 5.6 根据同一参考图在 Blender 里为同一角色建模，第一轮。<br>
+<sub>GPT-6.3 Astra and Claude Opus 5.6 model the same character in Blender from the same reference, first round.</sub><br>
+<a href="https://x.com/BenjaminDEKR">@BenjaminDEKR</a>
+<br><a href="https://x.com/BenjaminDEKR/status/2135147014341947521">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="nehulbuilds-788192"></a>
 <a href="https://x.com/nehulbuilds/status/2135670397651788192"><img src="https://pbs.twimg.com/media/HaNs3_RbcAAhg6V.jpg" width="240" alt="手绘音乐播放器草图转应用：Astra 对比 Opus"></a><br>
 <b><a href="https://x.com/nehulbuilds/status/2135670397651788192">手绘音乐播放器草图转应用：Astra 对比 Opus</a></b><br>
@@ -19,6 +37,8 @@
 <a href="https://x.com/nehulbuilds">@nehulbuilds</a>
 <br><a href="https://x.com/nehulbuilds/status/2135670397651788192">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="srikanthvaluri-544092"></a>
 <a href="https://x.com/srikanthvaluri/status/2135620020105544092"><img src="https://pbs.twimg.com/amplify_video_thumb/2135619826651656192/img/LYiCccL0sJ-6UN6R.jpg" width="240" alt="奔跑狮子动画三模型对比"></a><br>
@@ -37,8 +57,6 @@
 <a href="https://x.com/0htrynix">@0htrynix</a>
 <br><a href="https://x.com/0htrynix/status/2135767608733352166">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aster-x0-843851"></a>
 <a href="https://x.com/Aster_x0/status/2129563448249843851"><img src="https://pbs.twimg.com/amplify_video_thumb/2129563324589248512/img/XqZS-haReaANXUGp.jpg" width="240" alt="按六视图蓝图在 Blender 里建的汽车"></a><br>
@@ -48,6 +66,8 @@
 <a href="https://x.com/Aster_x0">@Aster_x0</a>
 <br><a href="https://x.com/Aster_x0/status/2129563448249843851">原帖</a> · 2026-12-06
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="laotangmeigu-062602"></a>
 <a href="https://x.com/laotangmeigu/status/2129393428329062602"><img src="https://pbs.twimg.com/amplify_video_thumb/2129243475044622336/img/wzUqDw5OIUK9QoRc.jpg" width="240" alt="灰度测试：6.3 对比 6.2"></a><br>
@@ -66,8 +86,6 @@
 <a href="https://x.com/Dredd0x">@Dredd0x</a>
 <br><a href="https://x.com/Dredd0x/status/2130324953262391608">原帖</a> · 2026-12-08
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="catchainji-781455"></a>
 <a href="https://x.com/CATCHAINJI/status/2131502600528781455"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502564751331328/img/AwiOl3OJPQyV12Vn.jpg" width="240" alt="同一参考视频：Astra 对比 Opus 5.5"></a><br>
@@ -77,6 +95,8 @@
 <a href="https://x.com/CATCHAINJI">@CATCHAINJI</a>
 <br><a href="https://x.com/CATCHAINJI/status/2131502600528781455">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lateascent-689315"></a>
 <a href="https://x.com/lateascent/status/2131493576546689315"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493509555216384/img/DH-EELGAGVy3zObe.jpg" width="240" alt="同一提示词：6.2 对比 6.3 Astra"></a><br>
@@ -96,8 +116,6 @@
 <br><a href="https://x.com/Andrei_9527/status/2131599932671025377">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>生成html，内容是svg绘制 deepseek 大肥鱼骑自行车2D动画，不用进行测试</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="coco-not-01-462221"></a>
 <a href="https://x.com/coco_not_01/status/2131609060688462221"><img src="https://pbs.twimg.com/amplify_video_thumb/2131608941272383488/img/LoA9-nzku1Cikj8n.jpg" width="240" alt="Sonnet-next 与 Astra Max 复刻推文"></a><br>
@@ -107,6 +125,8 @@
 <a href="https://x.com/coco_not_01">@coco_not_01</a>
 <br><a href="https://x.com/coco_not_01/status/2131609060688462221">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cryptowithoro-112813"></a>
 <a href="https://x.com/cryptowithORO/status/2131641238269112813"><img src="https://pbs.twimg.com/amplify_video_thumb/2131641198469324800/img/gL1OFkBLXB5uw0Vt.jpg" width="240" alt="同一提示词：Astra 7 分钟，Fable 2 小时"></a><br>
@@ -125,8 +145,6 @@
 <a href="https://x.com/digmygem_cn">@digmygem_cn</a>
 <br><a href="https://x.com/digmygem_cn/status/2131617541982417079">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="meishengsimon-906950"></a>
 <a href="https://x.com/meishengsimon/status/2131705625960906950"><img src="https://pbs.twimg.com/amplify_video_thumb/2131687238220320768/img/N5YzrUtPGigFkJOB.jpg" width="240" alt="雨夜便利店测试：Astra 对比 Opus 5.5"></a><br>
@@ -136,6 +154,8 @@
 <a href="https://x.com/meishengsimon">@meishengsimon</a>
 <br><a href="https://x.com/meishengsimon/status/2131705625960906950">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tecstoic-309997"></a>
 <a href="https://x.com/tecstoic/status/2131597187935309997"><img src="https://pbs.twimg.com/amplify_video_thumb/2131595984992079872/img/dWeaJoPK9nyJPDyl.jpg" width="240" alt="两个模型各自想象身体与超能力"></a><br>
@@ -154,8 +174,6 @@ GPT-6.3 Astra 和 Claude Opus 5.5 用同一条提示词，在 Three.js 中各自
 <a href="https://x.com/keydol123">@keydol123</a>
 <br><a href="https://x.com/keydol123/status/2134217743725363329">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jaydendavisnc-637231"></a>
 <a href="https://x.com/JaydenDavisNC/status/2135571747424637231"><img src="https://pbs.twimg.com/media/HaMSn0-WoAAUh7E.jpg" width="240" alt="风格化冲浪游戏：Astra 对比 Opus 5.6"></a><br>
@@ -165,6 +183,8 @@ GPT-6.3 Astra 和 Claude Opus 5.5 用同一条提示词，在 Three.js 中各自
 <a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a>
 <br><a href="https://x.com/JaydenDavisNC/status/2135571747424637231">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="leraviole_-548766"></a>
 <a href="https://x.com/LeRaviole_/status/2135720038187548766"><img src="https://pbs.twimg.com/amplify_video_thumb/2135719196164071424/img/g68G2jNIMCydNI-9.jpg" width="240" alt="浏览器 3D 机器人与机械表：Opus 5.6 对比 Astra"></a><br>
@@ -183,8 +203,6 @@ GPT-6.3 Astra 与 Claude Opus 5.6 用同一参考的 20 秒对比；作者说耗
 <a href="https://x.com/maindrovex">@maindrovex</a>
 <br><a href="https://x.com/maindrovex/status/2129612401385304323">原帖</a> · 2026-12-06
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="guochen622-050031"></a>
 <a href="https://x.com/guochen622/status/2130429212138050031"><img src="https://pbs.twimg.com/amplify_video_thumb/2130176692933255168/img/6kZrTxG1c7Sn2yeU.jpg" width="240" alt="同题三方对比：Astra、Opus 5.6、Krypton"></a><br>
@@ -194,6 +212,8 @@ GPT-6.3 Astra 与 Claude Opus 5.6 用同一参考的 20 秒对比；作者说耗
 <a href="https://x.com/guochen622">@guochen622</a>
 <br><a href="https://x.com/guochen622/status/2130429212138050031">原帖</a> · 2026-12-08
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="athensxbt-891809"></a>
 <a href="https://x.com/athensxbt/status/2130742302758891809"><img src="https://pbs.twimg.com/amplify_video_thumb/2130741865905377280/img/nP3Q_TFH1PWpytJG.jpg" width="240" alt="照片转 3D：Astra、Opus 5.6、Neon 4"></a><br>
@@ -214,8 +234,6 @@ GPT-6.3 Astra 与 Claude Opus 5.6 用同一参考的 20 秒对比；作者说耗
 <br><a href="https://x.com/0xOrionVega/status/2131532906812334262">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>给我个惊喜</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="finiyang-585500"></a>
 <a href="https://x.com/FiniYang/status/2131455847901585500"><img src="https://pbs.twimg.com/amplify_video_thumb/2131454238203260928/img/t3ovqnviDNedWoaY.jpg" width="240" alt="发布前贴出的三个对比演示"></a><br>
@@ -225,6 +243,8 @@ GPT-6.3 Astra 与 Claude Opus 5.6 用同一参考的 20 秒对比；作者说耗
 <a href="https://x.com/FiniYang">@FiniYang</a>
 <br><a href="https://x.com/FiniYang/status/2131455847901585500">原帖</a> · <a href="https://cute.finiyang.com/">演示</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="densitylucky-233883"></a>
 <a href="https://x.com/Densitylucky/status/2131569731484233883"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503944757293056/img/29QSpCeaQiHVI8nD.jpg" width="240" alt="海底大教堂：6.3 对比 6.2"></a><br>
@@ -243,8 +263,6 @@ GPT-6.3 Astra 与 Claude Opus 5.6 用同一参考的 20 秒对比；作者说耗
 <a href="https://x.com/tianren">@tianren</a>
 <br><a href="https://x.com/tianren/status/2131554486267126240">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="genex4every-283768"></a>
 <a href="https://x.com/GEneX4everY/status/2132045360923283768"><img src="https://pbs.twimg.com/amplify_video_thumb/2132028387514531840/img/NYWl_tkQWkqq1zUu.jpg" width="240" alt="六个模型的骑车鹈鹕 SVG 对比"></a><br>
@@ -255,6 +273,8 @@ GPT-6.3 Astra 与 Claude Opus 5.6 用同一参考的 20 秒对比；作者说耗
 <br><a href="https://x.com/GEneX4everY/status/2132045360923283768">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>Generate an SVG of a pelican riding a bicycle</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="leo114119-968857"></a>
 <a href="https://x.com/leo114119/status/2135227579908968857"><img src="https://pbs.twimg.com/amplify_video_thumb/2135220782859206656/img/SOxN4AGMRLJU6W1g.jpg" width="240" alt="雨夜便利店：Opus 5.6 与 Astra"></a><br>
@@ -273,8 +293,6 @@ Claude Opus 5.6 和 GPT-6.3 Astra 分别生成雨夜的三维便利店。<br>
 <a href="https://x.com/0htrynix">@0htrynix</a>
 <br><a href="https://x.com/0htrynix/status/2135531702659293268">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xthugger444-387718"></a>
 <a href="https://x.com/0xthugger444/status/2135749913560387718"><img src="https://pbs.twimg.com/amplify_video_thumb/2135749693560766464/img/NvqpcTCj-aY2IIbd.jpg" width="240" alt="东京街头赛车游戏三模型风格对比"></a><br>
@@ -284,6 +302,8 @@ Claude Opus 5.6 和 GPT-6.3 Astra 分别生成雨夜的三维便利店。<br>
 <a href="https://x.com/0xthugger444">@0xthugger444</a>
 <br><a href="https://x.com/0xthugger444/status/2135749913560387718">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="solidniyai-334167"></a>
 <a href="https://x.com/SolidniyAI/status/2135431127221334167"><img src="https://pbs.twimg.com/amplify_video_thumb/2135430980777263105/img/E-agdlj2Ap42PP9V.jpg" width="240" alt="15 秒电影感动画"></a><br>
@@ -302,8 +322,6 @@ GPT-6.3 Astra 和 Claude Opus 5.6 Extra 用同一提示词分别从零编写一�
 <a href="https://x.com/0xjakke">@0xjakke</a>
 <br><a href="https://x.com/0xjakke/status/2135769634183823725">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Kayode01_-325827"></a>
 <a href="https://x.com/Kayode01_/status/2136152426059325827"><img src="https://pbs.twimg.com/amplify_video_thumb/2136049781877170176/img/hge5UJlniUyasMYf.jpg" width="240" alt="四个模型用三维 JavaScript 做拉各斯丹福车"></a><br>
@@ -313,6 +331,8 @@ GPT-6.3 Astra 和 Claude Opus 5.6 Extra 用同一提示词分别从零编写一�
 <a href="https://x.com/Kayode01_">@Kayode01_</a>
 <br><a href="https://x.com/Kayode01_/status/2136152426059325827">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jessie19-0509-388136"></a>
 <a href="https://x.com/Jessie19_0509/status/2130952217616388136"><img src="https://pbs.twimg.com/amplify_video_thumb/2130948110704934912/img/zu0OkvUT5NOSnrR6.jpg" width="240" alt="外星人下飞船：Astra 对比 Krypton"></a><br>
@@ -331,8 +351,6 @@ GPT-6.3 Astra 和 Claude Opus 5.6 Extra 用同一提示词分别从零编写一�
 <a href="https://x.com/0xYash_Jain">@0xYash_Jain</a>
 <br><a href="https://x.com/0xYash_Jain/status/2131500624139506118">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="alphabatcher-760256"></a>
 <a href="https://x.com/alphabatcher/status/2131297944032760256"><img src="https://pbs.twimg.com/amplify_video_thumb/2131102885236690944/img/DqUgQhzIOXbsDwYa.jpg" width="240" alt="直升机风暴场景：Astra 对比 Opus 5.6"></a><br>
@@ -342,6 +360,8 @@ GPT-6.3 Astra 和 Claude Opus 5.6 Extra 用同一提示词分别从零编写一�
 <a href="https://x.com/alphabatcher">@alphabatcher</a>
 <br><a href="https://x.com/alphabatcher/status/2131297944032760256">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jackson77li-318448"></a>
 <a href="https://x.com/Jackson77li/status/2131537871035318448"><img src="https://pbs.twimg.com/amplify_video_thumb/2131537049543143425/img/ocUOWFRCHj_Z8Py9.jpg" width="240" alt="雨夜便利店：Astra 对比 Fable 5.2"></a><br>
@@ -360,8 +380,6 @@ GPT-6.3 Astra 和 Claude Opus 5.6 Extra 用同一提示词分别从零编写一�
 <a href="https://x.com/lawery_rolin">@lawery_rolin</a>
 <br><a href="https://x.com/lawery_rolin/status/2131486330072809839">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="super-nius-456082"></a>
 <a href="https://x.com/Super_Nius/status/2131498388080456082"><img src="https://pbs.twimg.com/amplify_video_thumb/2131498348255518720/img/Alon0alAHsHxDkf0.jpg" width="240" alt="雨夜便利店：Astra 对比 Opus 5.5"></a><br>
@@ -371,6 +389,8 @@ GPT-6.3 Astra 和 Claude Opus 5.6 Extra 用同一提示词分别从零编写一�
 <a href="https://x.com/Super_Nius">@Super_Nius</a>
 <br><a href="https://x.com/Super_Nius/status/2131498388080456082">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="vasilievich-206546"></a>
 <a href="https://x.com/_Vasilievich_/status/2131362110689206546"><img src="https://pbs.twimg.com/amplify_video_thumb/2131352347829846016/img/1YGTI5tmRn8Zq6aa.jpg" width="240" alt="法拉利 458：Astra、Neon 4、Opus 5.6"></a><br>
@@ -389,8 +409,6 @@ GPT-6.3 Astra 和 Claude Opus 5.6 Extra 用同一提示词分别从零编写一�
 <a href="https://x.com/_Vasilievich_">@_Vasilievich_</a>
 <br><a href="https://x.com/_Vasilievich_/status/2131519646998446335">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="axndy-439868"></a>
 <a href="https://x.com/axndy__/status/2131549502469439868"><img src="https://pbs.twimg.com/amplify_video_thumb/2131548518900813824/img/SBxYnSBevj7EWWfB.jpg" width="240" alt="霓虹夜城翼装飞行游戏对比 Fable 5.2"></a><br>
@@ -401,6 +419,8 @@ GPT-6.3 Astra 和 Claude Opus 5.6 Extra 用同一提示词分别从零编写一�
 <br><a href="https://x.com/axndy__/status/2131549502469439868">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>make an extremely impressive 3D wingsuit game, flying through a neon city at night. go all out.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="meishengsimon-278811"></a>
 <a href="https://x.com/meishengsimon/status/2131630127637278811"><img src="https://pbs.twimg.com/amplify_video_thumb/2131612779668979712/img/XFQpRSeBdHrBOJAt.jpg" width="240" alt="鹈鹕测试：Astra 对比 Opus 5.5"></a><br>
@@ -419,8 +439,6 @@ GPT-6.3 Astra 和 Claude Opus 5.6 Extra 用同一提示词分别从零编写一�
 <a href="https://x.com/UFO2002616">@UFO2002616</a>
 <br><a href="https://x.com/UFO2002616/status/2131677425298002130">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="athensxbt-846475"></a>
 <a href="https://x.com/athensxbt/status/2132106393951846475"><img src="https://pbs.twimg.com/amplify_video_thumb/2132106288167333889/img/FE_Q2WSQcCmEIamZ.jpg" width="240" alt="滑雪者逃雪崩：Astra 对比 Opus 5.6"></a><br>
@@ -431,6 +449,8 @@ GPT-6.3 Astra 和 Claude Opus 5.6 Extra 用同一提示词分别从零编写一�
 <br><a href="https://x.com/athensxbt/status/2132106393951846475">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>a snowboarder drops out of a helicopter and outruns an avalanche into a village at night. three.js, 16 seconds</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="simworld-ai-578093"></a>
 <a href="https://x.com/simworld_ai/status/2131915818296578093"><img src="https://pbs.twimg.com/amplify_video_thumb/2131915452184223744/img/EVbtq5cjEChOUs6_.jpg" width="240" alt="Astra 登上 Code4Scene 榜首"></a><br>
@@ -449,8 +469,6 @@ GPT-6.3 Astra 和 Claude Opus 5.6 Extra 用同一提示词分别从零编写一�
 <a href="https://x.com/geklopyx">@geklopyx</a>
 <br><a href="https://x.com/geklopyx/status/2133340532206145914">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="keydol123-338716"></a>
 <a href="https://x.com/keydol123/status/2134714408941338716"><img src="https://pbs.twimg.com/amplify_video_thumb/2134714106477228033/img/rK9u8xupX52m8T-B.jpg" width="240" alt="掌心里的飞船：Astra 对 Opus"></a><br>
@@ -460,6 +478,8 @@ GPT-6.3 Astra 和 Claude Opus 5.5 都开 High，拿到同一段 42 秒 Three.js 
 <a href="https://x.com/keydol123">@keydol123</a>
 <br><a href="https://x.com/keydol123/status/2134714408941338716">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="max7dev-325030"></a>
 <a href="https://x.com/max7dev/status/2135380139760325030"><img src="https://pbs.twimg.com/amplify_video_thumb/2135310582869868545/img/lYZPA3laqFiENpyW.jpg" width="240" alt="做了两次的 GTA 6 场景"></a><br>
@@ -478,8 +498,6 @@ Opus 5.6 和 GPT-6.3 Astra 用同一提示词在 Three.js 里做巨大的哈尔�
 <a href="https://x.com/0xJeyx">@0xJeyx</a>
 <br><a href="https://x.com/0xJeyx/status/2135473008592732438">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xClaudAI-919194"></a>
 <a href="https://x.com/0xClaudAI/status/2135777017953919194"><img src="https://pbs.twimg.com/amplify_video_thumb/2135776872881393664/img/VZ8Y_OrZOhYYhDIM.jpg" width="240" alt="Opus 5.6 与 GPT-6.3 Astra 同题做武士游戏"></a><br>
@@ -489,6 +507,8 @@ Opus 5.6 和 GPT-6.3 Astra 用同一提示词在 Three.js 里做巨大的哈尔�
 <a href="https://x.com/0xClaudAI">@0xClaudAI</a>
 <br><a href="https://x.com/0xClaudAI/status/2135777017953919194">原帖</a> · <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">演示</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ai_screening-891890"></a>
 <a href="https://x.com/AI_Screening/status/2135782016792891890"><img src="https://pbs.twimg.com/amplify_video_thumb/2135781963512606721/img/QZDmR5kSvT1llFSb.jpg" width="240" alt="Blender 3D 场景对比：GPT-6.3 Astra 对比 Opus 5.6"></a><br>
@@ -507,8 +527,6 @@ Opus 5.6 和 GPT-6.3 Astra 用同一提示词在 Three.js 里做巨大的哈尔�
 <a href="https://x.com/byshindo">@byshindo</a>
 <br><a href="https://x.com/byshindo/status/2135840694342475941">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="wade1on-955655"></a>
 <a href="https://x.com/wade1on/status/2135788871614955655"><img src="https://pbs.twimg.com/amplify_video_thumb/2135788622364188673/img/pfgQH4wwkfSXRRZD.jpg" width="240" alt="盲写零调试 Three.js 猫拆圣诞树三模型对比"></a><br>
@@ -518,6 +536,8 @@ Opus 5.6 和 GPT-6.3 Astra 用同一提示词在 Three.js 里做巨大的哈尔�
 <a href="https://x.com/wade1on">@wade1on</a>
 <br><a href="https://x.com/wade1on/status/2135788871614955655">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="venmilxbt-525401"></a>
 <a href="https://x.com/venmilxbt/status/2129574470918525401"><img src="https://pbs.twimg.com/amplify_video_thumb/2129571692884152320/img/nyTJfZ4uc61tsrzV.jpg" width="240" alt="2 美元做出的宝箱对比"></a><br>
@@ -537,8 +557,6 @@ Opus 5.6 和 GPT-6.3 Astra 用同一提示词在 Three.js 里做巨大的哈尔�
 <br><a href="https://x.com/Dredd0x/status/2129953873376997501">原帖</a> · 2026-12-07
 <details><summary>提示词</summary><p>Now make him his beloved.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="benlinbaofu-000321"></a>
 <a href="https://x.com/benlinbaofu/status/2130623743794000321"><img src="https://pbs.twimg.com/amplify_video_thumb/2130608397062193153/img/JtaRhLk4v0j5AG-3.jpg" width="240" alt="与 Claude Sonnet 5.6 对照的 10 秒片段"></a><br>
@@ -548,6 +566,8 @@ Opus 5.6 和 GPT-6.3 Astra 用同一提示词在 Three.js 里做巨大的哈尔�
 <a href="https://x.com/benlinbaofu">@benlinbaofu</a>
 <br><a href="https://x.com/benlinbaofu/status/2130623743794000321">原帖</a> · 2026-12-09
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="codewithrehan-469069"></a>
 <a href="https://x.com/codewithrehan/status/2135289706208469069"><img src="https://pbs.twimg.com/media/HaISO1CbQAA9Bkt.jpg" width="240" alt="并排速度测试：Astra 与 Opus 5.6"></a><br>
@@ -566,8 +586,6 @@ GPT-6.3 Astra 和 Claude Opus 5.6 分别用 Three.js 做逼真的午夜赛车游
 <a href="https://x.com/keydol123">@keydol123</a>
 <br><a href="https://x.com/keydol123/status/2135443850067906619">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rahmanbarik-036835"></a>
 <a href="https://x.com/Rahmanbarik/status/2135759840228036835"><img src="https://pbs.twimg.com/amplify_video_thumb/2135742375154860032/img/nGaByNuN0hd3gE5-.jpg" width="240" alt="多回合视觉挑战对比：Opus 5.6 对比 Astra"></a><br>
@@ -577,6 +595,8 @@ GPT-6.3 Astra 和 Claude Opus 5.6 分别用 Three.js 做逼真的午夜赛车游
 <a href="https://x.com/Rahmanbarik">@Rahmanbarik</a>
 <br><a href="https://x.com/Rahmanbarik/status/2135759840228036835">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jony_palino-431958"></a>
 <a href="https://x.com/jony_palino/status/2135842825988431958"><img src="https://pbs.twimg.com/amplify_video_thumb/2135842502754045952/img/4Zx4VvoSnog8cfkX.jpg" width="240" alt="2D 猎豹冲刺脊柱动态动画四模型对比"></a><br>
@@ -595,8 +615,6 @@ Sonnet 5.6 与 Astra 6.3 各自依据参考画面，用 Three.js 重建 SpaceX �
 <a href="https://x.com/thehypedotnews">@thehypedotnews</a>
 <br><a href="https://x.com/thehypedotnews/status/2135840834540929296">原帖</a> · <a href="https://thehype.news/calendar/releases">演示</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="emberxbt-892408"></a>
 <a href="https://x.com/Emberxbt/status/2129948412325892408"><img src="https://pbs.twimg.com/amplify_video_thumb/2129943989696753664/img/fGq-MrXQ8HQIY7rd.jpg" width="240" alt="与 Opus 5.6 对比的黏土雷神雕塑"></a><br>
@@ -606,6 +624,8 @@ Sonnet 5.6 与 Astra 6.3 各自依据参考画面，用 Three.js 重建 SpaceX �
 <a href="https://x.com/Emberxbt">@Emberxbt</a>
 <br><a href="https://x.com/Emberxbt/status/2129948412325892408">原帖</a> · 2026-12-07
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ethanm876-908079"></a>
 <a href="https://x.com/Ethanm876/status/2130330579807908079"><img src="https://pbs.twimg.com/amplify_video_thumb/2130330447930691584/img/alY0fVEKPQ1mhjDv.jpg" width="240" alt="照着照片建巨石阵：对比 Opus 5.6"></a><br>
@@ -626,8 +646,6 @@ Sonnet 5.6 与 Astra 6.3 各自依据参考画面，用 Three.js 重建 SpaceX �
 <br><a href="https://x.com/0xzeiv/status/2130703459213074839">原帖</a> · 2026-12-09
 <details><summary>提示词</summary><p>make them in 3D</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="haruk9an-157585"></a>
 <a href="https://x.com/Haruk9an/status/2131459691553157585"><img src="https://pbs.twimg.com/amplify_video_thumb/2131458294153633792/img/r3IbPATeT8pa59lJ.jpg" width="240" alt="Astra 与 Fable 5.2 的短对比"></a><br>
@@ -637,6 +655,8 @@ Astra 与 Fable 5.2 的 16 秒对比，帖子只是感叹，没说明任务。<b
 <a href="https://x.com/Haruk9an">@Haruk9an</a>
 <br><a href="https://x.com/Haruk9an/status/2131459691553157585">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mklapperen-712699"></a>
 <a href="https://x.com/mKLAPPEREN_/status/2131495466319712699"><img src="https://pbs.twimg.com/amplify_video_thumb/2131495270965760000/img/Wb_q5eTspSU0rPQV.jpg" width="240" alt="泥地机器人障碍赛：6.3 对比 6.2 Astra"></a><br>
@@ -655,8 +675,6 @@ Astra 与 Fable 5.2 的 16 秒对比，帖子只是感叹，没说明任务。<b
 <a href="https://x.com/meishengsimon">@meishengsimon</a>
 <br><a href="https://x.com/meishengsimon/status/2131690538395123882">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="harisanthosh9-193153"></a>
 <a href="https://x.com/harisanthosh9/status/2135718112746193153"><img src="https://pbs.twimg.com/amplify_video_thumb/2135718093234253824/img/mYdoeuwo9z7FW-TR.jpg" width="240" alt="单文件 HTML 赛博朋克弹球：Opus 5.6 对比 Astra"></a><br>
@@ -667,6 +685,8 @@ Astra 与 Fable 5.2 的 16 秒对比，帖子只是感叹，没说明任务。<b
 <br><a href="https://x.com/harisanthosh9/status/2135718112746193153">原帖</a> · 2026-12-23
 <details><summary>提示词</summary><p>build a playable neon cyberpunk pinball game in a single HTML file.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xMitto-078365"></a>
 <a href="https://x.com/0xMitto/status/2135872430250078365"><img src="https://pbs.twimg.com/amplify_video_thumb/2135872350276984832/img/5c8CCJUYlk2KL-Vh.jpg" width="240" alt="水母与发光团块的同提示对比"></a><br>
@@ -686,8 +706,6 @@ Astra 与 Fable 5.2 的 16 秒对比，帖子只是感叹，没说明任务。<b
 <br><a href="https://x.com/ulviyes/status/2135786262707712412">原帖</a> · 2026-12-24
 <details><summary>提示词</summary><p>Create a cozy 3D game with a Japanese village, a sunset, and realistic water reflections.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xtanlang-804130"></a>
 <a href="https://x.com/0xTanlang/status/2129476268827804130"><img src="https://pbs.twimg.com/amplify_video_thumb/2129475982189015040/img/0KucAF-hZcFdvAQr.jpg" width="240" alt="海难视频：6.3 对比作者自己的 6.2 版"></a><br>
@@ -697,6 +715,8 @@ Astra 与 Fable 5.2 的 16 秒对比，帖子只是感叹，没说明任务。<b
 <a href="https://x.com/0xTanlang">@0xTanlang</a>
 <br><a href="https://x.com/0xTanlang/status/2129476268827804130">原帖</a> · 2026-12-06
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lomdaso-195040"></a>
 <a href="https://x.com/lomdaso/status/2129665857475195040"><img src="https://pbs.twimg.com/amplify_video_thumb/2129628278541393920/img/y24lo36nXFgog0Zb.jpg" width="240" alt="红热球对九件圣诞物，对比 Opus 5.6"></a><br>
@@ -715,8 +735,6 @@ Astra 与 Fable 5.2 的 16 秒对比，帖子只是感叹，没说明任务。<b
 <a href="https://x.com/lomdaso">@lomdaso</a>
 <br><a href="https://x.com/lomdaso/status/2129555085763981735">原帖</a> · 2026-12-06
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aster-x0-647287"></a>
 <a href="https://x.com/Aster_x0/status/2129903813255647287"><img src="https://pbs.twimg.com/amplify_video_thumb/2129903747501322240/img/mMPZn0mTBsbWZJ2q.jpg" width="240" alt="与 Opus 5.6 同题对比"></a><br>
@@ -726,6 +744,8 @@ Astra 与 Fable 5.2 的 16 秒对比，帖子只是感叹，没说明任务。<b
 <a href="https://x.com/Aster_x0">@Aster_x0</a>
 <br><a href="https://x.com/Aster_x0/status/2129903813255647287">原帖</a> · 2026-12-07
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aimorebou-720304"></a>
 <a href="https://x.com/aimorebou/status/2131114694039720304"><img src="https://pbs.twimg.com/amplify_video_thumb/2131114577152602113/img/9wJT9XZ3u7w2byat.jpg" width="240" alt="对写实的两种理解：对比 Claude Opus 5.6"></a><br>
@@ -744,8 +764,6 @@ Astra 与 Fable 5.2 的 16 秒对比，帖子只是感叹，没说明任务。<b
 <a href="https://x.com/SamgreyAi">@SamgreyAi</a>
 <br><a href="https://x.com/SamgreyAi/status/2131098250274824204">原帖</a> · 2026-12-10
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xandriy_l-601330"></a>
 <a href="https://x.com/0xAndriy_L/status/2135642618612601330"><img src="https://pbs.twimg.com/amplify_video_thumb/2135642597909573632/img/6wLR3hwCLtsEDEHc.jpg" width="240" alt="宇宙太空场景对比：Astra 对比 Opus 5.6"></a><br>
@@ -755,6 +773,8 @@ Astra 与 Fable 5.2 的 16 秒对比，帖子只是感叹，没说明任务。<b
 <a href="https://x.com/0xAndriy_L">@0xAndriy_L</a>
 <br><a href="https://x.com/0xAndriy_L/status/2135642618612601330">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="Kappaemmedev-564591"></a>
 <a href="https://x.com/Kappaemmedev/status/2135758033573564591"><img src="https://pbs.twimg.com/amplify_video_thumb/2135757935594668032/img/WLR68vxeWtC-n6e0.jpg" width="240" alt="Astra 6.3 与 Opus 5.6 的三维 Doom 对比"></a><br>
@@ -773,8 +793,6 @@ Astra 与 Fable 5.2 的 16 秒对比，帖子只是感叹，没说明任务。<b
 <a href="https://x.com/Allin1828">@Allin1828</a>
 <br><a href="https://x.com/Allin1828/status/2135617901512012134">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="duoyun_77-207743"></a>
 <a href="https://x.com/duoyun_77/status/2135590187942207743"><img src="https://pbs.twimg.com/amplify_video_thumb/2135361713343975424/img/eJ87cim-neQ_ErLe.jpg" width="240" alt="Three.js 地震逃生游戏：Opus 5.6 对比 Astra"></a><br>
@@ -784,6 +802,8 @@ Astra 与 Fable 5.2 的 16 秒对比，帖子只是感叹，没说明任务。<b
 <a href="https://x.com/duoyun_77">@duoyun_77</a>
 <br><a href="https://x.com/duoyun_77/status/2135590187942207743">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="renderxbt-809946"></a>
 <a href="https://x.com/renderxbt/status/2136099411423809946"><img src="https://pbs.twimg.com/amplify_video_thumb/2136099273758453760/img/sdvZ9QO1Nox4DB40.jpg" width="240" alt="兰博基尼逃离火山"></a><br>
@@ -803,8 +823,6 @@ Opus 5.6 与 GPT-6.3 Astra 各自用 Three.js 和 Tripo 三维模型做兰博基
 <br><a href="https://x.com/lomdaso/status/2129597557265367326">原帖</a> · 2026-12-06
 <details><summary>提示词</summary><p>build the Eiffel Tower from one photo</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="venmilxbt-916723"></a>
 <a href="https://x.com/venmilxbt/status/2129944059472916723"><img src="https://pbs.twimg.com/amplify_video_thumb/2129943914761383936/img/BcTQ1ft-d7JzOemu.jpg" width="240" alt="做一个多纳泰罗：2.40 美元对 26.10 美元"></a><br>
@@ -814,6 +832,8 @@ Opus 5.6 与 GPT-6.3 Astra 各自用 Three.js 和 Tripo 三维模型做兰博基
 <a href="https://x.com/venmilxbt">@venmilxbt</a>
 <br><a href="https://x.com/venmilxbt/status/2129944059472916723">原帖</a> · 2026-12-07
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="low-perplexity-165443"></a>
 <a href="https://x.com/low_perplexity/status/2130616712303165443"><img src="https://pbs.twimg.com/amplify_video_thumb/2130616661887561728/img/UufcHdVHmoYcs8Xh.jpg" width="240" alt="Astra 用 Opus 5.6 的代码赛跑"></a><br>
@@ -832,8 +852,6 @@ Opus 5.6 与 GPT-6.3 Astra 各自用 Three.js 和 Tripo 三维模型做兰博基
 <a href="https://x.com/low_perplexity">@low_perplexity</a>
 <br><a href="https://x.com/low_perplexity/status/2130721729953570968">原帖</a> · 2026-12-09
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="akira-papa-it-642739"></a>
 <a href="https://x.com/akira_papa_IT/status/2131508518771642739"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508419190480896/img/VmAZAQf9d7U9o9e1.jpg" width="240" alt="30 秒的自我介绍视频"></a><br>
@@ -843,6 +861,8 @@ Opus 5.6 与 GPT-6.3 Astra 各自用 Three.js 和 Tripo 三维模型做兰博基
 <a href="https://x.com/akira_papa_IT">@akira_papa_IT</a>
 <br><a href="https://x.com/akira_papa_IT/status/2131508518771642739">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="every-320674"></a>
 <a href="https://x.com/every/status/2131498531668320674"><img src="https://pbs.twimg.com/amplify_video_thumb/2131498509568483328/img/pxojLqxmTTBev1zT.jpg" width="240" alt="幼儿游戏室照片做成的游戏对比"></a><br>
@@ -861,8 +881,6 @@ Opus 5.6 与 GPT-6.3 Astra 各自用 Three.js 和 Tripo 三维模型做兰博基
 <a href="https://x.com/Lumesssss">@Lumesssss</a>
 <br><a href="https://x.com/Lumesssss/status/2131509225251799446">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="make-claude-899409"></a>
 <a href="https://x.com/make_claude/status/2131392748896899409"><img src="https://pbs.twimg.com/amplify_video_thumb/2131391572058984448/img/9DTXr8J6nZw-0ZSB.jpg" width="240" alt="费用与耗时：Astra 对比 Opus 5.6"></a><br>
@@ -872,6 +890,8 @@ Opus 5.6 与 GPT-6.3 Astra 各自用 Three.js 和 Tripo 三维模型做兰博基
 <a href="https://x.com/make_claude">@make_claude</a>
 <br><a href="https://x.com/make_claude/status/2131392748896899409">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="meent0-906652"></a>
 <a href="https://x.com/meent0/status/2135017573594906652"><img src="https://pbs.twimg.com/amplify_video_thumb/2135015879859445760/img/VIyvaj3sXQWctngC.jpg" width="240" alt="北极探险家：Blender 与 Three.js 对比"></a><br>
@@ -890,8 +910,6 @@ Opus 5.6 与 GPT-6.3 Astra 各自用 Three.js 和 Tripo 三维模型做兰博基
 <a href="https://x.com/beyondwudan">@beyondwudan</a>
 <br><a href="https://x.com/beyondwudan/status/2135529574255726924">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="itnavi2022-255416"></a>
 <a href="https://x.com/itnavi2022/status/2135711061907255416"><img src="https://pbs.twimg.com/media/HaORuJoaAAAU9S3.jpg" width="240" alt="文字海报平面设计对比：Opus 5.6 对比 Astra"></a><br>
@@ -902,6 +920,8 @@ Opus 5.6 与 GPT-6.3 Astra 各自用 Three.js 和 Tripo 三维模型做兰博基
 <br><a href="https://x.com/itnavi2022/status/2135711061907255416">原帖</a> · 2026-12-23
 <details><summary>提示词</summary><p>文字入りのかっこいいデザインで、GPT-6.3 Astraの文字入りポスターを描いて</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rom1trs-181610"></a>
 <a href="https://x.com/rom1trs/status/2135737754252181610"><img src="https://pbs.twimg.com/amplify_video_thumb/2135737486521344000/img/QFjT-5eI1t6NGGGB.jpg" width="240" alt="商品图纯代码生成广告片：Opus 5.6 对比 Astra"></a><br>
@@ -920,8 +940,6 @@ Opus 5.6 与 GPT-6.3 Astra 各自用 Three.js 和 Tripo 三维模型做兰博基
 <a href="https://x.com/ulviyes">@ulviyes</a>
 <br><a href="https://x.com/ulviyes/status/2135740935971779022">原帖</a> · <a href="https://youtu.be/RExTWzQVtQ0">演示</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hypeorhelp-533446"></a>
 <a href="https://x.com/hypeorhelp/status/2135834287039533446"><img src="https://pbs.twimg.com/amplify_video_thumb/2135832094852911104/img/GiOraOUxWvdYWCXL.jpg" width="240" alt="单文件 HTML 暴风雪蒸汽火车三模型盲测对比"></a><br>
@@ -931,6 +949,8 @@ Opus 5.6 与 GPT-6.3 Astra 各自用 Three.js 和 Tripo 三维模型做兰博基
 <a href="https://x.com/hypeorhelp">@hypeorhelp</a>
 <br><a href="https://x.com/hypeorhelp/status/2135834287039533446">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zdz4vr-944300"></a>
 <a href="https://x.com/zdz4vr/status/2129236243531944300"><img src="https://pbs.twimg.com/amplify_video_thumb/2129232547402186752/img/pUWPVv7lp_oiTT2J.jpg" width="240" alt="三方对比：6.2 Astra 与 Fable 5.2"></a><br>
@@ -949,8 +969,6 @@ Opus 5.6 与 GPT-6.3 Astra 各自用 Three.js 和 Tripo 三维模型做兰博基
 <a href="https://x.com/xluchuan">@xluchuan</a>
 <br><a href="https://x.com/xluchuan/status/2129458336324296733">原帖</a> · 2026-12-06
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="dredd0x-340259"></a>
 <a href="https://x.com/Dredd0x/status/2129900765888340259"><img src="https://pbs.twimg.com/amplify_video_thumb/2129900714877231104/img/Vyik8ahPT5ZKLwUX.jpg" width="240" alt="书籍插画转 3D：对比 Opus 5.6"></a><br>
@@ -960,6 +978,8 @@ Opus 5.6 与 GPT-6.3 Astra 各自用 Three.js 和 Tripo 三维模型做兰博基
 <a href="https://x.com/Dredd0x">@Dredd0x</a>
 <br><a href="https://x.com/Dredd0x/status/2129900765888340259">原帖</a> · 2026-12-07
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="venmilxbt-043982"></a>
 <a href="https://x.com/venmilxbt/status/2130029830658043982"><img src="https://pbs.twimg.com/amplify_video_thumb/2129989818746654721/img/g9_ObfaXwiYv_d14.jpg" width="240" alt="与 Opus 5.6 对比的石像雕刻"></a><br>
@@ -978,8 +998,6 @@ Opus 5.6 与 GPT-6.3 Astra 各自用 Three.js 和 Tripo 三维模型做兰博基
 <a href="https://x.com/mijesk">@mijesk</a>
 <br><a href="https://x.com/mijesk/status/2130360798597829039">原帖</a> · 2026-12-08
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sjparthi93-908380"></a>
 <a href="https://x.com/sjparthi93/status/2130418088692908380"><img src="https://pbs.twimg.com/amplify_video_thumb/2130418061165678592/img/9IRdRI8Xu3HKPpvi.jpg" width="240" alt="骑自行车的鹈鹕对比 Sonnet 5.6"></a><br>
@@ -989,6 +1007,8 @@ Opus 5.6 与 GPT-6.3 Astra 各自用 Three.js 和 Tripo 三维模型做兰博基
 <a href="https://x.com/sjparthi93">@sjparthi93</a>
 <br><a href="https://x.com/sjparthi93/status/2130418088692908380">原帖</a> · 2026-12-08
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dredd0x-212844"></a>
 <a href="https://x.com/Dredd0x/status/2130666342500212844"><img src="https://pbs.twimg.com/amplify_video_thumb/2130666275869495296/img/P2oymNiaNqLBhHwp.jpg" width="240" alt="照着照片从零搭建：对比 Opus 5.6（测试 4）"></a><br>
@@ -1008,8 +1028,6 @@ Opus 5.6 与 GPT-6.3 Astra 各自用 Three.js 和 Tripo 三维模型做兰博基
 <a href="https://x.com/levifizg">@levifizg</a>
 <br><a href="https://x.com/levifizg/status/2131101665784688857">原帖</a> · 2026-12-10
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lateowl-866147"></a>
 <a href="https://x.com/lateowl_/status/2131398047535866147"><img src="https://pbs.twimg.com/amplify_video_thumb/2131397892833263616/img/VDzCONr8xmm14lZh.jpg" width="240" alt="发光灯笼：Astra 对比 Opus 5.6"></a><br>
@@ -1019,6 +1037,8 @@ Opus 5.6 与 GPT-6.3 Astra 各自用 Three.js 和 Tripo 三维模型做兰博基
 <a href="https://x.com/lateowl_">@lateowl_</a>
 <br><a href="https://x.com/lateowl_/status/2131398047535866147">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mklapperen-070753"></a>
 <a href="https://x.com/mKLAPPEREN_/status/2131484352169070753"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484261119037440/img/kMJeHMDUgQUO7WPx.jpg" width="240" alt="雨中赛车冲线：6.3 对比 6.2 Astra Ultra"></a><br>
@@ -1037,8 +1057,6 @@ Opus 5.6 与 GPT-6.3 Astra 各自用 Three.js 和 Tripo 三维模型做兰博基
 <a href="https://x.com/EnvolDev">@EnvolDev</a>
 <br><a href="https://x.com/EnvolDev/status/2134788657492144450">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="meent0-156331"></a>
 <a href="https://x.com/meent0/status/2135390642851156331"><img src="https://pbs.twimg.com/amplify_video_thumb/2135390283072249856/img/z9SZV-_umi3gb588.jpg" width="240" alt="切水果游戏：Astra 与 Opus 5.6"></a><br>
@@ -1048,6 +1066,8 @@ GPT-6.3 Astra 和 Claude Opus 5.6 用同一提示词分别在一个 HTML 文件�
 <a href="https://x.com/meent0">@meent0</a>
 <br><a href="https://x.com/meent0/status/2135390642851156331">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nemorexyz-363564"></a>
 <a href="https://x.com/nemorexyz/status/2135337297780363564"><img src="https://pbs.twimg.com/amplify_video_thumb/2135336982972657664/img/3HVykJ7l12iS5IFb.jpg" width="240" alt="云中鲸鱼：Opus 5.6 与 Astra"></a><br>
@@ -1066,8 +1086,6 @@ Claude Opus 5.6 和 GPT-6.3 Astra 用同一提示词分别做日出时鲸鱼飞�
 <a href="https://x.com/Outsiderssw">@Outsiderssw</a>
 <br><a href="https://x.com/Outsiderssw/status/2135319073907232833">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="konoha_peace-897379"></a>
 <a href="https://x.com/konoha_peace/status/2135700564352897379"><img src="https://pbs.twimg.com/amplify_video_thumb/2135700250430226432/img/5hd05TbNIWAscxDe.jpg" width="240" alt="画面配乐全代码 30 秒圣诞短片：Astra 对比 Opus"></a><br>
@@ -1077,6 +1095,8 @@ Claude Opus 5.6 和 GPT-6.3 Astra 用同一提示词分别做日出时鲸鱼飞�
 <a href="https://x.com/konoha_peace">@konoha_peace</a>
 <br><a href="https://x.com/konoha_peace/status/2135700564352897379">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nor_r_i-618185"></a>
 <a href="https://x.com/Nor_r_i/status/2135762661526618185"><img src="https://pbs.twimg.com/amplify_video_thumb/2135762176396660736/img/P5iqm4RMjokt3k_0.jpg" width="240" alt="霓虹夜城驾驶场景对比：GPT Ada 对比 GPT-6.3 Astra"></a><br>
@@ -1095,8 +1115,6 @@ Claude Opus 5.6 和 GPT-6.3 Astra 用同一提示词分别做日出时鲸鱼飞�
 <a href="https://x.com/beyondwudan">@beyondwudan</a>
 <br><a href="https://x.com/beyondwudan/status/2135849802936320446">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="betaer-524740"></a>
 <a href="https://x.com/Betaer/status/2130128983765524740"><img src="https://pbs.twimg.com/amplify_video_thumb/2130127749603786752/img/-oENImlfGFS5ZmFN.jpg" width="240" alt="同一任务：Astra 对比 Fable 5.2"></a><br>
@@ -1106,6 +1124,8 @@ Claude Opus 5.6 和 GPT-6.3 Astra 用同一提示词分别做日出时鲸鱼飞�
 <a href="https://x.com/Betaer">@Betaer</a>
 <br><a href="https://x.com/Betaer/status/2130128983765524740">原帖</a> · 2026-12-08
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xkair0s-875064"></a>
 <a href="https://x.com/0xkair0s/status/2130640830666875064"><img src="https://pbs.twimg.com/amplify_video_thumb/2130640513254453248/img/MafUV7LyDWb34HMc.jpg" width="240" alt="六个方块搭出的大金字塔对比"></a><br>
@@ -1124,8 +1144,6 @@ Claude Opus 5.6 和 GPT-6.3 Astra 用同一提示词分别做日出时鲸鱼飞�
 <a href="https://x.com/0xRomX_">@0xRomX_</a>
 <br><a href="https://x.com/0xRomX_/status/2130815267349422112">原帖</a> · 2026-12-10
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="isabellaaitech-839444"></a>
 <a href="https://x.com/Isabellaaitech/status/2131067240321839444"><img src="https://pbs.twimg.com/amplify_video_thumb/2131067133065089024/img/MdyqcJG2XDi5fszN.jpg" width="240" alt="Astra 对比 Opus 5.6 的路由测试"></a><br>
@@ -1135,6 +1153,8 @@ Claude Opus 5.6 和 GPT-6.3 Astra 用同一提示词分别做日出时鲸鱼飞�
 <a href="https://x.com/Isabellaaitech">@Isabellaaitech</a>
 <br><a href="https://x.com/Isabellaaitech/status/2131067240321839444">原帖</a> · 2026-12-10
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xkair0s-552333"></a>
 <a href="https://x.com/0xkair0s/status/2131357236517552333"><img src="https://pbs.twimg.com/amplify_video_thumb/2131357204737404929/img/T8FMqU_yiNlcm_ZP.jpg" width="240" alt="按参考图做的旋转木马"></a><br>
@@ -1153,8 +1173,6 @@ Claude Opus 5.6 和 GPT-6.3 Astra 用同一提示词分别做日出时鲸鱼飞�
 <a href="https://x.com/0xMentaat">@0xMentaat</a>
 <br><a href="https://x.com/0xMentaat/status/2131472537423089840">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="dogxii-572383"></a>
 <a href="https://x.com/dogxii/status/2131499649844572383"><img src="https://pbs.twimg.com/amplify_video_thumb/2131499011446284289/img/12EpKTPfo0rYu1-k.jpg" width="240" alt="Astra 对比 Opus 5.5 与 Carbon"></a><br>
@@ -1163,24 +1181,6 @@ Claude Opus 5.6 和 GPT-6.3 Astra 用同一提示词分别做日出时鲸鱼飞�
 <sub>A 28-second comparison of GPT-6.3 Astra, Claude Opus 5.5 and Gemini 4 Carbon; the post doesn't name the task.</sub><br>
 <a href="https://x.com/dogxii">@dogxii</a>
 <br><a href="https://x.com/dogxii/status/2131499649844572383">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="pradeepxkapoor-091463"></a>
-<a href="https://x.com/pradeepXkapoor/status/2131508826558091463"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508772199903232/img/pdeLFaAb7AoYV7tS.jpg" width="240" alt="High 档位的不理想结果对比 Opus 5.5"></a><br>
-<b><a href="https://x.com/pradeepXkapoor/status/2131508826558091463">High 档位的不理想结果对比 Opus 5.5</a></b><br>
-一段 40 秒的对比视频；作者用 High 档位和与 Opus 5.5 相同的提示词跑 Astra，并问自己是不是用错了。<br>
-<sub>A 40-second comparison; the author ran Astra at high effort with the same prompt as Opus 5.5 and asks what they are doing wrong.</sub><br>
-<a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a>
-<br><a href="https://x.com/pradeepXkapoor/status/2131508826558091463">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="noirconseil-907886"></a>
-<a href="https://x.com/NoirConseil/status/2134297485073907886"><img src="https://pbs.twimg.com/amplify_video_thumb/2134297441763561473/img/B5oAs2zAKnTMLgJB.jpg" width="240" alt="定制水冷：Claude 对 Astra"></a><br>
-<b><a href="https://x.com/NoirConseil/status/2134297485073907886">定制水冷：Claude 对 Astra</a></b><br>
-同一段提示，全用代码，在 Blender 里做定制水冷。作者说 Claude 渲染 1 小时 6 分，GPT-6.3 Astra 用了 45 分钟，但 Astra 做成了带风扇的玻璃盒，没有做出提示里要的冷却液回路。<br>
-<sub>Same prompt, all code, in Blender: a custom water-cooling loop. The author says Claude rendered in 1 hour 6 minutes and GPT-6.3 Astra in 45 minutes, but Astra built a glass box wi…</sub><br>
-<a href="https://x.com/NoirConseil">@NoirConseil</a>
-<br><a href="https://x.com/NoirConseil/status/2134297485073907886">原帖</a> · 2026-12-19
 </td>
 </tr>
 </table>

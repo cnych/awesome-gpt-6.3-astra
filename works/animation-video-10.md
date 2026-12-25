@@ -386,7 +386,7 @@ A recreation of the underground palace of Qin Shi Huang's mausoleum, made with G
 After seeing another person's bird piece, the author filmed 10 seconds of seagulls on the Qingdao coast and made their own version with GPT 6.3 Astra. Draw a line and the birds la…<br>
 <sub>作者看过别人的鸟类作品后，在青岛海边拍了 10 秒海鸥，并用 GPT 6.3 Astra 做了自己的版本。画一条线，鸟会落上去。</sub><br>
 <a href="https://x.com/Adragon021">@Adragon021</a>
-<br><a href="https://x.com/Adragon021/status/2134331518684422330">Post</a> · <a href="https://birds-coast-v6.boxybug8.chatgpt.site">Demo</a> · 2026-12-19
+<br><a href="https://x.com/Adragon021/status/2134331518684422330">Post</a> · 2026-12-19
 </td>
 </tr>
 <tr>

@@ -395,8 +395,8 @@ A video of a machine tool transforming into a robot, made with GPT-6.3 Astra.<br
 <a id="Corki_0x-066906"></a>
 <a href="https://x.com/Corki_0x/status/2135794697868066906"><img src="https://pbs.twimg.com/amplify_video_thumb/2135793636113534978/img/-0VOgVWHg-ddCdR7.jpg" width="240" alt="Astra and Grok Bot Trading Loop"></a><br>
 <b><a href="https://x.com/Corki_0x/status/2135794697868066906">Astra and Grok Bot Trading Loop</a></b><br>
-An automated Hyperliquid trading setup in which Astra 6.3 reads five market signals and Grok Bot must agree before a trade, with a claimed first night from $2,880 to $5,188.<br>
-<sub>一套全自动交易系统：Astra 6.3 读取五项市场信号，Grok Bot 必须同意后才下单，作者称首晚在 Hyperliquid 从 2880 美元做到 5188 美元。</sub><br>
+An automated Hyperliquid trading setup in which Astra 6.3 reads order flow, volatility, the order book, whale moves, and funding, and Grok Bot must agree before a trade is placed.<br>
+<sub>一套全自动交易系统：Astra 6.3 读取订单流、波动、订单簿、巨鲸动向和资金费率，Grok Bot 必须同意后才下单。</sub><br>
 <a href="https://x.com/Corki_0x">@Corki_0x</a>
 <br><a href="https://x.com/Corki_0x/status/2135794697868066906">Post</a> · 2026-12-24
 </td>

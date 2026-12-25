@@ -548,8 +548,8 @@ A 42-second clip from a GPT-6.3 coding session the author did with his 9- and 11
 <a id="AI__Brain-196915"></a>
 <a href="https://x.com/AI__Brain/status/2136112040213196915"><img src="https://pbs.twimg.com/amplify_video_thumb/2136111736956530688/img/wcKbgszNq-6cEXo5.jpg" width="240" alt="Opus and Astra Trading Desk"></a><br>
 <b><a href="https://x.com/AI__Brain/status/2136112040213196915">Opus and Astra Trading Desk</a></b><br>
-An automated trading desk in which Opus 5.6 scores five market signals and Astra 6.3 must cross-check before entry, with a claimed first night from $3,140 to $5,962.<br>
-<sub>一套自动交易台：Opus 5.6 综合五项市场信号给出判断，Astra 6.3 必须复核后才入场，作者称首晚从 3140 美元做到 5962 美元。</sub><br>
+An automated trading desk in which Opus 5.6 scores order flow, volatility, the order book, whale moves, and funding, and Astra 6.3 must cross-check before entry.<br>
+<sub>一套自动交易台：Opus 5.6 综合订单流、波动、订单簿、巨鲸动向和资金费率给出判断，Astra 6.3 必须复核后才入场。</sub><br>
 <a href="https://x.com/AI__Brain">@AI__Brain</a>
 <br><a href="https://x.com/AI__Brain/status/2136112040213196915">Post</a> · 2026-12-24
 </td>

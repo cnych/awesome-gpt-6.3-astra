@@ -651,10 +651,10 @@ The author says GPT-6.3 Astra watched a live video of a girl pulling faces and r
 </td>
 <td width="33%" valign="top">
 <a id="0xMoysei-492773"></a>
-<a href="https://x.com/0xMoysei/status/2136050689847492773"><img src="https://pbs.twimg.com/amplify_video_thumb/2136050035330514945/img/Jd_dnrrHpeVphGCl.jpg" width="240" alt="Astra Agent Five-Day AI Stock Run"></a><br>
-<b><a href="https://x.com/0xMoysei/status/2136050689847492773">Astra Agent Five-Day AI Stock Run</a></b><br>
-An Astra 6.3 agent the author says grew $2,000 to $3,007.11 trading AI stocks in five days, with the only losing trade coming from the author’s own instruction.<br>
-<sub>作者称其 Astra 6.3 智能体在五天内只用股票、不用期权，把 2000 美元交易 AI 股票做到 3007.11 美元，唯一亏损的一笔来自作者自己要求加大仓位。</sub><br>
+<a href="https://x.com/0xMoysei/status/2136050689847492773"><img src="https://pbs.twimg.com/amplify_video_thumb/2136050035330514945/img/Jd_dnrrHpeVphGCl.jpg" width="240" alt="Astra Agent Trading AI Stocks"></a><br>
+<b><a href="https://x.com/0xMoysei/status/2136050689847492773">Astra Agent Trading AI Stocks</a></b><br>
+An Astra 6.3 agent the author set to trade AI stocks with shares only, taking buy and sell instructions from the author.<br>
+<sub>作者让 Astra 6.3 智能体只用股票、不用期权来交易 AI 相关股票，并按作者的买卖指令执行。</sub><br>
 <a href="https://x.com/0xMoysei">@0xMoysei</a>
 <br><a href="https://x.com/0xMoysei/status/2136050689847492773">Post</a> · 2026-12-24
 </td>
