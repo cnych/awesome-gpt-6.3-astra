@@ -919,7 +919,7 @@ A fictional mall opened in 1987 and left to ruin, with a tree growing where the 
 A 3D version of Kandy, Sri Lanka, built with Astra 6.3, Three.js and OpenStreetMap, where you walk the streets, fly over Kandy Lake and watch tuk-tuks, at kandy-3d.vercel.app.<br>
 <sub>一个用 Astra 6.3、Three.js 和 OpenStreetMap 制作的斯里兰卡康提 3D 版本，可以沿街漫步、飞越康提湖、看嘟嘟车穿行，地址是 kandy-3d.vercel.app。</sub><br>
 <a href="https://x.com/keshan_07">@keshan_07</a>
-<br><a href="https://x.com/keshan_07/status/2133927588682961199">Post</a> · <a href="https://kandy-3d.vercel.app/">Demo</a> · 2026-12-18
+<br><a href="https://x.com/keshan_07/status/2133927588682961199">Post</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
 <a id="op7418-841943"></a>

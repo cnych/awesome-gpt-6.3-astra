@@ -403,7 +403,7 @@ DANA 是关于阿联酋采珠人的手机游戏，作者说用 GPT-6.3 Astra、T
 作者试验 GPT 6.3 Astra 和其他模型时做成的可玩 WebGPU 作品。作者说电脑浏览器和手机 Chrome 都能玩。帖子没有写出游戏名。<br>
 <sub>A playable WebGPU piece the author made while experimenting with GPT 6.3 Astra and other models. They say it runs in a desktop browser and on mobile Chrome. The post does not name…</sub><br>
 <a href="https://x.com/enyer_333">@enyer_333</a>
-<br><a href="https://x.com/enyer_333/status/2134661063991824550">原帖</a> · <a href="https://echo-field-gamma.vercel.app/">演示</a> · 2026-12-20
+<br><a href="https://x.com/enyer_333/status/2134661063991824550">原帖</a> · 2026-12-20
 </td>
 <td width="33%" valign="top">
 <a id="hayashi311-752057"></a>
