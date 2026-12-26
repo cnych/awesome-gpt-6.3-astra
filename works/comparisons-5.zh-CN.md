@@ -652,7 +652,7 @@ Opus 5.6 Max 与 Astra 6.3 Max 按同一提示只用代码各做了一部跳伞�
 用同一提示词与目标分别用 Claude Opus 5.6 与 GPT-6.3 Astra 开发同一款应用的实测对比视频。<br>
 <sub>A YouTube build comparison walking through building the exact same app from the same prompt with Claude Opus 5.6 and GPT-6.3 Astra.</sub><br>
 <a href="https://x.com/digjy_com">@digjy_com</a>
-<br><a href="https://x.com/digjy_com/status/2135753386247037063">原帖</a> · <a href="https://www.youtube.com/watch?v=by0y1OBVWXo">演示</a> · 2026-12-23
+<br><a href="https://x.com/digjy_com/status/2135753386247037063">原帖</a> · 2026-12-23
 </td>
 </tr>
 <tr>
