@@ -4,7 +4,7 @@
 
 教程、迁移说明和做法笔记。
 
-共 39 条。本页 39 条。
+共 41 条。本页 41 条。
 
 <table>
 <tr>
@@ -189,6 +189,15 @@ Yuki 3D 同人项目的制作过程总结，介绍如何用 AI 工具制作 Yuki
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="KrakenUnbound-677706"></a>
+<a href="https://x.com/KrakenUnbound/status/2136532082159677706"><img src="https://pbs.twimg.com/amplify_video_thumb/2136531555871072257/img/jjgp_4hbiiGG8ijO.jpg" width="240" alt="把参考视频做成游戏资产的技能"></a><br>
+<b><a href="https://x.com/KrakenUnbound/status/2136532082159677706">把参考视频做成游戏资产的技能</a></b><br>
+作者在回复里说明自己做的 GPT 6.3 Astra 技能，用来把参考图和动作视频收成可绑定的游戏模型。<br>
+<sub>A reply in which the author describes a GPT 6.3 Astra skill that turns reference images and motion clips into a rigged game-ready model.</sub><br>
+<a href="https://x.com/KrakenUnbound">@KrakenUnbound</a>
+<br><a href="https://x.com/KrakenUnbound/status/2136532082159677706">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
 <a id="kanta13jp1-477126"></a>
 <a href="https://x.com/kanta13jp1/status/2134289605650477126"><img src="https://pbs.twimg.com/media/HZ6Eq8NagAEUynk.jpg" width="240" alt="按 3D 工作室流程做出的海岸黄昏"></a><br>
 <b><a href="https://x.com/kanta13jp1/status/2134289605650477126">按 3D 工作室流程做出的海岸黄昏</a></b><br>
@@ -206,6 +215,8 @@ Yuki 3D 同人项目的制作过程总结，介绍如何用 AI 工具制作 Yuki
 <a href="https://x.com/0xVibeDino">@0xVibeDino</a>
 <br><a href="https://x.com/0xVibeDino/status/2135031397119148257">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hav3rs-703580"></a>
 <a href="https://x.com/hav3rs/status/2135422111447703580"><img src="https://pbs.twimg.com/media/HaKJZq8XEAA1N9g.jpg" width="240" alt="改编爆款图文格式"></a><br>
@@ -215,8 +226,6 @@ Yuki 3D 同人项目的制作过程总结，介绍如何用 AI 工具制作 Yuki
 <a href="https://x.com/hav3rs">@hav3rs</a>
 <br><a href="https://x.com/hav3rs/status/2135422111447703580">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lgwny0120-040425"></a>
 <a href="https://x.com/lgwny0120/status/2135596209566040425"><img src="https://pbs.twimg.com/amplify_video_thumb/2135596133867257856/img/mzctKrhTuSfTUtQX.jpg" width="240" alt="Astra 脚本建骨架 + 八章手工精修 Blender 角色教程"></a><br>
@@ -235,6 +244,8 @@ Yuki 3D 同人项目的制作过程总结，介绍如何用 AI 工具制作 Yuki
 <a href="https://x.com/maffartist">@maffartist</a>
 <br><a href="https://x.com/maffartist/status/2135784922082381994">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kanta13jp1-918165"></a>
 <a href="https://x.com/kanta13jp1/status/2134368354005918165"><img src="https://pbs.twimg.com/amplify_video_thumb/2134368101844267008/img/2JahsZ3CMJCVjss6.jpg" width="240" alt="核对一次 Rattle 渲染说法"></a><br>
@@ -244,8 +255,6 @@ Yuki 3D 同人项目的制作过程总结，介绍如何用 AI 工具制作 Yuki
 <a href="https://x.com/kanta13jp1">@kanta13jp1</a>
 <br><a href="https://x.com/kanta13jp1/status/2134368354005918165">原帖</a> · <a href="https://github.com/anthropics/rattle">演示</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="badxstudio-382864"></a>
 <a href="https://x.com/badxstudio/status/2135159667240382864"><img src="https://i.ytimg.com/vi/d69bUha9C_o/hqdefault.jpg" width="240" alt="三段 AI 视频如何变成可玩的恐怖游戏"></a><br>
@@ -264,6 +273,8 @@ GPT-6.3 Astra 给出的幽默回答，讲如何在凌晨三点上厕所而不吵
 <a href="https://x.com/kaisees8">@kaisees8</a>
 <br><a href="https://x.com/kaisees8/status/2136056170272231731">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="smileofflinehq-908441"></a>
 <a href="https://x.com/SmileOfflineHQ/status/2135810360443908441"><img src="https://pbs.twimg.com/amplify_video_thumb/2135809672451919872/img/o-Ftycco3QQcfGd-.jpg" width="240" alt="Blender 动画制作拆解：无头骑士拿自己头当自拍相机"></a><br>
@@ -273,8 +284,6 @@ GPT-6.3 Astra 给出的幽默回答，讲如何在凌晨三点上厕所而不吵
 <a href="https://x.com/SmileOfflineHQ">@SmileOfflineHQ</a>
 <br><a href="https://x.com/SmileOfflineHQ/status/2135810360443908441">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cpp-3d-styles"></a>
 <p><em>无静帧预览</em></p>
@@ -293,6 +302,8 @@ GPT-6.3 Astra 给出的幽默回答，讲如何在凌晨三点上厕所而不吵
 @David Ondrej
 <br><a href="https://github.com/davidondrej/skills">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="directing-a-launch-video"></a>
 <p><em>无静帧预览</em></p>
@@ -302,8 +313,6 @@ GPT-6.3 Astra 给出的幽默回答，讲如何在凌晨三点上厕所而不吵
 @Dominik Kundel
 <br><a href="https://x.com/dkundel/status/2131522632688291959">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="migrate-to-responses"></a>
 <p><em>无静帧预览</em></p>
@@ -322,6 +331,8 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 @Vox
 <br><a href="https://x.com/Voxyz_ai/status/2131467351472365956">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="music-practice-with-audio-video"></a>
 <p><em>无静帧预览</em></p>
@@ -331,8 +342,6 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 @Michael Wall
 <br><a href="https://x.com/sound4movement/status/2131466762399162531">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="two-prompts-sutro-baths"></a>
 <p><em>无静帧预览</em></p>
@@ -351,6 +360,8 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://x.com/bai_su19253">@bai_su19253</a>
 <br><a href="https://x.com/bai_su19253/status/2135622207208636686">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jassimamanullah-692155"></a>
 <a href="https://x.com/jassimamanullah/status/2135416324658692155"><img src="https://pbs.twimg.com/amplify_video_thumb/2135360801322016769/img/qwuMcck5kEIpFArQ.jpg" width="240" alt="动画故事频道流程"></a><br>
@@ -360,8 +371,6 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://x.com/jassimamanullah">@jassimamanullah</a>
 <br><a href="https://x.com/jassimamanullah/status/2135416324658692155">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="buildcoherence-402477"></a>
 <a href="https://x.com/BuildCoherence/status/2135849641371402477"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135849545791651841/pu/img/92ke3Ndo0baMlk34.jpg" width="240" alt="可视化拆解大模型推理思考档位（Effort Level）机制"></a><br>
@@ -371,6 +380,17 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://x.com/BuildCoherence">@BuildCoherence</a>
 <br><a href="https://x.com/BuildCoherence/status/2135849641371402477">原帖</a> · 2026-12-24
 </td>
+<td width="33%" valign="top">
+<a id="jiandiaoweibaok-830363"></a>
+<a href="https://x.com/jiandiaoweibaok/status/2136113891679830363"><img src="https://pbs.twimg.com/media/HaT_ToMawAAM3cS.jpg" width="240" alt="做长视频时各档位怎么用"></a><br>
+<b><a href="https://x.com/jiandiaoweibaok/status/2136113891679830363">做长视频时各档位怎么用</a></b><br>
+作者根据自己用 GPT-6.3 Astra 做长视频的经验，说明 Medium、High、Ultra 和 Persistent 各适合什么。<br>
+<sub>The author's notes on using GPT-6.3 Astra Medium, High, Ultra, and Persistent for long-video work.</sub><br>
+<a href="https://x.com/jiandiaoweibaok">@jiandiaoweibaok</a>
+<br><a href="https://x.com/jiandiaoweibaok/status/2136113891679830363">原帖</a> · 2026-12-24
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lukasaidev-116214"></a>
 <a href="https://x.com/lukasaidev/status/2135872414412116214"><img src="https://pbs.twimg.com/media/HaQkgNTXsAIS9Jl.jpg" width="240" alt="单人无工作室开发 3D 微信小游戏变现全流程拆解"></a><br>
@@ -389,5 +409,6 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://x.com/pakashiro">@pakashiro</a>
 <br><a href="https://x.com/pakashiro/status/2135792136725594358">原帖</a> · 2026-12-24
 </td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

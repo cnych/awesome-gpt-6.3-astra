@@ -84,7 +84,7 @@ Works you can open or watch. Each shelf below shows a short list and links to th
 
 ### Websites & UI
 
-Sites, interfaces, and front-end work. Showing 9 of 140.
+Sites, interfaces, and front-end work. Showing 9 of 144.
 
 <table>
 <tr>
@@ -176,13 +176,13 @@ A 14-second design from one prompt in the motion_so harness; the author says Ast
 </tr>
 </table>
 
-[All 140](works/websites-ui.md)
+[All 144](works/websites-ui.md)
 
 <a id="games"></a>
 
 ### Games
 
-Games and other playable pieces. Showing 9 of 970.
+Games and other playable pieces. Showing 9 of 1054.
 
 <table>
 <tr>
@@ -275,13 +275,13 @@ A Three.js game in which pirate ships trade cannon fire, built from a one-line r
 </tr>
 </table>
 
-[All 970](works/games.md)
+[All 1054](works/games.md)
 
 <a id="3d-webgl"></a>
 
 ### 3D & WebGL
 
-3D scenes, WebGL, and spatial work. Showing 9 of 967.
+3D scenes, WebGL, and spatial work. Showing 9 of 1018.
 
 <table>
 <tr>
@@ -373,13 +373,13 @@ A 60-second film of 19 cuts and about 32.4M polygons, written in C++ with no liv
 </tr>
 </table>
 
-[All 967](works/3d-webgl.md)
+[All 1018](works/3d-webgl.md)
 
 <a id="animation-video"></a>
 
 ### Animation & Video
 
-Animation, video, and pieces with sound. Showing 9 of 1356.
+Animation, video, and pieces with sound. Showing 9 of 1413.
 
 <table>
 <tr>
@@ -472,13 +472,13 @@ A real-time browser simulation of Eddie Van Halen's Beat It solo, played as his 
 </tr>
 </table>
 
-[All 1356](works/animation-video.md)
+[All 1413](works/animation-video.md)
 
 <a id="dataviz"></a>
 
 ### Data viz
 
-Data visualization. Showing 9 of 32.
+Data visualization. Showing 9 of 33.
 
 <table>
 <tr>
@@ -570,13 +570,13 @@ A nearly three-minute timeline comparing how AI looked at the start of the year 
 </tr>
 </table>
 
-[All 32](works/dataviz.md)
+[All 33](works/dataviz.md)
 
 <a id="agents-automation"></a>
 
 ### Agents & Automation
 
-Agents and automation. Showing 9 of 128.
+Agents and automation. Showing 9 of 130.
 
 <table>
 <tr>
@@ -668,13 +668,13 @@ A 34-second result from Persistent mode; the author says it ran about 3 hours fr
 </tr>
 </table>
 
-[All 128](works/agents-automation.md)
+[All 130](works/agents-automation.md)
 
 <a id="creative-coding"></a>
 
 ### Creative coding
 
-Creative coding, plus code works that did not fit a narrower shelf. Showing 9 of 661.
+Creative coding, plus code works that did not fit a narrower shelf. Showing 9 of 669.
 
 <table>
 <tr>
@@ -766,13 +766,13 @@ A 1-minute video showing the whole process of drawing Goku in his Super Saiyan 3
 </tr>
 </table>
 
-[All 661](works/creative-coding.md)
+[All 669](works/creative-coding.md)
 
 <a id="use-cases"></a>
 
 ## Use Cases
 
-A real task explained or simulated with the model. Showing 9 of 171.
+A real task explained or simulated with the model. Showing 9 of 193.
 
 <table>
 <tr>
@@ -865,13 +865,13 @@ An 18-second page the model produced from the request to compare a video's score
 </tr>
 </table>
 
-[All 171](works/use-cases.md)
+[All 193](works/use-cases.md)
 
 <a id="prompts"></a>
 
 ## Prompts
 
-Entries that include a public prompt. They also stay in their topic category. Showing 9 of 276.
+Entries that include a public prompt. They also stay in their topic category. Showing 9 of 281.
 
 <table>
 <tr>
@@ -972,13 +972,13 @@ A 26-second video of a first-person shooter plus a trailer, from a prompt asking
 </tr>
 </table>
 
-[All 276](works/prompts.md)
+[All 281](works/prompts.md)
 
 <a id="tutorials"></a>
 
 ## Tutorials & Guides
 
-Tutorials, migration notes, and how-to writeups. Showing 9 of 39.
+Tutorials, migration notes, and how-to writeups. Showing 9 of 41.
 
 <table>
 <tr>
@@ -1076,13 +1076,13 @@ A setup guide: GPT-6.3 Astra in Codex plans a job, a community bridge sends it t
 </tr>
 </table>
 
-[All 39](works/tutorials.md)
+[All 41](works/tutorials.md)
 
 <a id="benchmarks"></a>
 
 ## Benchmarks & Evaluations
 
-Evaluations and benchmarks. Scores belong to the publisher, not to this list. Showing 9 of 32.
+Evaluations and benchmarks. Scores belong to the publisher, not to this list. Showing 9 of 33.
 
 <table>
 <tr>
@@ -1134,6 +1134,17 @@ A benchmark comparison using ArchBlender-Bench v2 evaluating Claude Opus 5.6 and
 <br><a href="https://x.com/shion_takk/status/2135646600307388663">Post</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
+<a id="shion_takk-487845"></a>
+<a href="https://x.com/shion_takk/status/2136110419278487845"><img src="assets/previews/shion_takk-487845.gif" width="240" alt="A Blender library benchmark"></a><br>
+<b><a href="https://x.com/shion_takk/status/2136110419278487845">A Blender library benchmark</a></b><br>
+The author's own architecture benchmark, asking GPT-6.3 Astra to design, model, and film a library in Blender.<br>
+<sub>作者自制的建筑基准，让 GPT-6.3 Astra 在 Blender 里完成图书馆的设计、建模和影片。</sub><br>
+<a href="https://x.com/shion_takk">@shion_takk</a>
+<br><a href="https://x.com/shion_takk/status/2136110419278487845">Post</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="low_perplexity-220557"></a>
 <a href="https://x.com/low_perplexity/status/2135664110138220557"><img src="assets/previews/low_perplexity-220557.gif" width="240" alt="4 AI models backing an 18-wheeler into 3 docks"></a><br>
 <b><a href="https://x.com/low_perplexity/status/2135664110138220557">4 AI models backing an 18-wheeler into 3 docks</a></b><br>
@@ -1142,8 +1153,6 @@ A 10-minute control test giving four AI models including GPT-6.3 Astra an 18-whe
 <a href="https://x.com/low_perplexity">@low_perplexity</a>
 <br><a href="https://x.com/low_perplexity/status/2135664110138220557">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="xtblux-977342"></a>
 <a href="https://x.com/xtblux/status/2135864805109977342"><img src="assets/previews/xtblux-977342.gif" width="240" alt="3-round real-time army tactics battle: Astra 3–0 Opus 5.6"></a><br>
@@ -1162,25 +1171,16 @@ A 30-minute bridge-building engineering benchmark giving four AI models includin
 <a href="https://x.com/low_perplexity">@low_perplexity</a>
 <br><a href="https://x.com/low_perplexity/status/2135810555994665381">Post</a> · 2026-12-24
 </td>
-<td width="33%" valign="top">
-<a id="ericosiu-463723"></a>
-<a href="https://x.com/ericosiu/status/2135757339135463723"><img src="assets/previews/ericosiu-463723.gif" width="240" alt="6-test marketing showdown: Opus 5.6 vs GPT-6.3 Astra"></a><br>
-<b><a href="https://x.com/ericosiu/status/2135757339135463723">6-test marketing showdown: Opus 5.6 vs GPT-6.3 Astra</a></b><br>
-A six-test real-world marketing evaluation comparing Claude Opus 5.6 against GPT-6.3 Astra.<br>
-<sub>通过 6 项真实营销工作测试对比 Claude Opus 5.6 与 GPT-6.3 Astra 的实战表现。</sub><br>
-<a href="https://x.com/ericosiu">@ericosiu</a>
-<br><a href="https://x.com/ericosiu/status/2135757339135463723">Post</a> · 2026-12-23
-</td>
 </tr>
 </table>
 
-[All 32](works/benchmarks.md)
+[All 33](works/benchmarks.md)
 
 <a id="comparisons"></a>
 
 ## Comparisons
 
-The same task across more than one model. Showing 9 of 629.
+The same task across more than one model. Showing 9 of 643.
 
 <table>
 <tr>
@@ -1273,13 +1273,13 @@ A one-shot Blender modeling comparison in which each model renders, reviews and 
 </tr>
 </table>
 
-[All 629](works/comparisons.md)
+[All 643](works/comparisons.md)
 
 <a id="tools"></a>
 
 ## Tools & Integrations
 
-Clients, SDKs, and integrations. Showing 9 of 41.
+Clients, SDKs, and integrations. Showing 9 of 43.
 
 <table>
 <tr>
@@ -1371,7 +1371,7 @@ Unsaid, a lip-reading review desk for muted clips with a zoomed mouth inspector,
 </tr>
 </table>
 
-[All 41](works/tools.md)
+[All 43](works/tools.md)
 
 <a id="official"></a>
 

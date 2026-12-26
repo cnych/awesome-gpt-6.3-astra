@@ -4,7 +4,7 @@
 
 评测和基准。分数属于原作者或评测方，不是这份清单测的。
 
-共 32 条。本页 32 条。
+共 33 条。本页 33 条。
 
 <table>
 <tr>
@@ -56,6 +56,17 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <br><a href="https://x.com/shion_takk/status/2135646600307388663">原帖</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
+<a id="shion_takk-487845"></a>
+<a href="https://x.com/shion_takk/status/2136110419278487845"><img src="https://pbs.twimg.com/amplify_video_thumb/2136044640285741056/img/bDg9fG_fTycane8V.jpg" width="240" alt="Blender 图书馆建模基准"></a><br>
+<b><a href="https://x.com/shion_takk/status/2136110419278487845">Blender 图书馆建模基准</a></b><br>
+作者自制的建筑基准，让 GPT-6.3 Astra 在 Blender 里完成图书馆的设计、建模和影片。<br>
+<sub>The author's own architecture benchmark, asking GPT-6.3 Astra to design, model, and film a library in Blender.</sub><br>
+<a href="https://x.com/shion_takk">@shion_takk</a>
+<br><a href="https://x.com/shion_takk/status/2136110419278487845">原帖</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="low_perplexity-220557"></a>
 <a href="https://x.com/low_perplexity/status/2135664110138220557"><img src="https://pbs.twimg.com/amplify_video_thumb/2135663933704843264/img/Zs2f8DHLHJQlptv6.jpg" width="240" alt="四大模型无代码手动倒车入库 18 轮卡车测试"></a><br>
 <b><a href="https://x.com/low_perplexity/status/2135664110138220557">四大模型无代码手动倒车入库 18 轮卡车测试</a></b><br>
@@ -64,8 +75,6 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <a href="https://x.com/low_perplexity">@low_perplexity</a>
 <br><a href="https://x.com/low_perplexity/status/2135664110138220557">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="xtblux-977342"></a>
 <a href="https://x.com/xtblux/status/2135864805109977342"><img src="https://pbs.twimg.com/amplify_video_thumb/2135864697559601153/img/McJdW8t0D2H8EMs1.jpg" width="240" alt="实时排兵布阵三局两胜战术对战：Astra 3–0 胜 Opus 5.6"></a><br>
@@ -84,6 +93,8 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <a href="https://x.com/low_perplexity">@low_perplexity</a>
 <br><a href="https://x.com/low_perplexity/status/2135810555994665381">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ericosiu-463723"></a>
 <a href="https://x.com/ericosiu/status/2135757339135463723"><img src="https://pbs.twimg.com/amplify_video_thumb/2135755868226613248/img/yIte2bEOZyT8lMHH.jpg" width="240" alt="6 项实战营销任务评测：Opus 5.6 对比 Astra"></a><br>
@@ -93,8 +104,6 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <a href="https://x.com/ericosiu">@ericosiu</a>
 <br><a href="https://x.com/ericosiu/status/2135757339135463723">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="haru_maki_ch-379535"></a>
 <a href="https://x.com/hAru_mAki_ch/status/2135404095192379535"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135403892620042240/pu/img/TN4MLUBoGQi2GHBA.jpg" width="240" alt="拉力赛车设计基准测试"></a><br>
@@ -113,6 +122,8 @@ Opus 5.6、Sonnet 5.6 等模型设计拉力赛车并展示组装过程，在 M3 
 <a href="https://x.com/NainaC5">@NainaC5</a>
 <br><a href="https://x.com/NainaC5/status/2135791554048712774">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="anxuanng-072185"></a>
 <a href="https://x.com/anxuanng/status/2134272546556072185"><img src="https://pbs.twimg.com/amplify_video_thumb/2134266136883806208/img/Qx95KsQAPnwJQTPY.jpg" width="240" alt="抽砖倒塌的物理基准"></a><br>
@@ -122,8 +133,6 @@ Opus 5.6、Sonnet 5.6 等模型设计拉力赛车并展示组装过程，在 M3 
 <a href="https://x.com/anxuanng">@anxuanng</a>
 <br><a href="https://x.com/anxuanng/status/2134272546556072185">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="by_zames-846184"></a>
 <a href="https://x.com/by_zames/status/2135674063527846184"><img src="https://pbs.twimg.com/amplify_video_thumb/2135674029356777472/img/AQUFQS1-nogfS_r7.jpg" width="240" alt="25B 三值 FPGA 硬件直连对比四大旗舰模型"></a><br>
@@ -142,6 +151,8 @@ Claude Opus 5.6 和 GPT-6.3 Astra 在相同得分 61 下的费用对比，涵盖
 <a href="https://x.com/majolubas">@majolubas</a>
 <br><a href="https://x.com/majolubas/status/2135455607306228030">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="arena-webdev-6-3"></a>
 <p><em>无静帧预览</em></p>
@@ -151,8 +162,6 @@ Claude Opus 5.6 和 GPT-6.3 Astra 在相同得分 61 下的费用对比，涵盖
 @Arena
 <br><a href="https://x.com/arena/status/2131473765905363080">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="artificial-analysis-6-3"></a>
 <p><em>无静帧预览</em></p>
@@ -171,6 +180,8 @@ Claude Opus 5.6 和 GPT-6.3 Astra 在相同得分 61 下的费用对比，涵盖
 @phuryn
 <br><a href="https://github.com/phuryn/bug-hunt-bench">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="clocktower-eval"></a>
 <p><em>无静帧预览</em></p>
@@ -180,8 +191,6 @@ Claude Opus 5.6 和 GPT-6.3 Astra 在相同得分 61 下的费用对比，涵盖
 @Dwarkesh Patel
 <br><a href="https://github.com/dwarkeshsp/clocktower">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="coderabbit-code-review-6-3"></a>
 <p><em>无静帧预览</em></p>
@@ -200,6 +209,8 @@ Claude Opus 5.6 和 GPT-6.3 Astra 在相同得分 61 下的费用对比，涵盖
 @Lech Mazur
 <br><a href="https://github.com/lechmazur/nyt-connections">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lechmazur-writing"></a>
 <p><em>无静帧预览</em></p>
@@ -209,8 +220,6 @@ Claude Opus 5.6 和 GPT-6.3 Astra 在相同得分 61 下的费用对比，涵盖
 @Lech Mazur
 <br><a href="https://github.com/lechmazur/writing">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nagi-bench"></a>
 <p><em>无静帧预览</em></p>
@@ -229,6 +238,8 @@ Claude Opus 5.6 和 GPT-6.3 Astra 在相同得分 61 下的费用对比，涵盖
 @niaonao
 <br><a href="https://github.com/niaonao/pelecanus">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="vals-ai-6-3"></a>
 <p><em>无静帧预览</em></p>
@@ -238,8 +249,6 @@ Vals AI 自己跑的结果：Vals 指数 31 个模型里排第一（71.74%），
 <a href="https://www.vals.ai">@Vals AI</a>
 <br><a href="https://www.vals.ai/models/openai_gpt-6.3-astra">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vals-code-migration"></a>
 <p><em>无静帧预览</em></p>
@@ -258,6 +267,8 @@ OpenAI 的 GPT-6.3 Astra 发布说明里引用的代码迁移基准。<br>
 <a href="https://x.com/xuyang_liu16">@xuyang_liu16</a>
 <br><a href="https://x.com/xuyang_liu16/status/2134307053619347759">原帖</a> · <a href="https://omnicompass.netlify.app">演示</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hypeorhelp-990866"></a>
 <a href="https://x.com/hypeorhelp/status/2134774793580990866"><img src="https://pbs.twimg.com/amplify_video_thumb/2134774742062153729/img/GV-h4RyEGlV8cd4d.jpg" width="240" alt="用 Secret Santa 复查 Terminal-Bench 差距"></a><br>
@@ -267,8 +278,6 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 <a href="https://x.com/hypeorhelp">@hypeorhelp</a>
 <br><a href="https://x.com/hypeorhelp/status/2134774793580990866">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="arslanchaos-692950"></a>
 <a href="https://x.com/arslanchaos/status/2135693145165692950"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135693129814577152/pu/img/aCyXlqn3j3fgtwV_.jpg" width="240" alt="四大模型 58 秒飞行棋 Ludo 对战实测"></a><br>
@@ -287,6 +296,8 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 <a href="https://x.com/growthegy">@growthegy</a>
 <br><a href="https://x.com/growthegy/status/2135669923989135673">原帖</a> · <a href="https://growthegy.com/">演示</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="alexdelrosso-879089"></a>
 <a href="https://x.com/alexdelrosso/status/2135774375982879089"><img src="https://pbs.twimg.com/amplify_video_thumb/2135774287424319488/img/968VefaeAkn5Y_RI.jpg" width="240" alt="低推理档 4 局国际象棋对弈：Opus 5.6 3–1 胜 Astra"></a><br>
@@ -296,8 +307,6 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 <a href="https://x.com/alexdelrosso">@alexdelrosso</a>
 <br><a href="https://x.com/alexdelrosso/status/2135774375982879089">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="littlechan132-609328"></a>
 <a href="https://x.com/littlechan132/status/2135826302523609328"><img src="https://pbs.twimg.com/amplify_video_thumb/2135826256944099328/img/EWEup1Hy-RrErv6T.jpg" width="240" alt="测试 AI 是否敢于推翻早期错误架构的“魔塔”决策评测"></a><br>
@@ -316,6 +325,5 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 <a href="https://x.com/rickorphen">@rickorphen</a>
 <br><a href="https://x.com/rickorphen/status/2135883175973032301">原帖</a> · 2026-12-24
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
