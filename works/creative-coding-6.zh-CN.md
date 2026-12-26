@@ -4,11 +4,40 @@
 
 创意编程，以及没有更窄分类的代码作品。
 
-共 661 条。本页 61 条。
+共 669 条。本页 69 条。
 
 [上一页](creative-coding-5.zh-CN.md) · 6 / 6 · [English](creative-coding-6.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="salvimitanshu-353553"></a>
+<a href="https://x.com/SalviMitanshu/status/2134401436549353553"><img src="https://pbs.twimg.com/amplify_video_thumb/2134401261034500096/img/RH-Ibgp-Ov-X5ySZ.jpg" width="240" alt="经 After Effects 做成的 Valorant 剪辑"></a><br>
+<b><a href="https://x.com/SalviMitanshu/status/2134401436549353553">经 After Effects 做成的 Valorant 剪辑</a></b><br>
+作者说 GPT 6.3 Astra 通过开源 MCP 在 After Effects 里做成的 Valorant 剪辑。作者说训练这种剪辑口味大约 20 分钟，出片大约 5 分钟。<br>
+<sub>A Valorant edit the author says GPT 6.3 Astra made in After Effects through an open-source MCP. They say training the edit style took about 20 minutes and the edit itself about 5…</sub><br>
+<a href="https://x.com/SalviMitanshu">@SalviMitanshu</a>
+<br><a href="https://x.com/SalviMitanshu/status/2134401436549353553">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="xxekyu-953959"></a>
+<a href="https://x.com/xxekyu/status/2134278299685953959"><img src="https://pbs.twimg.com/amplify_video_thumb/2134278211911794688/img/C7osdt4rBJb0VWeV.jpg" width="240" alt="Wish Tree：雪村漫游"></a><br>
+<b><a href="https://x.com/xxekyu/status/2134278299685953959">Wish Tree：雪村漫游</a></b><br>
+用 GPT-6.3 Astra 做的雪村 39 秒漫游。来的人去景福宫，选一个挂饰，给别人留一句愿望；作者说第 50 个愿望会点亮星星。<br>
+<sub>A 39-second walkthrough of a snowy village built with GPT-6.3 Astra. Visitors go to Gyeongbokgung Palace, pick an ornament and leave a wish; the author says the 50th wish lights t…</sub><br>
+<a href="https://x.com/xxekyu">@xxekyu</a>
+<br><a href="https://x.com/xxekyu/status/2134278299685953959">原帖</a> · <a href="https://kyuob.com/wish-tree/">演示</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="anicca_app-994220"></a>
+<a href="https://x.com/anicca_app/status/2134676521339994220"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134676323058556928/pu/img/d3QpK5eBWRZj8RuR.jpg" width="240" alt="Anicca：抓住又放开的鸟"></a><br>
+<b><a href="https://x.com/anicca_app/status/2134676521339994220">Anicca：抓住又放开的鸟</a></b><br>
+用 GPT-6.3 Astra 做的 Anicca · The World You Cannot Keep。作者说按住可以把小鸟拉近，放开后看河水改变。<br>
+<sub>Anicca · The World You Cannot Keep, made with GPT-6.3 Astra. The author says you hold to draw a little bird close, and let go to watch the river change.</sub><br>
+<a href="https://x.com/anicca_app">@anicca_app</a>
+<br><a href="https://x.com/anicca_app/status/2134676521339994220">原帖</a> · 2026-12-20
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="baihaoqi1-940511"></a>
@@ -533,6 +562,15 @@ AERA Project 的概念展示，作者说由 GPT-6.3 Astra 制作。<br>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="ColorWolf2006-888109"></a>
+<a href="https://x.com/ColorWolf2006/status/2136109435017888109"><img src="https://pbs.twimg.com/amplify_video_thumb/2136109120403210240/img/_wzWh0FHlJUIxWvW.jpg" width="240" alt="用 Astra 复刻的纯代码视频"></a><br>
+<b><a href="https://x.com/ColorWolf2006/status/2136109435017888109">用 Astra 复刻的纯代码视频</a></b><br>
+作者用 Astra 6.3 复刻了一段先前由其他模型纯代码写成的视频。<br>
+<sub>The author's Astra 6.3 remake of a code-only video that had been made with another model.</sub><br>
+<a href="https://x.com/ColorWolf2006">@ColorWolf2006</a>
+<br><a href="https://x.com/ColorWolf2006/status/2136109435017888109">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="MrMIntelligence-233119"></a>
 <a href="https://x.com/MrMIntelligence/status/2136058956481233119"><img src="https://pbs.twimg.com/amplify_video_thumb/2136058885848875008/img/bXJXugpuli_GRxes.jpg" width="240" alt="纯代码完成的 Astra 作品"></a><br>
 <b><a href="https://x.com/MrMIntelligence/status/2136058956481233119">纯代码完成的 Astra 作品</a></b><br>
@@ -550,6 +588,8 @@ AERA Project 的概念展示，作者说由 GPT-6.3 Astra 制作。<br>
 <a href="https://x.com/_1Mustar1d_">@_1Mustar1d_</a>
 <br><a href="https://x.com/_1Mustar1d_/status/2136082063455359097">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ayazuki_soma-767011"></a>
 <a href="https://x.com/ayazuki_soma/status/2135915031472767011"><img src="https://pbs.twimg.com/media/HaRLZmnakAAhsOI.jpg" width="240" alt="逐部位制作的爱丽丝三维模型"></a><br>
@@ -559,8 +599,6 @@ AERA Project 的概念展示，作者说由 GPT-6.3 Astra 制作。<br>
 <a href="https://x.com/ayazuki_soma">@ayazuki_soma</a>
 <br><a href="https://x.com/ayazuki_soma/status/2135915031472767011">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hyperboleon-397584"></a>
 <a href="https://x.com/hyperboleon/status/2135801637973397584"><img src="https://pbs.twimg.com/amplify_video_thumb/2135800822776971265/img/5g7Amv--diValMja.jpg" width="240" alt="融合 Hymmnos 结构的 AI 音乐作品（Astra + Lyria 4）"></a><br>
@@ -579,6 +617,8 @@ AERA Project 的概念展示，作者说由 GPT-6.3 Astra 制作。<br>
 <a href="https://x.com/PassusLI">@PassusLI</a>
 <br><a href="https://x.com/PassusLI/status/2135805068595314970">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sbastienhubert-932493"></a>
 <a href="https://x.com/SbastienHubert/status/2135880646559932493"><img src="https://pbs.twimg.com/amplify_video_thumb/2135880183609495552/img/4ZOV8csprbMS7uIi.jpg" width="240" alt="上传原创音频 Loop 由 GPT-6.3 Astra 编排完成的完整曲目"></a><br>
@@ -588,8 +628,6 @@ AERA Project 的概念展示，作者说由 GPT-6.3 Astra 制作。<br>
 <a href="https://x.com/SbastienHubert">@SbastienHubert</a>
 <br><a href="https://x.com/SbastienHubert/status/2135880646559932493">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="trumanmylin-559188"></a>
 <a href="https://x.com/TrumanMylin/status/2135826935712559188"><img src="https://pbs.twimg.com/amplify_video_thumb/2135826578147864576/img/b4tR5bTN6iUqwIiD.jpg" width="240" alt="在 Ableton 11 中自动制作的 Jersey 舞曲风格 Remix"></a><br>
@@ -599,8 +637,44 @@ AERA Project 的概念展示，作者说由 GPT-6.3 Astra 制作。<br>
 <a href="https://x.com/TrumanMylin">@TrumanMylin</a>
 <br><a href="https://x.com/TrumanMylin/status/2135826935712559188">原帖</a> · 2026-12-24
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="JustinPerea-724745"></a>
+<a href="https://x.com/JustinPerea/status/2136166942771724745"><img src="https://pbs.twimg.com/amplify_video_thumb/2136166733081636865/img/_8UT9FMLweQSizbY.jpg" width="240" alt="用代码循环驱动的 SVG 组件"></a><br>
+<b><a href="https://x.com/JustinPerea/status/2136166942771724745">用代码循环驱动的 SVG 组件</a></b><br>
+智能体先做出可生成的 SVG 组件，再用 JavaScript 驱动属性，做成无缝循环动画。<br>
+<sub>Generative SVG components an agent built, then animated with JavaScript so the loops stay seamless.</sub><br>
+<a href="https://x.com/JustinPerea">@JustinPerea</a>
+<br><a href="https://x.com/JustinPerea/status/2136166942771724745">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tensorfiend-334607"></a>
+<a href="https://x.com/tensorfiend/status/2136327870637334607"><img src="https://pbs.twimg.com/media/HaXCF-NbcAAIJZl.jpg" width="240" alt="给模型结构做的视觉标识"></a><br>
+<b><a href="https://x.com/tensorfiend/status/2136327870637334607">给模型结构做的视觉标识</a></b><br>
+作者受公开的模型结构图鉴启发，用 Astra 6.3 给不同语言模型结构做了一套视觉标识。<br>
+<sub>A visual language and logos for language-model architectures, inspired by a public architecture gallery.</sub><br>
+<a href="https://x.com/tensorfiend">@tensorfiend</a>
+<br><a href="https://x.com/tensorfiend/status/2136327870637334607">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="KeepBloomire-998209"></a>
+<a href="https://x.com/KeepBloomire/status/2136514288109998209"><img src="https://pbs.twimg.com/amplify_video_thumb/2136513921032830976/img/Hv1ZwlZsvANOOhvj.jpg" width="240" alt="纯代码做的技能特效"></a><br>
+<b><a href="https://x.com/KeepBloomire/status/2136514288109998209">纯代码做的技能特效</a></b><br>
+作者用纯代码做的技能特效，包含远程、近战和增益，并覆盖不同元素。<br>
+<sub>Ranged, melee, and buff skill effects across several elements, all made in code.</sub><br>
+<a href="https://x.com/KeepBloomire">@KeepBloomire</a>
+<br><a href="https://x.com/KeepBloomire/status/2136514288109998209">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="iva_matz-705412"></a>
+<a href="https://x.com/iva_matz/status/2136496814228705412"><img src="https://pbs.twimg.com/amplify_video_thumb/2136496326913212416/img/7Sa0ORYMyxuzaiW9.jpg" width="240" alt="画在台面上的鼓组演奏皇后乐队歌曲"></a><br>
+<b><a href="https://x.com/iva_matz/status/2136496814228705412">画在台面上的鼓组演奏皇后乐队歌曲</a></b><br>
+作者在厨房台面上画出一套鼓，再用它演奏皇后乐队的歌曲。<br>
+<sub>A drum kit the author drew on a kitchen counter, then used to play a Queen song.</sub><br>
+<a href="https://x.com/iva_matz">@iva_matz</a>
+<br><a href="https://x.com/iva_matz/status/2136496814228705412">原帖</a> · 2026-12-26
+</td>
 </tr>
 </table>
 

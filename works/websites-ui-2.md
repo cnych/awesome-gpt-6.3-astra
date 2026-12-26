@@ -4,12 +4,21 @@
 
 Sites, interfaces, and front-end work.
 
-140 works. This page shows 20.
+144 works. This page shows 24.
 
 [Previous](websites-ui.md) · 2 / 2 · [简体中文](websites-ui-2.zh-CN.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="nav_twts-664568"></a>
+<a href="https://x.com/nav_twts/status/2135422798818664568"><img src="https://pbs.twimg.com/amplify_video_thumb/2135422494005981185/img/zj88n4PuP1L8DVJq.jpg" width="240" alt="A website and intro video in one shot"></a><br>
+<b><a href="https://x.com/nav_twts/status/2135422798818664568">A website and intro video in one shot</a></b><br>
+A website and its intro video, both built by GPT-6.3 Astra in one shot.<br>
+<sub>GPT-6.3 Astra 一次生成的网站及其开场视频。</sub><br>
+<a href="https://x.com/nav_twts">@nav_twts</a>
+<br><a href="https://x.com/nav_twts/status/2135422798818664568">Post</a> · 2026-12-23
+</td>
 <td width="33%" valign="top">
 <a id="rjarivi-861616"></a>
 <a href="https://x.com/rjarivi/status/2136067389829861616"><img src="https://pbs.twimg.com/amplify_video_thumb/2136066844763226112/img/7mtU4aYl28mJ70CR.jpg" width="240" alt="A coming VibeFolios redesign"></a><br>
@@ -28,6 +37,8 @@ An interactive story built with GPT-6.3 Astra that shows how much time phones an
 <a href="https://x.com/petlew1">@petlew1</a>
 <br><a href="https://x.com/petlew1/status/2133626054338359647">Post</a> · <a href="https://getwhoa.app/scrolling">Demo</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="poliklot-140272"></a>
 <a href="https://x.com/poliklot/status/2133607289257140272"><img src="https://pbs.twimg.com/amplify_video_thumb/2133607141541834753/img/r232VVUGi93WqJHK.jpg" width="240" alt="A portfolio site with a giant watching eye"></a><br>
@@ -37,8 +48,6 @@ A portfolio site built with GPT-6.3 Astra that features a large eye; pressing an
 <a href="https://x.com/poliklot">@poliklot</a>
 <br><a href="https://x.com/poliklot/status/2133607289257140272">Post</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tripaw_eth-454827"></a>
 <a href="https://x.com/tripaw_eth/status/2133363422016454827"><img src="https://pbs.twimg.com/amplify_video_thumb/2133362921497583616/img/V_iDHulBaaYmRAib.jpg" width="240" alt="鹤汀·琉璃宫, a walkable Chinese scroll"></a><br>
@@ -57,6 +66,8 @@ On ai-radio.cc, scrolling from heavy metal to country changes both the illustrat
 <a href="https://x.com/MikeTigger65">@MikeTigger65</a>
 <br><a href="https://x.com/MikeTigger65/status/2133587533187490072">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="clarapetramusic-454378"></a>
 <a href="https://x.com/clarapetramusic/status/2133759219606454378"><img src="https://pbs.twimg.com/media/HZyis2TXoAA3jeC.jpg" width="240" alt="An interactive music video for a music box"></a><br>
@@ -66,8 +77,6 @@ An interactive music video for an album and a music box, made with Astra 6.3.<br
 <a href="https://x.com/clarapetramusic">@clarapetramusic</a>
 <br><a href="https://x.com/clarapetramusic/status/2133759219606454378">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jhon_maurilio-837822"></a>
 <a href="https://x.com/Jhon_Maurilio/status/2133908262667837822"><img src="https://pbs.twimg.com/amplify_video_thumb/2133677100280242176/img/GMS8e72fR0p63nqH.jpg" width="240" alt="A Narnia fan site that plays like a trailer"></a><br>
@@ -86,6 +95,8 @@ A Christmas tree website made with GPT Astra 6.3 where visitors can write a gree
 <a href="https://x.com/yingchixia">@yingchixia</a>
 <br><a href="https://x.com/yingchixia/status/2133831279892394403">Post</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="anovaceo-590417"></a>
 <a href="https://x.com/AnovaCEO/status/2134351231317590417"><img src="https://pbs.twimg.com/amplify_video_thumb/2134351188103405568/img/SDLCGkHjqEGvD1l2.jpg" width="240" alt="A website animation scripted by Astra"></a><br>
@@ -95,8 +106,6 @@ A video the author says GPT 6.3 Astra scripted and created from one prompt, take
 <a href="https://x.com/AnovaCEO">@AnovaCEO</a>
 <br><a href="https://x.com/AnovaCEO/status/2134351231317590417">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="entropicengine-724388"></a>
 <a href="https://x.com/entropicEngine/status/2134454062921724388"><img src="https://pbs.twimg.com/amplify_video_thumb/2134453598914301952/img/m0de7m43Lk3Aaz5t.jpg" width="240" alt="A food tracker with flowers and butterflies"></a><br>
@@ -115,6 +124,8 @@ A redesigned site for the author's voice app, made with GPT-6.3 Astra at Max rea
 <a href="https://x.com/smardio">@smardio</a>
 <br><a href="https://x.com/smardio/status/2134668519795306919">Post</a> · <a href="https://aecoo.co/">Demo</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nicolaipalmk-921467"></a>
 <a href="https://x.com/Nicolaipalmk/status/2134956828026921467"><img src="https://pbs.twimg.com/amplify_video_thumb/2134955659271516160/img/-SuUp2yrcw_ec3UN.jpg" width="240" alt="A ScrollTrigger website"></a><br>
@@ -124,8 +135,6 @@ A website the author built with GPT-6.3 Astra and ScrollTrigger, with the proces
 <a href="https://x.com/Nicolaipalmk">@Nicolaipalmk</a>
 <br><a href="https://x.com/Nicolaipalmk/status/2134956828026921467">Post</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tempura0oc-606386"></a>
 <a href="https://x.com/tempura0oc/status/2134977878848606386"><img src="https://pbs.twimg.com/media/HaD2gkTXAAEqUMm.jpg" width="240" alt="Pipit, postcards from stolen fries"></a><br>
@@ -144,6 +153,8 @@ A social network whose town square is the feed; replies make characters meet eve
 <a href="https://x.com/Turnfeed">@Turnfeed</a>
 <br><a href="https://x.com/Turnfeed/status/2134974004280594650">Post</a> · <a href="https://turnfeed.theodornengoy.chatgpt.site/spaces?post=post-37">Demo</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jasonyuanxy-536841"></a>
 <a href="https://x.com/jasonyuanxy/status/2135283776754536841"><img src="https://pbs.twimg.com/amplify_video_thumb/2135283692776079360/img/siW1GhJTFCqUGmOZ.jpg" width="240" alt="An AI boyfriend site as a day in his life"></a><br>
@@ -153,8 +164,6 @@ An AI boyfriend website redesigned with GPT-6.3 Astra as a 42-second day in his 
 <a href="https://x.com/jasonyuanxy">@jasonyuanxy</a>
 <br><a href="https://x.com/jasonyuanxy/status/2135283776754536841">Post</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="zecepti0n-005794"></a>
 <a href="https://x.com/zecepti0n/status/2135241507297005794"><img src="https://pbs.twimg.com/media/HaHmtzFbEAAgpHW.jpg" width="240" alt="A personal site as an explorable spaceship"></a><br>
@@ -173,6 +182,8 @@ A 3D interactive website turning Cat Cat Village into an explorable valley, buil
 <a href="https://x.com/Sgksportstv">@Sgksportstv</a>
 <br><a href="https://x.com/Sgksportstv/status/2135651644968755653">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zhioa39842-946862"></a>
 <a href="https://x.com/ZhioA39842/status/2135694367402946862"><img src="https://pbs.twimg.com/amplify_video_thumb/2135694292807192576/img/B43y3N0vcuultkuc.jpg" width="240" alt="SNSB World interactive website concept"></a><br>
@@ -182,8 +193,6 @@ An interactive website concept built with HTML, CSS, and vanilla JavaScript by G
 <a href="https://x.com/ZhioA39842">@ZhioA39842</a>
 <br><a href="https://x.com/ZhioA39842/status/2135694367402946862">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="grokerspaniel-944531"></a>
 <a href="https://x.com/Grokerspaniel/status/2135903288700944531"><img src="https://pbs.twimg.com/amplify_video_thumb/2134090606339321856/img/42YjNl61xIKDsMtT.jpg" width="240" alt="Interactive solar system planetary weight calculator app"></a><br>
@@ -194,6 +203,26 @@ An interactive solar system web app built with GPT-6.3 Astra where users tap any
 <br><a href="https://x.com/Grokerspaniel/status/2135903288700944531">Post</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
+<a id="JeffDraws-665655"></a>
+<a href="https://x.com/JeffDraws/status/2136293767833665655"><img src="https://pbs.twimg.com/amplify_video_thumb/2136293580297900032/img/Xo8pMze3kdj4MyLS.jpg" width="240" alt="An interactive CD wallet"></a><br>
+<b><a href="https://x.com/JeffDraws/status/2136293767833665655">An interactive CD wallet</a></b><br>
+An interactive CD wallet the author made as a Christmas gift, where visitors flip pages and pull discs out to look.<br>
+<sub>作者当作圣诞礼物做的互动唱片夹，可以翻页，也能把唱片抽出来看。</sub><br>
+<a href="https://x.com/JeffDraws">@JeffDraws</a>
+<br><a href="https://x.com/JeffDraws/status/2136293767833665655">Post</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="SkyeLuSkr-210623"></a>
+<a href="https://x.com/SkyeLuSkr/status/2136347191514210623"><img src="https://pbs.twimg.com/amplify_video_thumb/2136314098694623232/img/soI_59iWlgBMcPL3.jpg" width="240" alt="A city promo and a feeding-fish page"></a><br>
+<b><a href="https://x.com/SkyeLuSkr/status/2136347191514210623">A city promo and a feeding-fish page</a></b><br>
+A Shanghai city promo video and an interactive feeding-fish web page, both made with GPT-6.3 Astra.<br>
+<sub>作者用 GPT-6.3 Astra 做的上海城市宣传片，以及一个可以互动喂鱼的网页。</sub><br>
+<a href="https://x.com/SkyeLuSkr">@SkyeLuSkr</a>
+<br><a href="https://x.com/SkyeLuSkr/status/2136347191514210623">Post</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="indrastico-097622"></a>
 <a href="https://x.com/indrastico/status/2136227975532097622"><img src="https://pbs.twimg.com/amplify_video_thumb/2136227943852417024/img/CJO-0t1sDTmhHWrZ.jpg" width="240" alt="Groove Is in the Heart Sample Breakdown"></a><br>
 <b><a href="https://x.com/indrastico/status/2136227975532097622">Groove Is in the Heart Sample Breakdown</a></b><br>
@@ -202,7 +231,15 @@ A sample breakdown of Deee-Lite’s Groove Is in the Heart, made with Astra 6.3 
 <a href="https://x.com/indrastico">@indrastico</a>
 <br><a href="https://x.com/indrastico/status/2136227975532097622">Post</a> · 2026-12-25
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="Diegou79m89-522773"></a>
+<a href="https://x.com/Diegou79m89/status/2136599549422522773"><img src="https://pbs.twimg.com/media/Haa59elWQAALc9S.jpg" width="240" alt="A Pomodoro timer called Pawmodoro"></a><br>
+<b><a href="https://x.com/Diegou79m89/status/2136599549422522773">A Pomodoro timer called Pawmodoro</a></b><br>
+Another Pomodoro timer, built with GPT-6.3 Astra and posted with a public page.<br>
+<sub>作者用 GPT-6.3 Astra 做的又一个番茄钟，并附上公开页面。</sub><br>
+<a href="https://x.com/Diegou79m89">@Diegou79m89</a>
+<br><a href="https://x.com/Diegou79m89/status/2136599549422522773">Post</a> · <a href="https://die573.github.io/pawmodoro">Demo</a> · 2026-12-26
+</td>
 </tr>
 </table>
 

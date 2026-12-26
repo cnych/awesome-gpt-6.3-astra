@@ -84,7 +84,7 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 
 ### 网站与界面
 
-网页、界面和前端。 这里先列 9 条，共 140 条。
+网页、界面和前端。 这里先列 9 条，共 144 条。
 
 <table>
 <tr>
@@ -176,13 +176,13 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 </tr>
 </table>
 
-[全部 140 条](works/websites-ui.zh-CN.md)
+[全部 144 条](works/websites-ui.zh-CN.md)
 
 <a id="games"></a>
 
 ### 游戏
 
-游戏和可玩的交互。 这里先列 9 条，共 970 条。
+游戏和可玩的交互。 这里先列 9 条，共 1054 条。
 
 <table>
 <tr>
@@ -275,13 +275,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 970 条](works/games.zh-CN.md)
+[全部 1054 条](works/games.zh-CN.md)
 
 <a id="3d-webgl"></a>
 
 ### 3D 与 WebGL
 
-三维场景、WebGL 和空间作品。 这里先列 9 条，共 967 条。
+三维场景、WebGL 和空间作品。 这里先列 9 条，共 1018 条。
 
 <table>
 <tr>
@@ -373,13 +373,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 967 条](works/3d-webgl.zh-CN.md)
+[全部 1018 条](works/3d-webgl.zh-CN.md)
 
 <a id="animation-video"></a>
 
 ### 动画与视频
 
-动画、影像和带声音的作品。 这里先列 9 条，共 1356 条。
+动画、影像和带声音的作品。 这里先列 9 条，共 1413 条。
 
 <table>
 <tr>
@@ -472,13 +472,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 1356 条](works/animation-video.zh-CN.md)
+[全部 1413 条](works/animation-video.zh-CN.md)
 
 <a id="dataviz"></a>
 
 ### 数据可视化
 
-数据可视化。 这里先列 9 条，共 32 条。
+数据可视化。 这里先列 9 条，共 33 条。
 
 <table>
 <tr>
@@ -570,13 +570,13 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 </tr>
 </table>
 
-[全部 32 条](works/dataviz.zh-CN.md)
+[全部 33 条](works/dataviz.zh-CN.md)
 
 <a id="agents-automation"></a>
 
 ### 智能体与自动化
 
-智能体和自动化流程。 这里先列 9 条，共 128 条。
+智能体和自动化流程。 这里先列 9 条，共 130 条。
 
 <table>
 <tr>
@@ -668,13 +668,13 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 </tr>
 </table>
 
-[全部 128 条](works/agents-automation.zh-CN.md)
+[全部 130 条](works/agents-automation.zh-CN.md)
 
 <a id="creative-coding"></a>
 
 ### 创意编程
 
-创意编程，以及没有更窄分类的代码作品。 这里先列 9 条，共 661 条。
+创意编程，以及没有更窄分类的代码作品。 这里先列 9 条，共 669 条。
 
 <table>
 <tr>
@@ -766,13 +766,13 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 661 条](works/creative-coding.zh-CN.md)
+[全部 669 条](works/creative-coding.zh-CN.md)
 
 <a id="use-cases"></a>
 
 ## 使用场景
 
-用这个模型讲清楚一件事：讲解、模拟、课程。 这里先列 9 条，共 171 条。
+用这个模型讲清楚一件事：讲解、模拟、课程。 这里先列 9 条，共 193 条。
 
 <table>
 <tr>
@@ -865,13 +865,13 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 171 条](works/use-cases.zh-CN.md)
+[全部 193 条](works/use-cases.zh-CN.md)
 
 <a id="prompts"></a>
 
 ## 提示词
 
-带有公开提示词的条目。它们同时出现在各自的主题分类里。 这里先列 9 条，共 276 条。
+带有公开提示词的条目。它们同时出现在各自的主题分类里。 这里先列 9 条，共 281 条。
 
 <table>
 <tr>
@@ -972,13 +972,13 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 276 条](works/prompts.zh-CN.md)
+[全部 281 条](works/prompts.zh-CN.md)
 
 <a id="tutorials"></a>
 
 ## 教程与指南
 
-教程、迁移说明和做法笔记。 这里先列 9 条，共 39 条。
+教程、迁移说明和做法笔记。 这里先列 9 条，共 41 条。
 
 <table>
 <tr>
@@ -1076,13 +1076,13 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 39 条](works/tutorials.zh-CN.md)
+[全部 41 条](works/tutorials.zh-CN.md)
 
 <a id="benchmarks"></a>
 
 ## 基准与评测
 
-评测和基准。分数属于原作者或评测方，不是这份清单测的。 这里先列 9 条，共 32 条。
+评测和基准。分数属于原作者或评测方，不是这份清单测的。 这里先列 9 条，共 33 条。
 
 <table>
 <tr>
@@ -1134,6 +1134,17 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <br><a href="https://x.com/shion_takk/status/2135646600307388663">原帖</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
+<a id="shion_takk-487845"></a>
+<a href="https://x.com/shion_takk/status/2136110419278487845"><img src="assets/previews/shion_takk-487845.gif" width="240" alt="Blender 图书馆建模基准"></a><br>
+<b><a href="https://x.com/shion_takk/status/2136110419278487845">Blender 图书馆建模基准</a></b><br>
+作者自制的建筑基准，让 GPT-6.3 Astra 在 Blender 里完成图书馆的设计、建模和影片。<br>
+<sub>The author's own architecture benchmark, asking GPT-6.3 Astra to design, model, and film a library in Blender.</sub><br>
+<a href="https://x.com/shion_takk">@shion_takk</a>
+<br><a href="https://x.com/shion_takk/status/2136110419278487845">原帖</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="low_perplexity-220557"></a>
 <a href="https://x.com/low_perplexity/status/2135664110138220557"><img src="assets/previews/low_perplexity-220557.gif" width="240" alt="四大模型无代码手动倒车入库 18 轮卡车测试"></a><br>
 <b><a href="https://x.com/low_perplexity/status/2135664110138220557">四大模型无代码手动倒车入库 18 轮卡车测试</a></b><br>
@@ -1142,8 +1153,6 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <a href="https://x.com/low_perplexity">@low_perplexity</a>
 <br><a href="https://x.com/low_perplexity/status/2135664110138220557">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="xtblux-977342"></a>
 <a href="https://x.com/xtblux/status/2135864805109977342"><img src="assets/previews/xtblux-977342.gif" width="240" alt="实时排兵布阵三局两胜战术对战：Astra 3–0 胜 Opus 5.6"></a><br>
@@ -1162,25 +1171,16 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <a href="https://x.com/low_perplexity">@low_perplexity</a>
 <br><a href="https://x.com/low_perplexity/status/2135810555994665381">原帖</a> · 2026-12-24
 </td>
-<td width="33%" valign="top">
-<a id="ericosiu-463723"></a>
-<a href="https://x.com/ericosiu/status/2135757339135463723"><img src="assets/previews/ericosiu-463723.gif" width="240" alt="6 项实战营销任务评测：Opus 5.6 对比 Astra"></a><br>
-<b><a href="https://x.com/ericosiu/status/2135757339135463723">6 项实战营销任务评测：Opus 5.6 对比 Astra</a></b><br>
-通过 6 项真实营销工作测试对比 Claude Opus 5.6 与 GPT-6.3 Astra 的实战表现。<br>
-<sub>A six-test real-world marketing evaluation comparing Claude Opus 5.6 against GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/ericosiu">@ericosiu</a>
-<br><a href="https://x.com/ericosiu/status/2135757339135463723">原帖</a> · 2026-12-23
-</td>
 </tr>
 </table>
 
-[全部 32 条](works/benchmarks.zh-CN.md)
+[全部 33 条](works/benchmarks.zh-CN.md)
 
 <a id="comparisons"></a>
 
 ## 对比
 
-同一任务、多个模型的对照。 这里先列 9 条，共 629 条。
+同一任务、多个模型的对照。 这里先列 9 条，共 643 条。
 
 <table>
 <tr>
@@ -1273,13 +1273,13 @@ GPT-6.3 Astra 在 KiCad 中按从 low 到 max 的每一档 effort 各设计一�
 </tr>
 </table>
 
-[全部 629 条](works/comparisons.zh-CN.md)
+[全部 643 条](works/comparisons.zh-CN.md)
 
 <a id="tools"></a>
 
 ## 工具与集成
 
-客户端、SDK 和集成。 这里先列 9 条，共 41 条。
+客户端、SDK 和集成。 这里先列 9 条，共 43 条。
 
 <table>
 <tr>
@@ -1371,7 +1371,7 @@ Unsaid 是一个用于无声片段的唇读审阅台，包含放大的嘴部检�
 </tr>
 </table>
 
-[全部 41 条](works/tools.zh-CN.md)
+[全部 43 条](works/tools.zh-CN.md)
 
 <a id="official"></a>
 

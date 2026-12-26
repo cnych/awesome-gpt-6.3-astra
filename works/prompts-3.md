@@ -4,7 +4,7 @@
 
 Entries that include a public prompt. They also stay in their topic category.
 
-276 works. This page shows 36.
+281 works. This page shows 41.
 
 [Previous](prompts-2.md) · 3 / 3 · [简体中文](prompts-3.zh-CN.md)
 
@@ -380,6 +380,18 @@ Claude Opus 5.6 and GPT-6.3 Astra each drew and animated a thirsty crow in pure 
 <details><summary>Prompt</summary><p>thirsty, gives up, sees a pebble, changes its mind. Each one drew and animated it with pure code in about 10 minutes.</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="Ryan_ruq-643349"></a>
+<a href="https://x.com/Ryan_ruq/status/2136489883904643349"><img src="https://pbs.twimg.com/amplify_video_thumb/2136489575572987904/img/lcRQfPAlvEvojXHP.jpg" width="240" alt="A behind-the-scenes clip for the aircraft short"></a><br>
+<b><a href="https://x.com/Ryan_ruq/status/2136489883904643349">A behind-the-scenes clip for the aircraft short</a></b><br>
+A behind-the-scenes video the author requested with a single prompt, accompanying the aircraft short.<br>
+<sub>作者只用一句提示，给前面的飞机短片另做了一支幕后视频。</sub><br>
+<a href="https://x.com/Ryan_ruq">@Ryan_ruq</a>
+<br><a href="https://x.com/Ryan_ruq/status/2136489883904643349">Post</a> · 2026-12-25
+<details><summary>Prompt</summary><p>Make me a behind-the-scenes video.</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="SeoJanie-014932"></a>
 <a href="https://x.com/SeoJanie/status/2136225022801014932"><img src="https://pbs.twimg.com/amplify_video_thumb/2136223982495883264/img/X6ypZJ-_cFo6zQBP.jpg" width="240" alt="Browser Padel: Opus 5.6 vs Astra"></a><br>
 <b><a href="https://x.com/SeoJanie/status/2136225022801014932">Browser Padel: Opus 5.6 vs Astra</a></b><br>
@@ -389,6 +401,49 @@ A same-prompt comparison in which Claude Opus 5.6 and GPT-6.3 Astra each built a
 <br><a href="https://x.com/SeoJanie/status/2136225022801014932">Post</a> · 2026-12-25
 <details><summary>Prompt</summary><p>create browser padel game</p></details>
 </td>
+<td width="33%" valign="top">
+<a id="joaopdemari-314740"></a>
+<a href="https://x.com/joaopdemari/status/2136198035365314740"><img src="https://pbs.twimg.com/amplify_video_thumb/2136197642367447040/img/TlEaQfMvvUo74-br.jpg" width="240" alt="A short film on quitting social media"></a><br>
+<b><a href="https://x.com/joaopdemari/status/2136198035365314740">A short film on quitting social media</a></b><br>
+A short film from a single prompt asking why social media is hard to quit.<br>
+<sub>作者只给了一句提示，让模型做一支解释社交媒体为什么难戒掉的短片。</sub><br>
+<a href="https://x.com/joaopdemari">@joaopdemari</a>
+<br><a href="https://x.com/joaopdemari/status/2136198035365314740">Post</a> · 2026-12-25
+<details><summary>Prompt</summary><p>Make a short film explaining why social media is so hard to quit.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="lefeiren129-501590"></a>
+<a href="https://x.com/lefeiren129/status/2136285098664501590"><img src="https://pbs.twimg.com/amplify_video_thumb/2136284682597916672/img/yUdC-Kw40peZO33P.jpg" width="240" alt="A film of Shanghai in 2050"></a><br>
+<b><a href="https://x.com/lefeiren129/status/2136285098664501590">A film of Shanghai in 2050</a></b><br>
+A film of Shanghai in 2050 that the author says two models made together from one prompt, then rendered in Blender.<br>
+<sub>作者只给了一句想看2050年上海的提示，称由两个模型协作建模并渲染成片。</sub><br>
+<a href="https://x.com/lefeiren129">@lefeiren129</a>
+<br><a href="https://x.com/lefeiren129/status/2136285098664501590">Post</a> · 2026-12-25
+<details><summary>Prompt</summary><p>我想看一眼2050年的上海</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="0x_jianghe-019033"></a>
+<a href="https://x.com/0x_jianghe/status/2136500072536019033"><img src="https://pbs.twimg.com/amplify_video_thumb/2136499089294630915/img/p6H8giewWBCnJf20.jpg" width="240" alt="Cows and a bear on a ranch at sunset"></a><br>
+<b><a href="https://x.com/0x_jianghe/status/2136500072536019033">Cows and a bear on a ranch at sunset</a></b><br>
+A Three.js animation from the author's prompt about ranch cows meeting a bear at sunset.<br>
+<sub>作者按自己的提示，用三维代码做的动画，内容是夕阳下牧场的牛遇见一只熊。</sub><br>
+<a href="https://x.com/0x_jianghe">@0x_jianghe</a>
+<br><a href="https://x.com/0x_jianghe/status/2136500072536019033">Post</a> · 2026-12-26
+<details><summary>Prompt</summary><p>夕阳下，黄石牧场的牛遇到了一只熊，相亲相爱一家人</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="qp_rexy-956968"></a>
+<a href="https://x.com/qp_rexy/status/2136514200792956968"><img src="https://pbs.twimg.com/amplify_video_thumb/2136514095624896512/img/xKGWTuDHsnJgS-Qs.jpg" width="240" alt="A transforming plane compared across two models"></a><br>
+<b><a href="https://x.com/qp_rexy/status/2136514200792956968">A transforming plane compared across two models</a></b><br>
+A same-prompt comparison of two models making a plane that transforms among water, ice, fire, and metal.<br>
+<sub>同一提示词下，两个模型各自做一架能在水、冰、火、金属之间变形的飞机。</sub><br>
+<a href="https://x.com/qp_rexy">@qp_rexy</a>
+<br><a href="https://x.com/qp_rexy/status/2136514200792956968">Post</a> · 2026-12-26
+<details><summary>Prompt</summary><p>a plane that transforms between water, ice, fire and metal</p></details>
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 

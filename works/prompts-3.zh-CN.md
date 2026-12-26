@@ -4,7 +4,7 @@
 
 带有公开提示词的条目。它们同时出现在各自的主题分类里。
 
-共 276 条。本页 36 条。
+共 281 条。本页 41 条。
 
 [上一页](prompts-2.zh-CN.md) · 3 / 3 · [English](prompts-3.md)
 
@@ -380,6 +380,18 @@ Claude Opus 5.6 和 GPT-6.3 Astra 用同一条提示词，各自用纯代码画�
 <details><summary>提示词</summary><p>thirsty, gives up, sees a pebble, changes its mind. Each one drew and animated it with pure code in about 10 minutes.</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="Ryan_ruq-643349"></a>
+<a href="https://x.com/Ryan_ruq/status/2136489883904643349"><img src="https://pbs.twimg.com/amplify_video_thumb/2136489575572987904/img/lcRQfPAlvEvojXHP.jpg" width="240" alt="飞机短片的幕后短片"></a><br>
+<b><a href="https://x.com/Ryan_ruq/status/2136489883904643349">飞机短片的幕后短片</a></b><br>
+作者只用一句提示，给前面的飞机短片另做了一支幕后视频。<br>
+<sub>A behind-the-scenes video the author requested with a single prompt, accompanying the aircraft short.</sub><br>
+<a href="https://x.com/Ryan_ruq">@Ryan_ruq</a>
+<br><a href="https://x.com/Ryan_ruq/status/2136489883904643349">原帖</a> · 2026-12-25
+<details><summary>提示词</summary><p>Make me a behind-the-scenes video.</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="SeoJanie-014932"></a>
 <a href="https://x.com/SeoJanie/status/2136225022801014932"><img src="https://pbs.twimg.com/amplify_video_thumb/2136223982495883264/img/X6ypZJ-_cFo6zQBP.jpg" width="240" alt="浏览器板式网球：Opus 对阵 Astra"></a><br>
 <b><a href="https://x.com/SeoJanie/status/2136225022801014932">浏览器板式网球：Opus 对阵 Astra</a></b><br>
@@ -389,6 +401,49 @@ Claude Opus 5.6 和 GPT-6.3 Astra 用同一条提示词，各自用纯代码画�
 <br><a href="https://x.com/SeoJanie/status/2136225022801014932">原帖</a> · 2026-12-25
 <details><summary>提示词</summary><p>create browser padel game</p></details>
 </td>
+<td width="33%" valign="top">
+<a id="joaopdemari-314740"></a>
+<a href="https://x.com/joaopdemari/status/2136198035365314740"><img src="https://pbs.twimg.com/amplify_video_thumb/2136197642367447040/img/TlEaQfMvvUo74-br.jpg" width="240" alt="讲社交媒体为何难戒的短片"></a><br>
+<b><a href="https://x.com/joaopdemari/status/2136198035365314740">讲社交媒体为何难戒的短片</a></b><br>
+作者只给了一句提示，让模型做一支解释社交媒体为什么难戒掉的短片。<br>
+<sub>A short film from a single prompt asking why social media is hard to quit.</sub><br>
+<a href="https://x.com/joaopdemari">@joaopdemari</a>
+<br><a href="https://x.com/joaopdemari/status/2136198035365314740">原帖</a> · 2026-12-25
+<details><summary>提示词</summary><p>Make a short film explaining why social media is so hard to quit.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="lefeiren129-501590"></a>
+<a href="https://x.com/lefeiren129/status/2136285098664501590"><img src="https://pbs.twimg.com/amplify_video_thumb/2136284682597916672/img/yUdC-Kw40peZO33P.jpg" width="240" alt="一支关于2050年上海的片子"></a><br>
+<b><a href="https://x.com/lefeiren129/status/2136285098664501590">一支关于2050年上海的片子</a></b><br>
+作者只给了一句想看2050年上海的提示，称由两个模型协作建模并渲染成片。<br>
+<sub>A film of Shanghai in 2050 that the author says two models made together from one prompt, then rendered in Blender.</sub><br>
+<a href="https://x.com/lefeiren129">@lefeiren129</a>
+<br><a href="https://x.com/lefeiren129/status/2136285098664501590">原帖</a> · 2026-12-25
+<details><summary>提示词</summary><p>我想看一眼2050年的上海</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="0x_jianghe-019033"></a>
+<a href="https://x.com/0x_jianghe/status/2136500072536019033"><img src="https://pbs.twimg.com/amplify_video_thumb/2136499089294630915/img/p6H8giewWBCnJf20.jpg" width="240" alt="夕阳牧场上的牛和熊"></a><br>
+<b><a href="https://x.com/0x_jianghe/status/2136500072536019033">夕阳牧场上的牛和熊</a></b><br>
+作者按自己的提示，用三维代码做的动画，内容是夕阳下牧场的牛遇见一只熊。<br>
+<sub>A Three.js animation from the author's prompt about ranch cows meeting a bear at sunset.</sub><br>
+<a href="https://x.com/0x_jianghe">@0x_jianghe</a>
+<br><a href="https://x.com/0x_jianghe/status/2136500072536019033">原帖</a> · 2026-12-26
+<details><summary>提示词</summary><p>夕阳下，黄石牧场的牛遇到了一只熊，相亲相爱一家人</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="qp_rexy-956968"></a>
+<a href="https://x.com/qp_rexy/status/2136514200792956968"><img src="https://pbs.twimg.com/amplify_video_thumb/2136514095624896512/img/xKGWTuDHsnJgS-Qs.jpg" width="240" alt="两个模型做的变形飞机对照"></a><br>
+<b><a href="https://x.com/qp_rexy/status/2136514200792956968">两个模型做的变形飞机对照</a></b><br>
+同一提示词下，两个模型各自做一架能在水、冰、火、金属之间变形的飞机。<br>
+<sub>A same-prompt comparison of two models making a plane that transforms among water, ice, fire, and metal.</sub><br>
+<a href="https://x.com/qp_rexy">@qp_rexy</a>
+<br><a href="https://x.com/qp_rexy/status/2136514200792956968">原帖</a> · 2026-12-26
+<details><summary>提示词</summary><p>a plane that transforms between water, ice, fire and metal</p></details>
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
