@@ -4,12 +4,117 @@
 
 用这个模型讲清楚一件事：讲解、模拟、课程。
 
-共 193 条。本页 73 条。
+共 218 条。本页 98 条。
 
 [上一页](use-cases.zh-CN.md) · 2 / 2 · [English](use-cases-2.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="bobolv235824-791223"></a>
+<a href="https://x.com/bobolv235824/status/2135956465009791223"><img src="https://pbs.twimg.com/amplify_video_thumb/2135956104102498304/img/U02jxGsAcBeWchIU.jpg" width="240" alt="特摄打戏的声音重做"></a><br>
+<b><a href="https://x.com/bobolv235824/status/2135956465009791223">特摄打戏的声音重做</a></b><br>
+用 GPT 6.3 Astra 重做一段 Muse 生成的特摄打戏全部声音，包括日语配音、雨声等环境音和打斗音效；作者仍觉得 Muse 原声配乐更能带动情绪。<br>
+<sub>A GPT 6.3 Astra sound redesign of a Muse-generated tokusatsu fight, replacing voice, ambient, and combat audio while the author still preferred Muse’s original score.</sub><br>
+<a href="https://x.com/bobolv235824">@bobolv235824</a>
+<br><a href="https://x.com/bobolv235824/status/2135956465009791223">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="tanzyto40-956634"></a>
+<a href="https://x.com/tanzyto40/status/2135916509813956634"><img src="https://pbs.twimg.com/amplify_video_thumb/2135916392327356416/img/Q9sPCglsm11221KF.jpg" width="240" alt="Astra 6.3 Medium 的初次尝试"></a><br>
+<b><a href="https://x.com/tanzyto40/status/2135916509813956634">Astra 6.3 Medium 的初次尝试</a></b><br>
+作者发了一段自己说用 Astra 6.3 Medium 做的片子，并问日语配音是否听着不对劲。<br>
+<sub>The author posted a clip they say was made with Astra 6.3 Medium, and asks whether the Japanese audio sounds off.</sub><br>
+<a href="https://x.com/tanzyto40">@tanzyto40</a>
+<br><a href="https://x.com/tanzyto40/status/2135916509813956634">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="navneety_dev-180398"></a>
+<a href="https://x.com/navneety_dev/status/2136147174023180398"><img src="https://pbs.twimg.com/amplify_video_thumb/2136145439439376384/img/KDSEY85w7-c-3vNE.jpg" width="240" alt="年末的安静雨夜"></a><br>
+<b><a href="https://x.com/navneety_dev/status/2136147174023180398">年末的安静雨夜</a></b><br>
+作者用 GPT-6.3 Astra 做的雨夜场景，作为一年结束时的安静画面。<br>
+<sub>A rainy-night scene the author posted as a quiet close to the year, made with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/navneety_dev">@navneety_dev</a>
+<br><a href="https://x.com/navneety_dev/status/2136147174023180398">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="primalpaul-220574"></a>
+<a href="https://x.com/primalpaul/status/2136572974245220574"><img src="https://pbs.twimg.com/amplify_video_thumb/2136572915126591488/img/MtLuC7w8VpLu9I7B.jpg" width="240" alt="都柏林僵尸射击游戏"></a><br>
+<b><a href="https://x.com/primalpaul/status/2136572974245220574">都柏林僵尸射击游戏</a></b><br>
+作者做的都柏林第一人称射击游戏，有僵尸、双层巴士和邮政总局一带的任务。<br>
+<sub>A first-person shooter set in Dublin, with zombies, double-decker buses, and missions around the post office.</sub><br>
+<a href="https://x.com/primalpaul">@primalpaul</a>
+<br><a href="https://x.com/primalpaul/status/2136572974245220574">原帖</a> · <a href="https://deadireland.youstudioai.com">演示</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="okbinnie-818797"></a>
+<a href="https://x.com/okbinnie/status/2131504412111818797"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504209774403584/img/Ab1MM7I-kpwUtJdH.jpg" width="240" alt="在 Codex 里做的 Transformer 讲解"></a><br>
+<b><a href="https://x.com/okbinnie/status/2131504412111818797">在 Codex 里做的 Transformer 讲解</a></b><br>
+一段 16 秒的视频，是一节关于 Transformer 原理的课；作者说模型在 Codex 里于 Mac 上搭建并训练了一个 Transformer。<br>
+<sub>A 16-second look at a lesson on how transformers work; the author says the model built and trained a transformer on a Mac in Codex.</sub><br>
+<a href="https://x.com/okbinnie">@okbinnie</a>
+<br><a href="https://x.com/okbinnie/status/2131504412111818797">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="pierrebarreau05-503555"></a>
+<a href="https://x.com/pierrebarreau05/status/2133629398301503555"><img src="https://pbs.twimg.com/amplify_video_thumb/2133626689213063168/img/NNrXekja6K3-8fOv.jpg" width="240" alt="Harambot：开源 3D 打印机器猴"></a><br>
+<b><a href="https://x.com/pierrebarreau05/status/2133629398301503555">Harambot：开源 3D 打印机器猴</a></b><br>
+Harambot 是一个开源的 3D 打印机器猴，由 Raspberry Pi 3 A+ 驱动，作为圣诞礼物用 GPT-6.3 Astra 制作。<br>
+<sub>Harambot is an open-source 3D-printed robot monkey powered by a Raspberry Pi 3 A+, built with GPT-6.3 Astra as a Christmas gift.</sub><br>
+<a href="https://x.com/pierrebarreau05">@pierrebarreau05</a>
+<br><a href="https://x.com/pierrebarreau05/status/2133629398301503555">原帖</a> · 2026-12-17
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="jtpio-748970"></a>
+<a href="https://x.com/jtpio/status/2135714397200748970"><img src="https://pbs.twimg.com/amplify_video_thumb/2135712815465762816/img/diiJGYFbPxgb68xS.jpg" width="240" alt="为 JupyterLab 文档批量重制 50+ 演示录屏"></a><br>
+<b><a href="https://x.com/jtpio/status/2135714397200748970">为 JupyterLab 文档批量重制 50+ 演示录屏</a></b><br>
+用 GPT-6.3 Astra 与 Opus 批量重制 50 余段 JupyterLab 官方文档演示视频以替代老旧录屏。<br>
+<sub>Over 50 screencasts recreated with GPT-6.3 Astra and Opus to replace legacy YouTube videos in the JupyterLab documentation.</sub><br>
+<a href="https://x.com/jtpio">@jtpio</a>
+<br><a href="https://x.com/jtpio/status/2135714397200748970">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="sattoga-711420"></a>
+<a href="https://x.com/sattoga/status/2135693370093711420"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135693195690250240/pu/img/8XP-FM5pSiYHXIl2.jpg" width="240" alt="用 GPT-6.3 Astra 实测 7 项日本办公文秘任务"></a><br>
+<b><a href="https://x.com/sattoga/status/2135693370093711420">用 GPT-6.3 Astra 实测 7 项日本办公文秘任务</a></b><br>
+用 GPT-6.3 Astra 实测比对报价单差异、拍照录入 Excel、制作晨会 PPT 等 7 项日常办公事务。<br>
+<sub>A hands-on test of GPT-6.3 Astra across seven office tasks including invoice diffing, photo-to-Excel entry, and morning meeting slides.</sub><br>
+<a href="https://x.com/sattoga">@sattoga</a>
+<br><a href="https://x.com/sattoga/status/2135693370093711420">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="sohailmehra-474397"></a>
+<a href="https://x.com/sohailmehra/status/2135750604425474397"><img src="https://pbs.twimg.com/amplify_video_thumb/2135750197057597440/img/tSf_x8SXbe0R6s36.jpg" width="240" alt="自研 C++ 引擎里的可破坏物测试"></a><br>
+<b><a href="https://x.com/sohailmehra/status/2135750604425474397">自研 C++ 引擎里的可破坏物测试</a></b><br>
+在用 GPT Astra-6.3 搭建的自研 C++ 引擎里测试可破坏物体，运行于搭载 Intel 显卡的 ThinkPad。<br>
+<sub>A test of destructible objects in a custom C++ engine built with GPT Astra-6.3, running on a ThinkPad with Intel graphics.</sub><br>
+<a href="https://x.com/sohailmehra">@sohailmehra</a>
+<br><a href="https://x.com/sohailmehra/status/2135750604425474397">原帖</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="MeasureXMeasure-238526"></a>
+<a href="https://x.com/MeasureXMeasure/status/2136086035348238526"><img src="https://pbs.twimg.com/media/HaTm1vHXoAA6K-g.jpg" width="240" alt="Echo：练听音的钢琴应用"></a><br>
+<b><a href="https://x.com/MeasureXMeasure/status/2136086035348238526">Echo：练听音的钢琴应用</a></b><br>
+Echo 是用 GPT-6.3 Astra 做的免费 iPhone 与 iPad 应用，先播放两个音，再让你在屏幕或真钢琴上弹回，弹错可重听两组对照。<br>
+<sub>Echo is a free iPhone and iPad app made with GPT-6.3 Astra that plays two notes for you to match on screen or on a real piano, then lets you replay both if you miss.</sub><br>
+<a href="https://x.com/MeasureXMeasure">@MeasureXMeasure</a>
+<br><a href="https://x.com/MeasureXMeasure/status/2136086035348238526">原帖</a> · <a href="https://apps.apple.com/app/id6850015450">演示</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="MikeVillari-927888"></a>
+<a href="https://x.com/MikeVillari/status/2135886584494927888"><img src="https://pbs.twimg.com/amplify_video_thumb/2135886348082954240/img/6hoMyLL45ue0o-HM.jpg" width="240" alt="致敬合金弹头的射击游戏"></a><br>
+<b><a href="https://x.com/MikeVillari/status/2135886584494927888">致敬合金弹头的射击游戏</a></b><br>
+作者用 Astra 6.3 做的射击游戏，灵感来自童年在街机上长时间游玩的《合金弹头》。<br>
+<sub>A shooter the author made with Astra 6.3 in the spirit of Metal Slug, the arcade game they spent hours playing as a kid.</sub><br>
+<a href="https://x.com/MikeVillari">@MikeVillari</a>
+<br><a href="https://x.com/MikeVillari/status/2135886584494927888">原帖</a> · 2026-12-24
+</td>
 <td width="33%" valign="top">
 <a id="xiaoyuboi-823184"></a>
 <a href="https://x.com/xiaoyuboi/status/2136004240690823184"><img src="https://pbs.twimg.com/media/HaScUA5bwAA8B5o.jpg" width="240" alt="缺了登录的工作室排程程序"></a><br>
@@ -19,6 +124,8 @@ GPT 6.3 Astra Ultra 做了一个工作室任务调度程序，作者说它没有
 <a href="https://x.com/xiaoyuboi">@xiaoyuboi</a>
 <br><a href="https://x.com/xiaoyuboi/status/2136004240690823184">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dandotdev_-527307"></a>
 <a href="https://x.com/dandotdev_/status/2136243938776527307"><img src="https://pbs.twimg.com/amplify_video_thumb/2136242580132139008/img/tlNbzRFMaU8eXbr6.jpg" width="240" alt="复活的哈利波特棋局"></a><br>
@@ -37,8 +144,6 @@ GPT 6.3 Astra 做出第一人称视角的魂斗罗片段，作者称多次重渲
 <a href="https://x.com/renderkits">@renderkits</a>
 <br><a href="https://x.com/renderkits/status/2136150697465061448">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nolan_thinks-311348"></a>
 <a href="https://x.com/nolan_thinks/status/2135009198891311348"><img src="https://pbs.twimg.com/amplify_video_thumb/2135009040128253952/img/cm3piloPAfWVdEsz.jpg" width="240" alt="对准达里奥·阿莫代伊的测谎"></a><br>
@@ -48,6 +153,8 @@ GPT 6.3 Astra 做出第一人称视角的魂斗罗片段，作者称多次重渲
 <a href="https://x.com/nolan_thinks">@nolan_thinks</a>
 <br><a href="https://x.com/nolan_thinks/status/2135009198891311348">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xkakaa-253018"></a>
 <a href="https://x.com/0xkakaa/status/2136059019060253018"><img src="https://pbs.twimg.com/amplify_video_thumb/2136058711177412608/img/T7BumRdAendhweaQ.jpg" width="240" alt="课堂上的量化演示：一根假柱没有报警"></a><br>
@@ -66,8 +173,6 @@ GPT 6.3 Astra 做出第一人称视角的魂斗罗片段，作者称多次重渲
 <a href="https://x.com/1_omar_ramo">@1_omar_ramo</a>
 <br><a href="https://x.com/1_omar_ramo/status/2135801505739329547">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="SFYakuzaWars-251920"></a>
 <a href="https://x.com/SFYakuzaWars/status/2136095402550251920"><img src="https://pbs.twimg.com/amplify_video_thumb/2136095121984651264/img/afoIJiznTIWlkrb_.jpg" width="240" alt="用 Astra 与 Kling 做的 ZA WARUDO 测试"></a><br>
@@ -77,6 +182,8 @@ GPT 6.3 Astra 做出第一人称视角的魂斗罗片段，作者称多次重渲
 <a href="https://x.com/SFYakuzaWars">@SFYakuzaWars</a>
 <br><a href="https://x.com/SFYakuzaWars/status/2136095402550251920">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="Th3_Survivor-933184"></a>
 <a href="https://x.com/Th3_Survivor/status/2135903695170933184"><img src="https://pbs.twimg.com/amplify_video_thumb/2135903659137314816/img/rmrnf7MJL4NzqS8G.jpg" width="240" alt="Astra 制作的钓鱼音效"></a><br>
@@ -95,8 +202,6 @@ GPT 6.3 Astra 做出第一人称视角的魂斗罗片段，作者称多次重渲
 <a href="https://x.com/huanfeng99991">@huanfeng99991</a>
 <br><a href="https://x.com/huanfeng99991/status/2135928678605541727">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="shuxiasuxia-493229"></a>
 <a href="https://x.com/shuxiasuxia/status/2136105691425493229"><img src="https://pbs.twimg.com/amplify_video_thumb/2136104633269641216/img/u7ZarlXeWh0pjdkv.jpg" width="240" alt="个人主页介绍短视频"></a><br>
@@ -106,6 +211,8 @@ GPT 6.3 Astra 做出第一人称视角的魂斗罗片段，作者称多次重渲
 <a href="https://x.com/shuxiasuxia">@shuxiasuxia</a>
 <br><a href="https://x.com/shuxiasuxia/status/2136105691425493229">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zschwendi-528298"></a>
 <p><em>无静帧预览</em></p>
@@ -124,8 +231,6 @@ GPT 6.3 Astra 做出第一人称视角的魂斗罗片段，作者称多次重渲
 <a href="https://x.com/BlackManbn">@BlackManbn</a>
 <br><a href="https://x.com/BlackManbn/status/2136290593689284831">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="divxtron-761481"></a>
 <a href="https://x.com/divxtron/status/2136377700218761481"><img src="https://pbs.twimg.com/amplify_video_thumb/2136377317987622912/img/R82Mtw2Ntv9J-DIs.jpg" width="240" alt="作者标注由 Astra 制作的短片"></a><br>
@@ -135,6 +240,8 @@ GPT 6.3 Astra 做出第一人称视角的魂斗罗片段，作者称多次重渲
 <a href="https://x.com/divxtron">@divxtron</a>
 <br><a href="https://x.com/divxtron/status/2136377700218761481">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="realWeZZard-639809"></a>
 <a href="https://x.com/realWeZZard/status/2136461447949639809"><img src="https://pbs.twimg.com/media/HaY6YqLakAEzE8K.jpg" width="240" alt="一段讲述内部智能体事故的视频"></a><br>
@@ -153,8 +260,26 @@ GPT 6.3 Astra 做出第一人称视角的魂斗罗片段，作者称多次重渲
 <a href="https://x.com/xxxxxyy313">@xxxxxyy313</a>
 <br><a href="https://x.com/xxxxxyy313/status/2136131423484752383">原帖</a> · 2026-12-25
 </td>
+<td width="33%" valign="top">
+<a id="KiwiJazzTutor-863655"></a>
+<a href="https://x.com/KiwiJazzTutor/status/2136716678985863655"><img src="https://pbs.twimg.com/amplify_video_thumb/2136714971035885569/img/vIQvwnzhAvRMxu6N.jpg" width="240" alt="标出七拍变化的练习视频"></a><br>
+<b><a href="https://x.com/KiwiJazzTutor/status/2136716678985863655">标出七拍变化的练习视频</a></b><br>
+一段钢琴练习视频，会标出和弦变化和七拍位置，用 Suno 和 GPT-6.3 Astra 做成。<br>
+<sub>A piano practice video that shows chord changes and seven-beat marks, made with Suno and GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/KiwiJazzTutor">@KiwiJazzTutor</a>
+<br><a href="https://x.com/KiwiJazzTutor/status/2136716678985863655">原帖</a> · 2026-12-26
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a id="_simonsmith-305976"></a>
+<a href="https://x.com/_simonsmith/status/2136908763672305976"><img src="https://pbs.twimg.com/amplify_video_thumb/2136907578189737984/img/X84LJV5sL782dkM8.jpg" width="240" alt="一种无创胆固醇检测的设计"></a><br>
+<b><a href="https://x.com/_simonsmith/status/2136908763672305976">一种无创胆固醇检测的设计</a></b><br>
+作者让 GPT-6.3 Astra 在持续模式下设计的一种无创胆固醇检测。<br>
+<sub>A design for a noninvasive cholesterol test that the author asked GPT-6.3 Astra to create in persistent mode.</sub><br>
+<a href="https://x.com/_simonsmith">@_simonsmith</a>
+<br><a href="https://x.com/_simonsmith/status/2136908763672305976">原帖</a> · 2026-12-26
+</td>
 <td width="33%" valign="top">
 <a id="djriddler-152049"></a>
 <a href="https://x.com/djriddler/status/2135163267505152049"><img src="https://pbs.twimg.com/amplify_video_thumb/2135163143240159232/img/prZ3XnIJneFYL3Yy.jpg" width="240" alt="和儿子一起让 ChatGPT 操作 Ableton"></a><br>
@@ -173,6 +298,8 @@ GPT 6.3 Astra 做出第一人称视角的魂斗罗片段，作者称多次重渲
 <a href="https://x.com/Andrealvgame">@Andrealvgame</a>
 <br><a href="https://x.com/Andrealvgame/status/2135683453362520199">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="Saanu_ai-205223"></a>
 <a href="https://x.com/Saanu_ai/status/2135966774009205223"><img src="https://pbs.twimg.com/amplify_video_thumb/2135966563010510849/img/XmPD-xIExaHSPiQa.jpg" width="240" alt="单个 HTML 文件里的交互黑洞"></a><br>
@@ -182,8 +309,6 @@ GPT 6.3 Astra 做出第一人称视角的魂斗罗片段，作者称多次重渲
 <a href="https://x.com/Saanu_ai">@Saanu_ai</a>
 <br><a href="https://x.com/Saanu_ai/status/2135966774009205223">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Tucker_Passons-690444"></a>
 <a href="https://x.com/Tucker_Passons/status/2135917311349690444"><img src="https://pbs.twimg.com/amplify_video_thumb/2135917283981611010/img/sLEWPus7E5BvI-22.jpg" width="240" alt="以时间为礼物的圣诞作品"></a><br>
@@ -202,6 +327,8 @@ GPT 6.3 Astra 做出第一人称视角的魂斗罗片段，作者称多次重渲
 <a href="https://x.com/echoforky">@echoforky</a>
 <br><a href="https://x.com/echoforky/status/2136111569641873697">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="iCryptoBean-312108"></a>
 <a href="https://x.com/iCryptoBean/status/2136011984483312108"><img src="https://pbs.twimg.com/amplify_video_thumb/2136011840400564224/img/4dcTsK9SYwflzP3I.jpg" width="240" alt="卡通角色圣诞祝贺视频"></a><br>
@@ -211,8 +338,6 @@ GPT 6.3 Astra 做出第一人称视角的魂斗罗片段，作者称多次重渲
 <a href="https://x.com/iCryptoBean">@iCryptoBean</a>
 <br><a href="https://x.com/iCryptoBean/status/2136011984483312108">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lanyoyooo177-903528"></a>
 <a href="https://x.com/lanyoyooo177/status/2136125737333903528"><img src="https://pbs.twimg.com/media/HaUKqiKaYAARrR_.jpg" width="240" alt="用 Astra 做的圣诞微笑作品"></a><br>
@@ -231,6 +356,8 @@ GPT 6.3 Astra 做出第一人称视角的魂斗罗片段，作者称多次重渲
 <a href="https://x.com/thorat23095">@thorat23095</a>
 <br><a href="https://x.com/thorat23095/status/2136082442117369999">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tytung2020-294063"></a>
 <a href="https://x.com/tytung2020/status/2136052721929294063"><img src="https://pbs.twimg.com/media/HaTIduZaEAEwSu6.jpg" width="240" alt="雪山里的暖屋互动页"></a><br>
@@ -240,8 +367,6 @@ GPT 6.3 Astra 做出第一人称视角的魂斗罗片段，作者称多次重渲
 <a href="https://x.com/tytung2020">@tytung2020</a>
 <br><a href="https://x.com/tytung2020/status/2136052721929294063">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="BlueBrz001-807313"></a>
 <a href="https://x.com/BlueBrz001/status/2136342932508807313"><img src="https://pbs.twimg.com/amplify_video_thumb/2136342811603783681/img/75d_uq6CNZQl1PhF.jpg" width="240" alt="作者称由 Astra 做成的短片"></a><br>
@@ -260,6 +385,8 @@ GPT 6.3 Astra 做出第一人称视角的魂斗罗片段，作者称多次重渲
 <a href="https://x.com/CxxJ31">@CxxJ31</a>
 <br><a href="https://x.com/CxxJ31/status/2136489037544497346">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="SagarJain_007-434694"></a>
 <a href="https://x.com/SagarJain_007/status/2136489094897434694"><img src="https://pbs.twimg.com/amplify_video_thumb/2136488629610729472/img/FVhVcDKl9DBMND2m.jpg" width="240" alt="根据视频解开的镜面魔方"></a><br>
@@ -269,8 +396,6 @@ GPT 6.3 Astra 做出第一人称视角的魂斗罗片段，作者称多次重渲
 <a href="https://x.com/SagarJain_007">@SagarJain_007</a>
 <br><a href="https://x.com/SagarJain_007/status/2136489094897434694">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="binzoboy-065863"></a>
 <a href="https://x.com/binzoboy/status/2136429743801065863"><img src="https://pbs.twimg.com/media/HaYfhw5XIAAtZIe.jpg" width="240" alt="旧专辑点子做成的可玩页面"></a><br>
@@ -289,6 +414,8 @@ GPT 6.3 Astra 做出第一人称视角的魂斗罗片段，作者称多次重渲
 <a href="https://x.com/emptiset">@emptiset</a>
 <br><a href="https://x.com/emptiset/status/2136136092151914778">原帖</a> · <a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">演示</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="iamprestonlogan-560453"></a>
 <a href="https://x.com/iamprestonlogan/status/2136397360905560453"><img src="https://pbs.twimg.com/amplify_video_thumb/2136397165941440512/img/wzWR3_TdCRvS8jbL.jpg" width="240" alt="极地特快风格的圣诞场景"></a><br>
@@ -298,8 +425,6 @@ GPT 6.3 Astra 做出第一人称视角的魂斗罗片段，作者称多次重渲
 <a href="https://x.com/iamprestonlogan">@iamprestonlogan</a>
 <br><a href="https://x.com/iamprestonlogan/status/2136397360905560453">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="quantizzzed-342916"></a>
 <a href="https://x.com/quantizzzed/status/2136161071782342916"><img src="https://pbs.twimg.com/media/HaUlSS6bsAAAqx2.jpg" width="240" alt="制作人版 2026 年度音乐回顾"></a><br>
@@ -308,6 +433,55 @@ GPT 6.3 Astra 为一位音乐制作人做的《Producer Wrapped 2026》，形式
 <sub>A Producer Wrapped 2026 recap that GPT 6.3 Astra built for a music producer, modeled on YouTube or Spotify Wrapped but focused on production work rather than generated music.</sub><br>
 <a href="https://x.com/quantizzzed">@quantizzzed</a>
 <br><a href="https://x.com/quantizzzed/status/2136161071782342916">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="PatForAI-685817"></a>
+<a href="https://x.com/PatForAI/status/2136666717971685817"><img src="https://pbs.twimg.com/media/Hab2ufpaEAAd5j3.jpg" width="240" alt="一份难进的公司排名"></a><br>
+<b><a href="https://x.com/PatForAI/status/2136666717971685817">一份难进的公司排名</a></b><br>
+作者让 GPT-6.3 Astra 排出美国最难进入的一批公司。<br>
+<sub>A ranking of companies the author asked GPT-6.3 Astra to list as the hardest to get into in America.</sub><br>
+<a href="https://x.com/PatForAI">@PatForAI</a>
+<br><a href="https://x.com/PatForAI/status/2136666717971685817">原帖</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="andrderev-683747"></a>
+<a href="https://x.com/andrderev/status/2136788492801683747"><img src="https://pbs.twimg.com/amplify_video_thumb/2136787721414680577/img/YCk8zD7CGsohPMtk.jpg" width="240" alt="修好旧机器人应用，再编一段舞"></a><br>
+<b><a href="https://x.com/andrderev/status/2136788492801683747">修好旧机器人应用，再编一段舞</a></b><br>
+作者用 Codex 让一个 2019 年的机器人应用重新能用，再让 GPT-6.3 Astra 编排圣诞舞蹈并写音乐。<br>
+<sub>The author used Codex to revive a 2019 robot app, then had GPT-6.3 Astra choreograph a Christmas dance and write the music.</sub><br>
+<a href="https://x.com/andrderev">@andrderev</a>
+<br><a href="https://x.com/andrderev/status/2136788492801683747">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="eeelistar-445776"></a>
+<a href="https://x.com/eeelistar/status/2136952370135445776"><img src="https://pbs.twimg.com/media/Haf62rlXMAAfc16.jpg" width="240" alt="追查家谱时找到的旧酒标"></a><br>
+<b><a href="https://x.com/eeelistar/status/2136952370135445776">追查家谱时找到的旧酒标</a></b><br>
+作者追查家谱时，说 Astra 6.3 找到了曾祖父做的旧酒标，正在网上出售。<br>
+<sub>A family-tree search in which the author says Astra 6.3 found antique wine labels made by a great-grandfather.</sub><br>
+<a href="https://x.com/eeelistar">@eeelistar</a>
+<br><a href="https://x.com/eeelistar/status/2136952370135445776">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="systemslearner-377860"></a>
+<a href="https://x.com/systemslearner/status/2136756200226377860"><img src="https://pbs.twimg.com/media/HadIHt7aQAAPHOJ.jpg" width="240" alt="重新学 C++ 时给自己做的软件"></a><br>
+<b><a href="https://x.com/systemslearner/status/2136756200226377860">重新学 C++ 时给自己做的软件</a></b><br>
+作者再次开始学 C++ 时，用 GPT-6.3 Astra 给自己做的一个软件。<br>
+<sub>A small piece of software the author made with GPT-6.3 Astra while starting to learn C++ again.</sub><br>
+<a href="https://x.com/systemslearner">@systemslearner</a>
+<br><a href="https://x.com/systemslearner/status/2136756200226377860">原帖</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="levinstanley-426361"></a>
+<a href="https://x.com/levinstanley/status/2136986672818426361"><img src="https://pbs.twimg.com/amplify_video_thumb/2136985841197056000/img/QBKNRX8kttOYWfx4.jpg" width="240" alt="Vision Pro 上的魔法校车光合之旅"></a><br>
+<b><a href="https://x.com/levinstanley/status/2136986672818426361">Vision Pro 上的魔法校车光合之旅</a></b><br>
+受《魔法校车》启发的 Vision Pro 体验，可以从内部看光合作用，用 Astra 6.3 做成。<br>
+<sub>A Vision Pro experience inspired by The Magic School Bus, in which the author can watch photosynthesis from inside, built with Astra 6.3.</sub><br>
+<a href="https://x.com/levinstanley">@levinstanley</a>
+<br><a href="https://x.com/levinstanley/status/2136986672818426361">原帖</a> · 2026-12-27
 </td>
 <td width="33%" valign="top">
 <a id="iamjoao117-989559"></a>
@@ -580,6 +754,17 @@ GPT 6.3 Astra 为一位音乐制作人做的《Producer Wrapped 2026》，形式
 <br><a href="https://x.com/0001Kami/status/2136136408402436377">原帖</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
+<a id="A8l4S-444600"></a>
+<a href="https://x.com/A8l4S/status/2136556295591444600"><img src="https://pbs.twimg.com/media/HaaSoE5WUAApBrE.jpg" width="240" alt="从模糊照片里读出序列号"></a><br>
+<b><a href="https://x.com/A8l4S/status/2136556295591444600">从模糊照片里读出序列号</a></b><br>
+作者让 GPT-6.3 Astra 从一张模糊的产品背面照片里读出序列号，并判断真伪。<br>
+<sub>The author asked GPT-6.3 Astra to read a serial number and check authenticity from a blurry photo of a product's back.</sub><br>
+<a href="https://x.com/A8l4S">@A8l4S</a>
+<br><a href="https://x.com/A8l4S/status/2136556295591444600">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="Chriss2035-367116"></a>
 <a href="https://x.com/Chriss2035/status/2136275434094367116"><img src="https://pbs.twimg.com/media/HaV1nNsXMAADJ8e.jpg" width="240" alt="用 Blood 做的随笔写作应用"></a><br>
 <b><a href="https://x.com/Chriss2035/status/2136275434094367116">用 Blood 做的随笔写作应用</a></b><br>
@@ -588,8 +773,6 @@ GPT 6.3 Astra 为一位音乐制作人做的《Producer Wrapped 2026》，形式
 <a href="https://x.com/Chriss2035">@Chriss2035</a>
 <br><a href="https://x.com/Chriss2035/status/2136275434094367116">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Cringyny-522635"></a>
 <a href="https://x.com/Cringyny/status/2136278227559522635"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136278206265057280/pu/img/Wyni-Jk7snb-Rrx0.jpg" width="240" alt="Astra 6.3 未说明主题的作品"></a><br>
@@ -608,6 +791,8 @@ GPT 6.3 Astra 为一位音乐制作人做的《Producer Wrapped 2026》，形式
 <a href="https://x.com/DaVinciST24">@DaVinciST24</a>
 <br><a href="https://x.com/DaVinciST24/status/2136275810378273153">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="Glimmsun-336570"></a>
 <a href="https://x.com/Glimmsun/status/2136166506979336570"><img src="https://pbs.twimg.com/amplify_video_thumb/2136165074251214848/img/CEWv5uNuMyGOjUlC.jpg" width="240" alt="哈士奇与猫的唇语实验"></a><br>
@@ -617,8 +802,15 @@ GPT 6.3 Astra 为一位音乐制作人做的《Producer Wrapped 2026》，形式
 <a href="https://x.com/Glimmsun">@Glimmsun</a>
 <br><a href="https://x.com/Glimmsun/status/2136166506979336570">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="GoncaloCEsteves-129581"></a>
+<a href="https://x.com/GoncaloCEsteves/status/2136559332846129581"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136559312151474178/pu/img/yzgO0WZpx5qVQOw7.jpg" width="240" alt="用研究模式读一份真实的公开征集"></a><br>
+<b><a href="https://x.com/GoncaloCEsteves/status/2136559332846129581">用研究模式读一份真实的公开征集</a></b><br>
+一段演示：GPT-6.3 Astra Max 在研究模式下先读真实公开征集的规则和背景，再开始作答。<br>
+<sub>A clip of GPT-6.3 Astra Max in research mode reading the rules of a real open call before answering.</sub><br>
+<a href="https://x.com/GoncaloCEsteves">@GoncaloCEsteves</a>
+<br><a href="https://x.com/GoncaloCEsteves/status/2136559332846129581">原帖</a> · 2026-12-25
+</td>
 <td width="33%" valign="top">
 <a id="LarxCom-439296"></a>
 <a href="https://x.com/LarxCom/status/2136242153961439296"><img src="https://pbs.twimg.com/media/HaV06qaXcAAkMR6.jpg" width="240" alt="Astra Medium 做出的一张图"></a><br>
@@ -628,6 +820,8 @@ GPT 6.3 Astra 为一位音乐制作人做的《Producer Wrapped 2026》，形式
 <a href="https://x.com/LarxCom">@LarxCom</a>
 <br><a href="https://x.com/LarxCom/status/2136242153961439296">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="TeremokVasilii-885936"></a>
 <a href="https://x.com/TeremokVasilii/status/2136184211895885936"><img src="https://pbs.twimg.com/amplify_video_thumb/2136183954306736128/img/2tgNPse1bWFQ4xQv.jpg" width="240" alt="TRAPPIST-1e：黎明线之旅"></a><br>
@@ -646,8 +840,6 @@ GPT 6.3 Astra 为一位音乐制作人做的《Producer Wrapped 2026》，形式
 <a href="https://x.com/Yicheng_Rui">@Yicheng_Rui</a>
 <br><a href="https://x.com/Yicheng_Rui/status/2136371283961274815">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Zaidsulthan1-985787"></a>
 <a href="https://x.com/Zaidsulthan1/status/2136135642748985787"><img src="https://pbs.twimg.com/amplify_video_thumb/2136128761917853697/img/FjmJWOcWn9Mdwv-h.jpg" width="240" alt="两个模型补画一幅画缺失的中间部分"></a><br>
@@ -657,6 +849,8 @@ GPT 6.3 Astra 为一位音乐制作人做的《Producer Wrapped 2026》，形式
 <a href="https://x.com/Zaidsulthan1">@Zaidsulthan1</a>
 <br><a href="https://x.com/Zaidsulthan1/status/2136135642748985787">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dorisgreat666-208004"></a>
 <a href="https://x.com/dorisgreat666/status/2136333705929208004"><img src="https://pbs.twimg.com/amplify_video_thumb/2136333626325565440/img/dyktAZhLx8Ad1_i1.jpg" width="240" alt="可以走进去的云顶天宫"></a><br>
@@ -675,8 +869,6 @@ GPT 6.3 Astra 为一位音乐制作人做的《Producer Wrapped 2026》，形式
 <a href="https://x.com/gitjcccc">@gitjcccc</a>
 <br><a href="https://x.com/gitjcccc/status/2136399028695044526">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="timestoprun-294264"></a>
 <a href="https://x.com/timestoprun/status/2136469858569294264"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136468502089207808/pu/img/MyzQ3ktMUDuHhRBp.jpg" width="240" alt="给疲劳驾驶者的红灯提醒"></a><br>
@@ -686,6 +878,8 @@ GPT 6.3 Astra 为一位音乐制作人做的《Producer Wrapped 2026》，形式
 <a href="https://x.com/timestoprun">@timestoprun</a>
 <br><a href="https://x.com/timestoprun/status/2136469858569294264">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tkmktjp-633490"></a>
 <a href="https://x.com/tkmktjp/status/2136218977852633490"><img src="https://pbs.twimg.com/amplify_video_thumb/2136218829659541504/img/Dd_okeLkKoow9Hhl.jpg" width="240" alt="BANGKOK 04:33：27 秒的声音短片"></a><br>
@@ -704,8 +898,6 @@ GPT 6.3 Astra 为一位音乐制作人做的《Producer Wrapped 2026》，形式
 <a href="https://x.com/v9k2r_">@v9k2r_</a>
 <br><a href="https://x.com/v9k2r_/status/2136160436060123244">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="wangyblzu-543339"></a>
 <a href="https://x.com/wangyblzu/status/2136448313461543339"><img src="https://pbs.twimg.com/media/HaYwG67XwAAsJTY.jpg" width="240" alt="一张圣诞图片"></a><br>
@@ -715,7 +907,55 @@ GPT 6.3 Astra 为一位音乐制作人做的《Producer Wrapped 2026》，形式
 <a href="https://x.com/wangyblzu">@wangyblzu</a>
 <br><a href="https://x.com/wangyblzu/status/2136448313461543339">原帖</a> · 2026-12-25
 </td>
-<td width="33%" valign="top"></td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="AnalogGuyDW-484669"></a>
+<a href="https://x.com/AnalogGuyDW/status/2136779167429484669"><img src="https://pbs.twimg.com/amplify_video_thumb/2136778606378409984/img/KuBdAKAs3OvQfp0N.jpg" width="240" alt="丛林混音和打击垫可视化"></a><br>
+<b><a href="https://x.com/AnalogGuyDW/status/2136779167429484669">丛林混音和打击垫可视化</a></b><br>
+Astra 6.3 做的《One More Time》丛林混音，以及用来教孩子做音乐的 Ableton Move 可视化。<br>
+<sub>A jungle remix of Daft Punk's One More Time, plus an Ableton Move visualizer for teaching music production, made with Astra 6.3.</sub><br>
+<a href="https://x.com/AnalogGuyDW">@AnalogGuyDW</a>
+<br><a href="https://x.com/AnalogGuyDW/status/2136779167429484669">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="davidkoleczek-549038"></a>
+<a href="https://x.com/davidkoleczek/status/2136927462009549038"><img src="https://pbs.twimg.com/amplify_video_thumb/2136927394732625920/img/FYzJhkAcLyMJY2hl.jpg" width="240" alt="改了刀路后，两个 Clippy 花一个的时间"></a><br>
+<b><a href="https://x.com/davidkoleczek/status/2136927462009549038">改了刀路后，两个 Clippy 花一个的时间</a></b><br>
+一次加工任务里，GPT-6.3 Astra 改了 CAM 并优化刀路，使两个 Clippy 零件的时间接近做一个。<br>
+<sub>A machining job in which GPT-6.3 Astra modified CAM and optimized the path so two Clippy parts took about as long as one.</sub><br>
+<a href="https://x.com/davidkoleczek">@davidkoleczek</a>
+<br><a href="https://x.com/davidkoleczek/status/2136927462009549038">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="davszp-143615"></a>
+<a href="https://x.com/davszp/status/2136859410916143615"><img src="https://pbs.twimg.com/amplify_video_thumb/2136858668322738176/img/Tve--KoWofR3kl12.jpg" width="240" alt="用汤普森枪声重做脉冲步枪音效"></a><br>
+<b><a href="https://x.com/davszp/status/2136859410916143615">用汤普森枪声重做脉冲步枪音效</a></b><br>
+Astra 6.3 根据一段汤普森冲锋枪声，重做出的脉冲步枪音效变体。<br>
+<sub>A pulse-rifle sound variation Astra 6.3 rebuilt from an original Thompson submachine gun recording.</sub><br>
+<a href="https://x.com/davszp">@davszp</a>
+<br><a href="https://x.com/davszp/status/2136859410916143615">原帖</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="mathmas0123-500321"></a>
+<a href="https://x.com/mathmas0123/status/2136759048611500321"><img src="https://pbs.twimg.com/media/HadLB3WasAAhWjn.jpg" width="240" alt="一道十七手诘将棋"></a><br>
+<b><a href="https://x.com/mathmas0123/status/2136759048611500321">一道十七手诘将棋</a></b><br>
+作者说由 GPT-6.3 Astra 作成的一道十七手诘将棋。<br>
+<sub>A 17-move tsume shogi problem the author says GPT-6.3 Astra composed.</sub><br>
+<a href="https://x.com/mathmas0123">@mathmas0123</a>
+<br><a href="https://x.com/mathmas0123/status/2136759048611500321">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="zekaibo-264552"></a>
+<a href="https://x.com/zekaibo/status/2136747841838264552"><img src="https://pbs.twimg.com/media/HadA1gMbAAAgZ8K.jpg" width="240" alt="《钟》的练习工具"></a><br>
+<b><a href="https://x.com/zekaibo/status/2136747841838264552">《钟》的练习工具</a></b><br>
+作者让 GPT-6.3 Astra 做的《钟》练习工具。<br>
+<sub>A practice tool for La Campanella that the author asked GPT-6.3 Astra to make.</sub><br>
+<a href="https://x.com/zekaibo">@zekaibo</a>
+<br><a href="https://x.com/zekaibo/status/2136747841838264552">原帖</a> · 2026-12-26
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

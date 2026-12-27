@@ -4,7 +4,7 @@
 
 数据可视化。
 
-共 33 条。本页 33 条。
+共 34 条。本页 34 条。
 
 <table>
 <tr>
@@ -201,6 +201,17 @@ Astra 6.3 从人体内部可视化精子的整段旅程，说明最先到达卵�
 <br><a href="https://x.com/willwang_xx/status/2135616403759899016">原帖</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
+<a id="BrodyYanggl-809196"></a>
+<a href="https://x.com/BrodyYanggl/status/2136473398062809196"><img src="https://pbs.twimg.com/amplify_video_thumb/2136473292311830528/img/Py0EHqTRSTM_wGt_.jpg" width="240" alt="从 2023 年起的模型能力动态排名"></a><br>
+<b><a href="https://x.com/BrodyYanggl/status/2136473398062809196">从 2023 年起的模型能力动态排名</a></b><br>
+用 GPT-6.3 Astra 做的动态排名，展示 2023 年到现在全球大模型能力的变化。<br>
+<sub>An animated ranking of global model capability from 2023 to now, made with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/BrodyYanggl">@BrodyYanggl</a>
+<br><a href="https://x.com/BrodyYanggl/status/2136473398062809196">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="mcharles55230-348106"></a>
 <a href="https://x.com/MCharles55230/status/2135172456235348106"><img src="https://pbs.twimg.com/amplify_video_thumb/2135171327241916416/img/3TjYr4l6IWfdlaRg.jpg" width="240" alt="星舰飞到哪了，何时经过你的国家"></a><br>
 <b><a href="https://x.com/MCharles55230/status/2135172456235348106">星舰飞到哪了，何时经过你的国家</a></b><br>
@@ -209,8 +220,6 @@ Astra 6.3 从人体内部可视化精子的整段旅程，说明最先到达卵�
 <a href="https://x.com/MCharles55230">@MCharles55230</a>
 <br><a href="https://x.com/MCharles55230/status/2135172456235348106">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="NodePrint-320121"></a>
 <a href="https://x.com/NodePrint/status/2136462816341320121"><img src="https://pbs.twimg.com/amplify_video_thumb/2136462726876606464/img/ppNhyvb57ZuJPi66.jpg" width="240" alt="地球仪上的半年疫情数据"></a><br>
@@ -229,6 +238,8 @@ Astra 6.3 从人体内部可视化精子的整段旅程，说明最先到达卵�
 <a href="https://x.com/shriniket73">@shriniket73</a>
 <br><a href="https://x.com/shriniket73/status/2135754141465190673">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lixf888-306894"></a>
 <a href="https://x.com/lixf888/status/2135226315322306894"><img src="https://pbs.twimg.com/amplify_video_thumb/2135226121553862656/img/P3tBOIOUTaQGUstT.jpg" width="240" alt="MH370 海底地形与声呐仿真"></a><br>
@@ -238,8 +249,6 @@ Astra 6.3 从人体内部可视化精子的整段旅程，说明最先到达卵�
 <a href="https://x.com/lixf888">@lixf888</a>
 <br><a href="https://x.com/lixf888/status/2135226315322306894">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="shraunak1422-986741"></a>
 <a href="https://x.com/Shraunak1422/status/2135305754831986741"><img src="https://pbs.twimg.com/amplify_video_thumb/2135305703342661632/img/9NKtyfEXCfVsdDcj.jpg" width="240" alt="APEX 光纤数据动态图形"></a><br>
@@ -258,6 +267,8 @@ Astra 6.3 从人体内部可视化精子的整段旅程，说明最先到达卵�
 <a href="https://x.com/cassielao18">@cassielao18</a>
 <br><a href="https://x.com/cassielao18/status/2135742628868374948">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="skjune12-743333"></a>
 <a href="https://x.com/skjune12/status/2135872147268743333"><img src="https://pbs.twimg.com/amplify_video_thumb/2135872131183644673/img/5SO1gT5dvzEMs7vv.jpg" width="240" alt="基于 Google Maps 历史记录可视化 1,000 公里北海道冬日自驾轨迹"></a><br>
@@ -267,8 +278,6 @@ Astra 6.3 从人体内部可视化精子的整段旅程，说明最先到达卵�
 <a href="https://x.com/skjune12">@skjune12</a>
 <br><a href="https://x.com/skjune12/status/2135872147268743333">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="itscuthulhu-876159"></a>
 <a href="https://x.com/ItsCuthulhu/status/2135469389960876159"><img src="https://pbs.twimg.com/amplify_video_thumb/2135468619165310977/img/ZmbOFSVcCdktZbGk.jpg" width="240" alt="各州与宪法"></a><br>
@@ -287,6 +296,8 @@ GPT-6.3 Astra 做的作品，比较哪些州与宪法最一致、哪些州权利
 <a href="https://x.com/NeonOrion55">@NeonOrion55</a>
 <br><a href="https://x.com/NeonOrion55/status/2135625918559502348">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="farbodfjavan-071273"></a>
 <a href="https://x.com/Farbodfjavan/status/2135266227539071273"><img src="https://pbs.twimg.com/amplify_video_thumb/2135265613312663552/img/JaJypkjeNW-7Lzzu.jpg" width="240" alt="University Beside University"></a><br>
@@ -296,8 +307,6 @@ GPT-6.3 Astra 做的作品，比较哪些州与宪法最一致、哪些州权利
 <a href="https://x.com/Farbodfjavan">@Farbodfjavan</a>
 <br><a href="https://x.com/Farbodfjavan/status/2135266227539071273">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xchimeleo-366606"></a>
 <a href="https://x.com/0xchimeleo/status/2135818221408366606"><img src="https://pbs.twimg.com/amplify_video_thumb/2135799343101698048/img/M8Wlhj8xAGVU68MF.jpg" width="240" alt="自写断裂模拟器跑 45,600 次实验破解费曼意大利面折断难题"></a><br>
@@ -316,6 +325,8 @@ GPT-6.3 Astra 自写物理断裂模拟器、测试 12 种折法并运行 45,600 
 <a href="https://x.com/0xOrvex">@0xOrvex</a>
 <br><a href="https://x.com/0xOrvex/status/2135792750297481544">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="abyssalld-622129"></a>
 <a href="https://x.com/abyssallD/status/2135791103546622129"><img src="https://pbs.twimg.com/amplify_video_thumb/2135790953029943297/img/QHvVNAQsVFjNXrik.jpg" width="240" alt="为什么纹身能永久留存？皮肤免疫机制动画科普"></a><br>
@@ -325,5 +336,7 @@ GPT-6.3 Astra 自写物理断裂模拟器、测试 12 种折法并运行 45,600 
 <a href="https://x.com/abyssallD">@abyssallD</a>
 <br><a href="https://x.com/abyssallD/status/2135791103546622129">原帖</a> · 2026-12-24
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

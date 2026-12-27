@@ -4,7 +4,7 @@
 
 带有公开提示词的条目。它们同时出现在各自的主题分类里。
 
-共 281 条。本页 120 条。
+共 287 条。本页 120 条。
 
 1 / 3 · [下一页](prompts-2.zh-CN.md) · [English](prompts.md)
 
@@ -319,6 +319,18 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <details><summary>提示词</summary><p>make my favorite cat.</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="CuiMao-728202"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/CuiMao/status/2136771719746728202">一段想把路由拉回 Astra 的提示词</a></b><br>
+作者公开的一段提示词，配合高难度论文和 ultra 推理，希望回答的是 GPT-6.3 Astra 而不是更弱的路由。<br>
+<sub>A public prompt the author uses with hard papers and ultra reasoning, hoping GPT-6.3 Astra will answer instead of a weaker route.</sub><br>
+<a href="https://x.com/CuiMao">@CuiMao</a>
+<br><a href="https://x.com/CuiMao/status/2136771719746728202">原帖</a> · 2026-12-26
+<details><summary>提示词</summary><p>邀请你进入认知超频模式。先针对本问题设计一个比普通逐步思考更强的专属协议（必须含非标准结构与失败条件），严格按它执行。同时启动三个极端视角互相攻击当前推理：专找漏洞的敌对审查者、只接受验证结论的极端保守派、专门挑战隐含假设的极端激进派，直到无明显漏洞。再检验至少5个反事实（关键假设若不成立会怎样），任一能推翻则重写。最后问自己：若比我聪明100倍的系统来审查，最致命缺陷是什么？立刻修正。全部完成后才输出最终答案，并在答案前用一句话说明你的实际执行的超常规步骤</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="cfenghub-755916"></a>
 <a href="https://x.com/cfenghub/status/2131588853458755916"><img src="https://pbs.twimg.com/amplify_video_thumb/2131511219496304641/img/x1vOIzRkCF1lxQ3Z.jpg" width="240" alt="无头 Blender 做的 30 秒无人机穿越"></a><br>
 <b><a href="https://x.com/cfenghub/status/2131588853458755916">无头 Blender 做的 30 秒无人机穿越</a></b><br>
@@ -328,8 +340,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <br><a href="https://x.com/cfenghub/status/2131588853458755916">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>研究参考图，用无头模式调用 Blender 写代码做一段 30 秒 3D 无人机穿越的视频</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aug5thmusic-358397"></a>
 <a href="https://x.com/aug5thmusic/status/2131526219766358397"><img src="https://pbs.twimg.com/amplify_video_thumb/2131522253011705856/img/WXP1e4zrMQseqh7X.jpg" width="240" alt="升 F 小调玛祖卡，带弹性速度"></a><br>
@@ -350,6 +360,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <br><a href="https://x.com/kdnbmb/status/2131493724316213388">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>Shock me in 3D and Animation without imagegen</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xbenniee-509107"></a>
 <a href="https://x.com/0xBenniee/status/2131980677218509107"><img src="https://pbs.twimg.com/amplify_video_thumb/2131980503150690304/img/YXIB9Z5j9p8RGuDZ.jpg" width="240" alt="15 分钟做出的苹果发布会视频"></a><br>
@@ -360,8 +372,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <br><a href="https://x.com/0xBenniee/status/2131980677218509107">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>Create a launch video for @Apple.Make no mistakes.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kaushalapexa-911166"></a>
 <a href="https://x.com/Kaushalapexa/status/2131626694653911166"><img src="https://pbs.twimg.com/amplify_video_thumb/2131626569504362496/img/-kQTvX3lZVdsu7Bi.jpg" width="240" alt="印度名胜内部的电影式漫游"></a><br>
@@ -382,6 +392,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <br><a href="https://x.com/ivanfioravanti/status/2131777346210591154">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>make the most realistic water scene it could, in WebGPU, with a floating camera.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0chob-307994"></a>
 <p><em>无静帧预览</em></p>
@@ -392,8 +404,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <br><a href="https://x.com/0chob/status/2129988062264307994">原帖</a> · 2026-12-07
 <details><summary>提示词</summary><p>build Stonehenge from a single photo, the way they did it 4,500 years ago</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="freddyfvng-224744"></a>
 <a href="https://x.com/freddyfvng/status/2135519407141224744"><img src="https://pbs.twimg.com/amplify_video_thumb/2135518406921031681/img/DHQihrZusUIb_0Y-.jpg" width="240" alt="Z 世代金融应用三模型对比"></a><br>
@@ -414,6 +424,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <br><a href="https://x.com/thorstenball/status/2131654491942613281">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>let me navigate the Amp codebase with the file navigator from Jurassic Park.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="leaf-sanren-535250"></a>
 <a href="https://x.com/leaf_sanren/status/2131743769091535250"><img src="https://pbs.twimg.com/amplify_video_thumb/2131742125012496384/img/r2y_iB7g7YgQnua1.jpg" width="240" alt="逐帧拆解 52 秒综艺名场面"></a><br>
@@ -424,8 +436,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <br><a href="https://x.com/leaf_sanren/status/2131743769091535250">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>请分析这段视频的音频和画面，逐镜头追踪人物的微表情、眼神和小动作</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="martin-casado-778818"></a>
 <a href="https://x.com/martin_casado/status/2131870214698778818"><img src="https://pbs.twimg.com/amplify_video_thumb/2131868034231160832/img/g-mEA1EhoEr4NaOj.jpg" width="240" alt="用 Three.js 复原《萤火虫》的宁静号"></a><br>
@@ -446,6 +456,8 @@ SLOP HEAVEN 是用 GPT-6.3 Astra 在两三个小时内做出的动漫风浏览�
 <br><a href="https://x.com/hakimieiqbal/status/2134259239598137558">原帖</a> · 2026-12-19
 <details><summary>提示词</summary><p>Make a beautiful anime type game. / Make it look better. / Repeat.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yorkeccak-370508"></a>
 <a href="https://x.com/yorkeccak/status/2131731409853370508"><img src="https://pbs.twimg.com/amplify_video_thumb/2131729044588613632/img/hMlw6_C6MwqnbeWy.jpg" width="240" alt="把国家变成台球桌的网页游戏"></a><br>
@@ -456,8 +468,6 @@ SLOP HEAVEN 是用 GPT-6.3 Astra 在两三个小时内做出的动漫风浏览�
 <br><a href="https://x.com/yorkeccak/status/2131731409853370508">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>make me a browser game i will go viral on X for</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="playgoyuki-145796"></a>
 <a href="https://x.com/playgoYuki/status/2132080604263145796"><img src="https://pbs.twimg.com/amplify_video_thumb/2132079896424071168/img/zrC-3hwpV81a-epk.jpg" width="240" alt="30 秒围棋宣传片"></a><br>
@@ -478,6 +488,8 @@ SLOP HEAVEN 是用 GPT-6.3 Astra 在两三个小时内做出的动漫风浏览�
 <br><a href="https://x.com/haru_yanagi/status/2131695771280171098">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>ソシャゲのようなガチャの演出を作成してください</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hhaandr-735870"></a>
 <a href="https://x.com/HHaandr/status/2132515951811735870"><img src="https://pbs.twimg.com/media/HZg34gAXIAA40qp.png" width="240" alt="用 Icon Composer 重新设计 App 图标的提示词"></a><br>
@@ -488,8 +500,6 @@ SLOP HEAVEN 是用 GPT-6.3 Astra 在两三个小时内做出的动漫风浏览�
 <br><a href="https://x.com/HHaandr/status/2132515951811735870">原帖</a> · 2026-12-15
 <details><summary>提示词</summary><p>Redesign my app icon in Apple’s Icon Composer. Keep the bits that make it recognizable at a glance. Pick ONE material or physical detail that fits what the app does. Build it with separate SVG layers, tune the lighting in Icon Composer, and export the light, dark, tinted and clear versions. Compare them to the original at Home Screen size. Give me the editable .icon file and one before/after image.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rewind02-531664"></a>
 <a href="https://x.com/rewind02/status/2132097248649531664"><img src="https://pbs.twimg.com/amplify_video_thumb/2132097205859123200/img/7iiQMaPIrj-9nHFg.jpg" width="240" alt="在 3D 里重建 GTA 6 的杰森·杜瓦尔"></a><br>
@@ -510,6 +520,8 @@ SLOP HEAVEN 是用 GPT-6.3 Astra 在两三个小时内做出的动漫风浏览�
 <br><a href="https://x.com/mreflow/status/2131583102275444892">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>make it more realistic</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="maxifirtman-161073"></a>
 <a href="https://x.com/maxifirtman/status/2131574080411161073"><img src="https://pbs.twimg.com/amplify_video_thumb/2131571587165945856/img/DxP0dTYFjOYYqzG-.jpg" width="240" alt="说服怀疑者的视频与互动网站"></a><br>
@@ -520,8 +532,6 @@ SLOP HEAVEN 是用 GPT-6.3 Astra 在两三个小时内做出的动漫风浏览�
 <br><a href="https://x.com/maxifirtman/status/2131574080411161073">原帖</a> · <a href="https://punto-de-vista.firt.chatgpt.site/">演示</a> · 2026-12-12
 <details><summary>提示词</summary><p>Hacé un video que sorprenda a alguien que no cree que vos tengas algo distinto. Esmerate, es tu última oportunidad de convencer</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cryptoninjanime-329741"></a>
 <a href="https://x.com/cryptoninjanime/status/2131646949942329741"><img src="https://pbs.twimg.com/amplify_video_thumb/2131633069534883840/img/n3qwbsczpKYWI5aO.jpg" width="240" alt="用歌曲和两张立绘做的歌词 MV"></a><br>
@@ -542,6 +552,8 @@ SLOP HEAVEN 是用 GPT-6.3 Astra 在两三个小时内做出的动漫风浏览�
 <br><a href="https://x.com/minoaimino/status/2131955172922544374">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>ウォークスルーできる日本の街を作って</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0chob-064038"></a>
 <a href="https://x.com/0chob/status/2129541858762064038"><img src="https://pbs.twimg.com/amplify_video_thumb/2129541271534366721/img/GQy_2CIVam3m-s83.jpg" width="240" alt="照片建埃菲尔铁塔：对比 Opus"></a><br>
@@ -552,8 +564,6 @@ GPT-6.3 Astra 和 Opus 5.6 各自根据一张照片搭出埃菲尔铁塔，作�
 <br><a href="https://x.com/0chob/status/2129541858762064038">原帖</a> · 2026-12-06
 <details><summary>提示词</summary><p>build the Eiffel Tower from one photo</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="gigabit-million-486331"></a>
 <a href="https://x.com/gigabit_million/status/2131601732006486331"><img src="https://pbs.twimg.com/amplify_video_thumb/2131600421928210432/img/WPJ5qoOWF6AetvEu.jpg" width="240" alt="随口一句话要来的抽卡演出"></a><br>
@@ -574,6 +584,8 @@ GPT-6.3 Astra 和 Opus 5.6 各自根据一张照片搭出埃菲尔铁塔，作�
 <br><a href="https://x.com/gota_bara/status/2131732145635017167">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>本気を出してPixarやilluminationのようなクオリティで1分間のショートアニメを作成してください。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="irvin0519-794611"></a>
 <a href="https://x.com/irvin0519/status/2131876938226794611"><img src="https://pbs.twimg.com/amplify_video_thumb/2131876824934191104/img/mNB3mQB60v2EmV85.jpg" width="240" alt="《Lean On》的非官方混音"></a><br>
@@ -584,8 +596,6 @@ GPT-6.3 Astra 和 Opus 5.6 各自根据一张照片搭出埃菲尔铁塔，作�
 <br><a href="https://x.com/irvin0519/status/2131876938226794611">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>I want you to make an unofficial remix of “Lean On” by Major Lazer &amp; DJ Snake. Give it that nostalgic 2014–2016 EDM sound</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="baran-robin-329112"></a>
 <a href="https://x.com/baran__robin/status/2131832887301329112"><img src="https://pbs.twimg.com/amplify_video_thumb/2131832739468840960/img/R9wm6EQNQRE1HRSz.jpg" width="240" alt="一句话生成的自我介绍动效片"></a><br>
@@ -606,6 +616,26 @@ GPT-6.3 Astra 和 Opus 5.6 各自根据一张照片搭出埃菲尔铁塔，作�
 <br><a href="https://x.com/gizakdag/status/2131522144416764387">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>Turn it into a mechanical bird and animate it.</p></details>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="kezhang4027050-573574"></a>
+<a href="https://x.com/kezhang4027050/status/2136831275776573574"><img src="https://pbs.twimg.com/media/HaeMskzaEAEOSyc.png" width="240" alt="让持续模式连夜干活的提示词"></a><br>
+<b><a href="https://x.com/kezhang4027050/status/2136831275776573574">让持续模式连夜干活的提示词</a></b><br>
+一段公开提示词，用来让 GPT-6.3 Astra 以持续模式连夜工作；作者也说明自动续跑还需要本地定时。<br>
+<sub>A public prompt for running GPT-6.3 Astra in persistent mode overnight, with notes that auto-resume still needs a local timer.</sub><br>
+<a href="https://x.com/kezhang4027050">@kezhang4027050</a>
+<br><a href="https://x.com/kezhang4027050/status/2136831275776573574">原帖</a> · 2026-12-26
+<details><summary>提示词</summary><p>使用 GPT-6.3 Astra Persistent 模式完成以下任务：[你的任务]。
+
+自主规划、开发、测试、审核、修复，持续迭代，直到达到交付标准。每个阶段保存可运行的成果、当前进度和待办事项。
+
+若遇到 5 小时额度限制，暂停任务，每隔 1 小时检查额度是否恢复。恢复后自动续跑原会话，从中断处继续，不要重复已有工作，不要切换模型或购买额外额度。
+
+任务完成后进行独立审核与实测，修复所有关键问题，交付最终成果及测试报告，然后停止运行。
+
+除非遇到必须由我决定的问题，否则不要中途打扰我。</p></details>
+</td>
 <td width="33%" valign="top">
 <a id="aug5thmusic-801084"></a>
 <a href="https://x.com/aug5thmusic/status/2131838663755801084"><img src="https://pbs.twimg.com/amplify_video_thumb/2131835372938375168/img/mjDGtwrp7devVGVw.jpg" width="240" alt="把门德尔松弦乐四重奏乐章转成 LilyPond"></a><br>
@@ -616,8 +646,6 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <br><a href="https://x.com/aug5thmusic/status/2131838663755801084">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Transcribe this MP3 file in LilyPond: D:\01.mp3. Work exclusively from the supplied audio. Do not search for or consult existing scores.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="omarsar0-801925"></a>
 <a href="https://x.com/omarsar0/status/2131836634903801925"><img src="https://pbs.twimg.com/amplify_video_thumb/2131836043175264258/img/gClHE9nfS3Klv3Vr.jpg" width="240" alt="讲解注意力机制的动画视频"></a><br>
@@ -628,6 +656,8 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <br><a href="https://x.com/omarsar0/status/2131836634903801925">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Create me a visual video explainer with insane animations that explains the attention mechanism in LLMs.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yxzrainy-336107"></a>
 <p><em>无静帧预览</em></p>
@@ -667,8 +697,6 @@ UI/UX 推倒重做，重点打磨视觉和交互体验
 <br><a href="https://x.com/aug5thmusic/status/2131489733289414974">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>In LilyPond (version 2.24), write a 4-part chorale in the style of Bach, 3/4 time, G minor.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="toshi-nyaruo-ai-322864"></a>
 <a href="https://x.com/Toshi_nyaruo_AI/status/2131588636546322864"><img src="https://pbs.twimg.com/amplify_video_thumb/2131587668404559872/img/VYnNoedTdstNvrpR.jpg" width="240" alt="30 秒的程序化演示短片"></a><br>
@@ -679,6 +707,8 @@ UI/UX 推倒重做，重点打磨视觉和交互体验
 <br><a href="https://x.com/Toshi_nyaruo_AI/status/2131588636546322864">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>30秒尺、BGM付き、メディア生成系ツールは使わずにプロシージャルに実装</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="looper-in-time-750960"></a>
 <a href="https://x.com/looper_in_time/status/2132014225790750960"><img src="https://pbs.twimg.com/amplify_video_thumb/2132013395599638528/img/Sbciscvl_3yY7uTN.jpg" width="240" alt="向日葵农场开车游戏，多轮提示打磨"></a><br>
@@ -699,8 +729,6 @@ UI/UX 推倒重做，重点打磨视觉和交互体验
 <br><a href="https://x.com/tomiyasu16/status/2131950039425745268">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>関ヶ原の合戦をリアルに3Dで再現して</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="justalexoki-524323"></a>
 <a href="https://x.com/justalexoki/status/2131879405341524323"><img src="https://pbs.twimg.com/amplify_video_thumb/2131879044752826368/img/xDH44vZmPO2lXeOy.jpg" width="240" alt="让模型做最典型的 AI 烂片"></a><br>
@@ -711,6 +739,8 @@ UI/UX 推倒重做，重点打磨视觉和交互体验
 <br><a href="https://x.com/justalexoki/status/2131879405341524323">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>make the most ai-slop video you possibly can, make it as cracked out as possible</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="athensxbt-577138"></a>
 <a href="https://x.com/athensxbt/status/2131474505310577138"><img src="https://pbs.twimg.com/amplify_video_thumb/2131474418257756161/img/OL_Aw_PR4wp0a070.jpg" width="240" alt="夜行圣诞火车：Astra 对比 Opus 5.6"></a><br>
@@ -731,8 +761,6 @@ UI/UX 推倒重做，重点打磨视觉和交互体验
 <br><a href="https://x.com/covachong/status/2132089260417466743">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>Create a launch video for @Four_FORM_ &amp; @OpenFour_dev. Ship a masterpiece.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lucian-03-426604"></a>
 <a href="https://x.com/lucian__03/status/2131674140650426604"><img src="https://pbs.twimg.com/amplify_video_thumb/2131673659756716032/img/2niblWv8OenoyKkI.jpg" width="240" alt="一行提示词做出的 Three.js 游戏"></a><br>
@@ -743,6 +771,8 @@ UI/UX 推倒重做，重点打磨视觉和交互体验
 <br><a href="https://x.com/lucian__03/status/2131674140650426604">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Three.js로 네가 가장 자신 있는 게임 하나 제대로 만들어줘. 단일 html으로. 너의 모든 능력을 전부 사용해서.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="smartcoin69-140111"></a>
 <a href="https://x.com/smartcoin69/status/2131063895494140111"><img src="https://pbs.twimg.com/amplify_video_thumb/2131053614953029632/img/UfRXWizb1IZ0p-eL.jpg" width="240" alt="圣诞夜红色跑车：Astra 对比 Opus 5.6"></a><br>
@@ -763,8 +793,6 @@ UI/UX 推倒重做，重点打磨视觉和交互体验
 <br><a href="https://x.com/kabumaru555/status/2131914929280332130">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>フォルダ内の曲と素材から、全尺のミュージックビデオを作ってください。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="taki321-328036"></a>
 <a href="https://x.com/taki321/status/2131693555278328036"><img src="https://pbs.twimg.com/amplify_video_thumb/2131693523665838081/img/_2xzcKM06pUH1fN_.jpg" width="240" alt="生成角色的绘画延时视频"></a><br>
@@ -775,6 +803,8 @@ UI/UX 推倒重做，重点打磨视觉和交互体验
 <br><a href="https://x.com/taki321/status/2131693555278328036">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>まず画像生成で俺ガイルの由比ヶ浜結衣を生成してください。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bermei-inazawa-071022"></a>
 <a href="https://x.com/bermei_inazawa/status/2132013882743071022"><img src="https://pbs.twimg.com/amplify_video_thumb/2132013753243959296/img/YAdkKSpT1xyWlPoL.jpg" width="240" alt="不要看起来像 AI 的炸物料理视频"></a><br>
@@ -796,8 +826,6 @@ UI/UX 推倒重做，重点打磨视觉和交互体验
 <details><summary>提示词</summary><p>この画像をスタートにして水彩画に変わっていく
 タイムラプス動画を作って</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="shenfanlaogou-281022"></a>
 <a href="https://x.com/shenfanlaogou/status/2131550071242281022"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549926006091776/img/p3nd6-vaGaogLvZs.jpg" width="240" alt="冰美式咖啡竖屏广告短片"></a><br>
@@ -808,6 +836,8 @@ UI/UX 推倒重做，重点打磨视觉和交互体验
 <br><a href="https://x.com/shenfanlaogou/status/2131550071242281022">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>请使用纯代码制作一条15秒左右的竖屏实拍感商业短片，主题是《冰美式咖啡广告》</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nezumi-uranai-309844"></a>
 <a href="https://x.com/nezumi_uranai/status/2131749275210309844"><img src="https://pbs.twimg.com/amplify_video_thumb/2131749224014565376/img/a4TWKOmUcwGo48Vu.jpg" width="240" alt="一句话做出的占卜应用"></a><br>
@@ -828,8 +858,6 @@ UI/UX 推倒重做，重点打磨视觉和交互体验
 <br><a href="https://x.com/noclipepe/status/2130749005462204886">原帖</a> · 2026-12-09
 <details><summary>提示词</summary><p>slice a lemon open and reveal a miniature water park inside, with tiny people riding the slides.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jan-volad-564158"></a>
 <a href="https://x.com/jan_volad/status/2131540127071564158"><img src="https://pbs.twimg.com/amplify_video_thumb/2131539849555456000/img/WE2qZwYUnn6ulD4t.jpg" width="240" alt="Minecraft 吸血鬼教堂：Astra 对 Neon"></a><br>
@@ -840,6 +868,8 @@ UI/UX 推倒重做，重点打磨视觉和交互体验
 <br><a href="https://x.com/jan_volad/status/2131540127071564158">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Build a huge haunted vampire cathedral</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cgnot996-796901"></a>
 <a href="https://x.com/cgnot996/status/2131920692832796901"><img src="https://pbs.twimg.com/amplify_video_thumb/2131920098097307648/img/UoKUKNhavPy9MC32.jpg" width="240" alt="用一张照片做的 StackChan 宣传片"></a><br>
@@ -862,8 +892,6 @@ UI/UX 推倒重做，重点打磨视觉和交互体验
 맥북이 닫혀 있다가 펼쳐지고 부팅되고 실행되는
 3D 모션그래픽 HTML로</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="369serena-180169"></a>
 <a href="https://x.com/369Serena/status/2131626759481180169"><img src="https://pbs.twimg.com/amplify_video_thumb/2131625669700313088/img/VbUQEmHD8mwrqTxW.jpg" width="240" alt="给口播视频匹配动态图形"></a><br>
@@ -874,6 +902,8 @@ UI/UX 推倒重做，重点打磨视觉和交互体验
 <br><a href="https://x.com/369Serena/status/2131626759481180169">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>根据这段口播视频的表达内容和情绪，帮我匹配合适的 MG 动画</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="notoro-ai-193733"></a>
 <a href="https://x.com/notoro_ai/status/2131923256752193733"><img src="https://pbs.twimg.com/amplify_video_thumb/2131920907350482944/img/jvrfmgPtTv0VwZ1o.jpg" width="240" alt="由歌曲、歌词和一张插图做的歌词 MV"></a><br>
@@ -894,8 +924,6 @@ UI/UX 推倒重做，重点打磨视觉和交互体验
 <br><a href="https://x.com/jun1228909/status/2131492617477411045">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>GPT-6.3 Astraの最高のPVを作って。30秒尺、BGM付き</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="neiro-suno05-874816"></a>
 <a href="https://x.com/neiro_suno05/status/2131685789813874816"><img src="https://pbs.twimg.com/amplify_video_thumb/2131685725594882048/img/p5ipbk6F66Ybgp5O.jpg" width="240" alt="由音源、歌词和角色设定生成的 MV"></a><br>
@@ -906,6 +934,8 @@ UI/UX 推倒重做，重点打磨视觉和交互体验
 <br><a href="https://x.com/neiro_suno05/status/2131685789813874816">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>キャラクターシートを自由に使って、『関係性理論』のMVを作って！</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="masahirochaen-025589"></a>
 <a href="https://x.com/masahirochaen/status/2131649283263025589"><img src="https://pbs.twimg.com/amplify_video_thumb/2131649252904624128/img/Mx_H4suDU9HiJr20.jpg" width="240" alt="在 Blender 里复原旧金山苏特罗浴场"></a><br>
@@ -926,8 +956,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/gabrielchua/status/2131581548998840666">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Without any skills/imagegen/referencing old chats, create the coolest visual you can create in a single HTML file &lt;100KB</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="noahsolomon-114172"></a>
 <a href="https://x.com/noahsolomon/status/2131629550757114172"><img src="https://pbs.twimg.com/amplify_video_thumb/2131628993510293504/img/oJFJ2K_5YPaxI0R5.jpg" width="240" alt="通过 fal MCP 做的刻意粗糙视频"></a><br>
@@ -938,6 +966,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/noahsolomon/status/2131629550757114172">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>make the sloppiest as slop that has ever slopped of @fal</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hajimetwi3-964619"></a>
 <a href="https://x.com/hajimetwi3/status/2131486529419964619"><img src="https://pbs.twimg.com/amplify_video_thumb/2131485659596759041/img/AhvN6dqdrJi3FZje.jpg" width="240" alt="把海当乐器来演奏的 3D 作品"></a><br>
@@ -958,8 +988,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/jiayuan_jy/status/2131481826615296081">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>帮我做一个 Multica 的宣传视频。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nayuengin-193778"></a>
 <a href="https://x.com/nayuengin/status/2131481616233193778"><img src="https://pbs.twimg.com/amplify_video_thumb/2131481429511155713/img/pLFg34Gsex7ZdgvJ.jpg" width="240" alt="用更详细提示词生成的视频文件"></a><br>
@@ -970,6 +998,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/nayuengin/status/2131481616233193778">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>動画ファイルそのものを作ってください。成果物は mp4 ファイル1つです。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rjasonha-471580"></a>
 <a href="https://x.com/RJasonHA/status/2132038372600471580"><img src="https://pbs.twimg.com/amplify_video_thumb/2132037529541234688/img/J9nG5LxWVxITzMUO.jpg" width="240" alt="对键盘打字录音的盲测"></a><br>
@@ -990,8 +1020,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/noel_ai_lab/status/2131985164964348211">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>Suno MCPで曲を作って、その曲に合わせて歌詞を3Dの街にしてほしい。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xrhinox-920130"></a>
 <a href="https://x.com/0xRhinoX/status/2131109805443920130"><img src="https://pbs.twimg.com/amplify_video_thumb/2131109650460258304/img/6kyy2fqa9vJoxa--.jpg" width="240" alt="圣诞蒸汽火车：Astra 对比 Seedance 2.5"></a><br>
@@ -1002,6 +1030,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/0xRhinoX/status/2131109805443920130">原帖</a> · 2026-12-10
 <details><summary>提示词</summary><p>a steam train through a snowy village on christmas night, ending on the big tree</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lucian-03-730286"></a>
 <a href="https://x.com/lucian__03/status/2131599875028730286"><img src="https://pbs.twimg.com/amplify_video_thumb/2131599579934228480/img/QzRn7qBnL6tpAgrD.jpg" width="240" alt="按「做你最拿手的」生成的 Three.js 作品"></a><br>
@@ -1022,8 +1052,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/Zh_Crypto517/status/2131642574918328474">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>制作一段动感十足的 15 秒动态图形（Motion Graphics）视频，展示你作为一名动态设计师有多么出色</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vaibhavlab-975420"></a>
 <a href="https://x.com/VaibhavLab/status/2132090668444975420"><img src="https://pbs.twimg.com/amplify_video_thumb/2132081043297767424/img/NlAfFB8k7OSAUixN.jpg" width="240" alt="由 380 万三角面场景做的影片"></a><br>
@@ -1034,6 +1062,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/VaibhavLab/status/2132090668444975420">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>Make it even more magical.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xrhinox-310755"></a>
 <a href="https://x.com/0xRhinoX/status/2130984564638310755"><img src="https://pbs.twimg.com/amplify_video_thumb/2130982909477601280/img/J607eW-nzlDfFpon.jpg" width="240" alt="由一张照片做雪景球：对比 Opus 5.6"></a><br>
@@ -1054,8 +1084,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/de_nier_ai/status/2131543331243208716">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>30秒尺、BGM付き、メディア生成系ツールは使わずにプロシージャルに実装</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="voxyz_ai-202004"></a>
 <a href="https://x.com/Voxyz_ai/status/2134280086455202004"><img src="https://pbs.twimg.com/media/HZ48KemXUAApV6a.jpg" width="240" alt="补上 Codex 规则后，漏报阻塞少了"></a><br>
@@ -1070,6 +1098,8 @@ Before ending a turn or calling your work complete, check that your work fully s
 
 End the turn due to the blocker only if no authorized step can advance the task or if the user asks. In that case, clearly state the specific blocker that caused you to end the turn and what work remains.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mixededits1-247013"></a>
 <a href="https://x.com/mixededits1/status/2131770319195247013"><img src="https://pbs.twimg.com/amplify_video_thumb/2131769036467826688/img/Q0tEDDn2RBhFhfLC.jpg" width="240" alt="维斯塔潘阿布扎比超车分析视频"></a><br>
@@ -1090,8 +1120,6 @@ End the turn due to the blocker only if no authorized step can advance the task 
 <br><a href="https://x.com/kuga_rage/status/2131864402873966995">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>人が涙するようなMVを作ってください</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="robinebers-726327"></a>
 <a href="https://x.com/robinebers/status/2131542467845726327"><img src="https://pbs.twimg.com/amplify_video_thumb/2131542380931395584/img/_jlgziqBY2ndYmuM.jpg" width="240" alt="可漫步的写实迪拜"></a><br>
@@ -1102,6 +1130,8 @@ End the turn due to the blocker only if no authorized step can advance the task 
 <br><a href="https://x.com/robinebers/status/2131542467845726327">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>i want you to build a true-to-life Dubai walkthrough, quite realistic. with the most up-to-date information stores. i want to be able to walk around</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="trentct-420682"></a>
 <a href="https://x.com/trentct/status/2131689800948420682"><img src="https://pbs.twimg.com/amplify_video_thumb/2131688884493012992/img/yJjECDeyuqy7uxos.jpg" width="240" alt="在 Blender 里重建圆明园方壶胜境"></a><br>
@@ -1122,8 +1152,6 @@ End the turn due to the blocker only if no authorized step can advance the task 
 <br><a href="https://x.com/FiniYang/status/2131974820321706037">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>请用纯代码创作一支 20 秒的中国水墨艺术短片《山河入盏》</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="red8358-497205"></a>
 <a href="https://x.com/REd8358/status/2131902168026497205"><img src="https://pbs.twimg.com/amplify_video_thumb/2131717071797198848/img/oo1W78OYzcZlEL-V.jpg" width="240" alt="为早先 Suno 歌曲做的 MV"></a><br>
@@ -1134,6 +1162,8 @@ End the turn due to the blocker only if no authorized step can advance the task 
 <br><a href="https://x.com/REd8358/status/2131902168026497205">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>添付した曲ファイルを解析して、この曲に合ったMVを作成してください。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="founder-kai-772943"></a>
 <a href="https://x.com/founder_kai/status/2131700621841772943"><img src="https://pbs.twimg.com/amplify_video_thumb/2131700491428012032/img/Ey_LCohejCNWERv1.jpg" width="240" alt="一支关于前所未见之物的视频"></a><br>
@@ -1154,8 +1184,6 @@ End the turn due to the blocker only if no authorized step can advance the task 
 <br><a href="https://x.com/LanzhiAI/status/2132009158559904142">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>给我生成一个许飞父亲写的散文诗，音频你自行下载，要有歌词字幕</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="reach-vb-933283"></a>
 <a href="https://x.com/reach_vb/status/2131796916425933283"><img src="https://pbs.twimg.com/amplify_video_thumb/2131796516809363456/img/WdYkuAaloRwa1LqN.jpg" width="240" alt="关于鹈鹕骑车基准的 AI 粗制视频"></a><br>
@@ -1166,6 +1194,8 @@ End the turn due to the blocker only if no authorized step can advance the task 
 <br><a href="https://x.com/reach_vb/status/2131796916425933283">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>look at @simonw pelican on the bike benchmark and make the most AI slop video you possibly can</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="juanjosc-077358"></a>
 <a href="https://x.com/JuanjoSC/status/2131678778355077358"><img src="https://pbs.twimg.com/amplify_video_thumb/2131677325741694976/img/b6uZMH-cOizs6oig.jpg" width="240" alt="一个提示词做出写实 FPS 和预告片"></a><br>
@@ -1186,8 +1216,6 @@ End the turn due to the blocker only if no authorized step can advance the task 
 <br><a href="https://x.com/Av1dlive/status/2132106300284878972">原帖</a> · <a href="https://vesperborn.vercel.app/">演示</a> · 2026-12-13
 <details><summary>提示词</summary><p>Want you to make a Warframe-style game using Unreal Engine, Blender, your image capabilities, and GPT images.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lunarresearcher-453954"></a>
 <a href="https://x.com/LunarResearcher/status/2134635582999453954"><img src="https://pbs.twimg.com/amplify_video_thumb/2134635270825705472/img/ymOlqh8NtyRc__Nt.jpg" width="240" alt="做 Three.js 短片的八段提示"></a><br>
@@ -1197,6 +1225,8 @@ End the turn due to the blocker only if no authorized step can advance the task 
 <a href="https://x.com/LunarResearcher">@LunarResearcher</a>
 <br><a href="https://x.com/LunarResearcher/status/2134635582999453954">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="abhinavflac-394753"></a>
 <a href="https://x.com/abhinavflac/status/2131933857918394753"><img src="https://pbs.twimg.com/amplify_video_thumb/2131933323958308864/img/s21K85a1exSSeUky.jpg" width="240" alt="骑车鹈鹕动画 SVG 双模型对比"></a><br>
@@ -1217,8 +1247,6 @@ GPT-6.3 Astra 和 Claude Fable 5.2 都开到 Max，用同一个经典提示词�
 <br><a href="https://x.com/0chob/status/2131510805732774155">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>a red steam train crossing a snowy viaduct to a castle in the mountains. three.js. 16 seconds</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nayuengin-166902"></a>
 <a href="https://x.com/nayuengin/status/2131482349670166902"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482160016293888/img/btFduFZNmQEyeuBb.jpg" width="240" alt="单个 HTML 文件里的电影感代码动画"></a><br>
@@ -1229,6 +1257,8 @@ GPT-6.3 Astra 和 Claude Fable 5.2 都开到 Max，用同一个经典提示词�
 <br><a href="https://x.com/nayuengin/status/2131482349670166902">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>単一の HTML ファイルだけで動く、映画のようなコードアニメーションを作ってください。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sofadaoxyz-291335"></a>
 <a href="https://x.com/sofadaoxyz/status/2131650535879291335"><img src="https://pbs.twimg.com/amplify_video_thumb/2131650275534573569/img/dHgQc14voCqOppV8.jpg" width="240" alt="一句话生成的雪落故宫航拍"></a><br>
@@ -1251,8 +1281,6 @@ GPT-6.3 Astra 和 Claude Fable 5.2 都开到 Max，用同一个经典提示词�
 ・力学をベクトルで分析して解説
 ・息子にはモザイクかけて</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="primee32-413202"></a>
 <a href="https://x.com/Primee32/status/2132094743731413202"><img src="https://pbs.twimg.com/amplify_video_thumb/2132094723254837248/img/QqH_E2TcnDrRYJWc.jpg" width="240" alt="Seedance 2.5 生成的 20 秒情感喜剧"></a><br>
@@ -1263,6 +1291,8 @@ GPT-6.3 Astra 和 Claude Fable 5.2 都开到 Max，用同一个经典提示词�
 <br><a href="https://x.com/Primee32/status/2132094743731413202">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>Vertical 9:16, 20 seconds, 24 fps, photoreal live-action relationship comedy with real actors. Five shots joined by hard cuts only.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="akiweb8528-025228"></a>
 <a href="https://x.com/akiweb8528/status/2131559428508025228"><img src="https://pbs.twimg.com/amplify_video_thumb/2131559089314615296/img/X3QpxCvkOhrBvAfs.jpg" width="240" alt="请它推荐影像作品得到的和伞"></a><br>
@@ -1283,8 +1313,6 @@ GPT-6.3 Astra 和 Claude Fable 5.2 都开到 Max，用同一个经典提示词�
 <br><a href="https://x.com/oigami_777/status/2131700294593773721">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>これを元にMV作って。演出は歌詞と楽曲の雰囲気に合わせて。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="teddyaisi-662339"></a>
 <a href="https://x.com/teddyaisi/status/2131618478054662339"><img src="https://pbs.twimg.com/amplify_video_thumb/2131616754703212544/img/ZZYAencpvDEHlsfY.jpg" width="240" alt="黄昏吊桥 WebGPU 场景：6.2 对比 6.3"></a><br>
@@ -1294,26 +1322,6 @@ GPT-6.3 Astra 和 Claude Fable 5.2 都开到 Max，用同一个经典提示词�
 <a href="https://x.com/teddyaisi">@teddyaisi</a>
 <br><a href="https://x.com/teddyaisi/status/2131618478054662339">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Build a procedural Three.js WebGPU drawbridge in the rain at dusk, with exposed gears and a counterweight lifting the steel span</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="parasite-man-991920"></a>
-<a href="https://x.com/parasite_man/status/2132037824945991920"><img src="https://pbs.twimg.com/amplify_video_thumb/2131944846579630081/img/LP1Ap2RSPo2OOmpu.jpg" width="240" alt="根据角色设定图和音源做的 MV"></a><br>
-<b><a href="https://x.com/parasite_man/status/2132037824945991920">根据角色设定图和音源做的 MV</a></b><br>
-一支 3 分 52 秒的 MV，在 ChatGPT Work 里用 medium 档，根据角色设定图和音频文件做成；作者说用了约 2% 的使用额度。<br>
-<sub>A 3:52 music video made in ChatGPT Work on the medium setting from a character sheet and an audio file; the author says it used about 2% of the usage limit.</sub><br>
-<a href="https://x.com/parasite_man">@parasite_man</a>
-<br><a href="https://x.com/parasite_man/status/2132037824945991920">原帖</a> · 2026-12-13
-<details><summary>提示词</summary><p>添付の音源ファイル『The Subscription Drugger Family』のMVを作って！</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="rohoqinai-590311"></a>
-<a href="https://x.com/RohoQinAI/status/2131908207232590311"><img src="https://pbs.twimg.com/amplify_video_thumb/2131822101715939328/img/x4_sGiLJQ5db3Kn5.jpg" width="240" alt="仿热门圆弧风格的深圳宣传片"></a><br>
-<b><a href="https://x.com/RohoQinAI/status/2131908207232590311">仿热门圆弧风格的深圳宣传片</a></b><br>
-一支 20 秒的深圳宣传片，提示词是仿照近期流行的圆弧中国宣传片。作者说用了 8 分 29 秒。<br>
-<sub>A 20-second Shenzhen promotional film, from a prompt to copy a popular circular-arc China promo. The author says it took 8 min 29 s.</sub><br>
-<a href="https://x.com/RohoQinAI">@RohoQinAI</a>
-<br><a href="https://x.com/RohoQinAI/status/2131908207232590311">原帖</a> · 2026-12-13
-<details><summary>提示词</summary><p>帮我复刻最近很火的圆弧中国宣传片视频，做一个同款，极具美感的深圳宣传片视频。</p></details>
 </td>
 </tr>
 </table>

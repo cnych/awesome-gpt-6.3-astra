@@ -4,11 +4,69 @@
 
 网页、界面和前端。
 
-共 144 条。本页 24 条。
+共 161 条。本页 41 条。
 
 [上一页](websites-ui.zh-CN.md) · 2 / 2 · [English](websites-ui-2.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="riottersdesign-118798"></a>
+<a href="https://x.com/riottersdesign/status/2134010786859118798"><img src="https://pbs.twimg.com/amplify_video_thumb/2134010460970135552/img/oXCAQ47KZ1aCA_RK.jpg" width="240" alt="riotthand：摄像头手势控制网站"></a><br>
+<b><a href="https://x.com/riottersdesign/status/2134010786859118798">riotthand：摄像头手势控制网站</a></b><br>
+riotthand 用 GPT-6.3 Astra 制作，不用鼠标键盘，只用手和摄像头控制，捏手指的手势会把整个网站切换成意大利语。<br>
+<sub>riotthand, built with GPT-6.3 Astra, is controlled with your hands and a webcam instead of a mouse or keyboard, and a pinch gesture switches the site to Italian.</sub><br>
+<a href="https://x.com/riottersdesign">@riottersdesign</a>
+<br><a href="https://x.com/riottersdesign/status/2134010786859118798">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="ceolympics-078992"></a>
+<a href="https://x.com/ceolympics/status/2134671300237078992"><img src="https://pbs.twimg.com/media/HZ_gHC6WsAAAU47.jpg" width="240" alt="帮你找长相相近的人的网站"></a><br>
+<b><a href="https://x.com/ceolympics/status/2134671300237078992">帮你找长相相近的人的网站</a></b><br>
+作者做的网站，由 GPT 6.3 Astra 帮你找到长相相近的人。帖子没有说明如何选定匹配。<br>
+<sub>A website the author made where GPT 6.3 Astra connects you with a looks match. The post does not describe how the match is chosen.</sub><br>
+<a href="https://x.com/ceolympics">@ceolympics</a>
+<br><a href="https://x.com/ceolympics/status/2134671300237078992">原帖</a> · <a href="https://looksmatch.you">演示</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="tricko3d-007262"></a>
+<a href="https://x.com/tricko3D/status/2134638774395007262"><img src="https://pbs.twimg.com/amplify_video_thumb/2134637764251361280/img/dT5fq--wuo1S7pJz.jpg" width="240" alt="个人网站里的玩具操作系统"></a><br>
+<b><a href="https://x.com/tricko3D/status/2134638774395007262">个人网站里的玩具操作系统</a></b><br>
+作者个人网站里的玩具操作系统，用一周时间，借助 GPT 6.3 Astra、Blender、Python、Qwen Image 2.1 和本地 ComfyUI 做成。<br>
+<sub>A toy operating system inside the author's personal website, built over one week with GPT 6.3 Astra, Blender, Python, Qwen Image 2.1 and local ComfyUI.</sub><br>
+<a href="https://x.com/tricko3D">@tricko3D</a>
+<br><a href="https://x.com/tricko3D/status/2134638774395007262">原帖</a> · <a href="https://space.rodriguespatrick.com">演示</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="07divij-158272"></a>
+<a href="https://x.com/07Divij/status/2134906871505158272"><img src="https://pbs.twimg.com/media/HaC2LrcbAAAAKAM.jpg" width="240" alt="FLT Hunt：班加罗尔美食路线"></a><br>
+<b><a href="https://x.com/07Divij/status/2134906871505158272">FLT Hunt：班加罗尔美食路线</a></b><br>
+免费的粉丝指南，收录 Kripal Amanna 去过的 600 多家店，可按菜或地区搜索。作者说用 GPT-6.3 Astra 一条提示做成。<br>
+<sub>A free fan guide to more than 600 eateries visited by Kripal Amanna, searchable by dish or area. Built with GPT-6.3 Astra in one prompt.</sub><br>
+<a href="https://x.com/07Divij">@07Divij</a>
+<br><a href="https://x.com/07Divij/status/2134906871505158272">原帖</a> · <a href="https://dmv.is-a.dev/flt-hunt/">演示</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="yangonchain-310874"></a>
+<a href="https://x.com/YangOnchain/status/2134948248641310874"><img src="https://pbs.twimg.com/amplify_video_thumb/2134947987826884608/img/JURpTnLMnUAs7aJl.jpg" width="240" alt="藏进烟花里的一句话"></a><br>
+<b><a href="https://x.com/YangOnchain/status/2134948248641310874">藏进烟花里的一句话</a></b><br>
+一个把删掉的话藏进烟花里的网页，提示是“我们第一次见面的地方”。用 GPT-6.3 Astra 做成。<br>
+<sub>A webpage that hides a deleted sentence in fireworks; the hint is the place they first met. Made with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/YangOnchain">@YangOnchain</a>
+<br><a href="https://x.com/YangOnchain/status/2134948248641310874">原帖</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="leisure_ding-711976"></a>
+<a href="https://x.com/Leisure_Ding/status/2135236200386711976"><img src="https://pbs.twimg.com/amplify_video_thumb/2135236160150761472/img/VJAAAIVEYv87swZx.jpg" width="240" alt="WereUs AI 自习室"></a><br>
+<b><a href="https://x.com/Leisure_Ding/status/2135236200386711976">WereUs AI 自习室</a></b><br>
+用 GPT-6.3 Astra 花两周 vibe coding 做的 AI 自习室 WereUs，以及为它做的一支短片。<br>
+<sub>WereUs, an AI study room built over two weeks of vibe coding with GPT-6.3 Astra, plus a short film made for it.</sub><br>
+<a href="https://x.com/Leisure_Ding">@Leisure_Ding</a>
+<br><a href="https://x.com/Leisure_Ding/status/2135236200386711976">原帖</a> · <a href="https://wereusai.com/invite/PS2BCV">演示</a> · 2026-12-22
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="nav_twts-664568"></a>
@@ -27,6 +85,35 @@ VibeFolios.com 即将推出的大规模改版预览，作者用 Astra 6.3 重做
 <sub>A preview of a large VibeFolios.com redesign rebuilt with Astra 6.3, which the author calls the best UI and UX they have gotten from a model.</sub><br>
 <a href="https://x.com/rjarivi">@rjarivi</a>
 <br><a href="https://x.com/rjarivi/status/2136067389829861616">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="SamsClubChad-006737"></a>
+<a href="https://x.com/SamsClubChad/status/2136759252241006737"><img src="https://pbs.twimg.com/amplify_video_thumb/2136759222469632000/img/_jnStAha_BWNIfNb.jpg" width="240" alt="可以搭配零件并查价格的枪械配置器"></a><br>
+<b><a href="https://x.com/SamsClubChad/status/2136759252241006737">可以搭配零件并查价格的枪械配置器</a></b><br>
+用 Opus 5.6 和 Astra 6.3 做的枪械配置器，可以搭配零件并查找较低的购买价格。<br>
+<sub>A gun builder made with Opus 5.6 and Astra 6.3, for assembling a build and finding a low price for the parts.</sub><br>
+<a href="https://x.com/SamsClubChad">@SamsClubChad</a>
+<br><a href="https://x.com/SamsClubChad/status/2136759252241006737">原帖</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="_shreeraj__-982685"></a>
+<a href="https://x.com/_shreeraj__/status/2136815353430982685"><img src="https://pbs.twimg.com/amplify_video_thumb/2136813322725105665/img/yeTKsy8KIVJa8tJD.jpg" width="240" alt="一页开关和拨杆"></a><br>
+<b><a href="https://x.com/_shreeraj__/status/2136815353430982685">一页开关和拨杆</a></b><br>
+作者在开始用 Codex 和 GPT-6.3 Astra 的第一个月里做的开关页面。<br>
+<sub>A site of toggles and switches the author built during a first month with Codex and GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/_shreeraj__">@_shreeraj__</a>
+<br><a href="https://x.com/_shreeraj__/status/2136815353430982685">原帖</a> · <a href="https://turn-me-on.shreerajnarwade.com/">演示</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="heyjesso-046283"></a>
+<a href="https://x.com/heyjesso/status/2136907196571046283"><img src="https://pbs.twimg.com/media/Haa39CzWsAIL_jm.jpg" width="240" alt="用 Astra 做的 Shopify 店面"></a><br>
+<b><a href="https://x.com/heyjesso/status/2136907196571046283">用 Astra 做的 Shopify 店面</a></b><br>
+作者说用 Astra 6.3 做成的 Shopify 店面。<br>
+<sub>A Shopify storefront the author says was made with Astra 6.3.</sub><br>
+<a href="https://x.com/heyjesso">@heyjesso</a>
+<br><a href="https://x.com/heyjesso/status/2136907196571046283">原帖</a> · 2026-12-26
 </td>
 <td width="33%" valign="top">
 <a id="petlew1-359647"></a>
@@ -240,6 +327,85 @@ VibeFolios.com 即将推出的大规模改版预览，作者用 Astra 6.3 重做
 <a href="https://x.com/Diegou79m89">@Diegou79m89</a>
 <br><a href="https://x.com/Diegou79m89/status/2136599549422522773">原帖</a> · <a href="https://die573.github.io/pawmodoro">演示</a> · 2026-12-26
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="NAKUL71632061-353811"></a>
+<a href="https://x.com/NAKUL71632061/status/2136918622568353811"><img src="https://pbs.twimg.com/amplify_video_thumb/2136916798058725376/img/HEhzDKIN71g6CTgR.jpg" width="240" alt="带圣诞老人的液态玻璃程序坞"></a><br>
+<b><a href="https://x.com/NAKUL71632061/status/2136918622568353811">带圣诞老人的液态玻璃程序坞</a></b><br>
+在 Kite 里用 GPT-6.3 Astra 做的圣诞液态玻璃程序坞，上面有圣诞老人。<br>
+<sub>A Christmas liquid-glass dock with Santa, built in Kite with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/NAKUL71632061">@NAKUL71632061</a>
+<br><a href="https://x.com/NAKUL71632061/status/2136918622568353811">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="alyan_rana1-206354"></a>
+<a href="https://x.com/alyan_rana1/status/2136880813409206354"><img src="https://pbs.twimg.com/media/Hae5e2bXkAATB-O.jpg" width="240" alt="和 Astra 一起设计的作品集网站"></a><br>
+<b><a href="https://x.com/alyan_rana1/status/2136880813409206354">和 Astra 一起设计的作品集网站</a></b><br>
+作者和 GPT-6.3 Astra 一起设计并建成的作品集网站。<br>
+<sub>A portfolio website the author designed and built with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/alyan_rana1">@alyan_rana1</a>
+<br><a href="https://x.com/alyan_rana1/status/2136880813409206354">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="liuyun-287939"></a>
+<a href="https://x.com/liuyun/status/2136710781509287939"><img src="https://pbs.twimg.com/media/HacfIJyaMAAbCT5.jpg" width="240" alt="用产品截图改版的公司官网"></a><br>
+<b><a href="https://x.com/liuyun/status/2136710781509287939">用产品截图改版的公司官网</a></b><br>
+作者说 GPT-6.3 Astra 完成的官网改版，过程中还登录产品后台截图放到页面上。<br>
+<sub>A company website redesign the author says GPT-6.3 Astra carried out, including logging into the product to take screenshots.</sub><br>
+<a href="https://x.com/liuyun">@liuyun</a>
+<br><a href="https://x.com/liuyun/status/2136710781509287939">原帖</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="ltvlx-913666"></a>
+<a href="https://x.com/ltvlx/status/2136805873401913666"><img src="https://pbs.twimg.com/media/Had0WaVawAAt1mv.jpg" width="240" alt="两张手机上的家庭面板"></a><br>
+<b><a href="https://x.com/ltvlx/status/2136805873401913666">两张手机上的家庭面板</a></b><br>
+作者说由 ChatGPT Astra 6.3 做成的两张手机界面。<br>
+<sub>Two phone UI screens the author says ChatGPT Astra 6.3 made.</sub><br>
+<a href="https://x.com/ltvlx">@ltvlx</a>
+<br><a href="https://x.com/ltvlx/status/2136805873401913666">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="masongwug-204824"></a>
+<a href="https://x.com/masongwug/status/2136839431894204824"><img src="https://pbs.twimg.com/amplify_video_thumb/2136736195434754048/img/PusocshsR16TOnVp.jpg" width="240" alt="八个风格不同的交互网站"></a><br>
+<b><a href="https://x.com/masongwug/status/2136839431894204824">八个风格不同的交互网站</a></b><br>
+作者说 GPT-6.3 Astra 做出的八个风格不同、可以交互的网站。<br>
+<sub>Eight interactive websites in different styles, which the author says GPT-6.3 Astra created.</sub><br>
+<a href="https://x.com/masongwug">@masongwug</a>
+<br><a href="https://x.com/masongwug/status/2136839431894204824">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="monosuki_tech-057021"></a>
+<a href="https://x.com/monosuki_tech/status/2136727832911057021"><img src="https://pbs.twimg.com/amplify_video_thumb/2136727471513038848/img/tCgpvwvoKhgGXznX.jpg" width="240" alt="一个应用，以及介绍它的视频"></a><br>
+<b><a href="https://x.com/monosuki_tech/status/2136727832911057021">一个应用，以及介绍它的视频</a></b><br>
+作者说应用和这段演示视频都是 GPT-6.3 Astra 做的。<br>
+<sub>An app and its demo video, both of which the author says GPT-6.3 Astra made.</sub><br>
+<a href="https://x.com/monosuki_tech">@monosuki_tech</a>
+<br><a href="https://x.com/monosuki_tech/status/2136727832911057021">原帖</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="rinoy_rk-871106"></a>
+<a href="https://x.com/rinoy_rk/status/2136881184835871106"><img src="https://pbs.twimg.com/amplify_video_thumb/2136880497343225856/img/W9YTaFXqoe5JYe93.jpg" width="240" alt="一个进度条组件"></a><br>
+<b><a href="https://x.com/rinoy_rk/status/2136881184835871106">一个进度条组件</a></b><br>
+作者说用 GPT-6.3 Astra 做成的进度条组件。<br>
+<sub>A progress bar component the author says was created with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/rinoy_rk">@rinoy_rk</a>
+<br><a href="https://x.com/rinoy_rk/status/2136881184835871106">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="sleepinwei-393882"></a>
+<a href="https://x.com/sleepinwei/status/2136891178310393882"><img src="https://pbs.twimg.com/amplify_video_thumb/2136891054452539392/img/ioD2jUcTwQ6Z1wKV.jpg" width="240" alt="把设计交给模型后的落地页"></a><br>
+<b><a href="https://x.com/sleepinwei/status/2136891178310393882">把设计交给模型后的落地页</a></b><br>
+作者先前的流程做出来的页面仍像 README，后来用 GPT-6.3 Astra 和一个品味技能做出的落地页。<br>
+<sub>A landing page the author made with GPT-6.3 Astra and a taste skill, after an earlier pipeline still looked like a README.</sub><br>
+<a href="https://x.com/sleepinwei">@sleepinwei</a>
+<br><a href="https://x.com/sleepinwei/status/2136891178310393882">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 

@@ -84,7 +84,7 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 
 ### 网站与界面
 
-网页、界面和前端。 这里先列 9 条，共 144 条。
+网页、界面和前端。 这里先列 9 条，共 161 条。
 
 <table>
 <tr>
@@ -176,13 +176,13 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 </tr>
 </table>
 
-[全部 144 条](works/websites-ui.zh-CN.md)
+[全部 161 条](works/websites-ui.zh-CN.md)
 
 <a id="games"></a>
 
 ### 游戏
 
-游戏和可玩的交互。 这里先列 9 条，共 1054 条。
+游戏和可玩的交互。 这里先列 9 条，共 1148 条。
 
 <table>
 <tr>
@@ -275,13 +275,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 1054 条](works/games.zh-CN.md)
+[全部 1148 条](works/games.zh-CN.md)
 
 <a id="3d-webgl"></a>
 
 ### 3D 与 WebGL
 
-三维场景、WebGL 和空间作品。 这里先列 9 条，共 1018 条。
+三维场景、WebGL 和空间作品。 这里先列 9 条，共 1089 条。
 
 <table>
 <tr>
@@ -373,13 +373,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 1018 条](works/3d-webgl.zh-CN.md)
+[全部 1089 条](works/3d-webgl.zh-CN.md)
 
 <a id="animation-video"></a>
 
 ### 动画与视频
 
-动画、影像和带声音的作品。 这里先列 9 条，共 1413 条。
+动画、影像和带声音的作品。 这里先列 9 条，共 1501 条。
 
 <table>
 <tr>
@@ -472,13 +472,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 1413 条](works/animation-video.zh-CN.md)
+[全部 1501 条](works/animation-video.zh-CN.md)
 
 <a id="dataviz"></a>
 
 ### 数据可视化
 
-数据可视化。 这里先列 9 条，共 33 条。
+数据可视化。 这里先列 9 条，共 34 条。
 
 <table>
 <tr>
@@ -570,13 +570,13 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 </tr>
 </table>
 
-[全部 33 条](works/dataviz.zh-CN.md)
+[全部 34 条](works/dataviz.zh-CN.md)
 
 <a id="agents-automation"></a>
 
 ### 智能体与自动化
 
-智能体和自动化流程。 这里先列 9 条，共 130 条。
+智能体和自动化流程。 这里先列 9 条，共 137 条。
 
 <table>
 <tr>
@@ -668,13 +668,13 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 </tr>
 </table>
 
-[全部 130 条](works/agents-automation.zh-CN.md)
+[全部 137 条](works/agents-automation.zh-CN.md)
 
 <a id="creative-coding"></a>
 
 ### 创意编程
 
-创意编程，以及没有更窄分类的代码作品。 这里先列 9 条，共 669 条。
+创意编程，以及没有更窄分类的代码作品。 这里先列 9 条，共 684 条。
 
 <table>
 <tr>
@@ -766,13 +766,13 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 669 条](works/creative-coding.zh-CN.md)
+[全部 684 条](works/creative-coding.zh-CN.md)
 
 <a id="use-cases"></a>
 
 ## 使用场景
 
-用这个模型讲清楚一件事：讲解、模拟、课程。 这里先列 9 条，共 193 条。
+用这个模型讲清楚一件事：讲解、模拟、课程。 这里先列 9 条，共 218 条。
 
 <table>
 <tr>
@@ -865,13 +865,13 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 193 条](works/use-cases.zh-CN.md)
+[全部 218 条](works/use-cases.zh-CN.md)
 
 <a id="prompts"></a>
 
 ## 提示词
 
-带有公开提示词的条目。它们同时出现在各自的主题分类里。 这里先列 9 条，共 281 条。
+带有公开提示词的条目。它们同时出现在各自的主题分类里。 这里先列 9 条，共 287 条。
 
 <table>
 <tr>
@@ -972,13 +972,13 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 281 条](works/prompts.zh-CN.md)
+[全部 287 条](works/prompts.zh-CN.md)
 
 <a id="tutorials"></a>
 
 ## 教程与指南
 
-教程、迁移说明和做法笔记。 这里先列 9 条，共 41 条。
+教程、迁移说明和做法笔记。 这里先列 9 条，共 48 条。
 
 <table>
 <tr>
@@ -1076,13 +1076,13 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 41 条](works/tutorials.zh-CN.md)
+[全部 48 条](works/tutorials.zh-CN.md)
 
 <a id="benchmarks"></a>
 
 ## 基准与评测
 
-评测和基准。分数属于原作者或评测方，不是这份清单测的。 这里先列 9 条，共 33 条。
+评测和基准。分数属于原作者或评测方，不是这份清单测的。 这里先列 9 条，共 35 条。
 
 <table>
 <tr>
@@ -1105,6 +1105,17 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <br><a href="https://x.com/devdivygoyal/status/2135110767766860207">原帖</a> · 2026-12-22
 </td>
 <td width="33%" valign="top">
+<a id="bebuu_ai-081022"></a>
+<a href="https://x.com/bebuu_ai/status/2136788412724081022"><img src="assets/previews/bebuu_ai-081022.gif" width="240" alt="六种语言做同一辆像素跑车"></a><br>
+<b><a href="https://x.com/bebuu_ai/status/2136788412724081022">六种语言做同一辆像素跑车</a></b><br>
+六个 GPT-6.3 Astra 智能体用不同语言做同一辆三维像素跑车，其中包括 Rattle、Rust 和 C++。<br>
+<sub>Six GPT-6.3 Astra agents build the same 3D pixel-art sports car in different languages, including Rattle, Rust and C++.</sub><br>
+<a href="https://x.com/bebuu_ai">@bebuu_ai</a>
+<br><a href="https://x.com/bebuu_ai/status/2136788412724081022">原帖</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="michaelskywal-916089"></a>
 <a href="https://x.com/Michaelskywal/status/2135462477827916089"><img src="assets/previews/michaelskywal-916089.gif" width="240" alt="PCB 设计：单智能体与多智能体"></a><br>
 <b><a href="https://x.com/Michaelskywal/status/2135462477827916089">PCB 设计：单智能体与多智能体</a></b><br>
@@ -1113,8 +1124,6 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <a href="https://x.com/Michaelskywal">@Michaelskywal</a>
 <br><a href="https://x.com/Michaelskywal/status/2135462477827916089">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jamesyyyji-585910"></a>
 <a href="https://x.com/jamesyyyji/status/2135568502656585910"><img src="assets/previews/jamesyyyji-585910.gif" width="240" alt="大模型能否在百局对弈中自学国际象棋？"></a><br>
@@ -1133,6 +1142,8 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <a href="https://x.com/shion_takk">@shion_takk</a>
 <br><a href="https://x.com/shion_takk/status/2135646600307388663">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shion_takk-487845"></a>
 <a href="https://x.com/shion_takk/status/2136110419278487845"><img src="assets/previews/shion_takk-487845.gif" width="240" alt="Blender 图书馆建模基准"></a><br>
@@ -1142,8 +1153,6 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <a href="https://x.com/shion_takk">@shion_takk</a>
 <br><a href="https://x.com/shion_takk/status/2136110419278487845">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="low_perplexity-220557"></a>
 <a href="https://x.com/low_perplexity/status/2135664110138220557"><img src="assets/previews/low_perplexity-220557.gif" width="240" alt="四大模型无代码手动倒车入库 18 轮卡车测试"></a><br>
@@ -1162,25 +1171,16 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <a href="https://x.com/xtblux">@xtblux</a>
 <br><a href="https://x.com/xtblux/status/2135864805109977342">原帖</a> · 2026-12-24
 </td>
-<td width="33%" valign="top">
-<a id="low_perplexity-665381"></a>
-<a href="https://x.com/low_perplexity/status/2135810555994665381"><img src="assets/previews/low_perplexity-665381.gif" width="240" alt="四大模型 5 万美元预算造桥承重极限测试"></a><br>
-<b><a href="https://x.com/low_perplexity/status/2135810555994665381">四大模型 5 万美元预算造桥承重极限测试</a></b><br>
-给包括 GPT-6.3 Astra 在内的四个模型各 5 万美元预算与 30 分钟造桥，并不断加重荷载测试结构强度。<br>
-<sub>A 30-minute bridge-building engineering benchmark giving four AI models including GPT-6.3 Astra a $50,000 budget before sending heavier loads across.</sub><br>
-<a href="https://x.com/low_perplexity">@low_perplexity</a>
-<br><a href="https://x.com/low_perplexity/status/2135810555994665381">原帖</a> · 2026-12-24
-</td>
 </tr>
 </table>
 
-[全部 33 条](works/benchmarks.zh-CN.md)
+[全部 35 条](works/benchmarks.zh-CN.md)
 
 <a id="comparisons"></a>
 
 ## 对比
 
-同一任务、多个模型的对照。 这里先列 9 条，共 643 条。
+同一任务、多个模型的对照。 这里先列 9 条，共 707 条。
 
 <table>
 <tr>
@@ -1273,13 +1273,13 @@ GPT-6.3 Astra 在 KiCad 中按从 low 到 max 的每一档 effort 各设计一�
 </tr>
 </table>
 
-[全部 643 条](works/comparisons.zh-CN.md)
+[全部 707 条](works/comparisons.zh-CN.md)
 
 <a id="tools"></a>
 
 ## 工具与集成
 
-客户端、SDK 和集成。 这里先列 9 条，共 43 条。
+客户端、SDK 和集成。 这里先列 9 条，共 46 条。
 
 <table>
 <tr>
@@ -1371,7 +1371,7 @@ Unsaid 是一个用于无声片段的唇读审阅台，包含放大的嘴部检�
 </tr>
 </table>
 
-[全部 43 条](works/tools.zh-CN.md)
+[全部 46 条](works/tools.zh-CN.md)
 
 <a id="official"></a>
 
@@ -1475,7 +1475,7 @@ OpenAI Devs 的 75 秒演示，模型像处理文本和图像一样直接把音�
 
 ## 社区与动态
 
-别人写的笔记和报道。 这里先列 9 条，共 13 条。
+别人写的笔记和报道。 这里先列 9 条，共 14 条。
 
 <table>
 <tr>
@@ -1509,6 +1509,15 @@ OpenAI Devs 的 75 秒演示，模型像处理文本和图像一样直接把音�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="moxifystudio-349657"></a>
+<a href="https://x.com/moxifystudio/status/2136862101075349657"><img src="assets/previews/moxifystudio-349657.gif" width="240" alt="一段关于 Astra 发布的视觉故事"></a><br>
+<b><a href="https://x.com/moxifystudio/status/2136862101075349657">一段关于 Astra 发布的视觉故事</a></b><br>
+moxifystudio 做的一段视觉故事，讲 GPT-6.3 Astra，以及模型自己做了发布片的说法。<br>
+<sub>A visual story from moxifystudio about GPT-6.3 Astra and the claim that the model made its own launch video.</sub><br>
+<a href="https://x.com/moxifystudio">@moxifystudio</a>
+<br><a href="https://x.com/moxifystudio/status/2136862101075349657">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
 <a id="tinkerersanky-406161"></a>
 <a href="https://x.com/tinkerersanky/status/2135899321279406161"><img src="assets/previews/tinkerersanky-406161.gif" width="240" alt="收录 100+ GPT-6.3 Astra 视频理解案例的 ChatGPT Sites 导航站"></a><br>
 <b><a href="https://x.com/tinkerersanky/status/2135899321279406161">收录 100+ GPT-6.3 Astra 视频理解案例的 ChatGPT Sites 导航站</a></b><br>
@@ -1526,6 +1535,8 @@ Every 的首日评测，和 Claude Opus 5.5、Fable 5.2 比写作、编程和 3D
 @Katie Parrott (Every)
 <br><a href="https://every.to/vibe-check/gpt-6-3">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="flavio-copes-deep-dive"></a>
 <p><em>无静帧预览</em></p>
@@ -1535,8 +1546,6 @@ Every 的首日评测，和 Claude Opus 5.5、Fable 5.2 比写作、编程和 3D
 @Flavio Copes
 <br><a href="https://flaviocopes.com/gpt-6-3-astra">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="how-i-ai-claire-vo"></a>
 <p><em>无静帧预览</em></p>
@@ -1555,19 +1564,10 @@ Every 的首日评测，和 Claude Opus 5.5、Fable 5.2 比写作、编程和 3D
 @swyx (Latent Space)
 <br><a href="https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07">原帖</a>
 </td>
-<td width="33%" valign="top">
-<a id="matt-shumer-review"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://somethingbig.ai/gpt-6-3-review">Matt Shumer：早期测试一周后的评测</a></b><br>
-附 demo 的长评；夸了编程和 3D，也列了短板：容易提前收工、把难题做窄、替别人写东西写得一般。<br>
-<sub>A long review with demos; it praises coding and 3D, and lists weak spots: stopping early, narrowing hard problems, and weak writing for other readers.</sub><br>
-@Matt Shumer
-<br><a href="https://somethingbig.ai/gpt-6-3-review">原帖</a>
-</td>
 </tr>
 </table>
 
-[全部 13 条](works/community.zh-CN.md)
+[全部 14 条](works/community.zh-CN.md)
 
 <a id="api"></a>
 
