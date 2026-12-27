@@ -4,12 +4,50 @@
 
 三维场景、WebGL 和空间作品。
 
-共 1018 条。本页 120 条。
+共 1089 条。本页 120 条。
 
-[上一页](3d-webgl-2.zh-CN.md) · 3 / 9 · [下一页](3d-webgl-4.zh-CN.md) · [English](3d-webgl-3.md)
+[上一页](3d-webgl-2.zh-CN.md) · 3 / 10 · [下一页](3d-webgl-4.zh-CN.md) · [English](3d-webgl-3.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="krea_ai-271044"></a>
+<a href="https://x.com/krea_ai/status/2132596725823271044"><img src="https://pbs.twimg.com/amplify_video_thumb/2132583664890396672/img/ywO11-OcuL4z9Gn8.jpg" width="240" alt="Krea Agent 做的可交互 3D 手部渲染"></a><br>
+<b><a href="https://x.com/krea_ai/status/2132596725823271044">Krea Agent 做的可交互 3D 手部渲染</a></b><br>
+通过 Krea Agent 用 GPT-6.3 Astra 做的可交互 3D 手部渲染，附带 3D 手模、代码和可玩版本。<br>
+<sub>An interactive 3D render of a hand made with GPT-6.3 Astra through Krea Agent, shared with the 3D hand, the code and a playable version.</sub><br>
+<a href="https://x.com/krea_ai">@krea_ai</a>
+<br><a href="https://x.com/krea_ai/status/2132596725823271044">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="oiioii-ai-053253"></a>
+<a href="https://x.com/OiiOii_AI/status/2131710497494053253"><img src="https://pbs.twimg.com/amplify_video_thumb/2131710384608579584/img/JVrPFCi0RN-uI3nK.jpg" width="240" alt="纯代码构建的 3D 场景"></a><br>
+<b><a href="https://x.com/OiiOii_AI/status/2131710497494053253">纯代码构建的 3D 场景</a></b><br>
+一段 15 秒的 3D 场景，作者说完全用代码构建。<br>
+<sub>A 15-second 3D scene that the author says was built entirely with code.</sub><br>
+<a href="https://x.com/OiiOii_AI">@OiiOii_AI</a>
+<br><a href="https://x.com/OiiOii_AI/status/2131710497494053253">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="densitylucky-818924"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/Densitylucky/status/2129243186568818924">被淹没的上海陆家嘴</a></b><br>
+GPT-6.3 Astra 做的上海陆家嘴 3D 场景，东方明珠和天际线一带被水淹没<br>
+<sub>A 3D scene of Shanghai's Lujiazui skyline and the Oriental Pearl Tower with the city flooding, made with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/Densitylucky">@Densitylucky</a>
+<br><a href="https://x.com/Densitylucky/status/2129243186568818924">原帖</a> · 2026-12-05
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="neetman3-045983"></a>
+<a href="https://x.com/neetman3/status/2131690568376045983"><img src="https://pbs.twimg.com/amplify_video_thumb/2131690539498287104/img/vN7WE-5XV4_dEJKH.jpg" width="240" alt="稻田里的作者角色 3D 短片"></a><br>
+<b><a href="https://x.com/neetman3/status/2131690568376045983">稻田里的作者角色 3D 短片</a></b><br>
+一段 10 秒的 3D 视频，主角是作者的角色 Ma-chan；作者说动作不多，但喜欢氛围和稻穗摇动的感觉。<br>
+<sub>A 10-second 3D video of the author's character Ma-chan; the author notes there is little movement, but likes the mood and the swaying rice ears.</sub><br>
+<a href="https://x.com/neetman3">@neetman3</a>
+<br><a href="https://x.com/neetman3/status/2131690568376045983">原帖</a> · 2026-12-12
+</td>
 <td width="33%" valign="top">
 <a id="ohmahahm-597351"></a>
 <a href="https://x.com/ohmahahm/status/2131714287475597351"><img src="https://pbs.twimg.com/amplify_video_thumb/2131714091400278016/img/1b6OIn8g9V8Q5Tru.jpg" width="240" alt="Three.js 版庆州世界 Draken 过山车"></a><br>
@@ -28,6 +66,8 @@
 <a href="https://x.com/ShawnAukstak">@ShawnAukstak</a>
 <br><a href="https://x.com/ShawnAukstak/status/2134447061064151458">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="papertoplay-598800"></a>
 <a href="https://x.com/papertoplay/status/2131886823366598800"><img src="https://pbs.twimg.com/amplify_video_thumb/2131880320609947648/img/_oA3ugKC8zY6H_6C.jpg" width="240" alt="短跑单个步态周期的 3D 模型"></a><br>
@@ -37,8 +77,6 @@
 <a href="https://x.com/papertoplay">@papertoplay</a>
 <br><a href="https://x.com/papertoplay/status/2131886823366598800">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="theozguratillay-288838"></a>
 <a href="https://x.com/theozguratillay/status/2131676933444288838"><img src="https://pbs.twimg.com/media/HZU8uzSWAAAYhSi.jpg" width="240" alt="一个 0.9 MB HTML 文件里的 3D 场景"></a><br>
@@ -57,6 +95,8 @@
 <a href="https://x.com/wanxubo">@wanxubo</a>
 <br><a href="https://x.com/wanxubo/status/2131665505706786894">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="alfincodes-102496"></a>
 <a href="https://x.com/AlfinCodes/status/2132090900004102496"><img src="https://pbs.twimg.com/amplify_video_thumb/2132090073067982848/img/O3Oh4GiWEVxf0N9W.jpg" width="240" alt="用 Python 和数学渲染的吉萨金字塔"></a><br>
@@ -66,8 +106,6 @@
 <a href="https://x.com/AlfinCodes">@AlfinCodes</a>
 <br><a href="https://x.com/AlfinCodes/status/2132090900004102496">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="gofelixpy-711477"></a>
 <a href="https://x.com/gofelixpy/status/2133934620483711477"><img src="https://pbs.twimg.com/amplify_video_thumb/2133930703637389312/img/9Y_Gurn0Cw2nbXGV.jpg" width="240" alt="Stormglass：WebGPU 北大西洋灯塔"></a><br>
@@ -86,6 +124,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/fangfu0830">@fangfu0830</a>
 <br><a href="https://x.com/fangfu0830/status/2131564409671819320">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nayuengin-100494"></a>
 <a href="https://x.com/nayuengin/status/2131547081362100494"><img src="https://pbs.twimg.com/amplify_video_thumb/2131539554138312704/img/H47YCzxp7rPPSGJv.jpg" width="240" alt="Blender 里的 3D 建模延时"></a><br>
@@ -95,8 +135,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/nayuengin">@nayuengin</a>
 <br><a href="https://x.com/nayuengin/status/2131547081362100494">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mentor-239493"></a>
 <a href="https://x.com/Mentor/status/2131868180264239493"><img src="https://pbs.twimg.com/amplify_video_thumb/2131868078405570561/img/IHAAwroQ5Fw31jzf.jpg" width="240" alt="第一次让模型做 Blender 作品"></a><br>
@@ -115,6 +153,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/umorakk">@umorakk</a>
 <br><a href="https://x.com/umorakk/status/2132132536373424454">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dorianxxbt-524170"></a>
 <a href="https://x.com/Dorianxxbt/status/2131732938689524170"><img src="https://pbs.twimg.com/amplify_video_thumb/2131732781625466880/img/NgD9x9-EQPRfvD5a.jpg" width="240" alt="一条提示加两次修改的 Three.js 作品"></a><br>
@@ -124,8 +164,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/Dorianxxbt">@Dorianxxbt</a>
 <br><a href="https://x.com/Dorianxxbt/status/2131732938689524170">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lucian-03-494890"></a>
 <a href="https://x.com/lucian__03/status/2132041703020494890"><img src="https://pbs.twimg.com/amplify_video_thumb/2132041545981521920/img/Mys9j3ty64ma-Een.jpg" width="240" alt="Three.js 做的新款 MacBook Pro 广告"></a><br>
@@ -147,6 +185,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/CreatedByJannn">@CreatedByJannn</a>
 <br><a href="https://x.com/CreatedByJannn/status/2131536828914352253">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="norio-520539"></a>
 <a href="https://x.com/norio/status/2131716625984520539"><img src="https://pbs.twimg.com/amplify_video_thumb/2131715470726451200/img/9FNZIn-x8D1lYxBF.jpg" width="240" alt="给 Three.js 场景加的特效"></a><br>
@@ -156,8 +196,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/norio">@norio</a>
 <br><a href="https://x.com/norio/status/2131716625984520539">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mdm420xx-024116"></a>
 <a href="https://x.com/mdm420xx/status/2131582541669024116"><img src="https://pbs.twimg.com/amplify_video_thumb/2131581924485517312/img/uY_9fWDc7i2zlZtR.jpg" width="240" alt="整段生成的水面反射场景"></a><br>
@@ -176,6 +214,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/thtbee_">@thtbee_</a>
 <br><a href="https://x.com/thtbee_/status/2131785765676016084">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jomolos-514346"></a>
 <a href="https://x.com/Jomolos/status/2132000064843514346"><img src="https://pbs.twimg.com/amplify_video_thumb/2131895492313300992/img/EuX2No7oBbJ_SJmk.jpg" width="240" alt="按他人构想实现的房屋演示"></a><br>
@@ -185,8 +225,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/Jomolos">@Jomolos</a>
 <br><a href="https://x.com/Jomolos/status/2132000064843514346">原帖</a> · <a href="https://developers.openai.com/blog/architectural-visualization-with-astra">演示</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vib3coded-072526"></a>
 <a href="https://x.com/vib3coded/status/2131563068262072526"><img src="https://pbs.twimg.com/amplify_video_thumb/2131562867207905280/img/szh3aE4dTJAAPJf2.jpg" width="240" alt="一艘日本船的场景"></a><br>
@@ -205,6 +243,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/Zyphorrl">@Zyphorrl</a>
 <br><a href="https://x.com/Zyphorrl/status/2132134089163460834">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="deepmorito-079628"></a>
 <a href="https://x.com/DeepMorito/status/2135669994877079628"><img src="https://pbs.twimg.com/amplify_video_thumb/2135668436642738176/img/vRr8Gc3VegEVSv60.jpg" width="240" alt="自研 Rust + WebGPU 引擎 67fps 实时渲染上田城"></a><br>
@@ -214,8 +254,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/DeepMorito">@DeepMorito</a>
 <br><a href="https://x.com/DeepMorito/status/2135669994877079628">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mvkaran-312826"></a>
 <a href="https://x.com/mvkaran/status/2131589156279312826"><img src="https://pbs.twimg.com/amplify_video_thumb/2131588719673241600/img/eoNYHq_um3Dxjy3S.jpg" width="240" alt="班加罗尔四座肯佩戈达塔的 3D 重建"></a><br>
@@ -234,6 +272,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/piano_lullaby">@piano_lullaby</a>
 <br><a href="https://x.com/piano_lullaby/status/2132061893867278398">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sumusgame-567041"></a>
 <a href="https://x.com/SumusGame/status/2135686311734567041"><img src="https://pbs.twimg.com/amplify_video_thumb/2135686127453601792/img/iGawMYB06PeVNEOS.jpg" width="240" alt="3D 曼哈顿蛛丝摆荡物理引擎演示"></a><br>
@@ -243,8 +283,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/SumusGame">@SumusGame</a>
 <br><a href="https://x.com/SumusGame/status/2135686311734567041">原帖</a> · <a href="https://sumus.ai/s/sumusgame">演示</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pr0mptcat-431079"></a>
 <a href="https://x.com/pr0mptcat/status/2131467865983431079"><img src="https://pbs.twimg.com/amplify_video_thumb/2131467456090611712/img/UbS9JwM7X6cGuvY6.jpg" width="240" alt="Tripo 3D 模型与模型联用"></a><br>
@@ -263,6 +301,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/ctgptlb">@ctgptlb</a>
 <br><a href="https://x.com/ctgptlb/status/2131551499302117844">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="masahirochaen-025589"></a>
 <a href="https://x.com/masahirochaen/status/2131649283263025589"><img src="https://pbs.twimg.com/amplify_video_thumb/2131649252904624128/img/Mx_H4suDU9HiJr20.jpg" width="240" alt="在 Blender 里复原旧金山苏特罗浴场"></a><br>
@@ -273,8 +313,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <br><a href="https://x.com/masahirochaen/status/2131649283263025589">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>「再現して」「写実的になるまで改良し続けて」</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vib3coded-514657"></a>
 <a href="https://x.com/vib3coded/status/2130988305311514657"><img src="https://pbs.twimg.com/amplify_video_thumb/2130987856919240705/img/_HFpnpoPaXRWWyAv.jpg" width="240" alt="果冻做的大白鲨"></a><br>
@@ -293,6 +331,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/RezAIT00">@RezAIT00</a>
 <br><a href="https://x.com/RezAIT00/status/2131486393125700094">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="abyzonn-536831"></a>
 <a href="https://x.com/Abyzonn/status/2131749351701536831"><img src="https://pbs.twimg.com/amplify_video_thumb/2131747363647549440/img/lDuo7dOlmpdxWPdI.jpg" width="240" alt="会实时换季的活 3D 岛屿"></a><br>
@@ -302,8 +342,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/Abyzonn">@Abyzonn</a>
 <br><a href="https://x.com/Abyzonn/status/2131749351701536831">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="adilinthewild-401053"></a>
 <a href="https://x.com/adilinthewild/status/2131668873032401053"><img src="https://pbs.twimg.com/amplify_video_thumb/2131668684326486016/img/DzVUbow8TxkFvXYf.jpg" width="240" alt="借助 Higgsfield 用代码搭的汽车镜头"></a><br>
@@ -322,6 +360,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/julianleiss">@julianleiss</a>
 <br><a href="https://x.com/julianleiss/status/2135879174858457573">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hajimetwi3-964619"></a>
 <a href="https://x.com/hajimetwi3/status/2131486529419964619"><img src="https://pbs.twimg.com/amplify_video_thumb/2131485659596759041/img/AhvN6dqdrJi3FZje.jpg" width="240" alt="把海当乐器来演奏的 3D 作品"></a><br>
@@ -332,8 +372,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <br><a href="https://x.com/hajimetwi3/status/2131486529419964619">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>凄さを最大限伝えるための何かを作って！！</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="doomdave-424718"></a>
 <a href="https://x.com/doomdave/status/2131814818164424718"><img src="https://pbs.twimg.com/amplify_video_thumb/2131809880172642304/img/GcVbawLELBlcbd3n.jpg" width="240" alt="在 Apple Vision Pro 上实时运行的场景"></a><br>
@@ -352,6 +390,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/routeking_">@routeking_</a>
 <br><a href="https://x.com/routeking_/status/2135189765876249018">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="harshithlucky3-338879"></a>
 <a href="https://x.com/HarshithLucky3/status/2131504703234338879"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504365408288768/img/zW0qKkzUTGoLDTzZ.jpg" width="240" alt="一个提示词做出的体素版星耀樟宜"></a><br>
@@ -361,8 +401,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/HarshithLucky3">@HarshithLucky3</a>
 <br><a href="https://x.com/HarshithLucky3/status/2131504703234338879">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="akshikaw-886272"></a>
 <a href="https://x.com/AkshikaW/status/2131841432574886272"><img src="https://pbs.twimg.com/amplify_video_thumb/2131841246351998977/img/fUJBhu0jgUNP3XcK.jpg" width="240" alt="复原的狮子岩"></a><br>
@@ -381,6 +419,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/UFO2002616">@UFO2002616</a>
 <br><a href="https://x.com/UFO2002616/status/2131621542480261344">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hm0429-842362"></a>
 <a href="https://x.com/hm0429/status/2131973866037842362"><img src="https://pbs.twimg.com/amplify_video_thumb/2131973750082146305/img/p1qWMt-_bmG5dkIp.jpg" width="240" alt="可以走进去的茅崎 3D 小镇"></a><br>
@@ -390,8 +430,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/hm0429">@hm0429</a>
 <br><a href="https://x.com/hm0429/status/2131973866037842362">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="keviduk-215265"></a>
 <a href="https://x.com/keviduk/status/2132112061614215265"><img src="https://pbs.twimg.com/amplify_video_thumb/2132110151997882368/img/k80cjPIbakImTble.jpg" width="240" alt="受 Astra 画面启发的 WebGL 作品"></a><br>
@@ -410,6 +448,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/Artisan_Honest">@Artisan_Honest</a>
 <br><a href="https://x.com/Artisan_Honest/status/2131644073044070787">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="superalesha-573447"></a>
 <a href="https://x.com/superalesha/status/2131936067129573447"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131935933222256640/pu/img/NoqAWryXNCBBEJwU.jpg" width="240" alt="SpaceX 猛禽 3 发动机剖视广告片"></a><br>
@@ -419,8 +459,15 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/superalesha">@superalesha</a>
 <br><a href="https://x.com/superalesha/status/2131936067129573447">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="0xGoldTooth-370295"></a>
+<a href="https://x.com/0xGoldTooth/status/2136904360680370295"><img src="https://pbs.twimg.com/amplify_video_thumb/2136894322788200448/img/6RplFeR3WYNZ8Jv_.jpg" width="240" alt="有骨骼、网格和被风吹动羽毛的鸟"></a><br>
+<b><a href="https://x.com/0xGoldTooth/status/2136904360680370295">有骨骼、网格和被风吹动羽毛的鸟</a></b><br>
+Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，由 Opus 5.6 和 GPT-6.3 Astra 做成。<br>
+<sub>A 3D bird in Blender with bones, a mesh and nearly a million hairs moved by wind, built by Opus 5.6 and GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/0xGoldTooth">@0xGoldTooth</a>
+<br><a href="https://x.com/0xGoldTooth/status/2136904360680370295">原帖</a> · 2026-12-26
+</td>
 <td width="33%" valign="top">
 <a id="julianwhatif-751784"></a>
 <a href="https://x.com/julianwhatif/status/2131514770813751784"><img src="https://pbs.twimg.com/amplify_video_thumb/2131514495939870720/img/2EmDiIX8yVJ1A5y9.jpg" width="240" alt="完全自由发挥的 Blender 3D 世界"></a><br>
@@ -430,6 +477,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/julianwhatif">@julianwhatif</a>
 <br><a href="https://x.com/julianwhatif/status/2131514770813751784">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="j4kcdq-026558"></a>
 <a href="https://x.com/j4kcdq/status/2131649968801026558"><img src="https://pbs.twimg.com/amplify_video_thumb/2131649867542052864/img/2vgEfEj3UkcTJ8PA.jpg" width="240" alt="写实风格的 3D 人物"></a><br>
@@ -448,8 +497,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/KrishnaBuildsAI">@KrishnaBuildsAI</a>
 <br><a href="https://x.com/KrishnaBuildsAI/status/2131698233122636147">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lucian-03-730286"></a>
 <a href="https://x.com/lucian__03/status/2131599875028730286"><img src="https://pbs.twimg.com/amplify_video_thumb/2131599579934228480/img/QzRn7qBnL6tpAgrD.jpg" width="240" alt="按「做你最拿手的」生成的 Three.js 作品"></a><br>
@@ -460,6 +507,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <br><a href="https://x.com/lucian__03/status/2131599875028730286">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Three.js로 네가 가장 자신 있는 걸 만들어봐.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zyphorrl-921551"></a>
 <a href="https://x.com/Zyphorrl/status/2131781987471921551"><img src="https://pbs.twimg.com/amplify_video_thumb/2131781900184305664/img/fhTp0CBxqdXax_gE.jpg" width="240" alt="山坡上木椅的四季"></a><br>
@@ -478,8 +527,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/0xCortexl">@0xCortexl</a>
 <br><a href="https://x.com/0xCortexl/status/2131745735674655173">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nicekate8888-793036"></a>
 <a href="https://x.com/nicekate8888/status/2131605609774793036"><img src="https://pbs.twimg.com/amplify_video_thumb/2131605160279646208/img/3Tv5bNFm6xmR4Wty.jpg" width="240" alt="在 Blender 里复原海晏堂水法十二时"></a><br>
@@ -489,6 +536,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/nicekate8888">@nicekate8888</a>
 <br><a href="https://x.com/nicekate8888/status/2131605609774793036">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="safinazelhadry-638582"></a>
 <a href="https://x.com/Safinazelhadry/status/2131540408186638582"><img src="https://pbs.twimg.com/amplify_video_thumb/2131540154192125952/img/Tc5eNykVf_8TMk53.jpg" width="240" alt="由模型操作 Blender 做成的场景"></a><br>
@@ -507,8 +556,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/hajimetwi3">@hajimetwi3</a>
 <br><a href="https://x.com/hajimetwi3/status/2131995460676308997">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pvyyu42928466-886992"></a>
 <a href="https://x.com/pvyyu42928466/status/2134959347616886992"><img src="https://pbs.twimg.com/amplify_video_thumb/2134958742663999488/img/LCdVckwOyDr8v7UA.jpg" width="240" alt="霓虹港"></a><br>
@@ -518,6 +565,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/pvyyu42928466">@pvyyu42928466</a>
 <br><a href="https://x.com/pvyyu42928466/status/2134959347616886992">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="teddyaisi-728598"></a>
 <a href="https://x.com/teddyaisi/status/2135676165377728598"><img src="https://pbs.twimg.com/amplify_video_thumb/2135674514751320064/img/0PQTG3scar4TXCb1.jpg" width="240" alt="UE 5.9 雨夜水族馆火车站 3D 场景"></a><br>
@@ -536,8 +585,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/Leviwoyun">@Leviwoyun</a>
 <br><a href="https://x.com/Leviwoyun/status/2131620077044994372">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="npceo-225234"></a>
 <a href="https://x.com/npceo_/status/2131960215453225234"><img src="https://pbs.twimg.com/amplify_video_thumb/2131959727563460609/img/L3SQR0LGwqYdpcsr.jpg" width="240" alt="把作者本人重建成 3D 的失败尝试"></a><br>
@@ -547,6 +594,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/npceo_">@npceo_</a>
 <br><a href="https://x.com/npceo_/status/2131960215453225234">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hajimetwi3-981154"></a>
 <a href="https://x.com/hajimetwi3/status/2131760961291981154"><img src="https://pbs.twimg.com/amplify_video_thumb/2131759330764726273/img/Ju7b1Z1n00nD8cvP.jpg" width="240" alt="给 VRM 做的可爱舞蹈动画"></a><br>
@@ -565,8 +614,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/0X_Vetra">@0X_Vetra</a>
 <br><a href="https://x.com/0X_Vetra/status/2132130748630995250">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xpeepai-983758"></a>
 <a href="https://x.com/0xpeepai/status/2132111561002983758"><img src="https://pbs.twimg.com/amplify_video_thumb/2132039114220294145/img/IBADq_yjuDShM49u.jpg" width="240" alt="第一人称的两支步枪动画"></a><br>
@@ -576,6 +623,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/0xpeepai">@0xpeepai</a>
 <br><a href="https://x.com/0xpeepai/status/2132111561002983758">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="eianlu-633532"></a>
 <a href="https://x.com/EianLu/status/2131667270367633532"><img src="https://pbs.twimg.com/media/HZU0CZ2asAARMj8.jpg" width="240" alt="代码加 Blender 打造的福特野马 GTD"></a><br>
@@ -594,8 +643,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/Maidaboii">@Maidaboii</a>
 <br><a href="https://x.com/Maidaboii/status/2131640162723532981">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="maxt3chno-635400"></a>
 <a href="https://x.com/maxt3chno/status/2131496336981635400"><img src="https://pbs.twimg.com/amplify_video_thumb/2131496132320604160/img/s6EligVxrsut-MLf.jpg" width="240" alt="Blender 场景，额度消耗比 6.2 更低"></a><br>
@@ -605,6 +652,8 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/maxt3chno">@maxt3chno</a>
 <br><a href="https://x.com/maxt3chno/status/2131496336981635400">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mmaxfan-227372"></a>
 <a href="https://x.com/MMaxFan/status/2131762477323227372"><img src="https://pbs.twimg.com/amplify_video_thumb/2131701645067382784/img/8C_eIoBCtGcZ-yP1.jpg" width="240" alt="纯代码 3D 互动村庄"></a><br>
@@ -623,8 +672,6 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <a href="https://x.com/zer0point_eth">@zer0point_eth</a>
 <br><a href="https://x.com/zer0point_eth/status/2135004863738069493">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="zrymiller-663107"></a>
 <a href="https://x.com/ZryMiller/status/2131519443230663107"><img src="https://pbs.twimg.com/amplify_video_thumb/2131515684190560256/img/SXoqdLosxW3Bb3P2.jpg" width="240" alt="几轮迭代后的 Three.js 作品"></a><br>
@@ -633,6 +680,17 @@ Stormglass 是用 GPT-6.3 Astra 根据一张概念图在 WebGPU 中构建的北�
 <sub>A 54-second Three.js piece the author says took a few iterations.</sub><br>
 <a href="https://x.com/ZryMiller">@ZryMiller</a>
 <br><a href="https://x.com/ZryMiller/status/2131519443230663107">原帖</a> · 2026-12-11
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="j4kcdq-411303"></a>
+<a href="https://x.com/j4kcdq/status/2136760967258411303"><img src="https://pbs.twimg.com/media/HadMxMsa4AAbKLX.jpg" width="240" alt="纯代码写出的霜之哀伤"></a><br>
+<b><a href="https://x.com/j4kcdq/status/2136760967258411303">纯代码写出的霜之哀伤</a></b><br>
+作者用 GPT-6.3 Astra 纯代码做成的霜之哀伤。<br>
+<sub>A code-built Frostmourne the author made with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/j4kcdq">@j4kcdq</a>
+<br><a href="https://x.com/j4kcdq/status/2136760967258411303">原帖</a> · 2026-12-26
 </td>
 <td width="33%" valign="top">
 <a id="abhshkdz-664658"></a>
@@ -1119,64 +1177,6 @@ GPT-6.3 Astra 灰测生成的中国古镇：飞檐斗拱、红柱青瓦，晨雾
 <br><a href="https://x.com/NFT_Chen/status/2129661460620144816">原帖</a> · 2026-12-06
 </td>
 </tr>
-<tr>
-<td width="33%" valign="top">
-<a id="anikacodes-753782"></a>
-<a href="https://x.com/AnikaCodes/status/2131977596644753782"><img src="https://pbs.twimg.com/media/HZZOUW6bgAA9d7p.jpg" width="240" alt="Blender 与 UE5 做的风景"></a><br>
-<b><a href="https://x.com/AnikaCodes/status/2131977596644753782">Blender 与 UE5 做的风景</a></b><br>
-一段 13 秒的风景合集，用 Blender 和 UE5 做成；作者说卡点音频是纯代码。<br>
-<sub>A 13-second set of landscapes made with Blender and UE5; the author says the beat-synced audio is pure code.</sub><br>
-<a href="https://x.com/AnikaCodes">@AnikaCodes</a>
-<br><a href="https://x.com/AnikaCodes/status/2131977596644753782">原帖</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="jackson77li-674217"></a>
-<a href="https://x.com/Jackson77li/status/2131969865795674217"><img src="https://pbs.twimg.com/amplify_video_thumb/2131957380082704384/img/_gLMob-Rk_2MJ2op.jpg" width="240" alt="单个 HTML 文件里的被水淹没的地铁站"></a><br>
-<b><a href="https://x.com/Jackson77li/status/2131969865795674217">单个 HTML 文件里的被水淹没的地铁站</a></b><br>
-一段 24 秒的 3D 场景：被水淹没的地铁站，末班车停下，一只小黄船出发；作者说用 Codex 做成，整个场景不到 1 MB。<br>
-<sub>A 24-second 3D scene of a flooded station where the last train stops and a small yellow boat leaves; the author says it is under 1 MB and made with Codex.</sub><br>
-<a href="https://x.com/Jackson77li">@Jackson77li</a>
-<br><a href="https://x.com/Jackson77li/status/2131969865795674217">原帖</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="positronx-618058"></a>
-<a href="https://x.com/positronx_/status/2132041537068618058"><img src="https://pbs.twimg.com/amplify_video_thumb/2132036540050378752/img/nnoZJQpBseIXPzM4.jpg" width="240" alt="在 Blender 里花 15 小时复原的路线"></a><br>
-<b><a href="https://x.com/positronx_/status/2132041537068618058">在 Blender 里花 15 小时复原的路线</a></b><br>
-在 Capy 里做的 Blender 场景，复原了一条路线，并附上代码仓库；作者说花了 15 个多小时。<br>
-<sub>A route rebuilt as a Blender scene, made in Capy with a repository linked; the author says it took more than 15 hours.</sub><br>
-<a href="https://x.com/positronx_">@positronx_</a>
-<br><a href="https://x.com/positronx_/status/2132041537068618058">原帖</a> · 2026-12-13
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="0xclodex-349983"></a>
-<a href="https://x.com/0xClodex/status/2134355054660349983"><img src="https://pbs.twimg.com/amplify_video_thumb/2134354480724410368/img/idn9rdJ8uYU_2sIe.jpg" width="240" alt="液压机压表：两次提示"></a><br>
-<b><a href="https://x.com/0xClodex/status/2134355054660349983">液压机压表：两次提示</a></b><br>
-让 GPT-6.3 Astra 用液压机压碎一块机械表，不用 Blender 或 Cinema 4D。作者把第一次提示放在上面、最终提示放在下面，并说差别很大。<br>
-<sub>GPT-6.3 Astra was asked to crush a mechanical watch with a hydraulic press, with no Blender or Cinema 4D. The author stacks the first prompt on top and the final prompt below, and…</sub><br>
-<a href="https://x.com/0xClodex">@0xClodex</a>
-<br><a href="https://x.com/0xClodex/status/2134355054660349983">原帖</a> · 2026-12-19
-</td>
-<td width="33%" valign="top">
-<a id="bentdotai-814917"></a>
-<a href="https://x.com/bentdotai/status/2135816799375814917"><img src="https://pbs.twimg.com/amplify_video_thumb/2135812942247362560/img/hs09Uwu-oGSoUxb1.jpg" width="240" alt="暴雨中从 F1 车载 T 镜头看斯帕赛道"></a><br>
-<b><a href="https://x.com/bentdotai/status/2135816799375814917">暴雨中从 F1 车载 T 镜头看斯帕赛道</a></b><br>
-Astra 6.3 用激光雷达地面数据和航拍正射影像在 Blender 里重建斯帕赛道，再从赛车 T 镜头拍下暴雨中的一级方程式比赛。<br>
-<sub>Astra 6.3 rebuilt the Spa-Francorchamps circuit in Blender from LiDAR ground data and aerial photos, then staged a rain-soaked Formula 1 lap from the car T-camera.</sub><br>
-<a href="https://x.com/bentdotai">@bentdotai</a>
-<br><a href="https://x.com/bentdotai/status/2135816799375814917">原帖</a> · 2026-12-24
-</td>
-<td width="33%" valign="top">
-<a id="j_h_h_3-020933"></a>
-<a href="https://x.com/j_h_h_3/status/2135815889820020933"><img src="https://pbs.twimg.com/amplify_video_thumb/2135813953943113728/img/X5cNklVH2Br-V0Mz.jpg" width="240" alt="最丑哺乳动物纪录片开场"></a><br>
-<b><a href="https://x.com/j_h_h_3/status/2135815889820020933">最丑哺乳动物纪录片开场</a></b><br>
-六个 Astra 6.3 智能体各自画出最差的新发现 grzying 哺乳动物，选出最差者后，做成带兽群、雾气和 Blender 动画的自然纪录片开场。<br>
-<sub>Six Astra 6.3 agents drew the worst newly discovered grzying mammal, picked the worst result, then built a nature-documentary opening with a herd, fog, and Blender animation.</sub><br>
-<a href="https://x.com/j_h_h_3">@j_h_h_3</a>
-<br><a href="https://x.com/j_h_h_3/status/2135815889820020933">原帖</a> · 2026-12-24
-</td>
-</tr>
 </table>
 
-[上一页](3d-webgl-2.zh-CN.md) · 3 / 9 · [下一页](3d-webgl-4.zh-CN.md) · [English](3d-webgl-3.md)
+[上一页](3d-webgl-2.zh-CN.md) · 3 / 10 · [下一页](3d-webgl-4.zh-CN.md) · [English](3d-webgl-3.md)

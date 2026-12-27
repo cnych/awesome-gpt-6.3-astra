@@ -4,7 +4,7 @@
 
 Data visualization.
 
-33 works. This page shows 33.
+34 works. This page shows 34.
 
 <table>
 <tr>
@@ -201,6 +201,17 @@ A 39-second wordless visual explanation of the Birch and Swinnerton-Dyer rank co
 <br><a href="https://x.com/willwang_xx/status/2135616403759899016">Post</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
+<a id="BrodyYanggl-809196"></a>
+<a href="https://x.com/BrodyYanggl/status/2136473398062809196"><img src="https://pbs.twimg.com/amplify_video_thumb/2136473292311830528/img/Py0EHqTRSTM_wGt_.jpg" width="240" alt="A moving ranking of model capability since 2023"></a><br>
+<b><a href="https://x.com/BrodyYanggl/status/2136473398062809196">A moving ranking of model capability since 2023</a></b><br>
+An animated ranking of global model capability from 2023 to now, made with GPT-6.3 Astra.<br>
+<sub>用 GPT-6.3 Astra 做的动态排名，展示 2023 年到现在全球大模型能力的变化。</sub><br>
+<a href="https://x.com/BrodyYanggl">@BrodyYanggl</a>
+<br><a href="https://x.com/BrodyYanggl/status/2136473398062809196">Post</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="mcharles55230-348106"></a>
 <a href="https://x.com/MCharles55230/status/2135172456235348106"><img src="https://pbs.twimg.com/amplify_video_thumb/2135171327241916416/img/3TjYr4l6IWfdlaRg.jpg" width="240" alt="Where Starship is, and when it passes your country"></a><br>
 <b><a href="https://x.com/MCharles55230/status/2135172456235348106">Where Starship is, and when it passes your country</a></b><br>
@@ -209,8 +220,6 @@ A 30-second video the author made with GPT-6.3 Astra, showing Starship's positio
 <a href="https://x.com/MCharles55230">@MCharles55230</a>
 <br><a href="https://x.com/MCharles55230/status/2135172456235348106">Post</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="NodePrint-320121"></a>
 <a href="https://x.com/NodePrint/status/2136462816341320121"><img src="https://pbs.twimg.com/amplify_video_thumb/2136462726876606464/img/ppNhyvb57ZuJPi66.jpg" width="240" alt="Six months of pandemic data on a globe"></a><br>
@@ -229,6 +238,8 @@ A video chronicling 18 years of SpaceX launches, successes, and failures from 20
 <a href="https://x.com/shriniket73">@shriniket73</a>
 <br><a href="https://x.com/shriniket73/status/2135754141465190673">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lixf888-306894"></a>
 <a href="https://x.com/lixf888/status/2135226315322306894"><img src="https://pbs.twimg.com/amplify_video_thumb/2135226121553862656/img/P3tBOIOUTaQGUstT.jpg" width="240" alt="MH370 seabed and sonar simulation"></a><br>
@@ -238,8 +249,6 @@ A 3D reconstruction of seabed terrain with a simulated sonar scan, made with GPT
 <a href="https://x.com/lixf888">@lixf888</a>
 <br><a href="https://x.com/lixf888/status/2135226315322306894">Post</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="shraunak1422-986741"></a>
 <a href="https://x.com/Shraunak1422/status/2135305754831986741"><img src="https://pbs.twimg.com/amplify_video_thumb/2135305703342661632/img/9NKtyfEXCfVsdDcj.jpg" width="240" alt="APEX motion graphics of data in fiber"></a><br>
@@ -258,6 +267,8 @@ A visualization of the pressure on Nvidia CEO Jensen Huang at a Senate hearing, 
 <a href="https://x.com/cassielao18">@cassielao18</a>
 <br><a href="https://x.com/cassielao18/status/2135742628868374948">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="skjune12-743333"></a>
 <a href="https://x.com/skjune12/status/2135872147268743333"><img src="https://pbs.twimg.com/amplify_video_thumb/2135872131183644673/img/5SO1gT5dvzEMs7vv.jpg" width="240" alt="1,000 km winter Hokkaido road-trip route visualization"></a><br>
@@ -267,8 +278,6 @@ A travel route visualization of a 1,000 km winter rental-car trip across Hokkaid
 <a href="https://x.com/skjune12">@skjune12</a>
 <br><a href="https://x.com/skjune12/status/2135872147268743333">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="itscuthulhu-876159"></a>
 <a href="https://x.com/ItsCuthulhu/status/2135469389960876159"><img src="https://pbs.twimg.com/amplify_video_thumb/2135468619165310977/img/ZmbOFSVcCdktZbGk.jpg" width="240" alt="States and the constitution"></a><br>
@@ -287,6 +296,8 @@ A geological model built with GPT-6.3 Astra using 32,376 bedrock records to loca
 <a href="https://x.com/NeonOrion55">@NeonOrion55</a>
 <br><a href="https://x.com/NeonOrion55/status/2135625918559502348">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="farbodfjavan-071273"></a>
 <a href="https://x.com/Farbodfjavan/status/2135266227539071273"><img src="https://pbs.twimg.com/amplify_video_thumb/2135265613312663552/img/JaJypkjeNW-7Lzzu.jpg" width="240" alt="University Beside University"></a><br>
@@ -296,8 +307,6 @@ A comparison of one U.S. campus with 25 other universities, mapping 77 roles, bu
 <a href="https://x.com/Farbodfjavan">@Farbodfjavan</a>
 <br><a href="https://x.com/Farbodfjavan/status/2135266227539071273">Post</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xchimeleo-366606"></a>
 <a href="https://x.com/0xchimeleo/status/2135818221408366606"><img src="https://pbs.twimg.com/amplify_video_thumb/2135799343101698048/img/M8Wlhj8xAGVU68MF.jpg" width="240" alt="45,600-run dry spaghetti fracture simulator (Feynman's problem)"></a><br>
@@ -316,6 +325,8 @@ An interactive NBA performance analytics dashboard built with GPT-6.3 Astra in C
 <a href="https://x.com/0xOrvex">@0xOrvex</a>
 <br><a href="https://x.com/0xOrvex/status/2135792750297481544">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="abyssalld-622129"></a>
 <a href="https://x.com/abyssallD/status/2135791103546622129"><img src="https://pbs.twimg.com/amplify_video_thumb/2135790953029943297/img/QHvVNAQsVFjNXrik.jpg" width="240" alt="Why tattoos last forever: animated biology explainer"></a><br>
@@ -325,5 +336,7 @@ An animated biological explainer created with GPT-6.3 Astra following a drop of 
 <a href="https://x.com/abyssallD">@abyssallD</a>
 <br><a href="https://x.com/abyssallD/status/2135791103546622129">Post</a> · 2026-12-24
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

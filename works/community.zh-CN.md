@@ -4,7 +4,7 @@
 
 别人写的笔记和报道。
 
-共 13 条。本页 13 条。
+共 14 条。本页 14 条。
 
 <table>
 <tr>
@@ -38,6 +38,15 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="moxifystudio-349657"></a>
+<a href="https://x.com/moxifystudio/status/2136862101075349657"><img src="https://pbs.twimg.com/amplify_video_thumb/2136829901311225856/img/gWw8Fs9hIHJnXEms.jpg" width="240" alt="一段关于 Astra 发布的视觉故事"></a><br>
+<b><a href="https://x.com/moxifystudio/status/2136862101075349657">一段关于 Astra 发布的视觉故事</a></b><br>
+moxifystudio 做的一段视觉故事，讲 GPT-6.3 Astra，以及模型自己做了发布片的说法。<br>
+<sub>A visual story from moxifystudio about GPT-6.3 Astra and the claim that the model made its own launch video.</sub><br>
+<a href="https://x.com/moxifystudio">@moxifystudio</a>
+<br><a href="https://x.com/moxifystudio/status/2136862101075349657">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
 <a id="every-vibe-check-6-3"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://every.to/vibe-check/gpt-6-3">Every Vibe Check：好，但还不够</a></b><br>
@@ -55,6 +64,8 @@ Every 的首日评测，和 Claude Opus 5.5、Fable 5.2 比写作、编程和 3D
 @Flavio Copes
 <br><a href="https://flaviocopes.com/gpt-6-3-astra">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="how-i-ai-claire-vo"></a>
 <p><em>无静帧预览</em></p>
@@ -64,8 +75,6 @@ Every 的首日评测，和 Claude Opus 5.5、Fable 5.2 比写作、编程和 3D
 @Claire Vo (How I AI)
 <br><a href="https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="latent-space-roundup"></a>
 <p><em>无静帧预览</em></p>
@@ -84,6 +93,8 @@ Every 的首日评测，和 Claude Opus 5.5、Fable 5.2 比写作、编程和 3D
 @Matt Shumer
 <br><a href="https://somethingbig.ai/gpt-6-3-review">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="matthew-berman-early-notes"></a>
 <p><em>无静帧预览</em></p>
@@ -93,8 +104,6 @@ Every 的首日评测，和 Claude Opus 5.5、Fable 5.2 比写作、编程和 3D
 @Matthew Berman
 <br><a href="https://x.com/MatthewBerman/status/2131467187487752305">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="simon-willison-6-3"></a>
 <p><em>无静帧预览</em></p>
@@ -113,6 +122,8 @@ Every 的首日评测，和 Claude Opus 5.5、Fable 5.2 比写作、编程和 3D
 @Emma Roth (The Verge)
 <br><a href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chatgpt-codex-changelog"></a>
 <p><em>无静帧预览</em></p>
@@ -122,8 +133,6 @@ Every 的首日评测，和 Claude Opus 5.5、Fable 5.2 比写作、编程和 3D
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://learn.chatgpt.com/docs/changelog">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tinkerersanky-406161"></a>
 <a href="https://x.com/tinkerersanky/status/2135899321279406161"><img src="https://pbs.twimg.com/amplify_video_thumb/2135898817627144192/img/LWMKQKo-jxVuPbh1.jpg" width="240" alt="收录 100+ GPT-6.3 Astra 视频理解案例的 ChatGPT Sites 导航站"></a><br>
@@ -133,7 +142,6 @@ Every 的首日评测，和 Claude Opus 5.5、Fable 5.2 比写作、编程和 3D
 <a href="https://x.com/tinkerersanky">@tinkerersanky</a>
 <br><a href="https://x.com/tinkerersanky/status/2135899321279406161">原帖</a> · 2026-12-24
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

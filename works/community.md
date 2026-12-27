@@ -4,7 +4,7 @@
 
 Notes and reporting from other people.
 
-13 works. This page shows 13.
+14 works. This page shows 14.
 
 <table>
 <tr>
@@ -38,6 +38,15 @@ A 16-second test; the author says it took 7 minutes 6 seconds on Medium mode and
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="moxifystudio-349657"></a>
+<a href="https://x.com/moxifystudio/status/2136862101075349657"><img src="https://pbs.twimg.com/amplify_video_thumb/2136829901311225856/img/gWw8Fs9hIHJnXEms.jpg" width="240" alt="A visual story about Astra's launch"></a><br>
+<b><a href="https://x.com/moxifystudio/status/2136862101075349657">A visual story about Astra's launch</a></b><br>
+A visual story from moxifystudio about GPT-6.3 Astra and the claim that the model made its own launch video.<br>
+<sub>moxifystudio 做的一段视觉故事，讲 GPT-6.3 Astra，以及模型自己做了发布片的说法。</sub><br>
+<a href="https://x.com/moxifystudio">@moxifystudio</a>
+<br><a href="https://x.com/moxifystudio/status/2136862101075349657">Post</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
 <a id="every-vibe-check-6-3"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://every.to/vibe-check/gpt-6-3">Every Vibe Check: good, and still not enough</a></b><br>
@@ -55,6 +64,8 @@ Tests next to 6.2: a video and audio bug report, four web designs, four coding t
 @Flavio Copes
 <br><a href="https://flaviocopes.com/gpt-6-3-astra">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="how-i-ai-claire-vo"></a>
 <p><em>No still preview</em></p>
@@ -64,8 +75,6 @@ An episode and write-up from early access, including a 12-hour Persistent-mode r
 @Claire Vo (How I AI)
 <br><a href="https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="latent-space-roundup"></a>
 <p><em>No still preview</em></p>
@@ -84,6 +93,8 @@ A long review with demos; it praises coding and 3D, and lists weak spots: stoppi
 @Matt Shumer
 <br><a href="https://somethingbig.ai/gpt-6-3-review">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="matthew-berman-early-notes"></a>
 <p><em>No still preview</em></p>
@@ -93,8 +104,6 @@ Short notes: a better personality than 6.2, willing to push back, strong at opti
 @Matthew Berman
 <br><a href="https://x.com/MatthewBerman/status/2131467187487752305">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="simon-willison-6-3"></a>
 <p><em>No still preview</em></p>
@@ -113,6 +122,8 @@ A short news report: audio and video input, persistent mode, the cybersecurity r
 @Emma Roth (The Verge)
 <br><a href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chatgpt-codex-changelog"></a>
 <p><em>No still preview</em></p>
@@ -122,8 +133,6 @@ The 11 December 2026 entry for Codex CLI 0.177.3 says GPT-6.3 Astra is the defau
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://learn.chatgpt.com/docs/changelog">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tinkerersanky-406161"></a>
 <a href="https://x.com/tinkerersanky/status/2135899321279406161"><img src="https://pbs.twimg.com/amplify_video_thumb/2135898817627144192/img/LWMKQKo-jxVuPbh1.jpg" width="240" alt="ChatGPT Sites showcase of 100+ Astra video-understanding demos"></a><br>
@@ -133,7 +142,6 @@ A ChatGPT Sites web directory created by the author compiling 100+ examples of G
 <a href="https://x.com/tinkerersanky">@tinkerersanky</a>
 <br><a href="https://x.com/tinkerersanky/status/2135899321279406161">Post</a> · 2026-12-24
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

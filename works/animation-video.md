@@ -4,9 +4,9 @@
 
 Animation, video, and pieces with sound.
 
-1413 works. This page shows 120.
+1501 works. This page shows 120.
 
-1 / 12 · [Next](animation-video-2.md) · [简体中文](animation-video.zh-CN.md)
+1 / 13 · [Next](animation-video-2.md) · [简体中文](animation-video.zh-CN.md)
 
 <table>
 <tr>
@@ -1186,4 +1186,4 @@ A full promo the author made with Blender, After Effects and GPT-6.3 Astra in ab
 </tr>
 </table>
 
-1 / 12 · [Next](animation-video-2.md) · [简体中文](animation-video.zh-CN.md)
+1 / 13 · [Next](animation-video-2.md) · [简体中文](animation-video.zh-CN.md)

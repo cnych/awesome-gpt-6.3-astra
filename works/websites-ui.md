@@ -4,7 +4,7 @@
 
 Sites, interfaces, and front-end work.
 
-144 works. This page shows 120.
+161 works. This page shows 120.
 
 1 / 2 · [Next](websites-ui-2.md) · [简体中文](websites-ui.zh-CN.md)
 
@@ -246,6 +246,15 @@ A 27-second gacha pull animation made from a short request to make one; the auth
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="HamidoAI1-671557"></a>
+<a href="https://x.com/HamidoAI1/status/2136815208278671557"><img src="https://pbs.twimg.com/amplify_video_thumb/2136814924533833728/img/9FeFcYTQ_fiJJJF-.jpg" width="240" alt="A 3D shopping mall you can walk"></a><br>
+<b><a href="https://x.com/HamidoAI1/status/2136815208278671557">A 3D shopping mall you can walk</a></b><br>
+An interactive 3D shopping mall with a parking lot, atrium, shops, a minimap and a day-to-night switch, built with GPT-6.3 Astra.<br>
+<sub>用 GPT-6.3 Astra 做的可交互三维商场，有停车场、中庭、店铺、小地图和昼夜切换。</sub><br>
+<a href="https://x.com/HamidoAI1">@HamidoAI1</a>
+<br><a href="https://x.com/HamidoAI1/status/2136815208278671557">Post</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
 <a id="fkadev-377485"></a>
 <a href="https://x.com/fkadev/status/2131529917980377485"><img src="https://pbs.twimg.com/amplify_video_thumb/2131529461313028096/img/pTDiYq-Sz1X5Eyxg.jpg" width="240" alt="A personal website rebuilt"></a><br>
 <b><a href="https://x.com/fkadev/status/2131529917980377485">A personal website rebuilt</a></b><br>
@@ -263,6 +272,8 @@ A first-person walkable 3D flagship store with product cards, live pricing and a
 <a href="https://x.com/HamidoAI1">@HamidoAI1</a>
 <br><a href="https://x.com/HamidoAI1/status/2133582355520507959">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kashvi-719653"></a>
 <a href="https://x.com/kashvi/status/2135783142019719653"><img src="https://pbs.twimg.com/media/HaPS-IRa4AEYCl9.jpg" width="240" alt="Kashvi Personal Site Made with Astra"></a><br>
@@ -272,8 +283,6 @@ A personal website at kashvi.xyz made with Astra 6.3, presented as a place that 
 <a href="https://x.com/kashvi">@kashvi</a>
 <br><a href="https://x.com/kashvi/status/2135783142019719653">Post</a> · <a href="https://kashvi.xyz">Demo</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="daradoescode-062957"></a>
 <a href="https://x.com/daradoescode/status/2131564283511062957"><img src="https://pbs.twimg.com/amplify_video_thumb/2131563960868515840/img/4PJxAalhpWdUk7l1.jpg" width="240" alt="A design test of Astra against its predecessor"></a><br>
@@ -292,6 +301,8 @@ A small app that generates micrographics without end, which the author built bec
 <a href="https://x.com/jshguo">@jshguo</a>
 <br><a href="https://x.com/jshguo/status/2131664817752559923">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nezumi-uranai-309844"></a>
 <a href="https://x.com/nezumi_uranai/status/2131749275210309844"><img src="https://pbs.twimg.com/amplify_video_thumb/2131749224014565376/img/a4TWKOmUcwGo48Vu.jpg" width="240" alt="A fortune-telling app from one short request"></a><br>
@@ -302,8 +313,6 @@ A fortune-telling app that the author says appeared within seconds from the prom
 <br><a href="https://x.com/nezumi_uranai/status/2131749275210309844">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>占いアプリ作って</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="web3niels-133711"></a>
 <a href="https://x.com/Web3Niels/status/2131924022531133711"><img src="https://pbs.twimg.com/amplify_video_thumb/2131916140704047105/img/1mUsrtlk1nLDUOqI.jpg" width="240" alt="An interactive lo-fi website"></a><br>
@@ -322,6 +331,8 @@ A 3D store made from a catalog in Covey with GPT-6.3 Astra, where shoppers walk 
 <a href="https://x.com/Covey_Converge">@Covey_Converge</a>
 <br><a href="https://x.com/Covey_Converge/status/2132886755041046734">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hamidoai1-695693"></a>
 <a href="https://x.com/HamidoAI1/status/2135518633459695693"><img src="https://pbs.twimg.com/amplify_video_thumb/2135518264809672704/img/4o1AIvuYXQ8N8ixU.jpg" width="240" alt="Interactive 3D real estate experience"></a><br>
@@ -331,8 +342,6 @@ An interactive 3D real estate web experience with floor-by-floor zoom and glassm
 <a href="https://x.com/HamidoAI1">@HamidoAI1</a>
 <br><a href="https://x.com/HamidoAI1/status/2135518633459695693">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="dotey-224419"></a>
 <a href="https://x.com/dotey/status/2134194673623224419"><img src="https://pbs.twimg.com/amplify_video_thumb/2134194463194988544/img/NrX2BRx8VdxmVJza.jpg" width="240" alt="A Cutroom prototype for collaborative video editing"></a><br>
@@ -351,6 +360,8 @@ The author asked the model for 8 different websites straight out, without refere
 <a href="https://x.com/nayuengin">@nayuengin</a>
 <br><a href="https://x.com/nayuengin/status/2131523629599068393">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="koppkev-387987"></a>
 <a href="https://x.com/koppkev/status/2131738767455387987"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131738546948149248/pu/img/YlPEzvu9rFOjLHj4.jpg" width="240" alt="Three versions of one website, with and without design skills"></a><br>
@@ -360,8 +371,6 @@ A 14-second test of three versions of the same website, one with no design skill
 <a href="https://x.com/koppkev">@koppkev</a>
 <br><a href="https://x.com/koppkev/status/2131738767455387987">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="korodesign-154175"></a>
 <a href="https://x.com/korodesign/status/2131712937610154175"><img src="https://pbs.twimg.com/amplify_video_thumb/2131712649859846144/img/cXDl_vb5lATxfZ9M.jpg" width="240" alt="A site to prove the 3D is modeled in code"></a><br>
@@ -380,6 +389,8 @@ From pasted text the model produced HTML slides explaining a business model, dra
 <a href="https://x.com/yamachan_ai_log">@yamachan_ai_log</a>
 <br><a href="https://x.com/yamachan_ai_log/status/2131730963973783556">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="titepommee-126519"></a>
 <a href="https://x.com/titepommee/status/2132871345281126519"><img src="https://pbs.twimg.com/amplify_video_thumb/2132871268902776832/img/PLXmHb6GwkMjn2CI.jpg" width="240" alt="An interactive 3D soda-can landing page"></a><br>
@@ -389,8 +400,6 @@ An interactive 3D landing page built with GPT-6.3 Astra and Three.js, where you 
 <a href="https://x.com/titepommee">@titepommee</a>
 <br><a href="https://x.com/titepommee/status/2132871345281126519">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kplikethebird-842345"></a>
 <a href="https://x.com/kplikethebird/status/2131467795992842345"><img src="https://pbs.twimg.com/amplify_video_thumb/2131465825940869120/img/hwyeFQ-1tEWM7llQ.jpg" width="240" alt="An interactive tour refined over several feedback rounds"></a><br>
@@ -409,6 +418,8 @@ A 27-second web design demo made by pairing the model with GPT Image 2.6.<br>
 <a href="https://x.com/iamtanzil_">@iamtanzil_</a>
 <br><a href="https://x.com/iamtanzil_/status/2131976786556944398">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="heyyashd-298762"></a>
 <a href="https://x.com/heyyashd/status/2131550243976298762"><img src="https://pbs.twimg.com/media/HZK860VbAAAFcNt.jpg" width="240" alt="A website hero section from one prompt"></a><br>
@@ -418,8 +429,6 @@ A website hero section that the author says came from one prompt, shown in a 30-
 <a href="https://x.com/heyyashd">@heyyashd</a>
 <br><a href="https://x.com/heyyashd/status/2131550243976298762">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="finiyang-685831"></a>
 <p><em>No still preview</em></p>
@@ -438,6 +447,8 @@ The model split an image into parts, generated the missing areas, did simple 3D 
 <a href="https://x.com/korodesign">@korodesign</a>
 <br><a href="https://x.com/korodesign/status/2131700335127515530">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xgoldtooth-257495"></a>
 <a href="https://x.com/0xGoldTooth/status/2131722422487257495"><img src="https://pbs.twimg.com/amplify_video_thumb/2131717781095612416/img/mUbfoj0me50Mt1ag.jpg" width="240" alt="A website built from Astra and Nano Banana 3"></a><br>
@@ -447,8 +458,6 @@ A website where Nano Banana 3 made the visuals and Astra did design and code; th
 <a href="https://x.com/0xGoldTooth">@0xGoldTooth</a>
 <br><a href="https://x.com/0xGoldTooth/status/2131722422487257495">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mirochill-256878"></a>
 <a href="https://x.com/mirochill/status/2129626507878256878"><img src="https://pbs.twimg.com/amplify_video_thumb/2129626442589761536/img/VmIgY5c3z7Bw4x9H.jpg" width="240" alt="A design shown as fixing design slop"></a><br>
@@ -467,6 +476,8 @@ A 24-second demo of a design offered as a print-ready PNG and a 3D HTML for the 
 <a href="https://x.com/korodesign">@korodesign</a>
 <br><a href="https://x.com/korodesign/status/2132026382838563099">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="argofowl-195549"></a>
 <a href="https://x.com/argofowl/status/2131763221208195549"><img src="https://pbs.twimg.com/amplify_video_thumb/2131762731506335744/img/yuLtmOtlZQ1VHPIS.jpg" width="240" alt="A macOS app that slices a window into live pieces"></a><br>
@@ -476,8 +487,6 @@ A native macOS app where you slice a window into pieces, each a real macOS windo
 <a href="https://x.com/argofowl">@argofowl</a>
 <br><a href="https://x.com/argofowl/status/2131763221208195549">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="animatesyukifan-124825"></a>
 <a href="https://x.com/AnimatesYukiFan/status/2132052630994124825"><img src="https://pbs.twimg.com/amplify_video_thumb/2132052590515081217/img/oslF98QWK1QXdHiD.jpg" width="240" alt="A piece built from one character sheet"></a><br>
@@ -496,6 +505,8 @@ A web page with 3D effects that the author says took about ten minutes, using pr
 <a href="https://x.com/798145343h">@798145343h</a>
 <br><a href="https://x.com/798145343h/status/2131646396684185993">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="efferdco-350586"></a>
 <a href="https://x.com/efferdco/status/2131660952089350586"><img src="https://pbs.twimg.com/amplify_video_thumb/2131660912235053056/img/0Y9YSk0WUDtg2iOd.jpg" width="240" alt="A full dashboard from one prompt"></a><br>
@@ -505,8 +516,6 @@ A dashboard built on shadcn/ui with efferd blocks, shown in a 7-second clip; the
 <a href="https://x.com/efferdco">@efferdco</a>
 <br><a href="https://x.com/efferdco/status/2131660952089350586">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="wjayesh-624943"></a>
 <a href="https://x.com/wjayesh/status/2131717450521624943"><img src="https://pbs.twimg.com/amplify_video_thumb/2131647284911988736/img/m_tFDZ2f12KA-xEx.jpg" width="240" alt="A voice-tone visualizer inside the Codex Mac app"></a><br>
@@ -525,6 +534,8 @@ A website and a video, both made entirely by GPT-6.3 Astra, showing what happens
 <a href="https://x.com/0xnag1">@0xnag1</a>
 <br><a href="https://x.com/0xnag1/status/2135239477379608784">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aziz4ai-790589"></a>
 <a href="https://x.com/aziz4ai/status/2131865731641790589"><img src="https://pbs.twimg.com/amplify_video_thumb/2131865557129416704/img/7XM3cxgxW0_IRRzz.jpg" width="240" alt="UI motion made through Halaiapp's MCP"></a><br>
@@ -534,8 +545,6 @@ A 45-second piece of motion design made with the model through the MCP of the Ha
 <a href="https://x.com/aziz4ai">@aziz4ai</a>
 <br><a href="https://x.com/aziz4ai/status/2131865731641790589">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="uncle-render-034550"></a>
 <a href="https://x.com/uncle_render/status/2131906169057034550"><img src="https://pbs.twimg.com/amplify_video_thumb/2131906045224325121/img/LV0aWZLAbF2MHF0E.jpg" width="240" alt="An AI architectural render turned into a homepage"></a><br>
@@ -554,6 +563,8 @@ The author had the model make a proof presentation of their job portfolio and sa
 <a href="https://x.com/DEX_ion10">@DEX_ion10</a>
 <br><a href="https://x.com/DEX_ion10/status/2131776447220212155">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="viktoroddy-880691"></a>
 <a href="https://x.com/viktoroddy/status/2135706395286880691"><img src="https://pbs.twimg.com/amplify_video_thumb/2135706361434603520/img/po7lJRAPAvZBHnPM.jpg" width="240" alt="Open-source web design showcase on GitHub"></a><br>
@@ -563,8 +574,6 @@ A web design project built with GPT-6.3 Astra with full source code published on
 <a href="https://x.com/viktoroddy">@viktoroddy</a>
 <br><a href="https://x.com/viktoroddy/status/2135706395286880691">Post</a> · <a href="https://github.com/Motionsites-AI/pregap-cd-shop">Demo</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="clairevo-083497"></a>
 <a href="https://x.com/clairevo/status/2131523754757083497"><img src="https://pbs.twimg.com/amplify_video_thumb/2131523161292480512/img/3iBy5b2-IouHffCA.jpg" width="240" alt="Holiday upgrades to a typewriter writing app"></a><br>
@@ -583,6 +592,8 @@ A 42-second clip with the author's opinion that the model fixes OpenAI's weaknes
 <a href="https://x.com/mylifcc">@mylifcc</a>
 <br><a href="https://x.com/mylifcc/status/2131484160024010801">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hamerti015-352275"></a>
 <a href="https://x.com/Hamerti015/status/2131943395677352275"><img src="https://pbs.twimg.com/amplify_video_thumb/2131941867470131200/img/hHvIK6PVL_HRPaYC.jpg" width="240" alt="A motion mixing 3D elements and UI animation"></a><br>
@@ -592,8 +603,6 @@ A 20-second motion piece mixing 3D elements with UI animation, made by asking As
 <a href="https://x.com/Hamerti015">@Hamerti015</a>
 <br><a href="https://x.com/Hamerti015/status/2131943395677352275">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="uru9un-828793"></a>
 <a href="https://x.com/uru9un/status/2131928179283828793"><img src="https://pbs.twimg.com/amplify_video_thumb/2131928139895054336/img/Q-5RFSDBZ2bcVmE9.jpg" width="240" alt="A web page built almost instantly"></a><br>
@@ -612,6 +621,8 @@ A personal site rebuilt with Astra 6.3, with three apps the author built and sol
 <a href="https://x.com/dantioxidants">@dantioxidants</a>
 <br><a href="https://x.com/dantioxidants/status/2133628816983498819">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gabrielchua-829262"></a>
 <a href="https://x.com/gabrielchua/status/2131484369860829262"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484028125736960/img/cVGYphIPyQfUrjtZ.jpg" width="240" alt="Slides with images rendered entirely in code"></a><br>
@@ -621,8 +632,15 @@ A 42-second look at slides made with Astra; the author says no image generation 
 <a href="https://x.com/gabrielchua">@gabrielchua</a>
 <br><a href="https://x.com/gabrielchua/status/2131484369860829262">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="Fortexfreddie-836158"></a>
+<a href="https://x.com/Fortexfreddie/status/2136800389013836158"><img src="https://pbs.twimg.com/amplify_video_thumb/2136800344474578945/img/Ye_kGt9nROrFVY9a.jpg" width="240" alt="A 3D bookstore for six digital art books"></a><br>
+<b><a href="https://x.com/Fortexfreddie/status/2136800389013836158">A 3D bookstore for six digital art books</a></b><br>
+Folio, a 3D bookstore for six fictional digital art books, built with Three.js and GPT-6.3 Astra.<br>
+<sub>Folio，一座放着六本虚构数字艺术书的三维书店，用 Three.js 和 GPT-6.3 Astra 做成。</sub><br>
+<a href="https://x.com/Fortexfreddie">@Fortexfreddie</a>
+<br><a href="https://x.com/Fortexfreddie/status/2136800389013836158">Post</a> · <a href="https://folio-digital-editions.vercel.app/">Demo</a> · 2026-12-26
+</td>
 <td width="33%" valign="top">
 <a id="halukik-0520-266859"></a>
 <a href="https://x.com/halukik_0520/status/2131645414378266859"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131645177072955392/pu/img/wHCuueFZOKZ3ugeQ.jpg" width="240" alt="A fictional record player site with no images"></a><br>
@@ -632,6 +650,8 @@ A 29-second product site for a fictional record player; the author says it uses 
 <a href="https://x.com/halukik_0520">@halukik_0520</a>
 <br><a href="https://x.com/halukik_0520/status/2131645414378266859">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hamidoai1-030426"></a>
 <a href="https://x.com/HamidoAI1/status/2132023585313030426"><img src="https://pbs.twimg.com/amplify_video_thumb/2132023520951427072/img/tAEwEO67jQk2IwEl.jpg" width="240" alt="A clean interactive storefront for Hamido"></a><br>
@@ -650,8 +670,6 @@ A 26-second demo of an interactive website; the author gave Astra a few ideas fo
 <a href="https://x.com/MaybeFlorent">@MaybeFlorent</a>
 <br><a href="https://x.com/MaybeFlorent/status/2131864746462687374">Post</a> · <a href="https://supply.madebyoversight.com/sections">Demo</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vercantez-450201"></a>
 <a href="https://x.com/Vercantez/status/2133592369295450201"><img src="https://pbs.twimg.com/amplify_video_thumb/2133591869661560833/img/FWD5RSNtE2X0DZo-.jpg" width="240" alt="A virtual home tour app from listing photos"></a><br>
@@ -661,6 +679,8 @@ A virtual home tour app made with Astra 6.3 that creates a 3D walkthrough of a h
 <a href="https://x.com/Vercantez">@Vercantez</a>
 <br><a href="https://x.com/Vercantez/status/2133592369295450201">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="beingsalluu-821162"></a>
 <a href="https://x.com/beingsalluu/status/2132126915951821162"><img src="https://pbs.twimg.com/amplify_video_thumb/2132126172779880448/img/DHAXHeUZwWbCy_6u.jpg" width="240" alt="A 3D sneaker brand website with a working cart"></a><br>
@@ -679,8 +699,6 @@ A 32-second clip of a landing page; the author says the model is not good at mak
 <a href="https://x.com/melvynx">@melvynx</a>
 <br><a href="https://x.com/melvynx/status/2131641998499258518">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="motionsitesai-935849"></a>
 <a href="https://x.com/motionsitesai/status/2131961075012935849"><img src="https://pbs.twimg.com/amplify_video_thumb/2131961028099678208/img/c0k0Bzto4m9BNXoh.jpg" width="240" alt="A website motion made from one prompt"></a><br>
@@ -690,6 +708,8 @@ A 7-second website motion that the author says was built from one prompt.<br>
 <a href="https://x.com/motionsitesai">@motionsitesai</a>
 <br><a href="https://x.com/motionsitesai/status/2131961075012935849">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yasirahmadnoori-291813"></a>
 <a href="https://x.com/yasirahmadnoori/status/2131976038150291813"><img src="https://pbs.twimg.com/amplify_video_thumb/2131975919657013248/img/ki1JUyy0VTQchTwH.jpg" width="240" alt="A Figma design animated by Astra"></a><br>
@@ -708,8 +728,6 @@ A 22-second look at a landing page for the author's app, given to Astra with a 3
 <a href="https://x.com/AkshitVrma">@AkshitVrma</a>
 <br><a href="https://x.com/AkshitVrma/status/2132106679903043626">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="uniuni2923-775721"></a>
 <a href="https://x.com/UniUni2923/status/2131939057093775721"><img src="https://pbs.twimg.com/amplify_video_thumb/2131938118932779008/img/gUVTckShs4sFQ7mV.jpg" width="240" alt="An app for AI image generation and posting to X"></a><br>
@@ -719,6 +737,8 @@ A 65-second demo of an app for AI image generation and posting to X, made for th
 <a href="https://x.com/UniUni2923">@UniUni2923</a>
 <br><a href="https://x.com/UniUni2923/status/2131939057093775721">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nestymee-911276"></a>
 <a href="https://x.com/nestymee/status/2131709138287911276"><img src="https://pbs.twimg.com/amplify_video_thumb/2131707511006994432/img/A4tGoIEcrLDwo3de.jpg" width="240" alt="A 30-year time jump in Cher's closet"></a><br>
@@ -737,8 +757,6 @@ An anonymous stranger chat website where two people can talk in real time withou
 <a href="https://x.com/TechyAizen">@TechyAizen</a>
 <br><a href="https://x.com/TechyAizen/status/2133568548849209535">Post</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Masimo_Blue-997927"></a>
 <a href="https://x.com/Masimo_Blue/status/2136180720657997927"><img src="https://pbs.twimg.com/media/HaU77D9aoAAWXho.jpg" width="240" alt="Origami OpenAI Blossom Folding Guide"></a><br>
@@ -748,6 +766,8 @@ An unofficial origami OpenAI Blossom designed by GPT-6.3 Astra from 12 uncut 15 
 <a href="https://x.com/Masimo_Blue">@Masimo_Blue</a>
 <br><a href="https://x.com/Masimo_Blue/status/2136180720657997927">Post</a> · <a href="https://masimocrystal-blue.github.io/origami-ai/">Demo</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="iamtanzil-719742"></a>
 <a href="https://x.com/iamtanzil_/status/2131790682897719742"><img src="https://pbs.twimg.com/amplify_video_thumb/2131754084520894464/img/Df1ZPow0qFp7T98-.jpg" width="240" alt="A Bruno Simon-style interactive 3D portfolio"></a><br>
@@ -766,8 +786,6 @@ A 46-second demo of Parallax, a browser 3D blocking studio Astra built; the auth
 <a href="https://x.com/ImagineArt_X">@ImagineArt_X</a>
 <br><a href="https://x.com/ImagineArt_X/status/2131854470166491402">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ldt0545-981345"></a>
 <a href="https://x.com/LDT0545/status/2131484394556981345"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483668686241792/img/_atmYeq5fuodIFMU.jpg" width="240" alt="A web design demo clip"></a><br>
@@ -777,6 +795,8 @@ A 28-second web design demo, posted with a claim that Astra has put web designer
 <a href="https://x.com/LDT0545">@LDT0545</a>
 <br><a href="https://x.com/LDT0545/status/2131484394556981345">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="densitylucky-292058"></a>
 <a href="https://x.com/Densitylucky/status/2131483116158292058"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482770094563328/img/HWgDtoREvtXZ-ayq.jpg" width="240" alt="Starfield Studio, a painting app that redraws a nebula"></a><br>
@@ -796,8 +816,6 @@ A 30-second launch video for private app-to-app connections, in the same style a
 <br><a href="https://x.com/jamesperkins/status/2131577434386391104">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>Create me a launch video in the same style and design as Unkey for our private app to app connections.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="veleria-ai-012450"></a>
 <a href="https://x.com/veleria_ai/status/2131737627712012450"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737575702536192/img/5K8zKcfEXs8r0Hk8.jpg" width="240" alt="A site redesign from just the URL"></a><br>
@@ -807,6 +825,8 @@ A 20-second website demo. The author says the model was given only the website a
 <a href="https://x.com/veleria_ai">@veleria_ai</a>
 <br><a href="https://x.com/veleria_ai/status/2131737627712012450">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="duange6099-695421"></a>
 <a href="https://x.com/duange6099/status/2131934507024695421"><img src="https://pbs.twimg.com/amplify_video_thumb/2131934047987535872/img/vmIsP_jyI6fc5GHg.jpg" width="240" alt="A product landing page redesign for sales"></a><br>
@@ -825,8 +845,6 @@ An interactive 3D web page recreated 1:1 in pure Three.js code from a video of a
 <a href="https://x.com/nana_ai_diary">@nana_ai_diary</a>
 <br><a href="https://x.com/nana_ai_diary/status/2131954765697307123">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Fortexfreddie-052337"></a>
 <a href="https://x.com/Fortexfreddie/status/2136439253207052337"><img src="https://pbs.twimg.com/amplify_video_thumb/2136438734207827968/img/OKgp6ZrFE2HBQpHA.jpg" width="240" alt="A fashion site with a walkable runway"></a><br>
@@ -836,6 +854,8 @@ An interactive fashion concept where a visitor can spin a gown, zoom the bodice,
 <a href="https://x.com/Fortexfreddie">@Fortexfreddie</a>
 <br><a href="https://x.com/Fortexfreddie/status/2136439253207052337">Post</a> · <a href="https://orina-fashion.vercel.app/">Demo</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="az1992albert-424331"></a>
 <a href="https://x.com/Az1992Albert/status/2131669387132424331"><img src="https://pbs.twimg.com/amplify_video_thumb/2131666539720089600/img/TjrvKOMK6oNIRaZY.jpg" width="240" alt="A video made from three screen recordings"></a><br>
@@ -854,8 +874,6 @@ A short 4-second clip of something the author built with just two tools, Astra a
 <a href="https://x.com/Phatlines_">@Phatlines_</a>
 <br><a href="https://x.com/Phatlines_/status/2131725497407340582">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="2201660-arora-587560"></a>
 <a href="https://x.com/2201660_arora/status/2131644974995587560"><img src="https://pbs.twimg.com/amplify_video_thumb/2131644630337036288/img/EG1jcJ8ZfK3e7w6y.jpg" width="240" alt="A website cloned from one URL"></a><br>
@@ -865,6 +883,8 @@ The author gave Astra one URL and it cloned the site; the video has 780 rendered
 <a href="https://x.com/2201660_arora">@2201660_arora</a>
 <br><a href="https://x.com/2201660_arora/status/2131644974995587560">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="xiaox12xiao-970924"></a>
 <a href="https://x.com/xiaox12xiao/status/2132100646962970924"><img src="https://pbs.twimg.com/amplify_video_thumb/2132099920786329600/img/B26xVkCAlklqBuN0.jpg" width="240" alt="A motion effect from one sentence with the pixelcore skill"></a><br>
@@ -883,8 +903,26 @@ A product announcement pairing Astra 6.3 with a Web to App feature that turns an
 <a href="https://x.com/chddaniel">@chddaniel</a>
 <br><a href="https://x.com/chddaniel/status/2131518232662315179">Post</a> · 2026-12-11
 </td>
+<td width="33%" valign="top">
+<a id="diegocabezas01-543226"></a>
+<a href="https://x.com/diegocabezas01/status/2136873676234543226"><img src="https://pbs.twimg.com/amplify_video_thumb/2136541712176562176/img/B1u9XJA1Po20cbAD.jpg" width="240" alt="An iPhone keyboard that rewrites and dictates"></a><br>
+<b><a href="https://x.com/diegocabezas01/status/2136873676234543226">An iPhone keyboard that rewrites and dictates</a></b><br>
+An AI iPhone keyboard built by Opus 5.6, with GPT-6.3 Astra editing text and a transcription model turning speech into text.<br>
+<sub>由 Opus 5.6 做成的 AI iPhone 键盘，GPT-6.3 Astra 负责改文字，另一个转写模型把语音变成文字。</sub><br>
+<a href="https://x.com/diegocabezas01">@diegocabezas01</a>
+<br><a href="https://x.com/diegocabezas01/status/2136873676234543226">Post</a> · 2026-12-26
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a id="fAIkout-316339"></a>
+<a href="https://x.com/fAIkout/status/2136684409940316339"><img src="https://pbs.twimg.com/amplify_video_thumb/2136684180385996800/img/CbNotsiC9chJLz23.jpg" width="240" alt="A period tracker named for how the day feels"></a><br>
+<b><a href="https://x.com/fAIkout/status/2136684409940316339">A period tracker named for how the day feels</a></b><br>
+I Feel Like Shit!, a period tracker the author made with GPT-6.3 Astra and says keeps data private.<br>
+<sub>I Feel Like Shit!，作者用 GPT-6.3 Astra 做的经期追踪，并说数据是私密的。</sub><br>
+<a href="https://x.com/fAIkout">@fAIkout</a>
+<br><a href="https://x.com/fAIkout/status/2136684409940316339">Post</a> · <a href="https://i-feel-like-shit-tracker.faikout.chatgpt.site">Demo</a> · 2026-12-26
+</td>
 <td width="33%" valign="top">
 <a id="pinsky-867969"></a>
 <a href="https://x.com/Pinsky/status/2131491261932867969"><img src="https://pbs.twimg.com/amplify_video_thumb/2131491177853796352/img/Yj77JDS92fP_4hAr.jpg" width="240" alt="A revamped 404 page"></a><br>
@@ -903,6 +941,17 @@ The author's updated portfolio website, built with WebGL, in a 15-second clip wi
 <a href="https://x.com/ceddc">@ceddc</a>
 <br><a href="https://x.com/ceddc/status/2131723434392707348">Post</a> · <a href="https://ceddc.ch/">Demo</a> · 2026-12-12
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="HamidoAI1-400511"></a>
+<a href="https://x.com/HamidoAI1/status/2136924788048400511"><img src="https://pbs.twimg.com/amplify_video_thumb/2136923776637870080/img/NT42LA64kHSww3ix.jpg" width="240" alt="A museum you can light and walk into"></a><br>
+<b><a href="https://x.com/HamidoAI1/status/2136924788048400511">A museum you can light and walk into</a></b><br>
+An interactive museum where the lights can be flipped and the roof dropped back on, built with GPT-6.3 Astra.<br>
+<sub>用 GPT-6.3 Astra 做的可交互博物馆，可以开灯、把屋顶放回去，并走进去。</sub><br>
+<a href="https://x.com/HamidoAI1">@HamidoAI1</a>
+<br><a href="https://x.com/HamidoAI1/status/2136924788048400511">Post</a> · 2026-12-26
+</td>
 <td width="33%" valign="top">
 <a id="argofowl-451709"></a>
 <a href="https://x.com/argofowl/status/2131509313357451709"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504068271210496/img/VTqqxaQOFxoQHQep.jpg" width="240" alt="A website that no longer looks GPT-made"></a><br>
@@ -912,8 +961,6 @@ A 7-second look at a website made with the model; the author says GPT-built site
 <a href="https://x.com/argofowl">@argofowl</a>
 <br><a href="https://x.com/argofowl/status/2131509313357451709">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jchammond-459288"></a>
 <a href="https://x.com/Jchammond_/status/2131490937201459288"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490742921269248/img/OZ7ckqJ1N-juWPq8.jpg" width="240" alt="A purchase celebration animation screen"></a><br>
@@ -924,6 +971,8 @@ A short animated thank-you-for-your-purchase screen; the author says the only in
 <br><a href="https://x.com/Jchammond_/status/2131490937201459288">Post</a> · 2026-12-11
 <details><summary>Prompt</summary><p>build a really fun celebration kind of animation screen for the user</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ilovek8s-635902"></a>
 <p><em>No still preview</em></p>
@@ -942,8 +991,6 @@ An interactive storybook built with GPT-6.3 Astra where clicking a button brings
 <a href="https://x.com/Buildwahab">@Buildwahab</a>
 <br><a href="https://x.com/Buildwahab/status/2133897874702471489">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="blcnyy-210527"></a>
 <a href="https://x.com/BLCNYY/status/2135090985982210527"><img src="https://pbs.twimg.com/media/HaFdrPKXUAApByF.jpg" width="240" alt="An Arc-inspired browser landing page"></a><br>
@@ -954,6 +1001,8 @@ A landing page for a concept browser, Arc-inspired and minimal, made while tryin
 <br><a href="https://x.com/BLCNYY/status/2135090985982210527">Post</a> · 2026-12-22
 <details><summary>Prompt</summary><p>Design a landing page for a concept, Arc-inspired, modern yet minimalist browser.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kureakurea01-000928"></a>
 <a href="https://x.com/kureakurea01/status/2131538314843000928"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538286971895808/img/T3x6FLPWZVcLZtM-.jpg" width="240" alt="A shooter game UI and HUD set"></a><br>
@@ -973,8 +1022,6 @@ An 11-second look at a website concept the author tested on the model; they say 
 <a href="https://x.com/michal_gren">@michal_gren</a>
 <br><a href="https://x.com/michal_gren/status/2131531894374166906">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="theadnaankhan-056318"></a>
 <a href="https://x.com/theadnaankhan/status/2131524364034056318"><img src="https://pbs.twimg.com/amplify_video_thumb/2131518199103451136/img/KhHOlQ2kkEcanWNc.jpg" width="240" alt="An interactive wallpaper app"></a><br>
@@ -984,6 +1031,8 @@ A 26-second demo of an interactive wallpaper app that the author says came out i
 <a href="https://x.com/theadnaankhan">@theadnaankhan</a>
 <br><a href="https://x.com/theadnaankhan/status/2131524364034056318">Post</a> · <a href="https://github.com/adukhan98/aetheria-mac">Demo</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="marconoiz-478230"></a>
 <a href="https://x.com/marconoiz/status/2134590884809478230"><img src="https://pbs.twimg.com/amplify_video_thumb/2134490425167953920/img/T7UAfjcRlOQ56mYN.jpg" width="240" alt="A 3D website from one prompt"></a><br>
@@ -1002,8 +1051,6 @@ A website the author says GPT-6.3 Astra built in 52 seconds from one prompt, wit
 <a href="https://x.com/Gladikoss">@Gladikoss</a>
 <br><a href="https://x.com/Gladikoss/status/2134671328552587526">Post</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="wendy7756-051914"></a>
 <a href="https://x.com/wendy7756/status/2135333375754051914"><img src="https://pbs.twimg.com/amplify_video_thumb/2135333236956102656/img/3dK8rhka3aI1P-cy.jpg" width="240" alt="Six visual directions for a site"></a><br>
@@ -1013,6 +1060,8 @@ Six visual directions generated by GPT-6.3 Astra for a site originally designed 
 <a href="https://x.com/wendy7756">@wendy7756</a>
 <br><a href="https://x.com/wendy7756/status/2135333375754051914">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="777iiikk-516562"></a>
 <a href="https://x.com/777iiikk/status/2136089772330516562"><img src="https://pbs.twimg.com/amplify_video_thumb/2136089687777542144/img/7hP0OzTvYWnUW9th.jpg" width="240" alt="A 20-second X profile motion piece"></a><br>
@@ -1021,6 +1070,15 @@ A 20-second motion piece in which a blue check tours an X profile, greets a robo
 <sub>一段二十秒动效：蓝标逛 X 主页、和配图里的机器人互动、点过底部按钮，再顺着时间线弹回去。</sub><br>
 <a href="https://x.com/777iiikk">@777iiikk</a>
 <br><a href="https://x.com/777iiikk/status/2136089772330516562">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="16kthir0GRXgNqn-692481"></a>
+<a href="https://x.com/16kthir0GRXgNqn/status/2136765121892692481"><img src="https://pbs.twimg.com/amplify_video_thumb/2136765091186139137/img/ERLDpYMdWtrT-BIV.jpg" width="240" alt="A map of seasonal events across Japan"></a><br>
+<b><a href="https://x.com/16kthir0GRXgNqn/status/2136765121892692481">A map of seasonal events across Japan</a></b><br>
+A site of seasonal events across Japan's prefectures, which the author says GPT-6.3 Astra built.<br>
+<sub>一个收录日本各都道府县季节风物的网站，作者说由 GPT-6.3 Astra 做成。</sub><br>
+<a href="https://x.com/16kthir0GRXgNqn">@16kthir0GRXgNqn</a>
+<br><a href="https://x.com/16kthir0GRXgNqn/status/2136765121892692481">Post</a> · 2026-12-26
 </td>
 <td width="33%" valign="top">
 <a id="ayushkumar82274-570631"></a>
@@ -1117,64 +1175,6 @@ A real-life Pokédex built with Astra 6.3, with the demo video also made by Code
 <sub>一个用 Astra 6.3 制作的现实版宝可梦图鉴，演示视频也由 Codex 制作。</sub><br>
 <a href="https://x.com/aljndrmrc">@aljndrmrc</a>
 <br><a href="https://x.com/aljndrmrc/status/2134004798756454565">Post</a> · 2026-12-18
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="riottersdesign-118798"></a>
-<a href="https://x.com/riottersdesign/status/2134010786859118798"><img src="https://pbs.twimg.com/amplify_video_thumb/2134010460970135552/img/oXCAQ47KZ1aCA_RK.jpg" width="240" alt="riotthand, a webcam hand-controlled site"></a><br>
-<b><a href="https://x.com/riottersdesign/status/2134010786859118798">riotthand, a webcam hand-controlled site</a></b><br>
-riotthand, built with GPT-6.3 Astra, is controlled with your hands and a webcam instead of a mouse or keyboard, and a pinch gesture switches the site to Italian.<br>
-<sub>riotthand 用 GPT-6.3 Astra 制作，不用鼠标键盘，只用手和摄像头控制，捏手指的手势会把整个网站切换成意大利语。</sub><br>
-<a href="https://x.com/riottersdesign">@riottersdesign</a>
-<br><a href="https://x.com/riottersdesign/status/2134010786859118798">Post</a> · 2026-12-18
-</td>
-<td width="33%" valign="top">
-<a id="ceolympics-078992"></a>
-<a href="https://x.com/ceolympics/status/2134671300237078992"><img src="https://pbs.twimg.com/media/HZ_gHC6WsAAAU47.jpg" width="240" alt="A site that finds your looks match"></a><br>
-<b><a href="https://x.com/ceolympics/status/2134671300237078992">A site that finds your looks match</a></b><br>
-A website the author made where GPT 6.3 Astra connects you with a looks match. The post does not describe how the match is chosen.<br>
-<sub>作者做的网站，由 GPT 6.3 Astra 帮你找到长相相近的人。帖子没有说明如何选定匹配。</sub><br>
-<a href="https://x.com/ceolympics">@ceolympics</a>
-<br><a href="https://x.com/ceolympics/status/2134671300237078992">Post</a> · <a href="https://looksmatch.you">Demo</a> · 2026-12-20
-</td>
-<td width="33%" valign="top">
-<a id="tricko3d-007262"></a>
-<a href="https://x.com/tricko3D/status/2134638774395007262"><img src="https://pbs.twimg.com/amplify_video_thumb/2134637764251361280/img/dT5fq--wuo1S7pJz.jpg" width="240" alt="A toy OS inside a personal website"></a><br>
-<b><a href="https://x.com/tricko3D/status/2134638774395007262">A toy OS inside a personal website</a></b><br>
-A toy operating system inside the author's personal website, built over one week with GPT 6.3 Astra, Blender, Python, Qwen Image 2.1 and local ComfyUI.<br>
-<sub>作者个人网站里的玩具操作系统，用一周时间，借助 GPT 6.3 Astra、Blender、Python、Qwen Image 2.1 和本地 ComfyUI 做成。</sub><br>
-<a href="https://x.com/tricko3D">@tricko3D</a>
-<br><a href="https://x.com/tricko3D/status/2134638774395007262">Post</a> · <a href="https://space.rodriguespatrick.com">Demo</a> · 2026-12-20
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="07divij-158272"></a>
-<a href="https://x.com/07Divij/status/2134906871505158272"><img src="https://pbs.twimg.com/media/HaC2LrcbAAAAKAM.jpg" width="240" alt="FLT Hunt, a Bangalore food trail"></a><br>
-<b><a href="https://x.com/07Divij/status/2134906871505158272">FLT Hunt, a Bangalore food trail</a></b><br>
-A free fan guide to more than 600 eateries visited by Kripal Amanna, searchable by dish or area. Built with GPT-6.3 Astra in one prompt.<br>
-<sub>免费的粉丝指南，收录 Kripal Amanna 去过的 600 多家店，可按菜或地区搜索。作者说用 GPT-6.3 Astra 一条提示做成。</sub><br>
-<a href="https://x.com/07Divij">@07Divij</a>
-<br><a href="https://x.com/07Divij/status/2134906871505158272">Post</a> · <a href="https://dmv.is-a.dev/flt-hunt/">Demo</a> · 2026-12-21
-</td>
-<td width="33%" valign="top">
-<a id="yangonchain-310874"></a>
-<a href="https://x.com/YangOnchain/status/2134948248641310874"><img src="https://pbs.twimg.com/amplify_video_thumb/2134947987826884608/img/JURpTnLMnUAs7aJl.jpg" width="240" alt="A sentence hidden in fireworks"></a><br>
-<b><a href="https://x.com/YangOnchain/status/2134948248641310874">A sentence hidden in fireworks</a></b><br>
-A webpage that hides a deleted sentence in fireworks; the hint is the place they first met. Made with GPT-6.3 Astra.<br>
-<sub>一个把删掉的话藏进烟花里的网页，提示是“我们第一次见面的地方”。用 GPT-6.3 Astra 做成。</sub><br>
-<a href="https://x.com/YangOnchain">@YangOnchain</a>
-<br><a href="https://x.com/YangOnchain/status/2134948248641310874">Post</a> · 2026-12-21
-</td>
-<td width="33%" valign="top">
-<a id="leisure_ding-711976"></a>
-<a href="https://x.com/Leisure_Ding/status/2135236200386711976"><img src="https://pbs.twimg.com/amplify_video_thumb/2135236160150761472/img/VJAAAIVEYv87swZx.jpg" width="240" alt="WereUs, an AI study room"></a><br>
-<b><a href="https://x.com/Leisure_Ding/status/2135236200386711976">WereUs, an AI study room</a></b><br>
-WereUs, an AI study room built over two weeks of vibe coding with GPT-6.3 Astra, plus a short film made for it.<br>
-<sub>用 GPT-6.3 Astra 花两周 vibe coding 做的 AI 自习室 WereUs，以及为它做的一支短片。</sub><br>
-<a href="https://x.com/Leisure_Ding">@Leisure_Ding</a>
-<br><a href="https://x.com/Leisure_Ding/status/2135236200386711976">Post</a> · <a href="https://wereusai.com/invite/PS2BCV">Demo</a> · 2026-12-22
 </td>
 </tr>
 </table>

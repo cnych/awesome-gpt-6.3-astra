@@ -4,11 +4,43 @@
 
 带有公开提示词的条目。它们同时出现在各自的主题分类里。
 
-共 281 条。本页 41 条。
+共 287 条。本页 47 条。
 
 [上一页](prompts-2.zh-CN.md) · 3 / 3 · [English](prompts-3.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="gavinpurcell-014765"></a>
+<a href="https://x.com/gavinpurcell/status/2131559222446014765"><img src="https://pbs.twimg.com/amplify_video_thumb/2131558923534757888/img/N74qDAJHDiRax5IO.jpg" width="240" alt="开放式提示词做的竖版视频"></a><br>
+<b><a href="https://x.com/gavinpurcell/status/2131559222446014765">开放式提示词做的竖版视频</a></b><br>
+作者让模型自选题材和风格，做一支最吸引人的 60 秒竖版视频；成片 60 秒，作者对结果开了个玩笑。<br>
+<sub>The author asked for the most compelling 60-second vertical video with topic and style left to the model; the clip runs 60 seconds and he jokes about the result.</sub><br>
+<a href="https://x.com/gavinpurcell">@gavinpurcell</a>
+<br><a href="https://x.com/gavinpurcell/status/2131559222446014765">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>create the most compelling 60 second vertical video you can think of. make it insanely watchable and hook the viewer immediately.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="lixf888-953614"></a>
+<a href="https://x.com/lixf888/status/2131727568734953614"><img src="https://pbs.twimg.com/amplify_video_thumb/2131727535910346752/img/MYkjYjixle4JPMDS.jpg" width="240" alt="动起来的骑车鹈鹕测试"></a><br>
+<b><a href="https://x.com/lixf888/status/2131727568734953614">动起来的骑车鹈鹕测试</a></b><br>
+骑自行车的鹈鹕；作者说静态 SVG 一次成型，动画完全由代码实现。<br>
+<sub>A pelican riding a bicycle: the author says the static SVG came out in one go and the animation is entirely code.</sub><br>
+<a href="https://x.com/lixf888">@lixf888</a>
+<br><a href="https://x.com/lixf888/status/2131727568734953614">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>Generate an SVG of a pelican riding a bicycle</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="mikumiku-aloha-884518"></a>
+<a href="https://x.com/mikumiku_aloha/status/2131550295645884518"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549418705076224/img/loh89uKtKnnBS99a.jpg" width="240" alt="给作者自制 MV 做点评"></a><br>
+<b><a href="https://x.com/mikumiku_aloha/status/2131550295645884518">给作者自制 MV 做点评</a></b><br>
+作者把自制 MV 交给模型，模型交回一版叠加了说明的视频，分析其中的影像手法并给出改进建议，时长约 2 分钟。<br>
+<sub>Given the author's own music video, the model returned a version with overlaid notes analyzing its visual techniques and suggesting fixes; about 2 minutes long.</sub><br>
+<a href="https://x.com/mikumiku_aloha">@mikumiku_aloha</a>
+<br><a href="https://x.com/mikumiku_aloha/status/2131550295645884518">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>映像表現技法の分析と改善点を記述した説明を分かりやすくオーバーラップさせた動画を生成して</p></details>
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="itnavi2022-255416"></a>
@@ -301,6 +333,15 @@ Opus 5.6 Max 与 Astra 6.3 Max 按同一提示只用代码各做了一部跳伞�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="sao_hui_-789949"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/sao_hui_/status/2136960246878789949">作者称为反降智的路由提示</a></b><br>
+作者公开的一套做法，配合高难度论文和 ultra 推理，希望 GPT-6.3 Astra 留在更强的路由上。<br>
+<sub>A public method the author uses with hard papers and ultra reasoning, hoping GPT-6.3 Astra will stay on the stronger route.</sub><br>
+<a href="https://x.com/sao_hui_">@sao_hui_</a>
+<br><a href="https://x.com/sao_hui_/status/2136960246878789949">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
 <a id="master-prompt-cut-complexity"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/owengretzinger/status/2131496499033022704">「主提示词」：把项目砍回你真正想要的样子</a></b><br>
@@ -318,6 +359,8 @@ Owen Gretzinger 推荐的一段 gabriel1 写的提示词：让 Agent 重读之�
 <a href="https://x.com/bigasscelary">@bigasscelary</a>
 <br><a href="https://x.com/bigasscelary/status/2134659423931117914">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="laoyantongxue-526396"></a>
 <a href="https://x.com/laoyantongxue/status/2134472502034526396"><img src="https://pbs.twimg.com/media/HZ8rSCIaAAA-4RH.jpg" width="240" alt="会变成二维码的点阵圣诞树"></a><br>
@@ -328,8 +371,6 @@ Owen Gretzinger 推荐的一段 gabriel1 写的提示词：让 Agent 重读之�
 <br><a href="https://x.com/laoyantongxue/status/2134472502034526396">原帖</a> · 2026-12-20
 <details><summary>提示词</summary><p>做一棵可旋转的点阵圣诞树，点击后让光点排成指向我指定网址的二维码。保留四周空白，提供静态下载。用两种屏幕尺寸扫码核对目标地址。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mylifenthestack-172371"></a>
 <a href="https://x.com/mylifenthestack/status/2134511613248172371"><img src="https://pbs.twimg.com/media/HZ9O_-rWoAAt4fB.png" width="240" alt="黄铜太阳系是哪个模型做的？"></a><br>
@@ -348,6 +389,8 @@ Owen Gretzinger 推荐的一段 gabriel1 写的提示词：让 Agent 重读之�
 <a href="https://x.com/Simone_dev_com">@Simone_dev_com</a>
 <br><a href="https://x.com/Simone_dev_com/status/2134696234866610672">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="milocraftai-946785"></a>
 <a href="https://x.com/MiloCraftAI/status/2135734651427946785"><img src="https://pbs.twimg.com/amplify_video_thumb/2135734570112741376/img/ryW3NLVUzXBhrM33.jpg" width="240" alt="单文件 HTML 东京雨夜 3D：Dot 云端对比本地 Codex"></a><br>
@@ -358,8 +401,6 @@ Owen Gretzinger 推荐的一段 gabriel1 写的提示词：让 Agent 重读之�
 <br><a href="https://x.com/MiloCraftAI/status/2135734651427946785">原帖</a> · 2026-12-23
 <details><summary>提示词</summary><p>3D rainy Tokyo night in one HTML file.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Vector_Devru-432647"></a>
 <a href="https://x.com/Vector_Devru/status/2135967885038432647"><img src="https://pbs.twimg.com/amplify_video_thumb/2135967829052858368/img/FhcyoWDIHF_bl4S8.jpg" width="240" alt="一句提示词做出的《剑来》白玉京"></a><br>
@@ -379,6 +420,8 @@ Claude Opus 5.6 和 GPT-6.3 Astra 用同一条提示词，各自用纯代码画�
 <br><a href="https://x.com/dao_leno/status/2135976598264570285">原帖</a> · 2026-12-24
 <details><summary>提示词</summary><p>thirsty, gives up, sees a pebble, changes its mind. Each one drew and animated it with pure code in about 10 minutes.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="Ryan_ruq-643349"></a>
 <a href="https://x.com/Ryan_ruq/status/2136489883904643349"><img src="https://pbs.twimg.com/amplify_video_thumb/2136489575572987904/img/lcRQfPAlvEvojXHP.jpg" width="240" alt="飞机短片的幕后短片"></a><br>
@@ -389,8 +432,6 @@ Claude Opus 5.6 和 GPT-6.3 Astra 用同一条提示词，各自用纯代码画�
 <br><a href="https://x.com/Ryan_ruq/status/2136489883904643349">原帖</a> · 2026-12-25
 <details><summary>提示词</summary><p>Make me a behind-the-scenes video.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="SeoJanie-014932"></a>
 <a href="https://x.com/SeoJanie/status/2136225022801014932"><img src="https://pbs.twimg.com/amplify_video_thumb/2136223982495883264/img/X6ypZJ-_cFo6zQBP.jpg" width="240" alt="浏览器板式网球：Opus 对阵 Astra"></a><br>
@@ -400,6 +441,77 @@ Claude Opus 5.6 和 GPT-6.3 Astra 用同一条提示词，各自用纯代码画�
 <a href="https://x.com/SeoJanie">@SeoJanie</a>
 <br><a href="https://x.com/SeoJanie/status/2136225022801014932">原帖</a> · 2026-12-25
 <details><summary>提示词</summary><p>create browser padel game</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="daiyu_linai-648902"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/daiyu_linai/status/2136498453878648902">给整个项目做一次硬重构的提示词</a></b><br>
+一段公开提示词，要求 GPT-6.3 Astra 从性能、代码结构和界面上重构整个项目，并交出真实的前后对比。<br>
+<sub>A public prompt that asks GPT-6.3 Astra to refactor a whole project for performance, code structure and UI, and to report real before-and-after results.</sub><br>
+<a href="https://x.com/daiyu_linai">@daiyu_linai</a>
+<br><a href="https://x.com/daiyu_linai/status/2136498453878648902">原帖</a> · 2026-12-25
+<details><summary>提示词</summary><p>你现在拥有整个项目的重构权限，请以顶级架构师、性能优化专家和资深产品设计师的标准，对项目进行一次彻底重构。
+
+修改前必须记录原始性能指标、页面截图及核心功能表现，建立可复现的测试基准。
+
+① 疯狂压榨性能
+
+内存占用降低70%
+
+启动及加载耗时缩短90%
+核心任务吞吐量提升200%
+消灭不必要的计算、渲染和网络请求
+以上均为挑战目标，尽可能突破，以真实测试数据为准。
+
+② 彻底铲除屎山代码
+
+删除无效代码、冗余依赖和过度封装
+
+重构混乱的业务逻辑和组件结构
+提高代码复用率，降低模块耦合度
+排查内存泄漏、资源泄漏及并发隐患
+修复所有可复现的Bug
+③ 重新定义UI/UX
+
+以 Apple 的极简美学和 Awwwards 的设计水准为参考。
+
+消除廉价感、模板感和千篇一律的AI设计风格。重新优化排版、配色、间距、视觉层级及交互反馈。
+
+优先使用原生代码实现视觉效果，禁止滥用渐变、3D、粒子特效和夸张动效。
+
+④ 开启自我否定模式
+
+质疑现有的每一个技术决策，包括你自己刚刚完成的修改。
+
+如果存在更优方案，允许推倒重来。
+
+首轮重构完成后，最多追加两轮深度优化，重新寻找性能瓶颈，直到没有明显收益。
+
+禁止通过删减功能、降低画质或牺牲稳定性换取性能提升。
+
+⑤ 最终交付与验收
+
+重构前后的真实性能对比表
+
+UI改造前后的截图对比
+核心代码及架构变更说明
+压力测试、异常测试及回归测试报告
+尚未解决的问题与后续优化建议
+无法验证的指标必须明确标注，严禁编造任何测试数据。
+
+直接执行，别只给我一份优化建议。</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="daybydayf5-378244"></a>
+<a href="https://x.com/daybydayf5/status/2136465338615378244"><img src="https://pbs.twimg.com/media/HaY_5QsaIAAc2pD.jpg" width="240" alt="用 SVG 画的骑车鹈鹕"></a><br>
+<b><a href="https://x.com/daybydayf5/status/2136465338615378244">用 SVG 画的骑车鹈鹕</a></b><br>
+同一提示词下的 SVG 动画，一只鹈鹕骑自行车；作者说 GPT-6.3 Astra 的效果好过 6.2 和 DeepSeek。<br>
+<sub>A same-prompt SVG animation of a pelican riding a bicycle, which the author says looked stronger from GPT-6.3 Astra than from 6.2 or DeepSeek.</sub><br>
+<a href="https://x.com/daybydayf5">@daybydayf5</a>
+<br><a href="https://x.com/daybydayf5/status/2136465338615378244">原帖</a> · 2026-12-25
+<details><summary>提示词</summary><p>Create an HTML containing a 2D animation of a pelican riding a bicycle drawn with SVG.</p></details>
 </td>
 <td width="33%" valign="top">
 <a id="joaopdemari-314740"></a>
