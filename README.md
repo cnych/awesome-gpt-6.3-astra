@@ -9,6 +9,8 @@ A curated bilingual list of works, prompts, tutorials, and API examples for Open
 
 **English** · [简体中文](README.zh-CN.md)
 
+> 🎨 **Visual Gallery & One-Click Try**: Browse these works as interactive visual cards on [**APIPod Prompts Gallery**](https://www.apipod.ai/prompts/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt63) or run multimodal workflows in Claude Code / Cursor via [**APIPod Remote MCP**](https://www.apipod.ai/agent?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt63) (**$0.20 free starter credit**, no credit card required).
+
 <a id="contents"></a>
 
 ## Contents
