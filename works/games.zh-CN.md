@@ -4,7 +4,7 @@
 
 游戏和可玩的交互。
 
-共 970 条。本页 120 条。
+共 1054 条。本页 120 条。
 
 1 / 9 · [下一页](games-2.zh-CN.md) · [English](games.md)
 
@@ -632,6 +632,15 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <br><a href="https://x.com/JasonMichalas/status/2135007783170748611">原帖</a> · 2026-12-21
 </td>
 <td width="33%" valign="top">
+<a id="AdityaUmale17-233522"></a>
+<a href="https://x.com/AdityaUmale17/status/2136492625138233522"><img src="https://pbs.twimg.com/amplify_video_thumb/2136491833715048448/img/YyvWPqIAe9SszXyZ.jpg" width="240" alt="班加罗尔丝绸板路口交通游戏"></a><br>
+<b><a href="https://x.com/AdityaUmale17/status/2136492625138233522">班加罗尔丝绸板路口交通游戏</a></b><br>
+作者把班加罗尔丝绸板一带的真实路段做成游戏，包含附近几个街区。<br>
+<sub>A game built from real Bengaluru traffic locations, including Silk Board and nearby neighborhoods.</sub><br>
+<a href="https://x.com/AdityaUmale17">@AdityaUmale17</a>
+<br><a href="https://x.com/AdityaUmale17/status/2136492625138233522">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
 <a id="bijanbowen-763219"></a>
 <a href="https://x.com/bijanbowen/status/2131933827689763219"><img src="https://pbs.twimg.com/amplify_video_thumb/2131933346804416512/img/VSmi0KjIlErjEGO6.jpg" width="240" alt="26 分钟做成的 3D 第一人称射击游戏"></a><br>
 <b><a href="https://x.com/bijanbowen/status/2131933827689763219">26 分钟做成的 3D 第一人称射击游戏</a></b><br>
@@ -640,6 +649,8 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/bijanbowen">@bijanbowen</a>
 <br><a href="https://x.com/bijanbowen/status/2131933827689763219">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bijanbowen-152097"></a>
 <a href="https://x.com/bijanbowen/status/2131670723626152097"><img src="https://pbs.twimg.com/amplify_video_thumb/2131670600678596608/img/xLIcOql7yABhd7_j.jpg" width="240" alt="单个 C++ 文件的 GTA 式游戏"></a><br>
@@ -649,8 +660,6 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/bijanbowen">@bijanbowen</a>
 <br><a href="https://x.com/bijanbowen/status/2131670723626152097">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tokengremlin-476096"></a>
 <a href="https://x.com/TokenGremlin/status/2131561586829476096"><img src="https://pbs.twimg.com/amplify_video_thumb/2131560740100132864/img/jLv01YTZQLHo4Bp0.jpg" width="240" alt="用并行子智能体做的三件作品"></a><br>
@@ -669,6 +678,8 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/AravSrinivas">@AravSrinivas</a>
 <br><a href="https://x.com/AravSrinivas/status/2135773775983702097">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="takthegreat-525887"></a>
 <a href="https://x.com/TakTheGreat/status/2132891867767525887"><img src="https://pbs.twimg.com/amplify_video_thumb/2132890843878948864/img/_q_9hMjxkWYzi6E0.jpg" width="240" alt="Three.js 版 Daytona USA 致敬游戏"></a><br>
@@ -678,8 +689,6 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/TakTheGreat">@TakTheGreat</a>
 <br><a href="https://x.com/TakTheGreat/status/2132891867767525887">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="shiewichai-577666"></a>
 <a href="https://x.com/ShiewichAI/status/2135037962077577666"><img src="https://pbs.twimg.com/amplify_video_thumb/2135036942136045568/img/dQl0PNJ9DWnziuRi.jpg" width="240" alt="宝可梦同人游戏界面，洛托姆会说话"></a><br>
@@ -698,6 +707,8 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/TokenGremlin">@TokenGremlin</a>
 <br><a href="https://x.com/TokenGremlin/status/2134734670835364008">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jakeackerm-211835"></a>
 <a href="https://x.com/jakeackerm/status/2135751702104211835"><img src="https://pbs.twimg.com/amplify_video_thumb/2135747169172746241/img/aRpm-KsaOoZSznsM.jpg" width="240" alt="Kling 4.5 + Astra 打造浏览器 GTA 风格跑酷动作系统"></a><br>
@@ -707,8 +718,6 @@ Three.js 游戏，3D 模型由 Python 在 Blender 中生成；作者说一句提
 <a href="https://x.com/jakeackerm">@jakeackerm</a>
 <br><a href="https://x.com/jakeackerm/status/2135751702104211835">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="MadeByMax1m-745265"></a>
 <a href="https://x.com/MadeByMax1m/status/2135883794980745265"><img src="https://pbs.twimg.com/amplify_video_thumb/2135882445891276800/img/99PBn3HIT824l9xs.jpg" width="240" alt="TOUGH CROWD：独轮车上仍在表演的落魄小丑"></a><br>
@@ -727,6 +736,8 @@ TOUGH CROWD 仍在制作中，这段是第一关的早期画面：玩法保持�
 <a href="https://x.com/elidlicom">@elidlicom</a>
 <br><a href="https://x.com/elidlicom/status/2132486090645000647">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="abhagsain-581024"></a>
 <a href="https://x.com/abhagsain/status/2131659049246581024"><img src="https://pbs.twimg.com/amplify_video_thumb/2131656486694834176/img/6VfXkPidS-ppKXOE.jpg" width="240" alt="含真实地图与联机的开放世界赛车"></a><br>
@@ -736,8 +747,6 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/abhagsain">@abhagsain</a>
 <br><a href="https://x.com/abhagsain/status/2131659049246581024">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rezait00-104007"></a>
 <a href="https://x.com/RezAIT00/status/2132096974149104007"><img src="https://pbs.twimg.com/amplify_video_thumb/2132096778669338624/img/ZBmI5CKSpcf4G8-h.jpg" width="240" alt="设定在一万年的开放世界游戏"></a><br>
@@ -756,6 +765,8 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/BERSERK1997SAGA">@BERSERK1997SAGA</a>
 <br><a href="https://x.com/BERSERK1997SAGA/status/2135366547862630767">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="deryatr-567002"></a>
 <a href="https://x.com/DeryaTR_/status/2131516075418567002"><img src="https://pbs.twimg.com/amplify_video_thumb/2131515576346349568/img/IAKlEntWjU9iUWNp.jpg" width="240" alt="基于 Ion Strider 的平台游戏"></a><br>
@@ -765,8 +776,6 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/DeryaTR_">@DeryaTR_</a>
 <br><a href="https://x.com/DeryaTR_/status/2131516075418567002">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chrisgpt-109037"></a>
 <a href="https://x.com/ChrisGPT/status/2132012562812109037"><img src="https://pbs.twimg.com/amplify_video_thumb/2132011484037177344/img/gGAOWirhRRn8D5rv.jpg" width="240" alt="THIN ICE：对战 49 个机器人"></a><br>
@@ -785,6 +794,8 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/Dorianxxbt">@Dorianxxbt</a>
 <br><a href="https://x.com/Dorianxxbt/status/2134423573519282401">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jamesmalsawm-619006"></a>
 <a href="https://x.com/JamesMalsawm/status/2131864167623619006"><img src="https://pbs.twimg.com/amplify_video_thumb/2131706539950133248/img/0H0ivIW27K6Mul-Q.jpg" width="240" alt="50 分钟做出的 Three.js 游戏"></a><br>
@@ -794,8 +805,6 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/JamesMalsawm">@JamesMalsawm</a>
 <br><a href="https://x.com/JamesMalsawm/status/2131864167623619006">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jl19831113-631521"></a>
 <a href="https://x.com/jl19831113/status/2131708515974631521"><img src="https://pbs.twimg.com/amplify_video_thumb/2131708474811936769/img/VOtpZA7ag7KC9IdI.jpg" width="240" alt="日式 RPG 游戏概念"></a><br>
@@ -814,6 +823,8 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/PlayAstrocade">@PlayAstrocade</a>
 <br><a href="https://x.com/PlayAstrocade/status/2131795096723206491">原帖</a> · <a href="https://www.astrocade.com/s/KcKHjOFiUR">演示</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ann-nnng-148184"></a>
 <a href="https://x.com/ann_nnng/status/2131697001763148184"><img src="https://pbs.twimg.com/amplify_video_thumb/2131696526909190145/img/EIOlxABcZnxhYgSt.jpg" width="240" alt="模型自己设计的 Blender 游戏场景与角色"></a><br>
@@ -823,8 +834,6 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/ann_nnng">@ann_nnng</a>
 <br><a href="https://x.com/ann_nnng/status/2131697001763148184">原帖</a> · <a href="https://www.bubbbly.com/games/konbini.html">演示</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="dimillian-214565"></a>
 <a href="https://x.com/Dimillian/status/2135450206284214565"><img src="https://pbs.twimg.com/amplify_video_thumb/2135449750811865089/img/_pLUl-TxZmhg7X3A.jpg" width="240" alt="一个街机小游戏"></a><br>
@@ -843,6 +852,8 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/jl19831113">@jl19831113</a>
 <br><a href="https://x.com/jl19831113/status/2131717198570016954">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ananth7e-081783"></a>
 <a href="https://x.com/Ananth7e/status/2135339296769081783"><img src="https://pbs.twimg.com/amplify_video_thumb/2135338545263022080/img/0OcWt0p2Jnqy8J1m.jpg" width="240" alt="FLASHBURN 早期游戏预览"></a><br>
@@ -852,8 +863,6 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/Ananth7e">@Ananth7e</a>
 <br><a href="https://x.com/Ananth7e/status/2135339296769081783">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chillaikalan__-102547"></a>
 <a href="https://x.com/ChillaiKalan__/status/2132736764381102547"><img src="https://pbs.twimg.com/amplify_video_thumb/2132736596596400128/img/Blo5L18Ae2kNxqOY.jpg" width="240" alt="3D 神庙动作冒险游戏"></a><br>
@@ -872,6 +881,8 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/intheworldofai">@intheworldofai</a>
 <br><a href="https://x.com/intheworldofai/status/2131610999903920218">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jasonmichalas-082539"></a>
 <a href="https://x.com/JasonMichalas/status/2135569721194082539"><img src="https://pbs.twimg.com/amplify_video_thumb/2135566020718850049/img/apGacgYy_7EJ9bcB.jpg" width="240" alt="5.8 MB 的海啸无尽 BMX 滑板公园游戏"></a><br>
@@ -881,8 +892,6 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/JasonMichalas">@JasonMichalas</a>
 <br><a href="https://x.com/JasonMichalas/status/2135569721194082539">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ryolu_-920390"></a>
 <a href="https://x.com/ryolu_/status/2134499713105920390"><img src="https://pbs.twimg.com/amplify_video_thumb/2134499247877955585/img/nikoqVEjc1i_4L-C.jpg" width="240" alt="日月潭变成浏览器里的开放世界"></a><br>
@@ -901,6 +910,8 @@ TypeScript 加 Three.js 的赛车游戏，地图用 OpenStreetMap 数据，联�
 <a href="https://x.com/haydenbleasel">@haydenbleasel</a>
 <br><a href="https://x.com/haydenbleasel/status/2135101301495304197">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hakimieiqbal-137558"></a>
 <a href="https://x.com/hakimieiqbal/status/2134259239598137558"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134259212054093824/pu/img/M9uMWGTs3LjBQtOO.jpg" width="240" alt="SLOP HEAVEN：动漫风浏览器游戏"></a><br>
@@ -911,8 +922,6 @@ SLOP HEAVEN 是用 GPT-6.3 Astra 在两三个小时内做出的动漫风浏览�
 <br><a href="https://x.com/hakimieiqbal/status/2134259239598137558">原帖</a> · 2026-12-19
 <details><summary>提示词</summary><p>Make a beautiful anime type game. / Make it look better. / Repeat.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vib3coded-117196"></a>
 <a href="https://x.com/vib3coded/status/2134009024295117196"><img src="https://pbs.twimg.com/amplify_video_thumb/2134007960082788353/img/3oMJqHL6pUAEjLzz.jpg" width="240" alt="180 KB 的 3D 像素机甲射击游戏"></a><br>
@@ -931,6 +940,8 @@ GPT-6.3 Astra 用纯 JavaScript 和 WebGL2 制作的 3D 像素机甲射击游戏
 <a href="https://x.com/flavioAd">@flavioAd</a>
 <br><a href="https://x.com/flavioAd/status/2131467180415881722">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yorkeccak-370508"></a>
 <a href="https://x.com/yorkeccak/status/2131731409853370508"><img src="https://pbs.twimg.com/amplify_video_thumb/2131729044588613632/img/hMlw6_C6MwqnbeWy.jpg" width="240" alt="把国家变成台球桌的网页游戏"></a><br>
@@ -941,8 +952,6 @@ GPT-6.3 Astra 用纯 JavaScript 和 WebGL2 制作的 3D 像素机甲射击游戏
 <br><a href="https://x.com/yorkeccak/status/2131731409853370508">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>make me a browser game i will go viral on X for</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="creative-wotaku-920803"></a>
 <a href="https://x.com/creative_wotaku/status/2131582370704920803"><img src="https://pbs.twimg.com/amplify_video_thumb/2131582132724371456/img/Jyt82qOCT3xlw5R9.jpg" width="240" alt="30 分钟做成的摩托赛车游戏"></a><br>
@@ -961,6 +970,8 @@ GPT-6.3 Astra 用纯 JavaScript 和 WebGL2 制作的 3D 像素机甲射击游戏
 <a href="https://x.com/lorenics_ceo">@lorenics_ceo</a>
 <br><a href="https://x.com/lorenics_ceo/status/2131632253126205671">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="deryatr-500790"></a>
 <a href="https://x.com/DeryaTR_/status/2131483734633500790"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482687487594496/img/FlERxvbpLC_drMkc.jpg" width="240" alt="用 Astra 做的一批游戏"></a><br>
@@ -970,8 +981,6 @@ GPT-6.3 Astra 用纯 JavaScript 和 WebGL2 制作的 3D 像素机甲射击游戏
 <a href="https://x.com/DeryaTR_">@DeryaTR_</a>
 <br><a href="https://x.com/DeryaTR_/status/2131483734633500790">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xtanlang-527332"></a>
 <a href="https://x.com/0xTanlang/status/2131690583085527332"><img src="https://pbs.twimg.com/amplify_video_thumb/2131690210455154688/img/BUflz1gRZR1kYm31.jpg" width="240" alt="18 分钟做成、仅 604 KB 的游戏"></a><br>
@@ -990,6 +999,8 @@ GPT-6.3 Astra 用纯 JavaScript 和 WebGL2 制作的 3D 像素机甲射击游戏
 <a href="https://x.com/dynamicwangs">@dynamicwangs</a>
 <br><a href="https://x.com/dynamicwangs/status/2131907466749448477">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pbarbaste-169922"></a>
 <a href="https://x.com/PBarbaste/status/2135471710191169922"><img src="https://pbs.twimg.com/amplify_video_thumb/2135469867146817536/img/v3V_Nb0D75iNmEFg.jpg" width="240" alt="星球大战星系飞行模拟"></a><br>
@@ -999,8 +1010,6 @@ GPT-6.3 Astra 用纯 JavaScript 和 WebGL2 制作的 3D 像素机甲射击游戏
 <a href="https://x.com/PBarbaste">@PBarbaste</a>
 <br><a href="https://x.com/PBarbaste/status/2135471710191169922">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="k2sbhai-940232"></a>
 <a href="https://x.com/k2sbhai/status/2134241284818940232"><img src="https://pbs.twimg.com/amplify_video_thumb/2134239333519630336/img/NLH5WF3WpSxt8GKk.jpg" width="240" alt="Rushline：狂野飙车风格竞速游戏"></a><br>
@@ -1019,6 +1028,8 @@ Rushline 是 GPT-6.3 Astra 一次运行用 Three.js 和 TypeScript 做出的狂�
 <a href="https://x.com/RivMist">@RivMist</a>
 <br><a href="https://x.com/RivMist/status/2136172338291093705">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="distinctlee-730654"></a>
 <a href="https://x.com/DistinctLee/status/2131724303699730654"><img src="https://pbs.twimg.com/amplify_video_thumb/2131722719083278336/img/z4Oqg2HB5EcmYaTl.jpg" width="240" alt="花 14 小时做成的可玩游戏"></a><br>
@@ -1028,8 +1039,6 @@ Rushline 是 GPT-6.3 Astra 一次运行用 Three.js 和 TypeScript 做出的狂�
 <a href="https://x.com/DistinctLee">@DistinctLee</a>
 <br><a href="https://x.com/DistinctLee/status/2131724303699730654">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jl19831113-565487"></a>
 <a href="https://x.com/jl19831113/status/2131740194055565487"><img src="https://pbs.twimg.com/amplify_video_thumb/2131740153932836864/img/-AZiNEo1-u8M60vg.jpg" width="240" alt="一款现代战争游戏"></a><br>
@@ -1048,6 +1057,8 @@ Rushline 是 GPT-6.3 Astra 一次运行用 Three.js 和 TypeScript 做出的狂�
 <a href="https://x.com/TokenGremlin">@TokenGremlin</a>
 <br><a href="https://x.com/TokenGremlin/status/2135579015964434896">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="deryatr-528269"></a>
 <a href="https://x.com/DeryaTR_/status/2131878174145528269"><img src="https://pbs.twimg.com/amplify_video_thumb/2131876882043854848/img/135CU1lMgR_cAT8D.jpg" width="240" alt="车子就是 RPG 角色的可爱赛车游戏"></a><br>
@@ -1057,8 +1068,6 @@ Rushline 是 GPT-6.3 Astra 一次运行用 Three.js 和 TypeScript 做出的狂�
 <a href="https://x.com/DeryaTR_">@DeryaTR_</a>
 <br><a href="https://x.com/DeryaTR_/status/2131878174145528269">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="blcnyy-518091"></a>
 <a href="https://x.com/BLCNYY/status/2131511491702518091"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510453503250432/img/ad-XzuKw8K95xcsz.jpg" width="240" alt="一小时做出的开放世界猫模拟游戏"></a><br>
@@ -1077,6 +1086,8 @@ Rushline 是 GPT-6.3 Astra 一次运行用 Three.js 和 TypeScript 做出的狂�
 <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a>
 <br><a href="https://x.com/Alex_Vainshtein/status/2132888147079901527">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jankrom123-654164"></a>
 <a href="https://x.com/jankrom123/status/2135896120991654164"><img src="https://pbs.twimg.com/amplify_video_thumb/2135895296194277376/img/uDVStYGR_bCVvg0f.jpg" width="240" alt="GPT-6.3 Astra 搭配新音频模型打造的翼装飞行游戏"></a><br>
@@ -1086,8 +1097,6 @@ Rushline 是 GPT-6.3 Astra 一次运行用 Three.js 和 TypeScript 做出的狂�
 <a href="https://x.com/jankrom123">@jankrom123</a>
 <br><a href="https://x.com/jankrom123/status/2135896120991654164">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="anstapnever-238706"></a>
 <a href="https://x.com/anstapnever/status/2132123402274238706"><img src="https://pbs.twimg.com/amplify_video_thumb/2132122641402155008/img/konOHBu_eXs7VoJ3.jpg" width="240" alt="一夜做出的 Unreal 游戏"></a><br>
@@ -1106,6 +1115,8 @@ Rushline 是 GPT-6.3 Astra 一次运行用 Three.js 和 TypeScript 做出的狂�
 <a href="https://x.com/Yan_xbt">@Yan_xbt</a>
 <br><a href="https://x.com/Yan_xbt/status/2131799822046843214">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="NetworkChuck-515379"></a>
 <a href="https://x.com/NetworkChuck/status/2136232865616515379"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136232774348533760/pu/img/HVHv1vg1xv8sV9EE.jpg" width="240" alt="可玩的圣诞故事游戏"></a><br>
@@ -1115,8 +1126,6 @@ Rushline 是 GPT-6.3 Astra 一次运行用 Three.js 和 TypeScript 做出的狂�
 <a href="https://x.com/NetworkChuck">@NetworkChuck</a>
 <br><a href="https://x.com/NetworkChuck/status/2136232865616515379">原帖</a> · <a href="https://bethlehem.networkchuck.com">演示</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="alightinastorm-583020"></a>
 <a href="https://x.com/alightinastorm/status/2131667152197583020"><img src="https://pbs.twimg.com/amplify_video_thumb/2131665874260004864/img/nwrWBPPA7MbMoFKk.jpg" width="240" alt="WAKE UP：关于 2027 年创造力的游戏"></a><br>
@@ -1135,6 +1144,8 @@ Rushline 是 GPT-6.3 Astra 一次运行用 Three.js 和 TypeScript 做出的狂�
 <a href="https://x.com/AiQLee">@AiQLee</a>
 <br><a href="https://x.com/AiQLee/status/2134967879250616567">原帖</a> · <a href="https://makeplay.ai/p/dm3fyd794t">演示</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kzr-230725"></a>
 <a href="https://x.com/_kzr/status/2132026125111230725"><img src="https://pbs.twimg.com/amplify_video_thumb/2132021863375392768/img/geY1Hl1mYT9VGGWl.jpg" width="240" alt="同一提示词的 Astra 测试，Unity 生成素材"></a><br>
@@ -1144,8 +1155,6 @@ Rushline 是 GPT-6.3 Astra 一次运行用 Three.js 和 TypeScript 做出的狂�
 <a href="https://x.com/_kzr">@_kzr</a>
 <br><a href="https://x.com/_kzr/status/2132026125111230725">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aimuhendisim-677740"></a>
 <a href="https://x.com/AImuhendisim/status/2131634837857677740"><img src="https://pbs.twimg.com/amplify_video_thumb/2131634500706738176/img/Jo1qsAFXnT_0aGF5.jpg" width="240" alt="装在单个 HTML 文件里的游戏"></a><br>
@@ -1163,15 +1172,6 @@ Opus 5.6 与 Astra 6.3 做出一款完整虚幻引擎 RPG，含剧情、过场�
 <sub>Opus 5.6 and Astra 6.3 built a full Unreal Engine RPG with a story, cutscenes, and a skill tree, which the author says took 26 hours, 20-plus agents, and about $4,100 in API cost.</sub><br>
 <a href="https://x.com/RezAIT00">@RezAIT00</a>
 <br><a href="https://x.com/RezAIT00/status/2136076932391333959">原帖</a> · 2026-12-24
-</td>
-<td width="33%" valign="top">
-<a id="tee9ee-133259"></a>
-<a href="https://x.com/Tee9ee/status/2133655379687133259"><img src="https://pbs.twimg.com/amplify_video_thumb/2133653235189874689/img/Q-VXN1TPBfGWxzur.jpg" width="240" alt="Code Name: SKY：Three.js 游戏"></a><br>
-<b><a href="https://x.com/Tee9ee/status/2133655379687133259">Code Name: SKY：Three.js 游戏</a></b><br>
-Code Name: SKY 是用 GPT 6.3 Astra 和 Tripo MCP 制作的 Three.js 游戏，在浏览器版本上线前展示。<br>
-<sub>Code Name: SKY, a Three.js game built with GPT 6.3 Astra and Tripo MCP, shown ahead of a browser release.</sub><br>
-<a href="https://x.com/Tee9ee">@Tee9ee</a>
-<br><a href="https://x.com/Tee9ee/status/2133655379687133259">原帖</a> · 2026-12-17
 </td>
 </tr>
 </table>

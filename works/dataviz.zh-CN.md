@@ -4,7 +4,7 @@
 
 数据可视化。
 
-共 32 条。本页 32 条。
+共 33 条。本页 33 条。
 
 <table>
 <tr>
@@ -212,6 +212,15 @@ Astra 6.3 从人体内部可视化精子的整段旅程，说明最先到达卵�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="NodePrint-320121"></a>
+<a href="https://x.com/NodePrint/status/2136462816341320121"><img src="https://pbs.twimg.com/amplify_video_thumb/2136462726876606464/img/ppNhyvb57ZuJPi66.jpg" width="240" alt="地球仪上的半年疫情数据"></a><br>
+<b><a href="https://x.com/NodePrint/status/2136462816341320121">地球仪上的半年疫情数据</a></b><br>
+作者把欧洲半年的真实新冠病例数据做成可在三维地球上观看的短片。<br>
+<sub>A short globe visualization of six months of real COVID case data across Europe.</sub><br>
+<a href="https://x.com/NodePrint">@NodePrint</a>
+<br><a href="https://x.com/NodePrint/status/2136462816341320121">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="shriniket73-190673"></a>
 <a href="https://x.com/shriniket73/status/2135754141465190673"><img src="https://pbs.twimg.com/amplify_video_thumb/2135753585124421632/img/3wh01YluCQLB7K4R.jpg" width="240" alt="2008–2026 全部 SpaceX 发射历史可视化视频"></a><br>
 <b><a href="https://x.com/shriniket73/status/2135754141465190673">2008–2026 全部 SpaceX 发射历史可视化视频</a></b><br>
@@ -229,6 +238,8 @@ Astra 6.3 从人体内部可视化精子的整段旅程，说明最先到达卵�
 <a href="https://x.com/lixf888">@lixf888</a>
 <br><a href="https://x.com/lixf888/status/2135226315322306894">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shraunak1422-986741"></a>
 <a href="https://x.com/Shraunak1422/status/2135305754831986741"><img src="https://pbs.twimg.com/amplify_video_thumb/2135305703342661632/img/9NKtyfEXCfVsdDcj.jpg" width="240" alt="APEX 光纤数据动态图形"></a><br>
@@ -238,8 +249,6 @@ Astra 6.3 从人体内部可视化精子的整段旅程，说明最先到达卵�
 <a href="https://x.com/Shraunak1422">@Shraunak1422</a>
 <br><a href="https://x.com/Shraunak1422/status/2135305754831986741">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cassielao18-374948"></a>
 <a href="https://x.com/cassielao18/status/2135742628868374948"><img src="https://pbs.twimg.com/amplify_video_thumb/2135742425285136385/img/qSZTg15Z_Bt9r2xD.jpg" width="240" alt="参议院听证会上的黄仁勋，被镜头织成一张网"></a><br>
@@ -258,6 +267,8 @@ Astra 6.3 从人体内部可视化精子的整段旅程，说明最先到达卵�
 <a href="https://x.com/skjune12">@skjune12</a>
 <br><a href="https://x.com/skjune12/status/2135872147268743333">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="itscuthulhu-876159"></a>
 <a href="https://x.com/ItsCuthulhu/status/2135469389960876159"><img src="https://pbs.twimg.com/amplify_video_thumb/2135468619165310977/img/ZmbOFSVcCdktZbGk.jpg" width="240" alt="各州与宪法"></a><br>
@@ -267,8 +278,6 @@ GPT-6.3 Astra 做的作品，比较哪些州与宪法最一致、哪些州权利
 <a href="https://x.com/ItsCuthulhu">@ItsCuthulhu</a>
 <br><a href="https://x.com/ItsCuthulhu/status/2135469389960876159">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="neonorion55-502348"></a>
 <a href="https://x.com/NeonOrion55/status/2135625918559502348"><img src="https://pbs.twimg.com/amplify_video_thumb/2135625455801663488/img/65qCHWAn5g-TeHaE.jpg" width="240" alt="基于 32,376 条基岩记录建模俄亥俄地下古河谷"></a><br>
@@ -287,6 +296,8 @@ GPT-6.3 Astra 做的作品，比较哪些州与宪法最一致、哪些州权利
 <a href="https://x.com/Farbodfjavan">@Farbodfjavan</a>
 <br><a href="https://x.com/Farbodfjavan/status/2135266227539071273">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xchimeleo-366606"></a>
 <a href="https://x.com/0xchimeleo/status/2135818221408366606"><img src="https://pbs.twimg.com/amplify_video_thumb/2135799343101698048/img/M8Wlhj8xAGVU68MF.jpg" width="240" alt="自写断裂模拟器跑 45,600 次实验破解费曼意大利面折断难题"></a><br>
@@ -296,8 +307,6 @@ GPT-6.3 Astra 自写物理断裂模拟器、测试 12 种折法并运行 45,600 
 <a href="https://x.com/0xchimeleo">@0xchimeleo</a>
 <br><a href="https://x.com/0xchimeleo/status/2135818221408366606">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xorvex-481544"></a>
 <a href="https://x.com/0xOrvex/status/2135792750297481544"><img src="https://pbs.twimg.com/amplify_video_thumb/2135792631988858880/img/T1cP9ezo7ap_zwT6.jpg" width="240" alt="在 Codex 中打造的 NBA 经典战役交互式数据分析看板"></a><br>
@@ -316,6 +325,5 @@ GPT-6.3 Astra 自写物理断裂模拟器、测试 12 种折法并运行 45,600 
 <a href="https://x.com/abyssallD">@abyssallD</a>
 <br><a href="https://x.com/abyssallD/status/2135791103546622129">原帖</a> · 2026-12-24
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

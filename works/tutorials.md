@@ -4,7 +4,7 @@
 
 Tutorials, migration notes, and how-to writeups.
 
-39 works. This page shows 39.
+41 works. This page shows 41.
 
 <table>
 <tr>
@@ -189,6 +189,15 @@ A before-and-after comparison showing how iterating on a swamp scene in GPT-6.3 
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="KrakenUnbound-677706"></a>
+<a href="https://x.com/KrakenUnbound/status/2136532082159677706"><img src="https://pbs.twimg.com/amplify_video_thumb/2136531555871072257/img/jjgp_4hbiiGG8ijO.jpg" width="240" alt="A skill for turning reference clips into a game asset"></a><br>
+<b><a href="https://x.com/KrakenUnbound/status/2136532082159677706">A skill for turning reference clips into a game asset</a></b><br>
+A reply in which the author describes a GPT 6.3 Astra skill that turns reference images and motion clips into a rigged game-ready model.<br>
+<sub>作者在回复里说明自己做的 GPT 6.3 Astra 技能，用来把参考图和动作视频收成可绑定的游戏模型。</sub><br>
+<a href="https://x.com/KrakenUnbound">@KrakenUnbound</a>
+<br><a href="https://x.com/KrakenUnbound/status/2136532082159677706">Post</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
 <a id="kanta13jp1-477126"></a>
 <a href="https://x.com/kanta13jp1/status/2134289605650477126"><img src="https://pbs.twimg.com/media/HZ6Eq8NagAEUynk.jpg" width="240" alt="A coast-at-dusk scene from a 3D studio brief"></a><br>
 <b><a href="https://x.com/kanta13jp1/status/2134289605650477126">A coast-at-dusk scene from a 3D studio brief</a></b><br>
@@ -206,6 +215,8 @@ Lesson 04 of the author's GPT-6.3 Astra and Blender course: a launch ad for an i
 <a href="https://x.com/0xVibeDino">@0xVibeDino</a>
 <br><a href="https://x.com/0xVibeDino/status/2135031397119148257">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hav3rs-703580"></a>
 <a href="https://x.com/hav3rs/status/2135422111447703580"><img src="https://pbs.twimg.com/media/HaKJZq8XEAA1N9g.jpg" width="240" alt="Adapting viral slideshow formats"></a><br>
@@ -215,8 +226,6 @@ A how-to for adapting viral TikTok slideshow formats to your own app with GPT-6.
 <a href="https://x.com/hav3rs">@hav3rs</a>
 <br><a href="https://x.com/hav3rs/status/2135422111447703580">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lgwny0120-040425"></a>
 <a href="https://x.com/lgwny0120/status/2135596209566040425"><img src="https://pbs.twimg.com/amplify_video_thumb/2135596133867257856/img/mzctKrhTuSfTUtQX.jpg" width="240" alt="Hybrid AI + manual Blender character sculpting guide"></a><br>
@@ -235,6 +244,8 @@ A breakdown of making an AI commercial with GPT-6.3 Astra, including solving typ
 <a href="https://x.com/maffartist">@maffartist</a>
 <br><a href="https://x.com/maffartist/status/2135784922082381994">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kanta13jp1-918165"></a>
 <a href="https://x.com/kanta13jp1/status/2134368354005918165"><img src="https://pbs.twimg.com/amplify_video_thumb/2134368101844267008/img/2JahsZ3CMJCVjss6.jpg" width="240" alt="A Rattle rendering claim, checked on one PC"></a><br>
@@ -244,8 +255,6 @@ The author checked a claim that GPT-6.3 Astra and Anthropic's Rattle made a GPU 
 <a href="https://x.com/kanta13jp1">@kanta13jp1</a>
 <br><a href="https://x.com/kanta13jp1/status/2134368354005918165">Post</a> · <a href="https://github.com/anthropics/rattle">Demo</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="badxstudio-382864"></a>
 <a href="https://x.com/badxstudio/status/2135159667240382864"><img src="https://i.ytimg.com/vi/d69bUha9C_o/hqdefault.jpg" width="240" alt="How three AI videos became a playable horror game"></a><br>
@@ -264,6 +273,8 @@ A humorous GPT-6.3 Astra answer on how to pee at 3 AM without waking a partner, 
 <a href="https://x.com/kaisees8">@kaisees8</a>
 <br><a href="https://x.com/kaisees8/status/2136056170272231731">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="smileofflinehq-908441"></a>
 <a href="https://x.com/SmileOfflineHQ/status/2135810360443908441"><img src="https://pbs.twimg.com/amplify_video_thumb/2135809672451919872/img/o-Ftycco3QQcfGd-.jpg" width="240" alt="Blender animation breakdown: Dullahan head selfie camera"></a><br>
@@ -273,8 +284,6 @@ A Blender animation breakdown showing a Dullahan using his own head as a selfie 
 <a href="https://x.com/SmileOfflineHQ">@SmileOfflineHQ</a>
 <br><a href="https://x.com/SmileOfflineHQ/status/2135810360443908441">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cpp-3d-styles"></a>
 <p><em>No still preview</em></p>
@@ -293,6 +302,8 @@ A set of agent skills; gpt-review launches an independent GPT‑6.3 Astra code r
 @David Ondrej
 <br><a href="https://github.com/davidondrej/skills">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="directing-a-launch-video"></a>
 <p><em>No still preview</em></p>
@@ -302,8 +313,6 @@ An article by an OpenAI developer-experience engineer: the concept brief, a Hype
 @Dominik Kundel
 <br><a href="https://x.com/dkundel/status/2131522632688291959">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="migrate-to-responses"></a>
 <p><em>No still preview</em></p>
@@ -322,6 +331,8 @@ The migration guide boiled down (persistent mode, audio and video, the removed P
 @Vox
 <br><a href="https://x.com/Voxyz_ai/status/2131467351472365956">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="music-practice-with-audio-video"></a>
 <p><em>No still preview</em></p>
@@ -331,8 +342,6 @@ An article by a musician from the early test group: practice feedback, ear-train
 @Michael Wall
 <br><a href="https://x.com/sound4movement/status/2131466762399162531">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="two-prompts-sutro-baths"></a>
 <p><em>No still preview</em></p>
@@ -351,6 +360,8 @@ A concise summary of OpenAI's prompting guidance for GPT-6.3 Astra, advising use
 <a href="https://x.com/bai_su19253">@bai_su19253</a>
 <br><a href="https://x.com/bai_su19253/status/2135622207208636686">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jassimamanullah-692155"></a>
 <a href="https://x.com/jassimamanullah/status/2135416324658692155"><img src="https://pbs.twimg.com/amplify_video_thumb/2135360801322016769/img/qwuMcck5kEIpFArQ.jpg" width="240" alt="An animated story channel workflow"></a><br>
@@ -360,8 +371,6 @@ A workflow for short animated stories made with GPT-6.3 Astra and Blender, aimed
 <a href="https://x.com/jassimamanullah">@jassimamanullah</a>
 <br><a href="https://x.com/jassimamanullah/status/2135416324658692155">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="buildcoherence-402477"></a>
 <a href="https://x.com/BuildCoherence/status/2135849641371402477"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135849545791651841/pu/img/92ke3Ndo0baMlk34.jpg" width="240" alt="Visual explainer on AI reasoning effort levels"></a><br>
@@ -371,6 +380,17 @@ A visual explainer illustrating how adjusting reasoning effort levels changes ho
 <a href="https://x.com/BuildCoherence">@BuildCoherence</a>
 <br><a href="https://x.com/BuildCoherence/status/2135849641371402477">Post</a> · 2026-12-24
 </td>
+<td width="33%" valign="top">
+<a id="jiandiaoweibaok-830363"></a>
+<a href="https://x.com/jiandiaoweibaok/status/2136113891679830363"><img src="https://pbs.twimg.com/media/HaT_ToMawAAM3cS.jpg" width="240" alt="Notes on Astra tiers for long videos"></a><br>
+<b><a href="https://x.com/jiandiaoweibaok/status/2136113891679830363">Notes on Astra tiers for long videos</a></b><br>
+The author's notes on using GPT-6.3 Astra Medium, High, Ultra, and Persistent for long-video work.<br>
+<sub>作者根据自己用 GPT-6.3 Astra 做长视频的经验，说明 Medium、High、Ultra 和 Persistent 各适合什么。</sub><br>
+<a href="https://x.com/jiandiaoweibaok">@jiandiaoweibaok</a>
+<br><a href="https://x.com/jiandiaoweibaok/status/2136113891679830363">Post</a> · 2026-12-24
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lukasaidev-116214"></a>
 <a href="https://x.com/lukasaidev/status/2135872414412116214"><img src="https://pbs.twimg.com/media/HaQkgNTXsAIS9Jl.jpg" width="240" alt="Solo 3D WeChat mini-game end-to-end monetization workflow"></a><br>
@@ -389,5 +409,6 @@ A demonstration and explanation of using GPT-6.3 Astra's audio understanding to 
 <a href="https://x.com/pakashiro">@pakashiro</a>
 <br><a href="https://x.com/pakashiro/status/2135792136725594358">Post</a> · 2026-12-24
 </td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

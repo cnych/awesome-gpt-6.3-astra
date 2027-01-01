@@ -4,12 +4,30 @@
 
 创意编程，以及没有更窄分类的代码作品。
 
-共 661 条。本页 120 条。
+共 669 条。本页 120 条。
 
 [上一页](creative-coding-4.zh-CN.md) · 5 / 6 · [下一页](creative-coding-6.zh-CN.md) · [English](creative-coding-5.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="mudboat394-890630"></a>
+<a href="https://x.com/mudboat394/status/2134662966561890630"><img src="https://pbs.twimg.com/amplify_video_thumb/2134662839294164992/img/DOotUd4uk846STM7.jpg" width="240" alt="ありえな市：扔出去的球会从背后回来"></a><br>
+<b><a href="https://x.com/mudboat394/status/2134662966561890630">ありえな市：扔出去的球会从背后回来</a></b><br>
+用 GPT-6.3 Astra 在 Codex 里做的ありえな市 / The Impossible Neighborhood。作者写了夏末走在海边的汐见町，以及笔直扔出去、却从背后回来的红球。<br>
+<sub>Ariena City, The Impossible Neighborhood, built with GPT-6.3 Astra in Codex. The author describes walking the seaside town of Shiomi at the end of summer, and a red ball thrown st…</sub><br>
+<a href="https://x.com/mudboat394">@mudboat394</a>
+<br><a href="https://x.com/mudboat394/status/2134662966561890630">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="enzosanchezia-765784"></a>
+<a href="https://x.com/EnzoSanchezIA/status/2135820472520765784"><img src="https://pbs.twimg.com/amplify_video_thumb/2135820413695336448/img/iVyeN4rrALOkaIIR.jpg" width="240" alt="暂停即消失的实时动态隐藏小狗视错觉"></a><br>
+<b><a href="https://x.com/EnzoSanchezIA/status/2135820472520765784">暂停即消失的实时动态隐藏小狗视错觉</a></b><br>
+用 GPT-6.3 Astra 制作的实时视错觉动画，播放时清晰可见的小狗在暂停瞬间便融入背景消失。<br>
+<sub>A real-time optical illusion built with GPT-6.3 Astra where a hidden dog is visible in motion but disappears when paused.</sub><br>
+<a href="https://x.com/EnzoSanchezIA">@EnzoSanchezIA</a>
+<br><a href="https://x.com/EnzoSanchezIA/status/2135820472520765784">原帖</a> · 2026-12-24
+</td>
 <td width="33%" valign="top">
 <a id="ayushkumar82274-487116"></a>
 <a href="https://x.com/AYUSHKUMAR82274/status/2131506682895487116"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506357757157376/img/fKKRwnhDiyRnW2fr.jpg" width="240" alt="机械到电气的 CAD 交接"></a><br>
@@ -19,6 +37,8 @@
 <a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a>
 <br><a href="https://x.com/AYUSHKUMAR82274/status/2131506682895487116">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rakshit-yadav19-101053"></a>
 <a href="https://x.com/rakshit_yadav19/status/2131495731857101053"><img src="https://pbs.twimg.com/amplify_video_thumb/2131495659228557312/img/v_sJteqo9hZvxYVt.jpg" width="240" alt="一段没有说明的 60 秒视频"></a><br>
@@ -37,8 +57,6 @@
 <a href="https://x.com/wes_walke">@wes_walke</a>
 <br><a href="https://x.com/wes_walke/status/2131494198415151387">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="defimeron-391347"></a>
 <a href="https://x.com/defimeron/status/2131890252306391347"><img src="https://pbs.twimg.com/amplify_video_thumb/2131890146731585536/img/860pQoU4JyQbDI7y.jpg" width="240" alt="用 Seedance 2.5 把灰色地面变成湖"></a><br>
@@ -48,6 +66,8 @@
 <a href="https://x.com/defimeron">@defimeron</a>
 <br><a href="https://x.com/defimeron/status/2131890252306391347">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="foxnet2000-880858"></a>
 <a href="https://x.com/foxnet2000/status/2131613138105880858"><img src="https://pbs.twimg.com/amplify_video_thumb/2131613118514257920/img/bB8Iz4jkVEySxW6t.jpg" width="240" alt="手绘过程的延时摄影"></a><br>
@@ -67,8 +87,6 @@
 <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a>
 <br><a href="https://x.com/pradeepXkapoor/status/2132843474068312165">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="buildwahab-195017"></a>
 <a href="https://x.com/Buildwahab/status/2133571742325195017"><img src="https://pbs.twimg.com/amplify_video_thumb/2133571661064708096/img/_GZfuiLwZk6NKlU1.jpg" width="240" alt="浏览器里会动的日式水墨画"></a><br>
@@ -78,6 +96,8 @@
 <a href="https://x.com/Buildwahab">@Buildwahab</a>
 <br><a href="https://x.com/Buildwahab/status/2133571742325195017">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="10xrecords-135695"></a>
 <a href="https://x.com/10xrecords/status/2134321413532135695"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134320540768702464/pu/img/WHdX1xmILJ9J9yN6.jpg" width="240" alt="Slow Signal：循环的 3DCG 音乐视频"></a><br>
@@ -96,8 +116,6 @@ Slow Signal 是作者说用 GPT-6.3 Astra 和 C++ 做的循环 3DCG 音乐视频
 <a href="https://x.com/swayzmode">@swayzmode</a>
 <br><a href="https://x.com/swayzmode/status/2134644580243161089">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lieflat_3-360370"></a>
 <a href="https://x.com/lieflat_3/status/2135018538226360370"><img src="https://pbs.twimg.com/amplify_video_thumb/2135018393053102080/img/8w-ckVBS8Lcyvykw.jpg" width="240" alt="被“复活”的金丝熊"></a><br>
@@ -107,6 +125,8 @@ Slow Signal 是作者说用 GPT-6.3 Astra 和 C++ 做的循环 3DCG 音乐视频
 <a href="https://x.com/lieflat_3">@lieflat_3</a>
 <br><a href="https://x.com/lieflat_3/status/2135018538226360370">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="noda-tech-193760"></a>
 <a href="https://x.com/Noda_Tech/status/2131508799643193760"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508555555745793/img/0HJYIMVkq7wmYIs5.jpg" width="240" alt="一段没有说明的 10 秒测试"></a><br>
@@ -125,8 +145,6 @@ Slow Signal 是作者说用 GPT-6.3 Astra 和 C++ 做的循环 3DCG 音乐视频
 <a href="https://x.com/orbitcat12">@orbitcat12</a>
 <br><a href="https://x.com/orbitcat12/status/2131473249104248907">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rufuszone-643107"></a>
 <a href="https://x.com/Rufuszone/status/2131537833487643107"><img src="https://pbs.twimg.com/amplify_video_thumb/2131537729569628160/img/cHkpA9aDUEJRrbo1.jpg" width="240" alt="有限元分析测试"></a><br>
@@ -136,6 +154,8 @@ Slow Signal 是作者说用 GPT-6.3 Astra 和 C++ 做的循环 3DCG 音乐视频
 <a href="https://x.com/Rufuszone">@Rufuszone</a>
 <br><a href="https://x.com/Rufuszone/status/2131537833487643107">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="web3kyami-434322"></a>
 <a href="https://x.com/Web3Kyami/status/2131500320014434322"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500190381019136/img/Im-4UHhrEIJHjjuE.jpg" width="240" alt="转发的早期 Astra 用法短片"></a><br>
@@ -154,8 +174,6 @@ Slow Signal 是作者说用 GPT-6.3 Astra 和 C++ 做的循环 3DCG 音乐视频
 <a href="https://x.com/dabusst">@dabusst</a>
 <br><a href="https://x.com/dabusst/status/2131596475188609338">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lixf888-953614"></a>
 <a href="https://x.com/lixf888/status/2131727568734953614"><img src="https://pbs.twimg.com/amplify_video_thumb/2131727535910346752/img/MYkjYjixle4JPMDS.jpg" width="240" alt="动起来的骑车鹈鹕测试"></a><br>
@@ -166,6 +184,8 @@ Slow Signal 是作者说用 GPT-6.3 Astra 和 C++ 做的循环 3DCG 音乐视频
 <br><a href="https://x.com/lixf888/status/2131727568734953614">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Generate an SVG of a pelican riding a bicycle</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="techikansh-613284"></a>
 <a href="https://x.com/techikansh/status/2131558259089613284"><img src="https://pbs.twimg.com/amplify_video_thumb/2131558085206441984/img/kinOB-zXgS1KIcFj.jpg" width="240" alt="一段没有说明的 48 秒视频"></a><br>
@@ -184,8 +204,6 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/masamunecode">@masamunecode</a>
 <br><a href="https://x.com/masamunecode/status/2133361277972230436">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="_carletex_-440417"></a>
 <a href="https://x.com/_carletex_/status/2134033079186440417"><img src="https://pbs.twimg.com/media/HZ2bD9kWAAIN5qY.jpg" width="240" alt="和孩子一起编的绘本"></a><br>
@@ -195,6 +213,8 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/_carletex_">@_carletex_</a>
 <br><a href="https://x.com/_carletex_/status/2134033079186440417">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="allin1828-299469"></a>
 <a href="https://x.com/Allin1828/status/2133899851377299469"><img src="https://pbs.twimg.com/amplify_video_thumb/2133898817607176192/img/FdSufP1gIFHj-7-w.jpg" width="240" alt="HTML 绘制的麒麟"></a><br>
@@ -213,8 +233,6 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/StarkHODL">@StarkHODL</a>
 <br><a href="https://x.com/StarkHODL/status/2134373509333930201">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ssss_cryptoman-887771"></a>
 <a href="https://x.com/SSSS_CRYPTOMAN/status/2134447439163887771"><img src="https://pbs.twimg.com/amplify_video_thumb/2134432424042147840/img/GMzia9C4cRp_WZ1L.jpg" width="240" alt="用 Astra 和 Anime Studio 做的动画弹唱"></a><br>
@@ -224,6 +242,8 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <a href="https://x.com/SSSS_CRYPTOMAN">@SSSS_CRYPTOMAN</a>
 <br><a href="https://x.com/SSSS_CRYPTOMAN/status/2134447439163887771">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="starkhodl-545143"></a>
 <a href="https://x.com/StarkHODL/status/2134645649123545143"><img src="https://pbs.twimg.com/amplify_video_thumb/2134645612935258112/img/NUXyL4tuUXVmwqrx.jpg" width="240" alt="Ice Road Trucker：在冻湖上拉货"></a><br>
@@ -241,6 +261,15 @@ GPT-6.3 Astra 用代码做的气球蝎子：4 个气球、54 次扭转，每个�
 <sub>A song written, composed, arranged, and mixed in Logic Pro by GPT-6.3 Astra using live voice direction via Skydive.</sub><br>
 <a href="https://x.com/nihonyanagi_ryo">@nihonyanagi_ryo</a>
 <br><a href="https://x.com/nihonyanagi_ryo/status/2135659400929173814">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="nebulucia-744727"></a>
+<a href="https://x.com/nebulucia/status/2136473450860744727"><img src="https://pbs.twimg.com/amplify_video_thumb/2136471132559777792/img/TNnAt-5eIb_EV2Du.jpg" width="240" alt="带流体和配乐的纯代码动画"></a><br>
+<b><a href="https://x.com/nebulucia/status/2136473450860744727">带流体和配乐的纯代码动画</a></b><br>
+作者做的纯代码作品，包含程序动画、流体模拟和原创合成音乐。<br>
+<sub>A code-only piece with procedural animation, a fluid simulation, and original synthesized music.</sub><br>
+<a href="https://x.com/nebulucia">@nebulucia</a>
+<br><a href="https://x.com/nebulucia/status/2136473450860744727">原帖</a> · 2026-12-25
 </td>
 </tr>
 <tr>
@@ -1140,35 +1169,6 @@ Planetary Lander 里可以降落的几颗卫星画面。作者说这个应用用
 <sub>PeepShow, built with GPT-6.3 Astra, takes a clip, estimates where someone is looking, and exports an overlay. The author says the footage stays in the browser, and the tool is fre…</sub><br>
 <a href="https://x.com/madeby_rnj">@madeby_rnj</a>
 <br><a href="https://x.com/madeby_rnj/status/2134391054845833701">原帖</a> · <a href="https://peepshow.vercel.app/">演示</a> · 2026-12-19
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="salvimitanshu-353553"></a>
-<a href="https://x.com/SalviMitanshu/status/2134401436549353553"><img src="https://pbs.twimg.com/amplify_video_thumb/2134401261034500096/img/RH-Ibgp-Ov-X5ySZ.jpg" width="240" alt="经 After Effects 做成的 Valorant 剪辑"></a><br>
-<b><a href="https://x.com/SalviMitanshu/status/2134401436549353553">经 After Effects 做成的 Valorant 剪辑</a></b><br>
-作者说 GPT 6.3 Astra 通过开源 MCP 在 After Effects 里做成的 Valorant 剪辑。作者说训练这种剪辑口味大约 20 分钟，出片大约 5 分钟。<br>
-<sub>A Valorant edit the author says GPT 6.3 Astra made in After Effects through an open-source MCP. They say training the edit style took about 20 minutes and the edit itself about 5…</sub><br>
-<a href="https://x.com/SalviMitanshu">@SalviMitanshu</a>
-<br><a href="https://x.com/SalviMitanshu/status/2134401436549353553">原帖</a> · 2026-12-19
-</td>
-<td width="33%" valign="top">
-<a id="xxekyu-953959"></a>
-<a href="https://x.com/xxekyu/status/2134278299685953959"><img src="https://pbs.twimg.com/amplify_video_thumb/2134278211911794688/img/C7osdt4rBJb0VWeV.jpg" width="240" alt="Wish Tree：雪村漫游"></a><br>
-<b><a href="https://x.com/xxekyu/status/2134278299685953959">Wish Tree：雪村漫游</a></b><br>
-用 GPT-6.3 Astra 做的雪村 39 秒漫游。来的人去景福宫，选一个挂饰，给别人留一句愿望；作者说第 50 个愿望会点亮星星。<br>
-<sub>A 39-second walkthrough of a snowy village built with GPT-6.3 Astra. Visitors go to Gyeongbokgung Palace, pick an ornament and leave a wish; the author says the 50th wish lights t…</sub><br>
-<a href="https://x.com/xxekyu">@xxekyu</a>
-<br><a href="https://x.com/xxekyu/status/2134278299685953959">原帖</a> · <a href="https://kyuob.com/wish-tree/">演示</a> · 2026-12-19
-</td>
-<td width="33%" valign="top">
-<a id="anicca_app-994220"></a>
-<a href="https://x.com/anicca_app/status/2134676521339994220"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134676323058556928/pu/img/d3QpK5eBWRZj8RuR.jpg" width="240" alt="Anicca：抓住又放开的鸟"></a><br>
-<b><a href="https://x.com/anicca_app/status/2134676521339994220">Anicca：抓住又放开的鸟</a></b><br>
-用 GPT-6.3 Astra 做的 Anicca · The World You Cannot Keep。作者说按住可以把小鸟拉近，放开后看河水改变。<br>
-<sub>Anicca · The World You Cannot Keep, made with GPT-6.3 Astra. The author says you hold to draw a little bird close, and let go to watch the river change.</sub><br>
-<a href="https://x.com/anicca_app">@anicca_app</a>
-<br><a href="https://x.com/anicca_app/status/2134676521339994220">原帖</a> · 2026-12-20
 </td>
 </tr>
 </table>

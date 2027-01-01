@@ -4,7 +4,7 @@
 
 Entries that include a public prompt. They also stay in their topic category.
 
-276 works. This page shows 120.
+281 works. This page shows 120.
 
 [Previous](prompts.md) · 2 / 3 · [Next](prompts-3.md) · [简体中文](prompts-2.zh-CN.md)
 

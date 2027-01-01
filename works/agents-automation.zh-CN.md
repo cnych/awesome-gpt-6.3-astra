@@ -4,7 +4,7 @@
 
 智能体和自动化流程。
 
-共 128 条。本页 120 条。
+共 130 条。本页 120 条。
 
 1 / 2 · [下一页](agents-automation-2.zh-CN.md) · [English](agents-automation.md)
 
@@ -912,6 +912,15 @@ Soundings 是用 1,361 张照片建成的阿波罗 11 号博物馆，加入了�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="Xman01_-624057"></a>
+<a href="https://x.com/Xman01_/status/2136423141580624057"><img src="https://pbs.twimg.com/amplify_video_thumb/2136421974469484544/img/qGc-_1nRYds-so7f.jpg" width="240" alt="总要付款确认的智能体"></a><br>
+<b><a href="https://x.com/Xman01_/status/2136423141580624057">总要付款确认的智能体</a></b><br>
+作者做的演示，内容是正要行动时，智能体不断跳出付款确认。<br>
+<sub>A comic demo of an AI agent that interrupts a move by asking for payment approvals.</sub><br>
+<a href="https://x.com/Xman01_">@Xman01_</a>
+<br><a href="https://x.com/Xman01_/status/2136423141580624057">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="rua_hud-917369"></a>
 <a href="https://x.com/rua_hud/status/2135905184890917369"><img src="https://pbs.twimg.com/amplify_video_thumb/2135905143467954176/img/9OnT7lH6lb28aQCp.jpg" width="240" alt="前沿智能体弹钢琴评测"></a><br>
 <b><a href="https://x.com/rua_hud/status/2135905184890917369">前沿智能体弹钢琴评测</a></b><br>
@@ -929,6 +938,8 @@ Soundings 是用 1,361 张照片建成的阿波罗 11 号博物馆，加入了�
 <a href="https://x.com/recastaixyz">@recastaixyz</a>
 <br><a href="https://x.com/recastaixyz/status/2131734387226038409">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="p-rabtsevich-305092"></a>
 <a href="https://x.com/p_rabtsevich/status/2131502822831305092"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488666606268416/img/p9lXHAZnXyvmvyZF.jpg" width="240" alt="在 Codex 里对比两段游戏录像"></a><br>
@@ -938,8 +949,6 @@ Soundings 是用 1,361 张照片建成的阿波罗 11 号博物馆，加入了�
 <a href="https://x.com/p_rabtsevich">@p_rabtsevich</a>
 <br><a href="https://x.com/p_rabtsevich/status/2131502822831305092">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="shuut-ai-197785"></a>
 <a href="https://x.com/shuut_ai/status/2131652356962197785"><img src="https://pbs.twimg.com/amplify_video_thumb/2131651302300237824/img/UOjLdTv6xyCqU0Ka.jpg" width="240" alt="把 12 段 shuut 片段剪成 36 秒短片"></a><br>
@@ -958,6 +967,8 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/kmushegi">@kmushegi</a>
 <br><a href="https://x.com/kmushegi/status/2131472645778784422">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="irinatoxi-060301"></a>
 <a href="https://x.com/irinatoxi/status/2132050622929060301"><img src="https://pbs.twimg.com/amplify_video_thumb/2132048315906756609/img/d9hbKvtmWzYoGNZ1.jpg" width="240" alt="三个 Astra 智能体推演事件发生前的经过"></a><br>
@@ -967,8 +978,6 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/irinatoxi">@irinatoxi</a>
 <br><a href="https://x.com/irinatoxi/status/2132050622929060301">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="madhav-goyal-098783"></a>
 <a href="https://x.com/Madhav_goyal_/status/2131958446065098783"><img src="https://pbs.twimg.com/amplify_video_thumb/2131958431225630720/img/OeSTCVLG2hNcAfSP.jpg" width="240" alt="Astra 完成 LIBERO-Long 十项中的九项"></a><br>
@@ -987,6 +996,8 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/infernoxbt">@infernoxbt</a>
 <br><a href="https://x.com/infernoxbt/status/2132019686409933203">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="intimacylabx-812371"></a>
 <a href="https://x.com/IntimacyLabX/status/2131766119123812371"><img src="https://pbs.twimg.com/amplify_video_thumb/2131765881214803970/img/EOAy59Y1cgTZsXBh.jpg" width="240" alt="六个 Astra 并行做出 27 秒动画"></a><br>
@@ -996,8 +1007,6 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/IntimacyLabX">@IntimacyLabX</a>
 <br><a href="https://x.com/IntimacyLabX/status/2131766119123812371">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mikefutia-812633"></a>
 <a href="https://x.com/mikefutia/status/2131548458892812633"><img src="https://pbs.twimg.com/amplify_video_thumb/2131547577065652224/img/bTLTMfclxauKEG8_.jpg" width="240" alt="用 ScaleBot MCP 查竞品 Meta 广告"></a><br>
@@ -1016,6 +1025,8 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/bamitav">@bamitav</a>
 <br><a href="https://x.com/bamitav/status/2131914076498624741">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="celinemadethis-845015"></a>
 <a href="https://x.com/celinemadethis/status/2134358437886845015"><img src="https://pbs.twimg.com/amplify_video_thumb/2134358338280570880/img/LULzRmyHJEZKLzTG.jpg" width="240" alt="戴在 Galaxy Watch 上的名片"></a><br>
@@ -1025,8 +1036,6 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/celinemadethis">@celinemadethis</a>
 <br><a href="https://x.com/celinemadethis/status/2134358437886845015">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="huagechen-198805"></a>
 <a href="https://x.com/huagechen/status/2132055910596198805"><img src="https://pbs.twimg.com/amplify_video_thumb/2131607858836021248/img/SAOxLp-jksItvUsZ.jpg" width="240" alt="可运行 13 条线路的东京地铁模拟器"></a><br>
@@ -1046,6 +1055,8 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <br><a href="https://x.com/mika_systems/status/2131505029903515655">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>you're the boss of a 4-model team. read my one-page idea and build it as an iOS app with Expo.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tlakomy-925922"></a>
 <a href="https://x.com/tlakomy/status/2131544982393925922"><img src="https://pbs.twimg.com/amplify_video_thumb/2131544923526586368/img/z0zZR5x3bONNMhYo.jpg" width="240" alt="Runway MCP 实验"></a><br>
@@ -1055,8 +1066,6 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/tlakomy">@tlakomy</a>
 <br><a href="https://x.com/tlakomy/status/2131544982393925922">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="virginia01x-828193"></a>
 <a href="https://x.com/Virginia01x/status/2134690948579828193"><img src="https://pbs.twimg.com/amplify_video_thumb/2134689908648230913/img/DqxrA8ueR4wvuZjH.jpg" width="240" alt="一块屏幕上的六个交易智能体"></a><br>
@@ -1075,6 +1084,8 @@ Box 让模型读取存放在 Box 里的交易资料室，以账簿和发票为�
 <a href="https://x.com/Box">@Box</a>
 <br><a href="https://x.com/Box/status/2131518144586133772">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="imikerussell-551483"></a>
 <a href="https://x.com/imikerussell/status/2131510278424551483"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510101483585536/img/8mUMXdKvOYMbJbpn.jpg" width="240" alt="自写 3D 渲染器做出的 90 秒影片"></a><br>
@@ -1084,8 +1095,6 @@ Box 让模型读取存放在 Box 里的交易资料室，以账簿和发票为�
 <a href="https://x.com/imikerussell">@imikerussell</a>
 <br><a href="https://x.com/imikerussell/status/2131510278424551483">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hanumatori-686230"></a>
 <a href="https://x.com/hanumatori/status/2135761899488686230"><img src="https://pbs.twimg.com/amplify_video_thumb/2135761332980920320/img/DA6jvpQasAfasHeO.jpg" width="240" alt="Simi 读书助手动效演示"></a><br>
@@ -1104,6 +1113,17 @@ Box 让模型读取存放在 Box 里的交易资料室，以账簿和发票为�
 <a href="https://x.com/younus_azz">@younus_azz</a>
 <br><a href="https://x.com/younus_azz/status/2135563886778823037">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="orange_boy-431252"></a>
+<a href="https://x.com/orange_boy/status/2136344961314431252"><img src="https://pbs.twimg.com/amplify_video_thumb/2136342215471329280/img/uVoR-oJNrVCXkpdC.jpg" width="240" alt="给小机器人装上代理大脑"></a><br>
+<b><a href="https://x.com/orange_boy/status/2136344961314431252">给小机器人装上代理大脑</a></b><br>
+作者把带代理的控制板装到小型移动平台上，让这台小机器人能动起来。<br>
+<sub>A hardware build that puts an agent on a small mobility robot, after the author wired the boards together.</sub><br>
+<a href="https://x.com/orange_boy">@orange_boy</a>
+<br><a href="https://x.com/orange_boy/status/2136344961314431252">原帖</a> · 2026-12-25
+</td>
 <td width="33%" valign="top">
 <a id="valleyredcrypto-424666"></a>
 <a href="https://x.com/ValleyRedcrypto/status/2135065588376424666"><img src="https://pbs.twimg.com/amplify_video_thumb/2135065301649657856/img/KLw3uFYaLJ5qEakS.jpg" width="240" alt="Astra 与 Grok Bot 的自动交易系统"></a><br>
@@ -1113,8 +1133,6 @@ Box 让模型读取存放在 Box 里的交易资料室，以账簿和发票为�
 <a href="https://x.com/ValleyRedcrypto">@ValleyRedcrypto</a>
 <br><a href="https://x.com/ValleyRedcrypto/status/2135065588376424666">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="m1lo_exe-902230"></a>
 <a href="https://x.com/m1lo_exe/status/2136095816183902230"><img src="https://pbs.twimg.com/amplify_video_thumb/2136095709627584513/img/5RHMUDORxcpUN9HH.jpg" width="240" alt="两个智能体重头复刻新款 S 级"></a><br>
@@ -1124,6 +1142,8 @@ Opus 5.6 和 Astra 6.3 从零复刻新款奔驰 S 级：Astra 检查线条、缝
 <a href="https://x.com/m1lo_exe">@m1lo_exe</a>
 <br><a href="https://x.com/m1lo_exe/status/2136095816183902230">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="diptohq-858493"></a>
 <a href="https://x.com/diptohq/status/2133241571004858493"><img src="https://pbs.twimg.com/amplify_video_thumb/2133241300996493312/img/el7ls3Pz7DMQQgcI.jpg" width="240" alt="Mirage：在房间里和 Codex 对话"></a><br>
@@ -1142,8 +1162,6 @@ Opus 5.6 和 Astra 6.3 从零复刻新款奔驰 S 级：Astra 检查线条、缝
 <a href="https://x.com/BrandonWie">@BrandonWie</a>
 <br><a href="https://x.com/BrandonWie/status/2134423433501122853">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xai42exe-406571"></a>
 <a href="https://x.com/0xAI42exe/status/2135437714388406571"><img src="https://pbs.twimg.com/amplify_video_thumb/2135196370210336770/img/gOpyQRbdVWxWBqAy.jpg" width="240" alt="手机 NPU 上的离线编程引擎"></a><br>
@@ -1152,24 +1170,6 @@ GPT-6.3 Astra 编写的纯 C 推理引擎，运行在手机 Hexagon NPU 上，�
 <sub>A custom inference engine in pure C for a phone's Hexagon NPU, coded by GPT-6.3 Astra, used to run a local model offline on a flight.</sub><br>
 <a href="https://x.com/0xAI42exe">@0xAI42exe</a>
 <br><a href="https://x.com/0xAI42exe/status/2135437714388406571">原帖</a> · 2026-12-23
-</td>
-<td width="33%" valign="top">
-<a id="montanehuang-877058"></a>
-<a href="https://x.com/montanehuang/status/2135754647893877058"><img src="https://pbs.twimg.com/media/HaO5INYboAAft8w.jpg" width="240" alt="用 Codex GPT-6.3 Astra 蒸馏打造的个人数字分身"></a><br>
-<b><a href="https://x.com/montanehuang/status/2135754647893877058">用 Codex GPT-6.3 Astra 蒸馏打造的个人数字分身</a></b><br>
-用 Codex 中的 GPT-6.3 Astra 将自身思维与习惯蒸馏为一个持续成长的数字生命实验。<br>
-<sub>An experiment distilling the author's persona into an evolving digital twin using Codex with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/montanehuang">@montanehuang</a>
-<br><a href="https://x.com/montanehuang/status/2135754647893877058">原帖</a> · 2026-12-23
-</td>
-<td width="33%" valign="top">
-<a id="cd_10001-125953"></a>
-<a href="https://x.com/Cd_10001/status/2134336458832125953"><img src="https://pbs.twimg.com/amplify_video_thumb/2134334698348564481/img/EUkHy7ypZjiKmLT6.jpg" width="240" alt="Lie Studio：从代码到音乐的工作站"></a><br>
-<b><a href="https://x.com/Cd_10001/status/2134336458832125953">Lie Studio：从代码到音乐的工作站</a></b><br>
-Lie Studio 是开源工作站：智能体听参考音频，写出能编译成多轨 MIDI 和效果器的乐谱。作者列出按小节修改、8 槽效果链、A/B 对比，以及导出 MIDI、WAV、PDF 和 MusicXML。<br>
-<sub>Lie Studio is an open-source workstation where an agent listens to reference audio and writes a score that compiles to multitrack MIDI and studio effects. The author lists bar-lev…</sub><br>
-<a href="https://x.com/Cd_10001">@Cd_10001</a>
-<br><a href="https://x.com/Cd_10001/status/2134336458832125953">原帖</a> · <a href="https://lie-landingpage.vercel.app">演示</a> · 2026-12-19
 </td>
 </tr>
 </table>

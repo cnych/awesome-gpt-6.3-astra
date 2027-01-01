@@ -4,7 +4,7 @@
 
 三维场景、WebGL 和空间作品。
 
-共 967 条。本页 120 条。
+共 1018 条。本页 120 条。
 
 1 / 9 · [下一页](3d-webgl-2.zh-CN.md) · [English](3d-webgl.md)
 
@@ -1108,6 +1108,17 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <br><a href="https://x.com/thegreatest_sv/status/2132093428347404408">原帖</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="takuyajodai-477563"></a>
+<a href="https://x.com/takuyajodai/status/2136417420533477563"><img src="https://pbs.twimg.com/amplify_video_thumb/2136298528070934528/img/QXjY3qP3n-LG6x4A.jpg" width="240" alt="不打开 Blender 做出的章鱼场景"></a><br>
+<b><a href="https://x.com/takuyajodai/status/2136417420533477563">不打开 Blender 做出的章鱼场景</a></b><br>
+作者按先前公开实验的同样约束，不打开 Blender 窗口，从零做出一段章鱼场景。<br>
+<sub>An octopus scene the author built from scratch under the same no-Blender-window constraint as an earlier public experiment.</sub><br>
+<a href="https://x.com/takuyajodai">@takuyajodai</a>
+<br><a href="https://x.com/takuyajodai/status/2136417420533477563">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="dimillian-516190"></a>
 <a href="https://x.com/Dimillian/status/2133449711801516190"><img src="https://pbs.twimg.com/amplify_video_thumb/2133446331377037312/img/cSpDdeKhqiDoLn6j.jpg" width="240" alt="Afterlight 商场场景"></a><br>
 <b><a href="https://x.com/Dimillian/status/2133449711801516190">Afterlight 商场场景</a></b><br>
@@ -1116,8 +1127,6 @@ Afterlight 中经过细化的商场场景，用 GPT-6.3 Astra 在作者自研的
 <a href="https://x.com/Dimillian">@Dimillian</a>
 <br><a href="https://x.com/Dimillian/status/2133449711801516190">原帖</a> · <a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=deluge">演示</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="dev1yer-802203"></a>
 <a href="https://x.com/dev1yer/status/2132692041993802203"><img src="https://pbs.twimg.com/media/HZjWlBWWoAABGhn.jpg" width="240" alt="伯纳姆设想中的「太平洋巴黎」旧金山"></a><br>
@@ -1136,6 +1145,8 @@ Afterlight 中经过细化的商场场景，用 GPT-6.3 Astra 在作者自研的
 <a href="https://x.com/Av1theking">@Av1theking</a>
 <br><a href="https://x.com/Av1theking/status/2134673033638068566">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="martin-casado-778818"></a>
 <a href="https://x.com/martin_casado/status/2131870214698778818"><img src="https://pbs.twimg.com/amplify_video_thumb/2131868034231160832/img/g-mEA1EhoEr4NaOj.jpg" width="240" alt="用 Three.js 复原《萤火虫》的宁静号"></a><br>
@@ -1146,8 +1157,6 @@ Afterlight 中经过细化的商场场景，用 GPT-6.3 Astra 在作者自研的
 <br><a href="https://x.com/martin_casado/status/2131870214698778818">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Just using public search reconstruct Serenity from Firefly</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="krishnerkar-382888"></a>
 <a href="https://x.com/krishnerkar/status/2132613289121382888"><img src="https://pbs.twimg.com/amplify_video_thumb/2132612996367306753/img/rLlsFh4ECqURWKzB.jpg" width="240" alt="重建《寻梦环游记》的亡灵之地"></a><br>
@@ -1165,15 +1174,6 @@ Afterlight 中经过细化的商场场景，用 GPT-6.3 Astra 在作者自研的
 <sub>A 12-second Blender shot in Fast mode; the author says it took about 30 minutes and used 8% of the weekly credits.</sub><br>
 <a href="https://x.com/aigeboku">@aigeboku</a>
 <br><a href="https://x.com/aigeboku/status/2131544224730611876">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="veniceai-384133"></a>
-<a href="https://x.com/VeniceAI/status/2131504339529384133"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504318645964800/img/inwwNc1wSGnUQjAp.jpg" width="240" alt="在 Venice 上一句话生成的 3D 场景"></a><br>
-<b><a href="https://x.com/VeniceAI/status/2131504339529384133">在 Venice 上一句话生成的 3D 场景</a></b><br>
-一段 24 秒的 3D 场景，在刚接入 Astra 的 Venice 上制作；该账号说一条提示词、6 分钟。<br>
-<sub>A 24-second 3D scene made on Venice, which just added Astra; the account says one prompt and 6 minutes.</sub><br>
-<a href="https://x.com/VeniceAI">@VeniceAI</a>
-<br><a href="https://x.com/VeniceAI/status/2131504339529384133">原帖</a> · 2026-12-11
 </td>
 </tr>
 </table>

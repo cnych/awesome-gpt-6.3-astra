@@ -4,7 +4,7 @@
 
 用这个模型讲清楚一件事：讲解、模拟、课程。
 
-共 171 条。本页 120 条。
+共 193 条。本页 120 条。
 
 1 / 2 · [下一页](use-cases-2.zh-CN.md) · [English](use-cases.md)
 
@@ -516,6 +516,15 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <br><a href="https://x.com/Ru_Gu_7/status/2135869277173616735">原帖</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
+<a id="thegreatest_sv-559861"></a>
+<a href="https://x.com/thegreatest_sv/status/2136475511576559861"><img src="https://pbs.twimg.com/amplify_video_thumb/2136475152586067968/img/Cfgb6n11zfd0qXpo.jpg" width="240" alt="去掉皮肤后的掰手腕模拟"></a><br>
+<b><a href="https://x.com/thegreatest_sv/status/2136475511576559861">去掉皮肤后的掰手腕模拟</a></b><br>
+作者做的掰手腕模拟，去掉皮肤后展示肌肉活动和不同握力下的对抗。<br>
+<sub>A short simulation of an arm-wrestling match with the skin removed, showing muscles and changing grip force.</sub><br>
+<a href="https://x.com/thegreatest_sv">@thegreatest_sv</a>
+<br><a href="https://x.com/thegreatest_sv/status/2136475511576559861">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="polpotgaming4-034016"></a>
 <a href="https://x.com/Polpotgaming4/status/2132061629538034016"><img src="https://pbs.twimg.com/amplify_video_thumb/2132061596910583808/img/MsbtnO7sKzzngdAD.jpg" width="240" alt="一次生成的 Kurzgesagt 风格视频"></a><br>
 <b><a href="https://x.com/Polpotgaming4/status/2132061629538034016">一次生成的 Kurzgesagt 风格视频</a></b><br>
@@ -524,6 +533,8 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/Polpotgaming4">@Polpotgaming4</a>
 <br><a href="https://x.com/Polpotgaming4/status/2132061629538034016">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="MontieCrypto-436594"></a>
 <a href="https://x.com/MontieCrypto/status/2136063456046436594"><img src="https://pbs.twimg.com/amplify_video_thumb/2136063403361779713/img/v0N-RrpszrQckegz.jpg" width="240" alt="熔岩弹珠台球体追踪模拟"></a><br>
@@ -533,8 +544,6 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/MontieCrypto">@MontieCrypto</a>
 <br><a href="https://x.com/MontieCrypto/status/2136063456046436594">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="christianreber-886382"></a>
 <a href="https://x.com/christianreber/status/2132084080346886382"><img src="https://pbs.twimg.com/amplify_video_thumb/2132083687197933568/img/afzvwPFTqVJWxdsY.jpg" width="240" alt="和 9 岁、11 岁孩子一起写代码"></a><br>
@@ -553,6 +562,8 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/AI__Brain">@AI__Brain</a>
 <br><a href="https://x.com/AI__Brain/status/2136112040213196915">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lanzhiai-277103"></a>
 <a href="https://x.com/LanzhiAI/status/2132019442691277103"><img src="https://pbs.twimg.com/amplify_video_thumb/2132018169074032640/img/sWybh53v6hcB_Rjy.jpg" width="240" alt="全自动的中英双语儿童互动绘本"></a><br>
@@ -562,8 +573,6 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/LanzhiAI">@LanzhiAI</a>
 <br><a href="https://x.com/LanzhiAI/status/2132019442691277103">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="shaunralston-777513"></a>
 <a href="https://x.com/shaunralston/status/2131856442512777513"><img src="https://pbs.twimg.com/amplify_video_thumb/2131856391413649408/img/GinIfLgdzHmalWkA.jpg" width="240" alt="Pentatonix《Hallelujah》互动拆解"></a><br>
@@ -582,6 +591,8 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/Maggie_BTCcc">@Maggie_BTCcc</a>
 <br><a href="https://x.com/Maggie_BTCcc/status/2135018948966170859">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yanixx_og-085452"></a>
 <a href="https://x.com/yanixx_og/status/2136070264983085452"><img src="https://pbs.twimg.com/amplify_video_thumb/2136069964637380608/img/yHZoau9gJpHu2g__.jpg" width="240" alt="全球圣诞灯一夜耗电的样子"></a><br>
@@ -591,8 +602,6 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/yanixx_og">@yanixx_og</a>
 <br><a href="https://x.com/yanixx_og/status/2136070264983085452">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xCristal-047280"></a>
 <a href="https://x.com/0xCristal/status/2135858963040047280"><img src="https://pbs.twimg.com/amplify_video_thumb/2135858763420614657/img/SBnlTI3DMFmCIHlT.jpg" width="240" alt="从笔迹书写声还原文字"></a><br>
@@ -602,6 +611,17 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/0xCristal">@0xCristal</a>
 <br><a href="https://x.com/0xCristal/status/2135858963040047280">原帖</a> · 2026-12-24
 </td>
+<td width="33%" valign="top">
+<a id="nicekate8888-906274"></a>
+<a href="https://x.com/nicekate8888/status/2136427982285906274"><img src="https://pbs.twimg.com/media/HaYd6tXbEAAxyx6.jpg" width="240" alt="从金农书画里整理出的字体"></a><br>
+<b><a href="https://x.com/nicekate8888/status/2136427982285906274">从金农书画里整理出的字体</a></b><br>
+作者做的一套字体，依据金农的书画提取字形、拆解笔画并补写缺字。<br>
+<sub>A typeface the author named after the calligrapher Jin Nong, built by collecting his writing, extracting shapes, and filling missing characters.</sub><br>
+<a href="https://x.com/nicekate8888">@nicekate8888</a>
+<br><a href="https://x.com/nicekate8888/status/2136427982285906274">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="drnassiriafshar-063031"></a>
 <a href="https://x.com/DrNassiriAfshar/status/2131913666778063031"><img src="https://pbs.twimg.com/amplify_video_thumb/2131913654199373824/img/2QtIfnzoV5-WH9Ez.jpg" width="240" alt="纯代码做的医学动画"></a><br>
@@ -620,8 +640,6 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/RileyRalmuto">@RileyRalmuto</a>
 <br><a href="https://x.com/RileyRalmuto/status/2136177921824055316">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Yumzlef-997497"></a>
 <a href="https://x.com/Yumzlef/status/2136193494397997497"><img src="https://pbs.twimg.com/amplify_video_thumb/2134316537997664256/img/Ow8tKlxTkfAReDJk.jpg" width="240" alt="对照 NIST 结论追踪世贸七号楼"></a><br>
@@ -631,6 +649,8 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/Yumzlef">@Yumzlef</a>
 <br><a href="https://x.com/Yumzlef/status/2136193494397997497">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="justin-hart-935698"></a>
 <a href="https://x.com/justin_hart/status/2131977249846935698"><img src="https://pbs.twimg.com/amplify_video_thumb/2131977117135237120/img/hsg8SAvsdtes3RRk.jpg" width="240" alt="解释一条天文帖子的 9 分钟纪录片"></a><br>
@@ -649,8 +669,6 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/Meta8Mate">@Meta8Mate</a>
 <br><a href="https://x.com/Meta8Mate/status/2131698434189169127">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mcharles55230-823117"></a>
 <a href="https://x.com/MCharles55230/status/2135153999745823117"><img src="https://pbs.twimg.com/amplify_video_thumb/2135153179176419328/img/OzuEg4gfnlII3Oq2.jpg" width="240" alt="超重助推器回收解析"></a><br>
@@ -660,6 +678,8 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/MCharles55230">@MCharles55230</a>
 <br><a href="https://x.com/MCharles55230/status/2135153999745823117">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="KingEhiz7-641215"></a>
 <a href="https://x.com/KingEhiz7/status/2136010384217641215"><img src="https://pbs.twimg.com/amplify_video_thumb/2134157158853844992/img/j-bXm6Iprmj1JCsO.jpg" width="240" alt="Astra Ultra 图像测试"></a><br>
@@ -678,8 +698,6 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/nanchang_x">@nanchang_x</a>
 <br><a href="https://x.com/nanchang_x/status/2131582995178164275">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="varshith_code-783088"></a>
 <a href="https://x.com/Varshith_code/status/2135764561101783088"><img src="https://pbs.twimg.com/media/HaPChKoagAASX49.jpg" width="240" alt="逆向千元三星运动手环固件并用 C# 接入 ChatGPT 客户端"></a><br>
@@ -689,6 +707,8 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/Varshith_code">@Varshith_code</a>
 <br><a href="https://x.com/Varshith_code/status/2135764561101783088">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xr4yz-978020"></a>
 <a href="https://x.com/0xr4yz/status/2136086802519978020"><img src="https://pbs.twimg.com/media/HaTnfP8bsAAyHut.jpg" width="240" alt="把插画做成毛衣图案"></a><br>
@@ -707,8 +727,6 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <a href="https://x.com/StefanMaier">@StefanMaier</a>
 <br><a href="https://x.com/StefanMaier/status/2135807496216576436">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="isolatedpc-217305"></a>
 <a href="https://x.com/isolatedpc/status/2136095842482217305"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136095613234057216/pu/img/M8YaRGmWDl4ZspZT.jpg" width="240" alt="ISOLATED 里的珀斯三十秒"></a><br>
@@ -717,6 +735,17 @@ Covey 的演示，用 GPT-6.3 Astra 把历史课变成学生可以走进去的�
 <sub>A 30-second look at Perth in the game ISOLATED, built with ChatGPT Astra 6.3 and Claude 5.6, as the first playable demo gets closer.</sub><br>
 <a href="https://x.com/isolatedpc">@isolatedpc</a>
 <br><a href="https://x.com/isolatedpc/status/2136095842482217305">原帖</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="SudJourney-837824"></a>
+<a href="https://x.com/SudJourney/status/2136393520843837824"><img src="https://pbs.twimg.com/amplify_video_thumb/2136393484932173824/img/2-VFw4Tdkfuw-4xj.jpg" width="240" alt="用 Ashen 引擎做的短片"></a><br>
+<b><a href="https://x.com/SudJourney/status/2136393520843837824">用 Ashen 引擎做的短片</a></b><br>
+作者称这段短片用 Astra 6.3 和 Ashen 引擎做成，但没有说明画面内容。<br>
+<sub>A clip the author says was created with Astra 6.3 and an engine called Ashen, without describing the subject.</sub><br>
+<a href="https://x.com/SudJourney">@SudJourney</a>
+<br><a href="https://x.com/SudJourney/status/2136393520843837824">原帖</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
 <a id="VeyroAI-068853"></a>
@@ -768,6 +797,15 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="cmdr_chara-003738"></a>
+<a href="https://x.com/cmdr_chara/status/2136216202838003738"><img src="https://pbs.twimg.com/amplify_video_thumb/2136216110076661760/img/u_7n9iojykVN1Wbn.jpg" width="240" alt="Girabrani 项目更新"></a><br>
+<b><a href="https://x.com/cmdr_chara/status/2136216202838003738">Girabrani 项目更新</a></b><br>
+作者的 Girabrani 项目更新，制作时用了不止一个编程模型。<br>
+<sub>An update on the author's Girabrani project, built with more than one coding model.</sub><br>
+<a href="https://x.com/cmdr_chara">@cmdr_chara</a>
+<br><a href="https://x.com/cmdr_chara/status/2136216202838003738">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="abhineetbiju-536963"></a>
 <a href="https://x.com/AbhineetBiju/status/2131507483747536963"><img src="https://pbs.twimg.com/amplify_video_thumb/2131494166647738368/img/fUcIClywt8Oq0Ez3.jpg" width="240" alt="红黑树的电影感讲解片"></a><br>
 <b><a href="https://x.com/AbhineetBiju/status/2131507483747536963">红黑树的电影感讲解片</a></b><br>
@@ -785,6 +823,8 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 <a href="https://x.com/NoraBestAI">@NoraBestAI</a>
 <br><a href="https://x.com/NoraBestAI/status/2131688516191207784">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="SpikeCalls-069531"></a>
 <a href="https://x.com/SpikeCalls/status/2135845504043069531"><img src="https://pbs.twimg.com/amplify_video_thumb/2135845431066165248/img/OPQULXjifcRGy87U.jpg" width="240" alt="马桶水花波塞冬之吻解说"></a><br>
@@ -794,8 +834,6 @@ GPT-6.3 Astra 讲解马桶上溅、俗称波塞冬之吻的现象，并提到极
 <a href="https://x.com/SpikeCalls">@SpikeCalls</a>
 <br><a href="https://x.com/SpikeCalls/status/2135845504043069531">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sattoga-304366"></a>
 <a href="https://x.com/sattoga/status/2135858247458304366"><img src="https://pbs.twimg.com/media/HaQXmS8XcAAxNRK.jpg" width="240" alt="让模型标出报价里的推测"></a><br>
@@ -814,6 +852,8 @@ GPT-6.3 Astra 先比较两份虚构报价，再把自己的判断分成写在报
 <a href="https://x.com/Dansee16">@Dansee16</a>
 <br><a href="https://x.com/Dansee16/status/2136255394527789138">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="geklopyx-173066"></a>
 <a href="https://x.com/geklopyx/status/2136139423209173066"><img src="https://pbs.twimg.com/amplify_video_thumb/2136139206321635328/img/MgOHly9brjc_9l2L.jpg" width="240" alt="刷手机时的颈部扭矩模型"></a><br>
@@ -823,8 +863,6 @@ GPT-6.3 Astra 做的刷手机颈部受力模型，同一头部和手机、六个
 <a href="https://x.com/geklopyx">@geklopyx</a>
 <br><a href="https://x.com/geklopyx/status/2136139423209173066">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="BitSharC-553752"></a>
 <a href="https://x.com/BitSharC/status/2136079443768553752"><img src="https://pbs.twimg.com/media/HaQMkgfbIAAcu9X.jpg" width="240" alt="Arena 网页开发成绩汇总"></a><br>
@@ -843,6 +881,8 @@ GPT-6.3 Astra 做的刷手机颈部受力模型，同一头部和手机、六个
 <a href="https://x.com/CEOAlexColon">@CEOAlexColon</a>
 <br><a href="https://x.com/CEOAlexColon/status/2135999259023757457">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nyx_vesper1-278359"></a>
 <a href="https://x.com/nyx_vesper1/status/2135981894571278359"><img src="https://pbs.twimg.com/amplify_video_thumb/2135981586415824896/img/g482l7jLiHm1wyST.jpg" width="240" alt="弹珠台路径统计与两万次模拟"></a><br>
@@ -852,8 +892,6 @@ GPT-6.3 Astra 做的刷手机颈部受力模型，同一头部和手机、六个
 <a href="https://x.com/nyx_vesper1">@nyx_vesper1</a>
 <br><a href="https://x.com/nyx_vesper1/status/2135981894571278359">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="decoded08-289091"></a>
 <a href="https://x.com/Decoded08/status/2132076811538289091"><img src="https://pbs.twimg.com/amplify_video_thumb/2132076787983081472/img/E9jTpyymMdldFe3N.jpg" width="240" alt="带故障按钮的重试风暴模拟器"></a><br>
@@ -873,6 +911,8 @@ GPT-6.3 Astra 做的刷手机颈部受力模型，同一头部和手机、六个
 <a href="https://x.com/AshwaniK39">@AshwaniK39</a>
 <br><a href="https://x.com/AshwaniK39/status/2135958116982534642">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="Liuhua-122811"></a>
 <a href="https://x.com/Liuhua/status/2136062168584122811"><img src="https://pbs.twimg.com/amplify_video_thumb/2136061671659745280/img/YMKBvlmg_HcNXcgg.jpg" width="240" alt="全力做出的圣诞树"></a><br>
@@ -882,8 +922,6 @@ GPT-6.3 Astra 做的刷手机颈部受力模型，同一头部和手机、六个
 <a href="https://x.com/Liuhua">@Liuhua</a>
 <br><a href="https://x.com/Liuhua/status/2136062168584122811">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="SpikeCalls-011735"></a>
 <a href="https://x.com/SpikeCalls/status/2136041105758011735"><img src="https://pbs.twimg.com/amplify_video_thumb/2136040910479675392/img/Cp3vI62i2_wY-Ly-.jpg" width="240" alt="为何躲不开掉落的手机"></a><br>
@@ -902,6 +940,8 @@ GPT-6.3 Astra 做的刷手机颈部受力模型，同一头部和手机、六个
 <a href="https://x.com/TylerCLaprade">@TylerCLaprade</a>
 <br><a href="https://x.com/TylerCLaprade/status/2135892373217669413">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="SpikeCalls-013683"></a>
 <a href="https://x.com/SpikeCalls/status/2136205551621013683"><img src="https://pbs.twimg.com/amplify_video_thumb/2136205329939542016/img/yzOloCUhV64DK5dJ.jpg" width="240" alt="脚趾撞伤为何迟一秒才疼"></a><br>
@@ -911,8 +951,6 @@ GPT-6.3 Astra 解释脚趾撞伤为何要等一秒才疼：痛觉以每秒一米
 <a href="https://x.com/SpikeCalls">@SpikeCalls</a>
 <br><a href="https://x.com/SpikeCalls/status/2136205551621013683">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="dilemma017-018221"></a>
 <a href="https://x.com/dilemma017/status/2136158457896018221"><img src="https://pbs.twimg.com/media/HaUogYKXgAAVn9b.jpg" width="240" alt="圣诞音乐盒时钟"></a><br>
@@ -922,6 +960,17 @@ GPT-6.3 Astra 解释脚趾撞伤为何要等一秒才疼：痛觉以每秒一米
 <a href="https://x.com/dilemma017">@dilemma017</a>
 <br><a href="https://x.com/dilemma017/status/2136158457896018221">原帖</a> · 2026-12-25
 </td>
+<td width="33%" valign="top">
+<a id="shivamdesignin-058152"></a>
+<a href="https://x.com/shivamdesignin/status/2136314304333058152"><img src="https://pbs.twimg.com/amplify_video_thumb/2136314050342768640/img/3_MdaTiLBuVR1-EN.jpg" width="240" alt="跟一波潮流做的短片"></a><br>
+<b><a href="https://x.com/shivamdesignin/status/2136314304333058152">跟一波潮流做的短片</a></b><br>
+作者跟上当时的潮流、用 GPT 6.3 Astra 做的一段片子，帖子没有说明画面内容。<br>
+<sub>A clip the author made with GPT 6.3 Astra after joining a trend, without describing the subject.</sub><br>
+<a href="https://x.com/shivamdesignin">@shivamdesignin</a>
+<br><a href="https://x.com/shivamdesignin/status/2136314304333058152">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="Lumesssss-749008"></a>
 <a href="https://x.com/Lumesssss/status/2135757467002749008"><img src="https://pbs.twimg.com/amplify_video_thumb/2135757104493277184/img/JO7OAEmwdqXFaTvv.jpg" width="240" alt="红车驶出挤满的 7×7 停车场"></a><br>
@@ -940,8 +989,6 @@ Opus 5.6 与 Astra 6.3 做同一道题：把困在挤满的 7×7 停车场里的
 <a href="https://x.com/andreaa_wwe">@andreaa_wwe</a>
 <br><a href="https://x.com/andreaa_wwe/status/2135728548656627799">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="TheAister-274813"></a>
 <a href="https://x.com/TheAister/status/2135812684956274813"><img src="https://pbs.twimg.com/amplify_video_thumb/2135512890689888256/img/SQuiWmfmDYG2XPi8.jpg" width="240" alt="小便池回溅研究的重建演示"></a><br>
@@ -951,6 +998,8 @@ Opus 5.6 与 Astra 6.3 做同一道题：把困在挤满的 7×7 停车场里的
 <a href="https://x.com/TheAister">@TheAister</a>
 <br><a href="https://x.com/TheAister/status/2135812684956274813">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="anion_ex-504696"></a>
 <a href="https://x.com/anion_ex/status/2136109908806504696"><img src="https://pbs.twimg.com/amplify_video_thumb/2136107270169899010/img/HZjxEavwie0Pwmi6.jpg" width="240" alt="全用生成音效的 Sound 宣传片"></a><br>
@@ -969,8 +1018,6 @@ Opus 5.6 与 Astra 6.3 做同一道题：把困在挤满的 7×7 停车场里的
 <a href="https://x.com/boyuedu">@boyuedu</a>
 <br><a href="https://x.com/boyuedu/status/2135901734967115802">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="DsclsdAwareness-789716"></a>
 <a href="https://x.com/DsclsdAwareness/status/2136209965861789716"><img src="https://pbs.twimg.com/media/HaVXQu5XIAAKBr5.jpg" width="240" alt="想象中能穿越宇宙的飞行器"></a><br>
@@ -980,6 +1027,8 @@ Opus 5.6 与 Astra 6.3 做同一道题：把困在挤满的 7×7 停车场里的
 <a href="https://x.com/DsclsdAwareness">@DsclsdAwareness</a>
 <br><a href="https://x.com/DsclsdAwareness/status/2136209965861789716">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="fayl1ze-631573"></a>
 <a href="https://x.com/fayl1ze/status/2136203867939631573"><img src="https://pbs.twimg.com/amplify_video_thumb/2136203797563129856/img/ZBlCRLNEiWEFD5qO.jpg" width="240" alt="马桶痕迹为何冲三次还在"></a><br>
@@ -998,8 +1047,6 @@ Opus 5.6 与 Astra 6.3 做同一道题：把困在挤满的 7×7 停车场里的
 <a href="https://x.com/santi_">@santi_</a>
 <br><a href="https://x.com/santi_/status/2134056010658767222">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Needrixcom-781968"></a>
 <a href="https://x.com/Needrixcom/status/2135725562966781968"><img src="https://pbs.twimg.com/amplify_video_thumb/2135725543287037952/img/TlJOuTE8d_z6tfE-.jpg" width="240" alt="用 Astra 6.3 做的 Needrix 品牌机器人"></a><br>
@@ -1009,6 +1056,8 @@ Opus 5.6 与 Astra 6.3 做同一道题：把困在挤满的 7×7 停车场里的
 <a href="https://x.com/Needrixcom">@Needrixcom</a>
 <br><a href="https://x.com/Needrixcom/status/2135725562966781968">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="Ziricote521-737982"></a>
 <a href="https://x.com/Ziricote521/status/2136068444252737982"><img src="https://pbs.twimg.com/amplify_video_thumb/2136068172071817216/img/ijTsmIg0dm-7HTfa.jpg" width="240" alt="两首 Suno 曲子重构成的第三首歌"></a><br>
@@ -1027,8 +1076,6 @@ Opus 5.6 与 Astra 6.3 做同一道题：把困在挤满的 7×7 停车场里的
 <a href="https://x.com/bobolv235824">@bobolv235824</a>
 <br><a href="https://x.com/bobolv235824/status/2135956465009791223">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tanzyto40-956634"></a>
 <a href="https://x.com/tanzyto40/status/2135916509813956634"><img src="https://pbs.twimg.com/amplify_video_thumb/2135916392327356416/img/Q9sPCglsm11221KF.jpg" width="240" alt="Astra 6.3 Medium 的初次尝试"></a><br>
@@ -1037,6 +1084,26 @@ Opus 5.6 与 Astra 6.3 做同一道题：把困在挤满的 7×7 停车场里的
 <sub>The author posted a clip they say was made with Astra 6.3 Medium, and asks whether the Japanese audio sounds off.</sub><br>
 <a href="https://x.com/tanzyto40">@tanzyto40</a>
 <br><a href="https://x.com/tanzyto40/status/2135916509813956634">原帖</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="navneety_dev-180398"></a>
+<a href="https://x.com/navneety_dev/status/2136147174023180398"><img src="https://pbs.twimg.com/amplify_video_thumb/2136145439439376384/img/KDSEY85w7-c-3vNE.jpg" width="240" alt="年末的安静雨夜"></a><br>
+<b><a href="https://x.com/navneety_dev/status/2136147174023180398">年末的安静雨夜</a></b><br>
+作者用 GPT-6.3 Astra 做的雨夜场景，作为一年结束时的安静画面。<br>
+<sub>A rainy-night scene the author posted as a quiet close to the year, made with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/navneety_dev">@navneety_dev</a>
+<br><a href="https://x.com/navneety_dev/status/2136147174023180398">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="primalpaul-220574"></a>
+<a href="https://x.com/primalpaul/status/2136572974245220574"><img src="https://pbs.twimg.com/amplify_video_thumb/2136572915126591488/img/MtLuC7w8VpLu9I7B.jpg" width="240" alt="都柏林僵尸射击游戏"></a><br>
+<b><a href="https://x.com/primalpaul/status/2136572974245220574">都柏林僵尸射击游戏</a></b><br>
+作者做的都柏林第一人称射击游戏，有僵尸、双层巴士和邮政总局一带的任务。<br>
+<sub>A first-person shooter set in Dublin, with zombies, double-decker buses, and missions around the post office.</sub><br>
+<a href="https://x.com/primalpaul">@primalpaul</a>
+<br><a href="https://x.com/primalpaul/status/2136572974245220574">原帖</a> · <a href="https://deadireland.youstudioai.com">演示</a> · 2026-12-26
 </td>
 <td width="33%" valign="top">
 <a id="okbinnie-818797"></a>
@@ -1047,6 +1114,8 @@ Opus 5.6 与 Astra 6.3 做同一道题：把困在挤满的 7×7 停车场里的
 <a href="https://x.com/okbinnie">@okbinnie</a>
 <br><a href="https://x.com/okbinnie/status/2131504412111818797">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pierrebarreau05-503555"></a>
 <a href="https://x.com/pierrebarreau05/status/2133629398301503555"><img src="https://pbs.twimg.com/amplify_video_thumb/2133626689213063168/img/NNrXekja6K3-8fOv.jpg" width="240" alt="Harambot：开源 3D 打印机器猴"></a><br>
@@ -1056,8 +1125,6 @@ Harambot 是一个开源的 3D 打印机器猴，由 Raspberry Pi 3 A+ 驱动，
 <a href="https://x.com/pierrebarreau05">@pierrebarreau05</a>
 <br><a href="https://x.com/pierrebarreau05/status/2133629398301503555">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jtpio-748970"></a>
 <a href="https://x.com/jtpio/status/2135714397200748970"><img src="https://pbs.twimg.com/amplify_video_thumb/2135712815465762816/img/diiJGYFbPxgb68xS.jpg" width="240" alt="为 JupyterLab 文档批量重制 50+ 演示录屏"></a><br>
@@ -1076,6 +1143,8 @@ Harambot 是一个开源的 3D 打印机器猴，由 Raspberry Pi 3 A+ 驱动，
 <a href="https://x.com/sattoga">@sattoga</a>
 <br><a href="https://x.com/sattoga/status/2135693370093711420">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sohailmehra-474397"></a>
 <a href="https://x.com/sohailmehra/status/2135750604425474397"><img src="https://pbs.twimg.com/amplify_video_thumb/2135750197057597440/img/tSf_x8SXbe0R6s36.jpg" width="240" alt="自研 C++ 引擎里的可破坏物测试"></a><br>
@@ -1085,8 +1154,6 @@ Harambot 是一个开源的 3D 打印机器猴，由 Raspberry Pi 3 A+ 驱动，
 <a href="https://x.com/sohailmehra">@sohailmehra</a>
 <br><a href="https://x.com/sohailmehra/status/2135750604425474397">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="MeasureXMeasure-238526"></a>
 <a href="https://x.com/MeasureXMeasure/status/2136086035348238526"><img src="https://pbs.twimg.com/media/HaTm1vHXoAA6K-g.jpg" width="240" alt="Echo：练听音的钢琴应用"></a><br>
@@ -1104,73 +1171,6 @@ Echo 是用 GPT-6.3 Astra 做的免费 iPhone 与 iPad 应用，先播放两个�
 <sub>A shooter the author made with Astra 6.3 in the spirit of Metal Slug, the arcade game they spent hours playing as a kid.</sub><br>
 <a href="https://x.com/MikeVillari">@MikeVillari</a>
 <br><a href="https://x.com/MikeVillari/status/2135886584494927888">原帖</a> · 2026-12-24
-</td>
-<td width="33%" valign="top">
-<a id="xiaoyuboi-823184"></a>
-<a href="https://x.com/xiaoyuboi/status/2136004240690823184"><img src="https://pbs.twimg.com/media/HaScUA5bwAA8B5o.jpg" width="240" alt="缺了登录的工作室排程程序"></a><br>
-<b><a href="https://x.com/xiaoyuboi/status/2136004240690823184">缺了登录的工作室排程程序</a></b><br>
-GPT 6.3 Astra Ultra 做了一个工作室任务调度程序，作者说它没有登录功能，退出后就再也进不去。<br>
-<sub>GPT 6.3 Astra Ultra built a studio task-scheduling program that the author says has no login, so signing out leaves no way back in.</sub><br>
-<a href="https://x.com/xiaoyuboi">@xiaoyuboi</a>
-<br><a href="https://x.com/xiaoyuboi/status/2136004240690823184">原帖</a> · 2026-12-24
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="dandotdev_-527307"></a>
-<a href="https://x.com/dandotdev_/status/2136243938776527307"><img src="https://pbs.twimg.com/amplify_video_thumb/2136242580132139008/img/tlNbzRFMaU8eXbr6.jpg" width="240" alt="复活的哈利波特棋局"></a><br>
-<b><a href="https://x.com/dandotdev_/status/2136243938776527307">复活的哈利波特棋局</a></b><br>
-用 Astra 6.3 把作者童年就有的那套哈利波特棋局做成可玩版本。<br>
-<sub>A playable version of the Harry Potter chess scene, built with Astra 6.3 from a set the author owned as a kid.</sub><br>
-<a href="https://x.com/dandotdev_">@dandotdev_</a>
-<br><a href="https://x.com/dandotdev_/status/2136243938776527307">原帖</a> · <a href="https://dan.dev/chess">演示</a> · 2026-12-25
-</td>
-<td width="33%" valign="top">
-<a id="renderkits-061448"></a>
-<a href="https://x.com/renderkits/status/2136150697465061448"><img src="https://pbs.twimg.com/amplify_video_thumb/2136148450807066624/img/PySEne63Fs4wDZJ8.jpg" width="240" alt="第一人称视角重做魂斗罗"></a><br>
-<b><a href="https://x.com/renderkits/status/2136150697465061448">第一人称视角重做魂斗罗</a></b><br>
-GPT 6.3 Astra 做出第一人称视角的魂斗罗片段，作者称多次重渲染很慢但值得。<br>
-<sub>GPT 6.3 Astra produced a first-person Contra sequence, and the author says the repeated re-renders were slow but worthwhile.</sub><br>
-<a href="https://x.com/renderkits">@renderkits</a>
-<br><a href="https://x.com/renderkits/status/2136150697465061448">原帖</a> · 2026-12-25
-</td>
-<td width="33%" valign="top">
-<a id="nolan_thinks-311348"></a>
-<a href="https://x.com/nolan_thinks/status/2135009198891311348"><img src="https://pbs.twimg.com/amplify_video_thumb/2135009040128253952/img/cm3piloPAfWVdEsz.jpg" width="240" alt="对准达里奥·阿莫代伊的测谎"></a><br>
-<b><a href="https://x.com/nolan_thinks/status/2135009198891311348">对准达里奥·阿莫代伊的测谎</a></b><br>
-用 GPT-6.3 Astra 做的测谎，对准达里奥·阿莫代伊关于 AI 是否可能毁灭人类的回答。<br>
-<sub>A lie detector built with GPT-6.3 Astra and pointed at Dario Amodei's answer on whether AI could wipe us out.</sub><br>
-<a href="https://x.com/nolan_thinks">@nolan_thinks</a>
-<br><a href="https://x.com/nolan_thinks/status/2135009198891311348">原帖</a> · 2026-12-21
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="0xkakaa-253018"></a>
-<a href="https://x.com/0xkakaa/status/2136059019060253018"><img src="https://pbs.twimg.com/amplify_video_thumb/2136058711177412608/img/T7BumRdAendhweaQ.jpg" width="240" alt="课堂上的量化演示：一根假柱没有报警"></a><br>
-<b><a href="https://x.com/0xkakaa/status/2136059019060253018">课堂上的量化演示：一根假柱没有报警</a></b><br>
-用 GPT-6.3 Astra 做的量化系统在课堂上回放 Polymarket：成交量突然跳到 120 股却没报警，把均值改成中位数后才触发。<br>
-<sub>A classroom Polymarket replay of a quant system built with GPT-6.3 Astra, where a 120-share bar stayed silent until the alert used a median instead of a mean.</sub><br>
-<a href="https://x.com/0xkakaa">@0xkakaa</a>
-<br><a href="https://x.com/0xkakaa/status/2136059019060253018">原帖</a> · 2026-12-24
-</td>
-<td width="33%" valign="top">
-<a id="1_omar_ramo-329547"></a>
-<a href="https://x.com/1_omar_ramo/status/2135801505739329547"><img src="https://pbs.twimg.com/amplify_video_thumb/2135801424587976704/img/FSfVVvY7d5y4Gv9M.jpg" width="240" alt="三个模型演绎房东机器人"></a><br>
-<b><a href="https://x.com/1_omar_ramo/status/2135801505739329547">三个模型演绎房东机器人</a></b><br>
-三个模型各自把租客报修暖气后机器人的下一步做成动画，作者更看好 Claude Opus 5.6，因为只有它的机器人把决定权留给房东。<br>
-<sub>Three models animate how a robot handles a tenant's broken-heater complaint, and the author picks Claude Opus 5.6 because its robot lets the landlord decide.</sub><br>
-<a href="https://x.com/1_omar_ramo">@1_omar_ramo</a>
-<br><a href="https://x.com/1_omar_ramo/status/2135801505739329547">原帖</a> · 2026-12-24
-</td>
-<td width="33%" valign="top">
-<a id="SFYakuzaWars-251920"></a>
-<a href="https://x.com/SFYakuzaWars/status/2136095402550251920"><img src="https://pbs.twimg.com/amplify_video_thumb/2136095121984651264/img/afoIJiznTIWlkrb_.jpg" width="240" alt="用 Astra 与 Kling 做的 ZA WARUDO 测试"></a><br>
-<b><a href="https://x.com/SFYakuzaWars/status/2136095402550251920">用 Astra 与 Kling 做的 ZA WARUDO 测试</a></b><br>
-作者发了一段标为 ZA WARUDO、并称效果不错的测试，称用 GPT-6.3 Astra 和 Kling 4.5 Preview 在 Beancat AI 上完成。<br>
-<sub>The author posted a test they captioned ZA WARUDO and said came out quite well, made with GPT-6.3 Astra and Kling 4.5 Preview on Beancat AI.</sub><br>
-<a href="https://x.com/SFYakuzaWars">@SFYakuzaWars</a>
-<br><a href="https://x.com/SFYakuzaWars/status/2136095402550251920">原帖</a> · 2026-12-24
 </td>
 </tr>
 </table>

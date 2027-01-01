@@ -4,7 +4,7 @@
 
 客户端、SDK 和集成。
 
-共 41 条。本页 41 条。
+共 43 条。本页 43 条。
 
 <table>
 <tr>
@@ -230,6 +230,17 @@ Cue Direct 用 GPT-6.3 Astra 一次完成中文字幕翻译和时间轴；作者
 <br><a href="https://x.com/ThePodcastChris/status/2135871116644438217">原帖</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
+<a id="daca9527-792752"></a>
+<a href="https://x.com/daca9527/status/2136292093991792752"><img src="https://pbs.twimg.com/media/HaTwfqya4AAbdHb.jpg" width="240" alt="给代码视频用的开源技能包"></a><br>
+<b><a href="https://x.com/daca9527/status/2136292093991792752">给代码视频用的开源技能包</a></b><br>
+作者做的免费开源技能包，能把参考视频拆成镜头，再整理成提示词和代码规格，方便重做。<br>
+<sub>A free skill pack that breaks a reference video into shots and turns it into prompts and code specs for remaking the piece.</sub><br>
+<a href="https://x.com/daca9527">@daca9527</a>
+<br><a href="https://x.com/daca9527/status/2136292093991792752">原帖</a> · <a href="https://github.com/zhenbai123/GPT-code-video-skills">演示</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="armandielaion-840980"></a>
 <a href="https://x.com/ArmandiElaion/status/2134848735842840980"><img src="https://pbs.twimg.com/amplify_video_thumb/2134848470527713280/img/tg3HAxcB9iY1Osco.jpg" width="240" alt="全息角色工作室"></a><br>
 <b><a href="https://x.com/ArmandiElaion/status/2134848735842840980">全息角色工作室</a></b><br>
@@ -238,8 +249,6 @@ Apple Vision Pro 应用：走进画出来的世界，用手抓住虚拟摄像机
 <a href="https://x.com/ArmandiElaion">@ArmandiElaion</a>
 <br><a href="https://x.com/ArmandiElaion/status/2134848735842840980">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tytivity-874734"></a>
 <a href="https://x.com/tytivity/status/2135782492640874734"><img src="https://pbs.twimg.com/amplify_video_thumb/2135637560172904448/img/r47EUvrMEpGG16de.jpg" width="240" alt="用 Astra 与 Opus 打造的 iPhone 远程操控 Mac 编码助手应用"></a><br>
@@ -258,6 +267,8 @@ Apple Vision Pro 应用：走进画出来的世界，用手抓住虚拟摄像机
 @jvogan
 <br><a href="https://github.com/jvogan/a-fable-of-codexes">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="antigravity-codex-worker"></a>
 <p><em>无静帧预览</em></p>
@@ -267,8 +278,6 @@ Apple Vision Pro 应用：走进画出来的世界，用手抓住虚拟摄像机
 @lbc9168
 <br><a href="https://github.com/lbc9168/antigravity-codex-worker">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chatgpt"></a>
 <p><em>无静帧预览</em></p>
@@ -287,6 +296,8 @@ ChatGPT 中的 Codex 产品页。<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/codex">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="math-to-manim"></a>
 <p><em>无静帧预览</em></p>
@@ -296,8 +307,6 @@ ChatGPT 中的 Codex 产品页。<br>
 @HarleyCoops
 <br><a href="https://github.com/HarleyCoops/Math-To-Manim">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-codex-cli"></a>
 <p><em>无静帧预览</em></p>
@@ -316,6 +325,8 @@ API 示例使用的官方 Node.js SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-node">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="openai-python"></a>
 <p><em>无静帧预览</em></p>
@@ -325,8 +336,6 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-python">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rezait00-agent-demos"></a>
 <p><em>无静帧预览</em></p>
@@ -345,6 +354,8 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="herozazhang-265482"></a>
 <a href="https://x.com/HerozaZhang/status/2133878849872265482"><img src="https://pbs.twimg.com/amplify_video_thumb/2133878657773096960/img/Qbm2t4uBGmKhu2v7.jpg" width="240" alt="用代码演奏乐器的 AI 智能体"></a><br>
@@ -354,8 +365,6 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://x.com/HerozaZhang">@HerozaZhang</a>
 <br><a href="https://x.com/HerozaZhang/status/2133878849872265482">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="meowtastic77547-280272"></a>
 <a href="https://x.com/Meowtastic77547/status/2133879975820280272"><img src="https://pbs.twimg.com/amplify_video_thumb/2133395305257451520/img/-G-qjXlEri8434Sg.jpg" width="240" alt="Meow-O 桌面猫咪"></a><br>
@@ -374,6 +383,8 @@ Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以�
 <a href="https://x.com/oTheomiranda">@oTheomiranda</a>
 <br><a href="https://x.com/oTheomiranda/status/2133992400444076409">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lukemaeda7-732874"></a>
 <a href="https://x.com/lukemaeda7/status/2134955789974732874"><img src="https://pbs.twimg.com/media/HaDZuj4aIAAdf1E.jpg" width="240" alt="24 秒全自动出片流程"></a><br>
@@ -383,8 +394,6 @@ Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以�
 <a href="https://x.com/lukemaeda7">@lukemaeda7</a>
 <br><a href="https://x.com/lukemaeda7/status/2134955789974732874">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cyberj0605-659337"></a>
 <a href="https://x.com/CyberJ0605/status/2135178518564659337"><img src="https://pbs.twimg.com/amplify_video_thumb/2135010450563813377/img/brNiAtO_1wrBzgud.jpg" width="240" alt="「电影感视频提示词工程师」2.0"></a><br>
@@ -403,6 +412,18 @@ Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以�
 <a href="https://x.com/mikeyobrienv">@mikeyobrienv</a>
 <br><a href="https://x.com/mikeyobrienv/status/2135102692959596742">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="oTheomiranda-146365"></a>
+<a href="https://x.com/oTheomiranda/status/2136142799825146365"><img src="https://pbs.twimg.com/amplify_video_thumb/2136142361289793536/img/6yMlJwqAO-0SbBxS.jpg" width="240" alt="一键把 Blender 场景送进后期"></a><br>
+<b><a href="https://x.com/oTheomiranda/status/2136142799825146365">一键把 Blender 场景送进后期</a></b><br>
+一个把 GPT 6.3 Astra 做的 Blender 场景转成可编辑后期工程的工具，模型分层，摄像机、灯光和动画关键帧都可改。<br>
+<sub>A tool that turns a GPT 6.3 Astra Blender scene into an editable After Effects composition with separate layers, camera, lights, and keyframes.</sub><br>
+<a href="https://x.com/oTheomiranda">@oTheomiranda</a>
+<br><a href="https://x.com/oTheomiranda/status/2136142799825146365">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

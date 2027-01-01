@@ -4,12 +4,30 @@
 
 Creative coding, plus code works that did not fit a narrower shelf.
 
-661 works. This page shows 120.
+669 works. This page shows 120.
 
 [Previous](creative-coding-4.md) · 5 / 6 · [Next](creative-coding-6.md) · [简体中文](creative-coding-5.zh-CN.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="mudboat394-890630"></a>
+<a href="https://x.com/mudboat394/status/2134662966561890630"><img src="https://pbs.twimg.com/amplify_video_thumb/2134662839294164992/img/DOotUd4uk846STM7.jpg" width="240" alt="Ariena City, where a thrown ball comes back"></a><br>
+<b><a href="https://x.com/mudboat394/status/2134662966561890630">Ariena City, where a thrown ball comes back</a></b><br>
+Ariena City, The Impossible Neighborhood, built with GPT-6.3 Astra in Codex. The author describes walking the seaside town of Shiomi at the end of summer, and a red ball thrown st…<br>
+<sub>用 GPT-6.3 Astra 在 Codex 里做的ありえな市 / The Impossible Neighborhood。作者写了夏末走在海边的汐见町，以及笔直扔出去、却从背后回来的红球。</sub><br>
+<a href="https://x.com/mudboat394">@mudboat394</a>
+<br><a href="https://x.com/mudboat394/status/2134662966561890630">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="enzosanchezia-765784"></a>
+<a href="https://x.com/EnzoSanchezIA/status/2135820472520765784"><img src="https://pbs.twimg.com/amplify_video_thumb/2135820413695336448/img/iVyeN4rrALOkaIIR.jpg" width="240" alt="Real-time motion-camouflaged dog optical illusion"></a><br>
+<b><a href="https://x.com/EnzoSanchezIA/status/2135820472520765784">Real-time motion-camouflaged dog optical illusion</a></b><br>
+A real-time optical illusion built with GPT-6.3 Astra where a hidden dog is visible in motion but disappears when paused.<br>
+<sub>用 GPT-6.3 Astra 制作的实时视错觉动画，播放时清晰可见的小狗在暂停瞬间便融入背景消失。</sub><br>
+<a href="https://x.com/EnzoSanchezIA">@EnzoSanchezIA</a>
+<br><a href="https://x.com/EnzoSanchezIA/status/2135820472520765784">Post</a> · 2026-12-24
+</td>
 <td width="33%" valign="top">
 <a id="ayushkumar82274-487116"></a>
 <a href="https://x.com/AYUSHKUMAR82274/status/2131506682895487116"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506357757157376/img/fKKRwnhDiyRnW2fr.jpg" width="240" alt="Mechanical-to-electrical CAD handoff"></a><br>
@@ -19,6 +37,8 @@ A 25-second clip of the model automating the handoff from mechanical to electric
 <a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a>
 <br><a href="https://x.com/AYUSHKUMAR82274/status/2131506682895487116">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rakshit-yadav19-101053"></a>
 <a href="https://x.com/rakshit_yadav19/status/2131495731857101053"><img src="https://pbs.twimg.com/amplify_video_thumb/2131495659228557312/img/v_sJteqo9hZvxYVt.jpg" width="240" alt="A 60-second clip, no description"></a><br>
@@ -37,8 +57,6 @@ A 41-second visual piece; the author says the model worked for 15 minutes with n
 <a href="https://x.com/wes_walke">@wes_walke</a>
 <br><a href="https://x.com/wes_walke/status/2131494198415151387">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="defimeron-391347"></a>
 <a href="https://x.com/defimeron/status/2131890252306391347"><img src="https://pbs.twimg.com/amplify_video_thumb/2131890146731585536/img/860pQoU4JyQbDI7y.jpg" width="240" alt="A gray floor turning into a lake with Seedance 2.5"></a><br>
@@ -48,6 +66,8 @@ A 9-second clip made with Astra and Seedance 2.5 in which, the author says, a gr
 <a href="https://x.com/defimeron">@defimeron</a>
 <br><a href="https://x.com/defimeron/status/2131890252306391347">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="foxnet2000-880858"></a>
 <a href="https://x.com/foxnet2000/status/2131613138105880858"><img src="https://pbs.twimg.com/amplify_video_thumb/2131613118514257920/img/bB8Iz4jkVEySxW6t.jpg" width="240" alt="A hand-drawing process as a timelapse"></a><br>
@@ -67,8 +87,6 @@ A piece called The Pixel Explosion that covers different pixel designs, made wit
 <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a>
 <br><a href="https://x.com/pradeepXkapoor/status/2132843474068312165">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="buildwahab-195017"></a>
 <a href="https://x.com/Buildwahab/status/2133571742325195017"><img src="https://pbs.twimg.com/amplify_video_thumb/2133571661064708096/img/_GZfuiLwZk6NKlU1.jpg" width="240" alt="Japanese ink paintings that move in the browser"></a><br>
@@ -78,6 +96,8 @@ Japanese-inspired ink paintings that come alive in the browser, where moving the
 <a href="https://x.com/Buildwahab">@Buildwahab</a>
 <br><a href="https://x.com/Buildwahab/status/2133571742325195017">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="10xrecords-135695"></a>
 <a href="https://x.com/10xrecords/status/2134321413532135695"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134320540768702464/pu/img/WHdX1xmILJ9J9yN6.jpg" width="240" alt="Slow Signal, a looping 3DCG music video"></a><br>
@@ -96,8 +116,6 @@ A laser-eye detector built in GPT-6.3 Astra and pointed at Michael Saylor. The a
 <a href="https://x.com/swayzmode">@swayzmode</a>
 <br><a href="https://x.com/swayzmode/status/2134644580243161089">Post</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lieflat_3-360370"></a>
 <a href="https://x.com/lieflat_3/status/2135018538226360370"><img src="https://pbs.twimg.com/amplify_video_thumb/2135018393053102080/img/8w-ckVBS8Lcyvykw.jpg" width="240" alt="A golden hamster brought back"></a><br>
@@ -107,6 +125,8 @@ A piece the author made with GPT-6.3 Astra to bring back their golden hamster.<b
 <a href="https://x.com/lieflat_3">@lieflat_3</a>
 <br><a href="https://x.com/lieflat_3/status/2135018538226360370">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="noda-tech-193760"></a>
 <a href="https://x.com/Noda_Tech/status/2131508799643193760"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508555555745793/img/0HJYIMVkq7wmYIs5.jpg" width="240" alt="A 10-second test, no description"></a><br>
@@ -125,8 +145,6 @@ A 6-second video made with GPT-6.3 Astra; the post doesn't say what it shows.<br
 <a href="https://x.com/orbitcat12">@orbitcat12</a>
 <br><a href="https://x.com/orbitcat12/status/2131473249104248907">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rufuszone-643107"></a>
 <a href="https://x.com/Rufuszone/status/2131537833487643107"><img src="https://pbs.twimg.com/amplify_video_thumb/2131537729569628160/img/cHkpA9aDUEJRrbo1.jpg" width="240" alt="A finite element analysis test"></a><br>
@@ -136,6 +154,8 @@ A 34-second test of the model on finite element analysis; the author says it fol
 <a href="https://x.com/Rufuszone">@Rufuszone</a>
 <br><a href="https://x.com/Rufuszone/status/2131537833487643107">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="web3kyami-434322"></a>
 <a href="https://x.com/Web3Kyami/status/2131500320014434322"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500190381019136/img/Im-4UHhrEIJHjjuE.jpg" width="240" alt="A shared clip about early Astra uses"></a><br>
@@ -154,8 +174,6 @@ A 20-second video made with GPT-6.3 Astra; the post only says it is impressive a
 <a href="https://x.com/dabusst">@dabusst</a>
 <br><a href="https://x.com/dabusst/status/2131596475188609338">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lixf888-953614"></a>
 <a href="https://x.com/lixf888/status/2131727568734953614"><img src="https://pbs.twimg.com/amplify_video_thumb/2131727535910346752/img/MYkjYjixle4JPMDS.jpg" width="240" alt="The pelican-on-a-bicycle test, animated"></a><br>
@@ -166,6 +184,8 @@ A pelican riding a bicycle: the author says the static SVG came out in one go an
 <br><a href="https://x.com/lixf888/status/2131727568734953614">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>Generate an SVG of a pelican riding a bicycle</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="techikansh-613284"></a>
 <a href="https://x.com/techikansh/status/2131558259089613284"><img src="https://pbs.twimg.com/amplify_video_thumb/2131558085206441984/img/kinOB-zXgS1KIcFj.jpg" width="240" alt="A 48-second clip, no description"></a><br>
@@ -184,8 +204,6 @@ A balloon scorpion made from code by GPT-6.3 Astra: 4 balloons and 54 twists, ea
 <a href="https://x.com/masamunecode">@masamunecode</a>
 <br><a href="https://x.com/masamunecode/status/2133361277972230436">Post</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="_carletex_-440417"></a>
 <a href="https://x.com/_carletex_/status/2134033079186440417"><img src="https://pbs.twimg.com/media/HZ2bD9kWAAIN5qY.jpg" width="240" alt="A picture book from a story with a child"></a><br>
@@ -195,6 +213,8 @@ A picture book made with GPT 6.3 Astra from a story the author made up with thei
 <a href="https://x.com/_carletex_">@_carletex_</a>
 <br><a href="https://x.com/_carletex_/status/2134033079186440417">Post</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="allin1828-299469"></a>
 <a href="https://x.com/Allin1828/status/2133899851377299469"><img src="https://pbs.twimg.com/amplify_video_thumb/2133898817607176192/img/FdSufP1gIFHj-7-w.jpg" width="240" alt="A qilin rendered in HTML"></a><br>
@@ -213,8 +233,6 @@ Foldimals, built in Remix with GPT-6.3 Astra. The author describes a pop-up worl
 <a href="https://x.com/StarkHODL">@StarkHODL</a>
 <br><a href="https://x.com/StarkHODL/status/2134373509333930201">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ssss_cryptoman-887771"></a>
 <a href="https://x.com/SSSS_CRYPTOMAN/status/2134447439163887771"><img src="https://pbs.twimg.com/amplify_video_thumb/2134432424042147840/img/GMzia9C4cRp_WZ1L.jpg" width="240" alt="An anime sing-along made with Astra and Anime Studio"></a><br>
@@ -224,6 +242,8 @@ An anime clip of someone singing and playing, which the author says was made wit
 <a href="https://x.com/SSSS_CRYPTOMAN">@SSSS_CRYPTOMAN</a>
 <br><a href="https://x.com/SSSS_CRYPTOMAN/status/2134447439163887771">Post</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="starkhodl-545143"></a>
 <a href="https://x.com/StarkHODL/status/2134645649123545143"><img src="https://pbs.twimg.com/amplify_video_thumb/2134645612935258112/img/NUXyL4tuUXVmwqrx.jpg" width="240" alt="Ice Road Trucker, cargo on a frozen lake"></a><br>
@@ -241,6 +261,15 @@ A song written, composed, arranged, and mixed in Logic Pro by GPT-6.3 Astra usin
 <sub>将作词、作曲、编曲与 Logic Pro 混音全交给 GPT-6.3 Astra，并通过 Skydive 边听边语音调音完成的原创歌曲。</sub><br>
 <a href="https://x.com/nihonyanagi_ryo">@nihonyanagi_ryo</a>
 <br><a href="https://x.com/nihonyanagi_ryo/status/2135659400929173814">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="nebulucia-744727"></a>
+<a href="https://x.com/nebulucia/status/2136473450860744727"><img src="https://pbs.twimg.com/amplify_video_thumb/2136471132559777792/img/TNnAt-5eIb_EV2Du.jpg" width="240" alt="A code-only animation with fluid and music"></a><br>
+<b><a href="https://x.com/nebulucia/status/2136473450860744727">A code-only animation with fluid and music</a></b><br>
+A code-only piece with procedural animation, a fluid simulation, and original synthesized music.<br>
+<sub>作者做的纯代码作品，包含程序动画、流体模拟和原创合成音乐。</sub><br>
+<a href="https://x.com/nebulucia">@nebulucia</a>
+<br><a href="https://x.com/nebulucia/status/2136473450860744727">Post</a> · 2026-12-25
 </td>
 </tr>
 <tr>
@@ -1140,35 +1169,6 @@ PeepShow, built with GPT-6.3 Astra, takes a clip, estimates where someone is loo
 <sub>用 GPT-6.3 Astra 做的 PeepShow，读入一段片子，估计人在看哪里，并导出叠层。作者说素材留在浏览器里，工具免费且开源。</sub><br>
 <a href="https://x.com/madeby_rnj">@madeby_rnj</a>
 <br><a href="https://x.com/madeby_rnj/status/2134391054845833701">Post</a> · <a href="https://peepshow.vercel.app/">Demo</a> · 2026-12-19
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="salvimitanshu-353553"></a>
-<a href="https://x.com/SalviMitanshu/status/2134401436549353553"><img src="https://pbs.twimg.com/amplify_video_thumb/2134401261034500096/img/RH-Ibgp-Ov-X5ySZ.jpg" width="240" alt="A Valorant edit made through After Effects"></a><br>
-<b><a href="https://x.com/SalviMitanshu/status/2134401436549353553">A Valorant edit made through After Effects</a></b><br>
-A Valorant edit the author says GPT 6.3 Astra made in After Effects through an open-source MCP. They say training the edit style took about 20 minutes and the edit itself about 5…<br>
-<sub>作者说 GPT 6.3 Astra 通过开源 MCP 在 After Effects 里做成的 Valorant 剪辑。作者说训练这种剪辑口味大约 20 分钟，出片大约 5 分钟。</sub><br>
-<a href="https://x.com/SalviMitanshu">@SalviMitanshu</a>
-<br><a href="https://x.com/SalviMitanshu/status/2134401436549353553">Post</a> · 2026-12-19
-</td>
-<td width="33%" valign="top">
-<a id="xxekyu-953959"></a>
-<a href="https://x.com/xxekyu/status/2134278299685953959"><img src="https://pbs.twimg.com/amplify_video_thumb/2134278211911794688/img/C7osdt4rBJb0VWeV.jpg" width="240" alt="Wish Tree, a snowy village walkthrough"></a><br>
-<b><a href="https://x.com/xxekyu/status/2134278299685953959">Wish Tree, a snowy village walkthrough</a></b><br>
-A 39-second walkthrough of a snowy village built with GPT-6.3 Astra. Visitors go to Gyeongbokgung Palace, pick an ornament and leave a wish; the author says the 50th wish lights t…<br>
-<sub>用 GPT-6.3 Astra 做的雪村 39 秒漫游。来的人去景福宫，选一个挂饰，给别人留一句愿望；作者说第 50 个愿望会点亮星星。</sub><br>
-<a href="https://x.com/xxekyu">@xxekyu</a>
-<br><a href="https://x.com/xxekyu/status/2134278299685953959">Post</a> · <a href="https://kyuob.com/wish-tree/">Demo</a> · 2026-12-19
-</td>
-<td width="33%" valign="top">
-<a id="anicca_app-994220"></a>
-<a href="https://x.com/anicca_app/status/2134676521339994220"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134676323058556928/pu/img/d3QpK5eBWRZj8RuR.jpg" width="240" alt="Anicca, a bird you hold and release"></a><br>
-<b><a href="https://x.com/anicca_app/status/2134676521339994220">Anicca, a bird you hold and release</a></b><br>
-Anicca · The World You Cannot Keep, made with GPT-6.3 Astra. The author says you hold to draw a little bird close, and let go to watch the river change.<br>
-<sub>用 GPT-6.3 Astra 做的 Anicca · The World You Cannot Keep。作者说按住可以把小鸟拉近，放开后看河水改变。</sub><br>
-<a href="https://x.com/anicca_app">@anicca_app</a>
-<br><a href="https://x.com/anicca_app/status/2134676521339994220">Post</a> · 2026-12-20
 </td>
 </tr>
 </table>
