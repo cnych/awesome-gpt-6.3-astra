@@ -4,7 +4,7 @@
 
 教程、迁移说明和做法笔记。
 
-共 48 条。本页 48 条。
+共 66 条。本页 66 条。
 
 <table>
 <tr>
@@ -56,6 +56,26 @@
 <br><a href="https://x.com/saiyeniganti/status/2136462038486630427">原帖</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
+<a id="NFT_Chen-247867"></a>
+<a href="https://x.com/NFT_Chen/status/2138383886447247867"><img src="https://pbs.twimg.com/media/Ha0QzUbaoAAZxzT.jpg" width="240" alt="让 Astra 显得更清醒的几条用法"></a><br>
+<b><a href="https://x.com/NFT_Chen/status/2138383886447247867">让 Astra 显得更清醒的几条用法</a></b><br>
+一篇用法笔记：关掉聊天历史、用 Ultra 加子智能体、把提示写清楚，以及使用持续模式，依据是 Tim Sweeney 和 OpenAI 工作人员的公开说法。<br>
+<sub>A note on turning chat history off, using Ultra with sub-agents, writing tighter prompts and using persistent mode, drawn from public comments by Tim Sweeney and an OpenAI staffer.</sub><br>
+<a href="https://x.com/NFT_Chen">@NFT_Chen</a>
+<br><a href="https://x.com/NFT_Chen/status/2138383886447247867">原帖</a> · 2026-12-31
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="pradeepXkapoor-527350"></a>
+<a href="https://x.com/pradeepXkapoor/status/2138369107892527350"><img src="https://pbs.twimg.com/amplify_video_thumb/2138367479537958912/img/vQV6ztGHbZFMBRlJ.jpg" width="240" alt="一部在 Blender 里做的野生动物纪录片"></a><br>
+<b><a href="https://x.com/pradeepXkapoor/status/2138369107892527350">一部在 Blender 里做的野生动物纪录片</a></b><br>
+一部用 GPT-6.3 Astra 和 Blender 做的 40 秒野生动物纪录片，没有用视频生成；作者说拆解、提示词和指南在下方。<br>
+<sub>A 40-second wildlife documentary made with GPT-6.3 Astra and Blender, with no video generation; the author says a breakdown, prompt and guide are below.</sub><br>
+<a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a>
+<br><a href="https://x.com/pradeepXkapoor/status/2138369107892527350">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
 <a id="muratcan-488836"></a>
 <a href="https://x.com/muratcan/status/2134375806256488836"><img src="https://pbs.twimg.com/media/HZ7RfK8WgAAofVI.jpg" width="240" alt="为 Soundings 博物馆构建语音交互框架"></a><br>
 <b><a href="https://x.com/muratcan/status/2134375806256488836">为 Soundings 博物馆构建语音交互框架</a></b><br>
@@ -63,6 +83,15 @@
 <sub>An article on building a voice harness with GPT Live 1.2, WebRTC, the Decisions API and GPT-6.3 Astra delegation, with experiments on spatial awareness, delegation and latency.</sub><br>
 <a href="https://x.com/muratcan">@muratcan</a>
 <br><a href="https://x.com/muratcan/status/2134375806256488836">原帖</a> · <a href="https://muratcankoylan.com/writing/soundings/">演示</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="NekDenis-221573"></a>
+<a href="https://x.com/NekDenis/status/2138330028807221573"><img src="https://pbs.twimg.com/media/Hazfz3ObcAAlgiV.jpg" width="240" alt="做写实游戏的一套长循环"></a><br>
+<b><a href="https://x.com/NekDenis/status/2138330028807221573">做写实游戏的一套长循环</a></b><br>
+作者记录智能体做写实游戏时遵循的循环，附截图、测试，以及一段可交给自己智能体的提示词。<br>
+<sub>A write-up of the loop an agent followed to make a realistic game, with screenshots, tests and a prompt the author says you can hand to your own agent.</sub><br>
+<a href="https://x.com/NekDenis">@NekDenis</a>
+<br><a href="https://x.com/NekDenis/status/2138330028807221573">原帖</a> · <a href="https://endlessroad-alps.vercel.app/">演示</a> · 2026-12-31
 </td>
 </tr>
 <tr>
@@ -76,6 +105,15 @@
 <br><a href="https://x.com/Dipper_pol/status/2135815926524313745">原帖</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
+<a id="nereasolenne-936553"></a>
+<a href="https://x.com/nereasolenne/status/2138379766851936553"><img src="https://pbs.twimg.com/amplify_video_thumb/2138379014838353920/img/Qyr-k7BXJz46oA9N.jpg" width="240" alt="十二分钟讲一个让设计更像工作室出品的提示技巧"></a><br>
+<b><a href="https://x.com/nereasolenne/status/2138379766851936553">十二分钟讲一个让设计更像工作室出品的提示技巧</a></b><br>
+一段十二分钟视频，讲一个单提示技巧，想让 GPT-6.3 Astra 的设计更像工作室出品。<br>
+<sub>A 12-minute video on a single-prompt trick meant to make GPT-6.3 Astra design more like a studio.</sub><br>
+<a href="https://x.com/nereasolenne">@nereasolenne</a>
+<br><a href="https://x.com/nereasolenne/status/2138379766851936553">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
 <a id="theozguratillay-364810"></a>
 <a href="https://x.com/theozguratillay/status/2135676797618364810"><img src="https://pbs.twimg.com/media/HaMBYrEXIAE2bOU.jpg" width="240" alt="GPT-6.3 Astra + Tripo MCP + 免费 Skill 做游戏教程"></a><br>
 <b><a href="https://x.com/theozguratillay/status/2135676797618364810">GPT-6.3 Astra + Tripo MCP + 免费 Skill 做游戏教程</a></b><br>
@@ -84,6 +122,8 @@
 <a href="https://x.com/theozguratillay">@theozguratillay</a>
 <br><a href="https://x.com/theozguratillay/status/2135676797618364810">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gembashift_jp-308679"></a>
 <a href="https://x.com/gembashift_jp/status/2135206695664308679"><img src="https://pbs.twimg.com/media/HaHHLHraUAAjJPA.jpg" width="240" alt="重建已不存在的前桥城"></a><br>
@@ -93,8 +133,6 @@
 <a href="https://x.com/gembashift_jp">@gembashift_jp</a>
 <br><a href="https://x.com/gembashift_jp/status/2135206695664308679">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="neviannn-874725"></a>
 <a href="https://x.com/neviannn/status/2135826445024874725"><img src="https://pbs.twimg.com/media/HaP6xTKXoAAlUAp.jpg" width="240" alt="用 GPT-6.3 Astra + Blender 打造失重装饰艺术泳池厅教程"></a><br>
@@ -103,6 +141,26 @@
 <sub>A walkthrough showing how to build an Art Deco bathhouse pool hall where gravity breaks down using GPT-6.3 Astra and Blender.</sub><br>
 <a href="https://x.com/neviannn">@neviannn</a>
 <br><a href="https://x.com/neviannn/status/2135826445024874725">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="I_am_oil_oil-443175"></a>
+<a href="https://x.com/I_am_oil_oil/status/2138275878186443175"><img src="https://pbs.twimg.com/amplify_video_thumb/2138264899319222272/img/G6dls7QFhx1IYsU7.jpg" width="240" alt="Codex 的音效生成和视频理解"></a><br>
+<b><a href="https://x.com/I_am_oil_oil/status/2138275878186443175">Codex 的音效生成和视频理解</a></b><br>
+一篇实测笔记，讲 Codex 配合 GPT-6.3 Astra 生成音效、理解视频；作者让它生成雨声后，模型自己听完把音量调大。<br>
+<sub>A hands-on note on Codex sound generation and video understanding with GPT-6.3 Astra, including a rain clip the model raised in volume after listening back.</sub><br>
+<a href="https://x.com/I_am_oil_oil">@I_am_oil_oil</a>
+<br><a href="https://x.com/I_am_oil_oil/status/2138275878186443175">原帖</a> · 2026-12-30
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="nemchan_nel-637526"></a>
+<a href="https://x.com/nemchan_nel/status/2138573439342637526"><img src="https://pbs.twimg.com/amplify_video_thumb/2138572976111194112/img/Vs7Bfoe23Zy7RA0R.jpg" width="240" alt="三天做成的 VRChat 世界"></a><br>
+<b><a href="https://x.com/nemchan_nel/status/2138573439342637526">三天做成的 VRChat 世界</a></b><br>
+一篇记录：用 GPT-6.3 Astra、Blender 和 Unity，在不亲手操作 Unity 的情况下，三天做成一个 VRChat 世界。<br>
+<sub>A write-up of making a VRChat world in three days with GPT-6.3 Astra, Blender and Unity, without touching Unity by hand.</sub><br>
+<a href="https://x.com/nemchan_nel">@nemchan_nel</a>
+<br><a href="https://x.com/nemchan_nel/status/2138573439342637526">原帖</a> · <a href="https://note.com/nemchan_nel/n/nd928d4a280e7">演示</a> · 2026-12-31
 </td>
 <td width="33%" valign="top">
 <a id="merccante-587711"></a>
@@ -149,6 +207,17 @@
 <br><a href="https://x.com/SammmAing/status/2134005648677609801">原帖</a> · <a href="https://sam1983aing.github.io/clos-ardelle/">演示</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="DamianoNotes-179816"></a>
+<a href="https://x.com/DamianoNotes/status/2138262622835179816"><img src="https://pbs.twimg.com/amplify_video_thumb/2138262531223224320/img/dLgxFMDh92YuYIrS.jpg" width="240" alt="代谢讲解片是怎么做出来的"></a><br>
+<b><a href="https://x.com/DamianoNotes/status/2138262622835179816">代谢讲解片是怎么做出来的</a></b><br>
+一份做代谢三维讲解片的短步骤：向 Codex 说明需求、确认脚本、用 Three.js 做动画、加旁白并导出 MP4。<br>
+<sub>A short guide to making a 3D explainer of how metabolism works: brief Codex, approve the script, build it in Three.js, add a voiceover and export an MP4.</sub><br>
+<a href="https://x.com/DamianoNotes">@DamianoNotes</a>
+<br><a href="https://x.com/DamianoNotes/status/2138262622835179816">原帖</a> · 2026-12-30
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="0xinsiderf5-438282"></a>
 <a href="https://x.com/0xInsiderf5/status/2134348618077438282"><img src="https://pbs.twimg.com/amplify_video_thumb/2134348362732240898/img/o9VwpzX6U6Zod5rH.jpg" width="240" alt="同一款巫师风格游戏，三个 AI"></a><br>
 <b><a href="https://x.com/0xInsiderf5/status/2134348618077438282">同一款巫师风格游戏，三个 AI</a></b><br>
@@ -157,8 +226,15 @@
 <a href="https://x.com/0xInsiderf5">@0xInsiderf5</a>
 <br><a href="https://x.com/0xInsiderf5/status/2134348618077438282">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="Dipper_pol-225531"></a>
+<a href="https://x.com/Dipper_pol/status/2138777516110225531"><img src="https://pbs.twimg.com/media/Ha52waYXkAEd3FI.jpg" width="240" alt="用 then 让头发先动、裙摆后动"></a><br>
+<b><a href="https://x.com/Dipper_pol/status/2138777516110225531">用 then 让头发先动、裙摆后动</a></b><br>
+一篇 Blender 提示笔记：按顺序要求动作，头发先动、裙摆后动，风才能被看见。<br>
+<sub>A Blender prompting note: asking for motion in order, hair first and hem later, makes wind visible.</sub><br>
+<a href="https://x.com/Dipper_pol">@Dipper_pol</a>
+<br><a href="https://x.com/Dipper_pol/status/2138777516110225531">原帖</a> · 2027-01-01
+</td>
 <td width="33%" valign="top">
 <a id="bengz168-083952"></a>
 <p><em>无静帧预览</em></p>
@@ -168,6 +244,8 @@
 <a href="https://x.com/Bengz168">@Bengz168</a>
 <br><a href="https://x.com/Bengz168/status/2135739704637083952">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="animatesyukifan-313474"></a>
 <a href="https://x.com/AnimatesYukiFan/status/2135249369725313474"><img src="https://pbs.twimg.com/amplify_video_thumb/2135249313911709696/img/jRaT_1v1m1EMdzfj.jpg" width="240" alt="Yuki 3D 同人项目制作过程"></a><br>
@@ -186,8 +264,6 @@ Yuki 3D 同人项目的制作过程总结，介绍如何用 AI 工具制作 Yuki
 <a href="https://x.com/helei32">@helei32</a>
 <br><a href="https://x.com/helei32/status/2135723016143143305">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="titepommee-359136"></a>
 <a href="https://x.com/titepommee/status/2135027823249359136"><img src="https://pbs.twimg.com/amplify_video_thumb/2135027668735176704/img/JwZ5qYML7a7dLY90.jpg" width="240" alt="可以摇的汽水落地页"></a><br>
@@ -197,6 +273,8 @@ Yuki 3D 同人项目的制作过程总结，介绍如何用 AI 工具制作 Yuki
 <a href="https://x.com/titepommee">@titepommee</a>
 <br><a href="https://x.com/titepommee/status/2135027823249359136">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gennerix-477886"></a>
 <a href="https://x.com/GenneriX/status/2135814111313477886"><img src="https://pbs.twimg.com/amplify_video_thumb/2135812043382915072/img/ZueOpO7kXJw61kgf.jpg" width="240" alt="沼泽场景迭代前后对比：2 分钟 $0.30 初版对比深度打磨版"></a><br>
@@ -214,6 +292,15 @@ Yuki 3D 同人项目的制作过程总结，介绍如何用 AI 工具制作 Yuki
 <sub>A reply in which the author describes a GPT 6.3 Astra skill that turns reference images and motion clips into a rigged game-ready model.</sub><br>
 <a href="https://x.com/KrakenUnbound">@KrakenUnbound</a>
 <br><a href="https://x.com/KrakenUnbound/status/2136532082159677706">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="themacintoshkid-036277"></a>
+<a href="https://x.com/themacintoshkid/status/2138639401232036277"><img src="https://pbs.twimg.com/media/Ha3s9LzXsAApL6h.jpg" width="240" alt="几个一句提示的小作品，然后是赛车游戏"></a><br>
+<b><a href="https://x.com/themacintoshkid/status/2138639401232036277">几个一句提示的小作品，然后是赛车游戏</a></b><br>
+一篇笔记：一句提示做出网站、预算本和街机游戏，随后赛车游戏耗掉许多额度，并附上小作品的提示词。<br>
+<sub>A note on one-prompt website, budget tracker and arcade builds, then a racing game that took many usage limits, with the small prompts included.</sub><br>
+<a href="https://x.com/themacintoshkid">@themacintoshkid</a>
+<br><a href="https://x.com/themacintoshkid/status/2138639401232036277">原帖</a> · 2026-12-31
 </td>
 </tr>
 <tr>
@@ -265,6 +352,35 @@ Yuki 3D 同人项目的制作过程总结，介绍如何用 AI 工具制作 Yuki
 <br><a href="https://x.com/maffartist/status/2135784922082381994">原帖</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
+<a id="JJunior_CSantos-854686"></a>
+<a href="https://x.com/JJunior_CSantos/status/2138649576835854686"><img src="https://pbs.twimg.com/amplify_video_thumb/2138648378426757120/img/brkgm_nf7cnKjGNn.jpg" width="240" alt="把赛车视频变成可玩游戏"></a><br>
+<b><a href="https://x.com/JJunior_CSantos/status/2138649576835854686">把赛车视频变成可玩游戏</a></b><br>
+一篇笔记：把 AI 赛车视频做成《Fast Like Tokyo》，并记录后来为速度感调整镜头和赛道。<br>
+<sub>A note on turning an AI racing video into Fast Like Tokyo, including later camera and track work on the sense of speed.</sub><br>
+<a href="https://x.com/JJunior_CSantos">@JJunior_CSantos</a>
+<br><a href="https://x.com/JJunior_CSantos/status/2138649576835854686">原帖</a> · 2026-12-31
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="aitoolboxnews-486332"></a>
+<a href="https://x.com/aitoolboxnews/status/2138359721304486332"><img src="https://pbs.twimg.com/media/Haz60QiWgAEgQWO.jpg" width="240" alt="一次 Codex 运行做出的离线旅费分摊页"></a><br>
+<b><a href="https://x.com/aitoolboxnews/status/2138359721304486332">一次 Codex 运行做出的离线旅费分摊页</a></b><br>
+用 GPT-6.3 Astra 在一次 Codex 命令行运行里做成的离线旅费分摊页，是单个 HTML 文件，并给出重跑同一提示的步骤。<br>
+<sub>An offline trip expense splitter built in one Codex CLI run with GPT-6.3 Astra, as a single HTML file, with steps to rerun the same prompt.</sub><br>
+<a href="https://x.com/aitoolboxnews">@aitoolboxnews</a>
+<br><a href="https://x.com/aitoolboxnews/status/2138359721304486332">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
+<a id="Huouo908070-297638"></a>
+<a href="https://x.com/Huouo908070/status/2138800690940297638"><img src="https://pbs.twimg.com/amplify_video_thumb/2138797934074630144/img/Kuw21Jecz5qbsEN_.jpg" width="240" alt="代码怎样变成金属球穿过机械世界的视频"></a><br>
+<b><a href="https://x.com/Huouo908070/status/2138800690940297638">代码怎样变成金属球穿过机械世界的视频</a></b><br>
+一篇说明：怎样把一句话做成 60 秒视频，包括造型、金属着色、物体运动、镜头、逐帧渲染和合成声音。<br>
+<sub>A walkthrough of turning one sentence into a 60-second video: build shapes, shade metal, move objects, fly the camera, render frames and mux sound.</sub><br>
+<a href="https://x.com/Huouo908070">@Huouo908070</a>
+<br><a href="https://x.com/Huouo908070/status/2138800690940297638">原帖</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="kanta13jp1-918165"></a>
 <a href="https://x.com/kanta13jp1/status/2134368354005918165"><img src="https://pbs.twimg.com/amplify_video_thumb/2134368101844267008/img/2JahsZ3CMJCVjss6.jpg" width="240" alt="核对一次 Rattle 渲染说法"></a><br>
 <b><a href="https://x.com/kanta13jp1/status/2134368354005918165">核对一次 Rattle 渲染说法</a></b><br>
@@ -305,6 +421,24 @@ GPT-6.3 Astra 给出的幽默回答，讲如何在凌晨三点上厕所而不吵
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="HoraceLuBFA-376226"></a>
+<a href="https://x.com/HoraceLuBFA/status/2138453735198376226"><img src="https://pbs.twimg.com/media/Ha1Qj5VWkAAQdgF.jpg" width="240" alt="《RINGBACK》的幕后"></a><br>
+<b><a href="https://x.com/HoraceLuBFA/status/2138453735198376226">《RINGBACK》的幕后</a></b><br>
+作者和 GPT-6.3 Astra 制作后室同人短片《RINGBACK》的幕后，用的是代码、Blender 和声音，而不是视频模型。<br>
+<sub>A behind-the-scenes look at how the author and GPT-6.3 Astra made the Backrooms fan film RINGBACK, using code, Blender and sound rather than a video model.</sub><br>
+<a href="https://x.com/HoraceLuBFA">@HoraceLuBFA</a>
+<br><a href="https://x.com/HoraceLuBFA/status/2138453735198376226">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
+<a id="MrMIntelligence-104089"></a>
+<a href="https://x.com/MrMIntelligence/status/2138731626700104089"><img src="https://pbs.twimg.com/amplify_video_thumb/2138731521980665856/img/CfcIahiMJlATRLaJ.jpg" width="240" alt="手表缩略图对上代码重绘"></a><br>
+<b><a href="https://x.com/MrMIntelligence/status/2138731626700104089">手表缩略图对上代码重绘</a></b><br>
+把手表小缩略图放大，和用代码按全高清重绘的同一只表对照，并在某一帧停下来给出提示。<br>
+<sub>A comparison of a small watch thumbnail scaled up and the same watch redrawn from code at full HD, with a prompt pause point.</sub><br>
+<a href="https://x.com/MrMIntelligence">@MrMIntelligence</a>
+<br><a href="https://x.com/MrMIntelligence/status/2138731626700104089">原帖</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="cpp-3d-styles"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://github.com/petergpt/cpp-3d-styles">C++ 3D 风格库：630 种代码视频画风</a></b><br>
@@ -313,6 +447,8 @@ GPT-6.3 Astra 给出的幽默回答，讲如何在凌晨三点上厕所而不吵
 @Peter Gostev
 <br><a href="https://github.com/petergpt/cpp-3d-styles">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="davidondrej-gpt-review-skill"></a>
 <p><em>无静帧预览</em></p>
@@ -331,8 +467,6 @@ GPT-6.3 Astra 给出的幽默回答，讲如何在凌晨三点上厕所而不吵
 @Dominik Kundel
 <br><a href="https://x.com/dkundel/status/2131522632688291959">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="migrate-to-responses"></a>
 <p><em>无静帧预览</em></p>
@@ -342,6 +476,8 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://developers.openai.com/api/docs/guides/migrate-to-responses">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="migration-guide-audit-prompt"></a>
 <p><em>无静帧预览</em></p>
@@ -360,8 +496,6 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 @Michael Wall
 <br><a href="https://x.com/sound4movement/status/2131466762399162531">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="two-prompts-sutro-baths"></a>
 <p><em>无静帧预览</em></p>
@@ -371,6 +505,8 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 @Sharif Shameem
 <br><a href="https://x.com/sharifshameem/status/2131472455046930477">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bai_su19253-636686"></a>
 <p><em>无静帧预览</em></p>
@@ -389,8 +525,6 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://x.com/jassimamanullah">@jassimamanullah</a>
 <br><a href="https://x.com/jassimamanullah/status/2135416324658692155">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="buildcoherence-402477"></a>
 <a href="https://x.com/BuildCoherence/status/2135849641371402477"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135849545791651841/pu/img/92ke3Ndo0baMlk34.jpg" width="240" alt="可视化拆解大模型推理思考档位（Effort Level）机制"></a><br>
@@ -400,6 +534,8 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://x.com/BuildCoherence">@BuildCoherence</a>
 <br><a href="https://x.com/BuildCoherence/status/2135849641371402477">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jiandiaoweibaok-830363"></a>
 <a href="https://x.com/jiandiaoweibaok/status/2136113891679830363"><img src="https://pbs.twimg.com/media/HaT_ToMawAAM3cS.jpg" width="240" alt="做长视频时各档位怎么用"></a><br>
@@ -418,8 +554,6 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://x.com/lukasaidev">@lukasaidev</a>
 <br><a href="https://x.com/lukasaidev/status/2135872414412116214">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pakashiro-594358"></a>
 <a href="https://x.com/pakashiro/status/2135792136725594358"><img src="https://pbs.twimg.com/amplify_video_thumb/2135791917380358144/img/GxZXRvqfy0yalBUV.jpg" width="240" alt="用 GPT-6.3 Astra 音频理解实现一键扒带与多轨 MIDI 还原"></a><br>
@@ -429,6 +563,8 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://x.com/pakashiro">@pakashiro</a>
 <br><a href="https://x.com/pakashiro/status/2135792136725594358">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="AShyshko-223401"></a>
 <a href="https://x.com/AShyshko/status/2136485228491223401"><img src="https://pbs.twimg.com/media/HaZMVyoXYAE3uZC.jpg" width="240" alt="把影片设想收成镜头计划"></a><br>
@@ -447,8 +583,6 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://x.com/ailihao1025">@ailihao1025</a>
 <br><a href="https://x.com/ailihao1025/status/2136465570086469966">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="itsamineazizi-832845"></a>
 <a href="https://x.com/itsamineazizi/status/2136859347191832845"><img src="https://pbs.twimg.com/media/HaemQK_XkAAdtyi.jpg" width="240" alt="把静态界面稿变成可动的原型"></a><br>
@@ -458,6 +592,8 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://x.com/itsamineazizi">@itsamineazizi</a>
 <br><a href="https://x.com/itsamineazizi/status/2136859347191832845">原帖</a> · 2026-12-26
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nate_needham-396551"></a>
 <p><em>无静帧预览</em></p>
@@ -475,6 +611,44 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <sub>A tutorial on designing a PCB with GPT-6.3 Astra, written for beginners.</sub><br>
 <a href="https://x.com/woshipm">@woshipm</a>
 <br><a href="https://x.com/woshipm/status/2136736885724582372">原帖</a> · <a href="https://www.woshipm.com/ai/6517596.html">演示</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="JonMacBiz-704998"></a>
+<a href="https://x.com/JonMacBiz/status/2138275224768704998"><img src="https://pbs.twimg.com/amplify_video_thumb/2138275142363197440/img/HzqrpyO-OdQq8-bZ.jpg" width="240" alt="用五个页面测试流行剪辑画面"></a><br>
+<b><a href="https://x.com/JonMacBiz/status/2138275224768704998">用五个页面测试流行剪辑画面</a></b><br>
+做了五个网页，测试 GPT-6.3 Astra 能把流行剪辑画面做到哪一步，并说明模仿风格前要先给叠加元素起名。<br>
+<sub>Five web pages built to test how far GPT-6.3 Astra gets on viral editing visuals, plus notes on naming overlay choices before asking it to copy a style.</sub><br>
+<a href="https://x.com/JonMacBiz">@JonMacBiz</a>
+<br><a href="https://x.com/JonMacBiz/status/2138275224768704998">原帖</a> · 2026-12-30
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="gssxbt-549826"></a>
+<a href="https://x.com/gssxbt/status/2138601996550549826"><img src="https://pbs.twimg.com/amplify_video_thumb/2138601947758219264/img/s9X1_H02xTgk8eRL.jpg" width="240" alt="给长时间 Astra 运行用的落盘循环"></a><br>
+<b><a href="https://x.com/gssxbt/status/2138601996550549826">给长时间 Astra 运行用的落盘循环</a></b><br>
+一篇方法笔记：用规格、计划、状态和校验文件，把 GPT-6.3 Astra 放进有边界的循环，而不是一场没有尽头的对话。<br>
+<sub>A method note: keep GPT-6.3 Astra in a bounded loop with spec, plan, state and verify files, instead of one endless chat.</sub><br>
+<a href="https://x.com/gssxbt">@gssxbt</a>
+<br><a href="https://x.com/gssxbt/status/2138601996550549826">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
+<a id="loafprotocol-553891"></a>
+<a href="https://x.com/loafprotocol/status/2138376250993553891"><img src="https://pbs.twimg.com/media/Ha0JQhhXwAEwJn4.jpg" width="240" alt="蜘蛛侠变体模型：模糊提示对上详细提示"></a><br>
+<b><a href="https://x.com/loafprotocol/status/2138376250993553891">蜘蛛侠变体模型：模糊提示对上详细提示</a></b><br>
+同一个蜘蛛侠变体游戏参考：左边是模糊提示加低推理做出的模型，右边是详细提示加最高推理后的重做。<br>
+<sub>The same reference for a Spider-Man variant game: a vague low-reasoning model beside a redesign made with a detailed prompt and max reasoning.</sub><br>
+<a href="https://x.com/loafprotocol">@loafprotocol</a>
+<br><a href="https://x.com/loafprotocol/status/2138376250993553891">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
+<a id="xuefeeney-363070"></a>
+<a href="https://x.com/xuefeeney/status/2138593768664363070"><img src="https://pbs.twimg.com/media/Ha3Pn3jbgAE4rH6.jpg" width="240" alt="分两轮做成的雪中废弃天文台"></a><br>
+<b><a href="https://x.com/xuefeeney/status/2138593768664363070">分两轮做成的雪中废弃天文台</a></b><br>
+一次本地 Codex 加 Three.js 实测：先做雪中天文台穹顶，再加家具和光束里的灰尘，可以第一人称走进去。<br>
+<sub>A local Codex and Three.js test: first a snowy observatory dome, then furniture and dust in the light, walkable in first person.</sub><br>
+<a href="https://x.com/xuefeeney">@xuefeeney</a>
+<br><a href="https://x.com/xuefeeney/status/2138593768664363070">原帖</a> · 2026-12-31
 </td>
 </tr>
 </table>

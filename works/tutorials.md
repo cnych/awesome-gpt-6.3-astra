@@ -4,7 +4,7 @@
 
 Tutorials, migration notes, and how-to writeups.
 
-48 works. This page shows 48.
+66 works. This page shows 66.
 
 <table>
 <tr>
@@ -56,6 +56,26 @@ The author explains a week of work with GPT-6.3 Astra on a Blender short about g
 <br><a href="https://x.com/saiyeniganti/status/2136462038486630427">Post</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
+<a id="NFT_Chen-247867"></a>
+<a href="https://x.com/NFT_Chen/status/2138383886447247867"><img src="https://pbs.twimg.com/media/Ha0QzUbaoAAZxzT.jpg" width="240" alt="Notes on making Astra feel sharper"></a><br>
+<b><a href="https://x.com/NFT_Chen/status/2138383886447247867">Notes on making Astra feel sharper</a></b><br>
+A note on turning chat history off, using Ultra with sub-agents, writing tighter prompts and using persistent mode, drawn from public comments by Tim Sweeney and an OpenAI staffer.<br>
+<sub>一篇用法笔记：关掉聊天历史、用 Ultra 加子智能体、把提示写清楚，以及使用持续模式，依据是 Tim Sweeney 和 OpenAI 工作人员的公开说法。</sub><br>
+<a href="https://x.com/NFT_Chen">@NFT_Chen</a>
+<br><a href="https://x.com/NFT_Chen/status/2138383886447247867">Post</a> · 2026-12-31
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="pradeepXkapoor-527350"></a>
+<a href="https://x.com/pradeepXkapoor/status/2138369107892527350"><img src="https://pbs.twimg.com/amplify_video_thumb/2138367479537958912/img/vQV6ztGHbZFMBRlJ.jpg" width="240" alt="A wildlife documentary made in Blender"></a><br>
+<b><a href="https://x.com/pradeepXkapoor/status/2138369107892527350">A wildlife documentary made in Blender</a></b><br>
+A 40-second wildlife documentary made with GPT-6.3 Astra and Blender, with no video generation; the author says a breakdown, prompt and guide are below.<br>
+<sub>一部用 GPT-6.3 Astra 和 Blender 做的 40 秒野生动物纪录片，没有用视频生成；作者说拆解、提示词和指南在下方。</sub><br>
+<a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a>
+<br><a href="https://x.com/pradeepXkapoor/status/2138369107892527350">Post</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
 <a id="muratcan-488836"></a>
 <a href="https://x.com/muratcan/status/2134375806256488836"><img src="https://pbs.twimg.com/media/HZ7RfK8WgAAofVI.jpg" width="240" alt="Building a voice harness for the Soundings museum"></a><br>
 <b><a href="https://x.com/muratcan/status/2134375806256488836">Building a voice harness for the Soundings museum</a></b><br>
@@ -63,6 +83,15 @@ An article on building a voice harness with GPT Live 1.2, WebRTC, the Decisions 
 <sub>一篇介绍如何用 GPT Live 1.2、WebRTC、Decisions API 和 GPT-6.3 Astra 委派构建语音交互框架的文章，并分享了空间感知、任务委派和响应延迟方面的实验。</sub><br>
 <a href="https://x.com/muratcan">@muratcan</a>
 <br><a href="https://x.com/muratcan/status/2134375806256488836">Post</a> · <a href="https://muratcankoylan.com/writing/soundings/">Demo</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="NekDenis-221573"></a>
+<a href="https://x.com/NekDenis/status/2138330028807221573"><img src="https://pbs.twimg.com/media/Hazfz3ObcAAlgiV.jpg" width="240" alt="A long loop for making a realistic game"></a><br>
+<b><a href="https://x.com/NekDenis/status/2138330028807221573">A long loop for making a realistic game</a></b><br>
+A write-up of the loop an agent followed to make a realistic game, with screenshots, tests and a prompt the author says you can hand to your own agent.<br>
+<sub>作者记录智能体做写实游戏时遵循的循环，附截图、测试，以及一段可交给自己智能体的提示词。</sub><br>
+<a href="https://x.com/NekDenis">@NekDenis</a>
+<br><a href="https://x.com/NekDenis/status/2138330028807221573">Post</a> · <a href="https://endlessroad-alps.vercel.app/">Demo</a> · 2026-12-31
 </td>
 </tr>
 <tr>
@@ -76,6 +105,15 @@ A full guide detailing how to combine GPT-6.3 Astra, Blender, and Higgsfield GPU
 <br><a href="https://x.com/Dipper_pol/status/2135815926524313745">Post</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
+<a id="nereasolenne-936553"></a>
+<a href="https://x.com/nereasolenne/status/2138379766851936553"><img src="https://pbs.twimg.com/amplify_video_thumb/2138379014838353920/img/Qyr-k7BXJz46oA9N.jpg" width="240" alt="A 12-minute prompt trick for studio-like design"></a><br>
+<b><a href="https://x.com/nereasolenne/status/2138379766851936553">A 12-minute prompt trick for studio-like design</a></b><br>
+A 12-minute video on a single-prompt trick meant to make GPT-6.3 Astra design more like a studio.<br>
+<sub>一段十二分钟视频，讲一个单提示技巧，想让 GPT-6.3 Astra 的设计更像工作室出品。</sub><br>
+<a href="https://x.com/nereasolenne">@nereasolenne</a>
+<br><a href="https://x.com/nereasolenne/status/2138379766851936553">Post</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
 <a id="theozguratillay-364810"></a>
 <a href="https://x.com/theozguratillay/status/2135676797618364810"><img src="https://pbs.twimg.com/media/HaMBYrEXIAE2bOU.jpg" width="240" alt="Game dev workflow with GPT-6.3 Astra, Tripo MCP &amp; free skill"></a><br>
 <b><a href="https://x.com/theozguratillay/status/2135676797618364810">Game dev workflow with GPT-6.3 Astra, Tripo MCP &amp; free skill</a></b><br>
@@ -84,6 +122,8 @@ A tutorial showing how to build 3D games using GPT-6.3 Astra, Tripo MCP, and an 
 <a href="https://x.com/theozguratillay">@theozguratillay</a>
 <br><a href="https://x.com/theozguratillay/status/2135676797618364810">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gembashift_jp-308679"></a>
 <a href="https://x.com/gembashift_jp/status/2135206695664308679"><img src="https://pbs.twimg.com/media/HaHHLHraUAAjJPA.jpg" width="240" alt="Maebashi Castle rebuilt"></a><br>
@@ -93,8 +133,6 @@ A write-up of rebuilding the lost Maebashi Castle with GPT-6.3 Astra and Blender
 <a href="https://x.com/gembashift_jp">@gembashift_jp</a>
 <br><a href="https://x.com/gembashift_jp/status/2135206695664308679">Post</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="neviannn-874725"></a>
 <a href="https://x.com/neviannn/status/2135826445024874725"><img src="https://pbs.twimg.com/media/HaP6xTKXoAAlUAp.jpg" width="240" alt="Building a gravity-breaking Art Deco pool hall in Blender"></a><br>
@@ -103,6 +141,26 @@ A walkthrough showing how to build an Art Deco bathhouse pool hall where gravity
 <sub>分享用 GPT-6.3 Astra 搭配 Blender 制作重力失常的装饰艺术风格泳池厅 3D 场景的方法。</sub><br>
 <a href="https://x.com/neviannn">@neviannn</a>
 <br><a href="https://x.com/neviannn/status/2135826445024874725">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="I_am_oil_oil-443175"></a>
+<a href="https://x.com/I_am_oil_oil/status/2138275878186443175"><img src="https://pbs.twimg.com/amplify_video_thumb/2138264899319222272/img/G6dls7QFhx1IYsU7.jpg" width="240" alt="Codex sound generation and video understanding"></a><br>
+<b><a href="https://x.com/I_am_oil_oil/status/2138275878186443175">Codex sound generation and video understanding</a></b><br>
+A hands-on note on Codex sound generation and video understanding with GPT-6.3 Astra, including a rain clip the model raised in volume after listening back.<br>
+<sub>一篇实测笔记，讲 Codex 配合 GPT-6.3 Astra 生成音效、理解视频；作者让它生成雨声后，模型自己听完把音量调大。</sub><br>
+<a href="https://x.com/I_am_oil_oil">@I_am_oil_oil</a>
+<br><a href="https://x.com/I_am_oil_oil/status/2138275878186443175">Post</a> · 2026-12-30
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="nemchan_nel-637526"></a>
+<a href="https://x.com/nemchan_nel/status/2138573439342637526"><img src="https://pbs.twimg.com/amplify_video_thumb/2138572976111194112/img/Vs7Bfoe23Zy7RA0R.jpg" width="240" alt="A VRChat world made in three days"></a><br>
+<b><a href="https://x.com/nemchan_nel/status/2138573439342637526">A VRChat world made in three days</a></b><br>
+A write-up of making a VRChat world in three days with GPT-6.3 Astra, Blender and Unity, without touching Unity by hand.<br>
+<sub>一篇记录：用 GPT-6.3 Astra、Blender 和 Unity，在不亲手操作 Unity 的情况下，三天做成一个 VRChat 世界。</sub><br>
+<a href="https://x.com/nemchan_nel">@nemchan_nel</a>
+<br><a href="https://x.com/nemchan_nel/status/2138573439342637526">Post</a> · <a href="https://note.com/nemchan_nel/n/nd928d4a280e7">Demo</a> · 2026-12-31
 </td>
 <td width="33%" valign="top">
 <a id="merccante-587711"></a>
@@ -149,6 +207,17 @@ A 25-minute walkthrough of building a landing page with GPT-6.3 Astra where scro
 <br><a href="https://x.com/SammmAing/status/2134005648677609801">Post</a> · <a href="https://sam1983aing.github.io/clos-ardelle/">Demo</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="DamianoNotes-179816"></a>
+<a href="https://x.com/DamianoNotes/status/2138262622835179816"><img src="https://pbs.twimg.com/amplify_video_thumb/2138262531223224320/img/dLgxFMDh92YuYIrS.jpg" width="240" alt="How a metabolism explainer was made"></a><br>
+<b><a href="https://x.com/DamianoNotes/status/2138262622835179816">How a metabolism explainer was made</a></b><br>
+A short guide to making a 3D explainer of how metabolism works: brief Codex, approve the script, build it in Three.js, add a voiceover and export an MP4.<br>
+<sub>一份做代谢三维讲解片的短步骤：向 Codex 说明需求、确认脚本、用 Three.js 做动画、加旁白并导出 MP4。</sub><br>
+<a href="https://x.com/DamianoNotes">@DamianoNotes</a>
+<br><a href="https://x.com/DamianoNotes/status/2138262622835179816">Post</a> · 2026-12-30
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="0xinsiderf5-438282"></a>
 <a href="https://x.com/0xInsiderf5/status/2134348618077438282"><img src="https://pbs.twimg.com/amplify_video_thumb/2134348362732240898/img/o9VwpzX6U6Zod5rH.jpg" width="240" alt="Same Witcher-style game, three AIs"></a><br>
 <b><a href="https://x.com/0xInsiderf5/status/2134348618077438282">Same Witcher-style game, three AIs</a></b><br>
@@ -157,8 +226,15 @@ The same story and 3D models, given to three AIs. The author says GPT-6.3 Astra 
 <a href="https://x.com/0xInsiderf5">@0xInsiderf5</a>
 <br><a href="https://x.com/0xInsiderf5/status/2134348618077438282">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="Dipper_pol-225531"></a>
+<a href="https://x.com/Dipper_pol/status/2138777516110225531"><img src="https://pbs.twimg.com/media/Ha52waYXkAEd3FI.jpg" width="240" alt="The word then, so hair moves before the hem"></a><br>
+<b><a href="https://x.com/Dipper_pol/status/2138777516110225531">The word then, so hair moves before the hem</a></b><br>
+A Blender prompting note: asking for motion in order, hair first and hem later, makes wind visible.<br>
+<sub>一篇 Blender 提示笔记：按顺序要求动作，头发先动、裙摆后动，风才能被看见。</sub><br>
+<a href="https://x.com/Dipper_pol">@Dipper_pol</a>
+<br><a href="https://x.com/Dipper_pol/status/2138777516110225531">Post</a> · 2027-01-01
+</td>
 <td width="33%" valign="top">
 <a id="bengz168-083952"></a>
 <p><em>No still preview</em></p>
@@ -168,6 +244,8 @@ A workflow guide on using Codex and 7 configuration files to split GPT-6.3 Astra
 <a href="https://x.com/Bengz168">@Bengz168</a>
 <br><a href="https://x.com/Bengz168/status/2135739704637083952">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="animatesyukifan-313474"></a>
 <a href="https://x.com/AnimatesYukiFan/status/2135249369725313474"><img src="https://pbs.twimg.com/amplify_video_thumb/2135249313911709696/img/jRaT_1v1m1EMdzfj.jpg" width="240" alt="Yuki 3D Fan Project process"></a><br>
@@ -186,8 +264,6 @@ A workflow tutorial showing how GPT-6.3 Astra makes an older animal-motion pipel
 <a href="https://x.com/helei32">@helei32</a>
 <br><a href="https://x.com/helei32/status/2135723016143143305">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="titepommee-359136"></a>
 <a href="https://x.com/titepommee/status/2135027823249359136"><img src="https://pbs.twimg.com/amplify_video_thumb/2135027668735176704/img/JwZ5qYML7a7dLY90.jpg" width="240" alt="A soda landing page you shake"></a><br>
@@ -197,6 +273,8 @@ A tutorial on a soda landing page made with GPT-6.3 Astra: shake the browser win
 <a href="https://x.com/titepommee">@titepommee</a>
 <br><a href="https://x.com/titepommee/status/2135027823249359136">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gennerix-477886"></a>
 <a href="https://x.com/GenneriX/status/2135814111313477886"><img src="https://pbs.twimg.com/amplify_video_thumb/2135812043382915072/img/ZueOpO7kXJw61kgf.jpg" width="240" alt="Swamp scene progression: $0.30 first prompt vs full iteration"></a><br>
@@ -214,6 +292,15 @@ A reply in which the author describes a GPT 6.3 Astra skill that turns reference
 <sub>作者在回复里说明自己做的 GPT 6.3 Astra 技能，用来把参考图和动作视频收成可绑定的游戏模型。</sub><br>
 <a href="https://x.com/KrakenUnbound">@KrakenUnbound</a>
 <br><a href="https://x.com/KrakenUnbound/status/2136532082159677706">Post</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="themacintoshkid-036277"></a>
+<a href="https://x.com/themacintoshkid/status/2138639401232036277"><img src="https://pbs.twimg.com/media/Ha3s9LzXsAApL6h.jpg" width="240" alt="Small one-prompt builds, then a racing game"></a><br>
+<b><a href="https://x.com/themacintoshkid/status/2138639401232036277">Small one-prompt builds, then a racing game</a></b><br>
+A note on one-prompt website, budget tracker and arcade builds, then a racing game that took many usage limits, with the small prompts included.<br>
+<sub>一篇笔记：一句提示做出网站、预算本和街机游戏，随后赛车游戏耗掉许多额度，并附上小作品的提示词。</sub><br>
+<a href="https://x.com/themacintoshkid">@themacintoshkid</a>
+<br><a href="https://x.com/themacintoshkid/status/2138639401232036277">Post</a> · 2026-12-31
 </td>
 </tr>
 <tr>
@@ -265,6 +352,35 @@ A breakdown of making an AI commercial with GPT-6.3 Astra, including solving typ
 <br><a href="https://x.com/maffartist/status/2135784922082381994">Post</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
+<a id="JJunior_CSantos-854686"></a>
+<a href="https://x.com/JJunior_CSantos/status/2138649576835854686"><img src="https://pbs.twimg.com/amplify_video_thumb/2138648378426757120/img/brkgm_nf7cnKjGNn.jpg" width="240" alt="Turning a racing video into a playable game"></a><br>
+<b><a href="https://x.com/JJunior_CSantos/status/2138649576835854686">Turning a racing video into a playable game</a></b><br>
+A note on turning an AI racing video into Fast Like Tokyo, including later camera and track work on the sense of speed.<br>
+<sub>一篇笔记：把 AI 赛车视频做成《Fast Like Tokyo》，并记录后来为速度感调整镜头和赛道。</sub><br>
+<a href="https://x.com/JJunior_CSantos">@JJunior_CSantos</a>
+<br><a href="https://x.com/JJunior_CSantos/status/2138649576835854686">Post</a> · 2026-12-31
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="aitoolboxnews-486332"></a>
+<a href="https://x.com/aitoolboxnews/status/2138359721304486332"><img src="https://pbs.twimg.com/media/Haz60QiWgAEgQWO.jpg" width="240" alt="An offline trip expense splitter from one Codex run"></a><br>
+<b><a href="https://x.com/aitoolboxnews/status/2138359721304486332">An offline trip expense splitter from one Codex run</a></b><br>
+An offline trip expense splitter built in one Codex CLI run with GPT-6.3 Astra, as a single HTML file, with steps to rerun the same prompt.<br>
+<sub>用 GPT-6.3 Astra 在一次 Codex 命令行运行里做成的离线旅费分摊页，是单个 HTML 文件，并给出重跑同一提示的步骤。</sub><br>
+<a href="https://x.com/aitoolboxnews">@aitoolboxnews</a>
+<br><a href="https://x.com/aitoolboxnews/status/2138359721304486332">Post</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
+<a id="Huouo908070-297638"></a>
+<a href="https://x.com/Huouo908070/status/2138800690940297638"><img src="https://pbs.twimg.com/amplify_video_thumb/2138797934074630144/img/Kuw21Jecz5qbsEN_.jpg" width="240" alt="How code becomes a video of a metal ball"></a><br>
+<b><a href="https://x.com/Huouo908070/status/2138800690940297638">How code becomes a video of a metal ball</a></b><br>
+A walkthrough of turning one sentence into a 60-second video: build shapes, shade metal, move objects, fly the camera, render frames and mux sound.<br>
+<sub>一篇说明：怎样把一句话做成 60 秒视频，包括造型、金属着色、物体运动、镜头、逐帧渲染和合成声音。</sub><br>
+<a href="https://x.com/Huouo908070">@Huouo908070</a>
+<br><a href="https://x.com/Huouo908070/status/2138800690940297638">Post</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="kanta13jp1-918165"></a>
 <a href="https://x.com/kanta13jp1/status/2134368354005918165"><img src="https://pbs.twimg.com/amplify_video_thumb/2134368101844267008/img/2JahsZ3CMJCVjss6.jpg" width="240" alt="A Rattle rendering claim, checked on one PC"></a><br>
 <b><a href="https://x.com/kanta13jp1/status/2134368354005918165">A Rattle rendering claim, checked on one PC</a></b><br>
@@ -305,6 +421,24 @@ A Blender animation breakdown showing a Dullahan using his own head as a selfie 
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="HoraceLuBFA-376226"></a>
+<a href="https://x.com/HoraceLuBFA/status/2138453735198376226"><img src="https://pbs.twimg.com/media/Ha1Qj5VWkAAQdgF.jpg" width="240" alt="Behind the scenes of RINGBACK"></a><br>
+<b><a href="https://x.com/HoraceLuBFA/status/2138453735198376226">Behind the scenes of RINGBACK</a></b><br>
+A behind-the-scenes look at how the author and GPT-6.3 Astra made the Backrooms fan film RINGBACK, using code, Blender and sound rather than a video model.<br>
+<sub>作者和 GPT-6.3 Astra 制作后室同人短片《RINGBACK》的幕后，用的是代码、Blender 和声音，而不是视频模型。</sub><br>
+<a href="https://x.com/HoraceLuBFA">@HoraceLuBFA</a>
+<br><a href="https://x.com/HoraceLuBFA/status/2138453735198376226">Post</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
+<a id="MrMIntelligence-104089"></a>
+<a href="https://x.com/MrMIntelligence/status/2138731626700104089"><img src="https://pbs.twimg.com/amplify_video_thumb/2138731521980665856/img/CfcIahiMJlATRLaJ.jpg" width="240" alt="A watch thumbnail versus a code redraw"></a><br>
+<b><a href="https://x.com/MrMIntelligence/status/2138731626700104089">A watch thumbnail versus a code redraw</a></b><br>
+A comparison of a small watch thumbnail scaled up and the same watch redrawn from code at full HD, with a prompt pause point.<br>
+<sub>把手表小缩略图放大，和用代码按全高清重绘的同一只表对照，并在某一帧停下来给出提示。</sub><br>
+<a href="https://x.com/MrMIntelligence">@MrMIntelligence</a>
+<br><a href="https://x.com/MrMIntelligence/status/2138731626700104089">Post</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="cpp-3d-styles"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://github.com/petergpt/cpp-3d-styles">C++ 3D styles: 630 looks for code videos</a></b><br>
@@ -313,6 +447,8 @@ A Blender animation breakdown showing a Dullahan using his own head as a selfie 
 @Peter Gostev
 <br><a href="https://github.com/petergpt/cpp-3d-styles">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="davidondrej-gpt-review-skill"></a>
 <p><em>No still preview</em></p>
@@ -331,8 +467,6 @@ An article by an OpenAI developer-experience engineer: the concept brief, a Hype
 @Dominik Kundel
 <br><a href="https://x.com/dkundel/status/2131522632688291959">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="migrate-to-responses"></a>
 <p><em>No still preview</em></p>
@@ -342,6 +476,8 @@ How Chat Completions maps onto Responses. The examples use gpt-6.3-astra.<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://developers.openai.com/api/docs/guides/migrate-to-responses">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="migration-guide-audit-prompt"></a>
 <p><em>No still preview</em></p>
@@ -360,8 +496,6 @@ An article by a musician from the early test group: practice feedback, ear-train
 @Michael Wall
 <br><a href="https://x.com/sound4movement/status/2131466762399162531">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="two-prompts-sutro-baths"></a>
 <p><em>No still preview</em></p>
@@ -371,6 +505,8 @@ The author explains the method: one prompt to recreate the building, a second te
 @Sharif Shameem
 <br><a href="https://x.com/sharifshameem/status/2131472455046930477">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bai_su19253-636686"></a>
 <p><em>No still preview</em></p>
@@ -389,8 +525,6 @@ A workflow for short animated stories made with GPT-6.3 Astra and Blender, aimed
 <a href="https://x.com/jassimamanullah">@jassimamanullah</a>
 <br><a href="https://x.com/jassimamanullah/status/2135416324658692155">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="buildcoherence-402477"></a>
 <a href="https://x.com/BuildCoherence/status/2135849641371402477"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135849545791651841/pu/img/92ke3Ndo0baMlk34.jpg" width="240" alt="Visual explainer on AI reasoning effort levels"></a><br>
@@ -400,6 +534,8 @@ A visual explainer illustrating how adjusting reasoning effort levels changes ho
 <a href="https://x.com/BuildCoherence">@BuildCoherence</a>
 <br><a href="https://x.com/BuildCoherence/status/2135849641371402477">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jiandiaoweibaok-830363"></a>
 <a href="https://x.com/jiandiaoweibaok/status/2136113891679830363"><img src="https://pbs.twimg.com/media/HaT_ToMawAAM3cS.jpg" width="240" alt="Notes on Astra tiers for long videos"></a><br>
@@ -418,8 +554,6 @@ An end-to-end workflow breakdown for a solo developer building a monetized 3D We
 <a href="https://x.com/lukasaidev">@lukasaidev</a>
 <br><a href="https://x.com/lukasaidev/status/2135872414412116214">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pakashiro-594358"></a>
 <a href="https://x.com/pakashiro/status/2135792136725594358"><img src="https://pbs.twimg.com/amplify_video_thumb/2135791917380358144/img/GxZXRvqfy0yalBUV.jpg" width="240" alt="Pop song stem separation &amp; Logic Pro MIDI reconstruction"></a><br>
@@ -429,6 +563,8 @@ A demonstration and explanation of using GPT-6.3 Astra's audio understanding to 
 <a href="https://x.com/pakashiro">@pakashiro</a>
 <br><a href="https://x.com/pakashiro/status/2135792136725594358">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="AShyshko-223401"></a>
 <a href="https://x.com/AShyshko/status/2136485228491223401"><img src="https://pbs.twimg.com/media/HaZMVyoXYAE3uZC.jpg" width="240" alt="Turning a film premise into a shot plan"></a><br>
@@ -447,8 +583,6 @@ A video the author presents as a complete guide to using GPT-6.3 Astra.<br>
 <a href="https://x.com/ailihao1025">@ailihao1025</a>
 <br><a href="https://x.com/ailihao1025/status/2136465570086469966">Post</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="itsamineazizi-832845"></a>
 <a href="https://x.com/itsamineazizi/status/2136859347191832845"><img src="https://pbs.twimg.com/media/HaemQK_XkAAdtyi.jpg" width="240" alt="Turning a UI mockup into a live motion prototype"></a><br>
@@ -458,6 +592,8 @@ A short how-to for asking GPT-6.3 Astra to turn a static UI mockup into a live H
 <a href="https://x.com/itsamineazizi">@itsamineazizi</a>
 <br><a href="https://x.com/itsamineazizi/status/2136859347191832845">Post</a> · 2026-12-26
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nate_needham-396551"></a>
 <p><em>No still preview</em></p>
@@ -475,6 +611,44 @@ A tutorial on designing a PCB with GPT-6.3 Astra, written for beginners.<br>
 <sub>一篇用 GPT-6.3 Astra 设计电路板的教程，面向初学者。</sub><br>
 <a href="https://x.com/woshipm">@woshipm</a>
 <br><a href="https://x.com/woshipm/status/2136736885724582372">Post</a> · <a href="https://www.woshipm.com/ai/6517596.html">Demo</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="JonMacBiz-704998"></a>
+<a href="https://x.com/JonMacBiz/status/2138275224768704998"><img src="https://pbs.twimg.com/amplify_video_thumb/2138275142363197440/img/HzqrpyO-OdQq8-bZ.jpg" width="240" alt="Five pages testing viral edit visuals"></a><br>
+<b><a href="https://x.com/JonMacBiz/status/2138275224768704998">Five pages testing viral edit visuals</a></b><br>
+Five web pages built to test how far GPT-6.3 Astra gets on viral editing visuals, plus notes on naming overlay choices before asking it to copy a style.<br>
+<sub>做了五个网页，测试 GPT-6.3 Astra 能把流行剪辑画面做到哪一步，并说明模仿风格前要先给叠加元素起名。</sub><br>
+<a href="https://x.com/JonMacBiz">@JonMacBiz</a>
+<br><a href="https://x.com/JonMacBiz/status/2138275224768704998">Post</a> · 2026-12-30
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="gssxbt-549826"></a>
+<a href="https://x.com/gssxbt/status/2138601996550549826"><img src="https://pbs.twimg.com/amplify_video_thumb/2138601947758219264/img/s9X1_H02xTgk8eRL.jpg" width="240" alt="A disk-backed loop for long Astra runs"></a><br>
+<b><a href="https://x.com/gssxbt/status/2138601996550549826">A disk-backed loop for long Astra runs</a></b><br>
+A method note: keep GPT-6.3 Astra in a bounded loop with spec, plan, state and verify files, instead of one endless chat.<br>
+<sub>一篇方法笔记：用规格、计划、状态和校验文件，把 GPT-6.3 Astra 放进有边界的循环，而不是一场没有尽头的对话。</sub><br>
+<a href="https://x.com/gssxbt">@gssxbt</a>
+<br><a href="https://x.com/gssxbt/status/2138601996550549826">Post</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
+<a id="loafprotocol-553891"></a>
+<a href="https://x.com/loafprotocol/status/2138376250993553891"><img src="https://pbs.twimg.com/media/Ha0JQhhXwAEwJn4.jpg" width="240" alt="A Spider-Man variant model, vague prompt versus detailed"></a><br>
+<b><a href="https://x.com/loafprotocol/status/2138376250993553891">A Spider-Man variant model, vague prompt versus detailed</a></b><br>
+The same reference for a Spider-Man variant game: a vague low-reasoning model beside a redesign made with a detailed prompt and max reasoning.<br>
+<sub>同一个蜘蛛侠变体游戏参考：左边是模糊提示加低推理做出的模型，右边是详细提示加最高推理后的重做。</sub><br>
+<a href="https://x.com/loafprotocol">@loafprotocol</a>
+<br><a href="https://x.com/loafprotocol/status/2138376250993553891">Post</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
+<a id="xuefeeney-363070"></a>
+<a href="https://x.com/xuefeeney/status/2138593768664363070"><img src="https://pbs.twimg.com/media/Ha3Pn3jbgAE4rH6.jpg" width="240" alt="A snowy abandoned observatory in two rounds"></a><br>
+<b><a href="https://x.com/xuefeeney/status/2138593768664363070">A snowy abandoned observatory in two rounds</a></b><br>
+A local Codex and Three.js test: first a snowy observatory dome, then furniture and dust in the light, walkable in first person.<br>
+<sub>一次本地 Codex 加 Three.js 实测：先做雪中天文台穹顶，再加家具和光束里的灰尘，可以第一人称走进去。</sub><br>
+<a href="https://x.com/xuefeeney">@xuefeeney</a>
+<br><a href="https://x.com/xuefeeney/status/2138593768664363070">Post</a> · 2026-12-31
 </td>
 </tr>
 </table>

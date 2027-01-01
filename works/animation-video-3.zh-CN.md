@@ -4,11 +4,40 @@
 
 动画、影像和带声音的作品。
 
-共 1501 条。本页 120 条。
+共 1550 条。本页 120 条。
 
 [上一页](animation-video-2.zh-CN.md) · 3 / 13 · [下一页](animation-video-4.zh-CN.md) · [English](animation-video-3.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="turingou-147342"></a>
+<a href="https://x.com/turingou/status/2131500866461147342"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500822760738816/img/CZPFg_E7p4d3iOIU.jpg" width="240" alt="为 Tuwa 做的宣传视频"></a><br>
+<b><a href="https://x.com/turingou/status/2131500866461147342">为 Tuwa 做的宣传视频</a></b><br>
+一支 60 秒的 Tuwa 宣传视频，作者说只说了一句话，效果不错。<br>
+<sub>A 60-second promotional video for Tuwa; the author says it took a single sentence and turned out well.</sub><br>
+<a href="https://x.com/turingou">@turingou</a>
+<br><a href="https://x.com/turingou/status/2131500866461147342">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="yijiahe1019-004254"></a>
+<a href="https://x.com/YijiaHE1019/status/2131745854919004254"><img src="https://pbs.twimg.com/amplify_video_thumb/2131745009124978689/img/-M8FQbY4fDGvM81Z.jpg" width="240" alt="只凭音频做出的视频"></a><br>
+<b><a href="https://x.com/YijiaHE1019/status/2131745854919004254">只凭音频做出的视频</a></b><br>
+一段 31 秒的视频，作者说只用音频、没有素材画面也没联网搜索，一次完成。<br>
+<sub>A 31-second video the author says was made in one shot from audio alone, with no footage and no web search.</sub><br>
+<a href="https://x.com/YijiaHE1019">@YijiaHE1019</a>
+<br><a href="https://x.com/YijiaHE1019/status/2131745854919004254">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="skunzu-410849"></a>
+<a href="https://x.com/skunzu/status/2138364013054410849"><img src="https://pbs.twimg.com/amplify_video_thumb/2138363818279415808/img/XBn21y8mLgxq6nF-.jpg" width="240" alt="雨中从引擎盖看出去的纽博格林北环一圈"></a><br>
+<b><a href="https://x.com/skunzu/status/2138364013054410849">雨中从引擎盖看出去的纽博格林北环一圈</a></b><br>
+从 83 号车引擎盖看出去的纽博格林北环一圈，有雨、护栏和满格赛车；作者说没有摄像机拍过。<br>
+<sub>One lap of the Nordschleife from the hood of car 83, in rain, with Armco and a full grid; the author says no camera filmed it.</sub><br>
+<a href="https://x.com/skunzu">@skunzu</a>
+<br><a href="https://x.com/skunzu/status/2138364013054410849">原帖</a> · 2026-12-31
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="codestantine-106556"></a>
@@ -1149,36 +1178,6 @@ Codex 上以 Max 档位，模型生成 32 张关键姿势图，提取骨架并�
 <sub>A 14-second North Korean-style propaganda video the model revised until it rated the result 9.5 out of 10, per the author.</sub><br>
 <a href="https://x.com/imjustnewatai">@imjustnewatai</a>
 <br><a href="https://x.com/imjustnewatai/status/2132039517616140799">原帖</a> · 2026-12-13
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="tiantianquan05-279072"></a>
-<a href="https://x.com/tiantianquan05/status/2135401923889279072"><img src="https://pbs.twimg.com/amplify_video_thumb/2135401635547578368/img/FyuXQuRVjA5aTuV4.jpg" width="240" alt="秦始皇葬礼还原"></a><br>
-<b><a href="https://x.com/tiantianquan05/status/2135401923889279072">秦始皇葬礼还原</a></b><br>
-用 GPT-6.3 Astra、约 10 亿 token 做的第一人称还原，跟随秦始皇陵送葬队伍进入地宫。<br>
-<sub>A first-person recreation of Qin Shi Huang's funeral procession going into the underground palace, made with GPT-6.3 Astra using about 1 billion tokens.</sub><br>
-<a href="https://x.com/tiantianquan05">@tiantianquan05</a>
-<br><a href="https://x.com/tiantianquan05/status/2135401923889279072">原帖</a> · 2026-12-22
-</td>
-<td width="33%" valign="top">
-<a id="neiro-suno05-874816"></a>
-<a href="https://x.com/neiro_suno05/status/2131685789813874816"><img src="https://pbs.twimg.com/amplify_video_thumb/2131685725594882048/img/p5ipbk6F66Ybgp5O.jpg" width="240" alt="由音源、歌词和角色设定生成的 MV"></a><br>
-<b><a href="https://x.com/neiro_suno05/status/2131685789813874816">由音源、歌词和角色设定生成的 MV</a></b><br>
-作者给模型音源、歌词和角色设定，要求做《关系性理论》的 MV；作者说用的是第一次的输出。<br>
-<sub>The author gave the model a song, lyrics and a character sheet and asked for a music video of Relationship Theory; they say the first output was used.</sub><br>
-<a href="https://x.com/neiro_suno05">@neiro_suno05</a>
-<br><a href="https://x.com/neiro_suno05/status/2131685789813874816">原帖</a> · 2026-12-12
-<details><summary>提示词</summary><p>キャラクターシートを自由に使って、『関係性理論』のMVを作って！</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="techpassionatex-792222"></a>
-<a href="https://x.com/TechPassionateX/status/2131648986771792222"><img src="https://pbs.twimg.com/amplify_video_thumb/2131648385086377986/img/fvD_nakMOLadtF5C.jpg" width="240" alt="用 C++ 写的 3D 渲染器"></a><br>
-<b><a href="https://x.com/TechPassionateX/status/2131648986771792222">用 C++ 写的 3D 渲染器</a></b><br>
-一段 102 秒的视频，作者说模型用 C++ 写了个 3D 渲染器，每一帧都由代码渲染。<br>
-<sub>A 102-second video in which the model wrote a 3D renderer in C++ and every frame was rendered in code, per the author.</sub><br>
-<a href="https://x.com/TechPassionateX">@TechPassionateX</a>
-<br><a href="https://x.com/TechPassionateX/status/2131648986771792222">原帖</a> · 2026-12-12
 </td>
 </tr>
 </table>

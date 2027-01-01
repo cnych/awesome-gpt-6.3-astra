@@ -4,11 +4,156 @@
 
 Creative coding, plus code works that did not fit a narrower shelf.
 
-684 works. This page shows 84.
+705 works. This page shows 105.
 
 [Previous](creative-coding-5.md) · 6 / 6 · [简体中文](creative-coding-6.zh-CN.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="AlemowanGK-053816"></a>
+<a href="https://x.com/AlemowanGK/status/2136112729543053816"><img src="https://pbs.twimg.com/media/HaT_J9VaMAAOtXx.jpg" width="240" alt="Veins Unbound, a wuxia roguelite of eight schools"></a><br>
+<b><a href="https://x.com/AlemowanGK/status/2136112729543053816">Veins Unbound, a wuxia roguelite of eight schools</a></b><br>
+Veins Unbound, also called 逆脉, is a folklore-inspired martial-arts roguelite with eight schools and over a hundred techniques, built in Codex with Astra 6.3.<br>
+<sub>《逆脉》是一部取材民间传说的武侠肉鸽，设有八个门派和上百种招式，在 Codex 里用 Astra 6.3 做成。</sub><br>
+<a href="https://x.com/AlemowanGK">@AlemowanGK</a>
+<br><a href="https://x.com/AlemowanGK/status/2136112729543053816">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="slagpile-391373"></a>
+<a href="https://x.com/SLAGPILE/status/2135846492405391373"><img src="https://pbs.twimg.com/amplify_video_thumb/2135844851136557056/img/EgzUts74ogUeeMTY.jpg" width="240" alt="30-minute autonomous musical pixel-art webpage"></a><br>
+<b><a href="https://x.com/SLAGPILE/status/2135846492405391373">30-minute autonomous musical pixel-art webpage</a></b><br>
+A musical interactive pixel-art webpage built autonomously when the author gave GPT-6.3 Astra 30 minutes of free rein.<br>
+<sub>给 GPT-6.3 Astra 30 分钟自由发挥时间，它自主创作出的可互动音乐像素风网页。</sub><br>
+<a href="https://x.com/SLAGPILE">@SLAGPILE</a>
+<br><a href="https://x.com/SLAGPILE/status/2135846492405391373">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="shohdi2-349525"></a>
+<a href="https://x.com/shohdi2/status/2136251763120349525"><img src="https://pbs.twimg.com/amplify_video_thumb/2136251674415009793/img/Rh8dyu0jsjyTNcLs.jpg" width="240" alt="VESPER WILDS, an open-source VR wildlife adventure"></a><br>
+<b><a href="https://x.com/shohdi2/status/2136251763120349525">VESPER WILDS, an open-source VR wildlife adventure</a></b><br>
+VESPER WILDS, an open-source VR wildlife adventure for Quest 3 and Windows, built with Codex and ChatGPT Astra 6.3, with 11 animal forms.<br>
+<sub>一款叫 VESPER WILDS 的开源 VR 野生动物冒险，支持 Meta Quest 3 和 Windows，用 Codex 和 ChatGPT Astra 6.3 做成，玩家可变成 11 种动物去潜水、飞行、奔跑和探索。</sub><br>
+<a href="https://x.com/shohdi2">@shohdi2</a>
+<br><a href="https://x.com/shohdi2/status/2136251763120349525">Post</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="AmbadiAnilkuma1-632877"></a>
+<a href="https://x.com/AmbadiAnilkuma1/status/2136837114784632877"><img src="https://pbs.twimg.com/amplify_video_thumb/2136836582519062528/img/XnP8kDZWzyFJfxTq.jpg" width="240" alt="A web piece from one prompt"></a><br>
+<b><a href="https://x.com/AmbadiAnilkuma1/status/2136837114784632877">A web piece from one prompt</a></b><br>
+A piece the author says GPT-6.3 Astra made on the web from a single prompt, without a GPU or extra skills.<br>
+<sub>作者说 GPT-6.3 Astra 在网页上用一条提示词做成的作品，没有用 GPU，也没有额外技能。</sub><br>
+<a href="https://x.com/AmbadiAnilkuma1">@AmbadiAnilkuma1</a>
+<br><a href="https://x.com/AmbadiAnilkuma1/status/2136837114784632877">Post</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="SiliconTheory-287424"></a>
+<a href="https://x.com/SiliconTheory/status/2136752853226287424"><img src="https://pbs.twimg.com/media/HadFWC-aUAAXv_j.jpg" width="240" alt="A still the author credits to Astra"></a><br>
+<b><a href="https://x.com/SiliconTheory/status/2136752853226287424">A still the author credits to Astra</a></b><br>
+A still the author posted as something GPT-6.3 Astra made.<br>
+<sub>作者贴出的一张图，并说是 GPT-6.3 Astra 做的。</sub><br>
+<a href="https://x.com/SiliconTheory">@SiliconTheory</a>
+<br><a href="https://x.com/SiliconTheory/status/2136752853226287424">Post</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="YouVibeOfficial-678836"></a>
+<a href="https://x.com/YouVibeOfficial/status/2138558456898678836"><img src="https://pbs.twimg.com/amplify_video_thumb/2138557924926775296/img/g3ix1PfM64hw0eS_.jpg" width="240" alt="An ink-wash dragon as a lock-screen wallpaper"></a><br>
+<b><a href="https://x.com/YouVibeOfficial/status/2138558456898678836">An ink-wash dragon as a lock-screen wallpaper</a></b><br>
+An ink-wash dragon made purely in code: rice paper turns to night and leaves one drop of vermilion.<br>
+<sub>一条纯代码水墨龙：宣纸慢慢变成夜色，留下一点朱红。</sub><br>
+<a href="https://x.com/YouVibeOfficial">@YouVibeOfficial</a>
+<br><a href="https://x.com/YouVibeOfficial/status/2138558456898678836">Post</a> · 2026-12-31
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="sas1kkk-987800"></a>
+<a href="https://x.com/sas1kkk/status/2138399186751987800"><img src="https://pbs.twimg.com/amplify_video_thumb/2138399132955938816/img/RlAseGH7xUQVKRia.jpg" width="240" alt="A code animation from beam to human figure"></a><br>
+<b><a href="https://x.com/sas1kkk/status/2138399186751987800">A code animation from beam to human figure</a></b><br>
+A code animation that starts as a beam, becomes a sphere and threads, then a white human figure, with the running code shown below.<br>
+<sub>一段代码动画：先是光束，再变成球体和丝线，最后聚成白色人形，下方同时显示正在运行的代码。</sub><br>
+<a href="https://x.com/sas1kkk">@sas1kkk</a>
+<br><a href="https://x.com/sas1kkk/status/2138399186751987800">Post</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
+<a id="AKhomssi-670728"></a>
+<a href="https://x.com/AKhomssi/status/2138754725243670728"><img src="https://pbs.twimg.com/amplify_video_thumb/2138754669396520960/img/daAi-CskYXsuLpy2.jpg" width="240" alt="A particle material that breaks apart"></a><br>
+<b><a href="https://x.com/AKhomssi/status/2138754725243670728">A particle material that breaks apart</a></b><br>
+A live demo of a particle material effect that breaks apart and disintegrates, with the code on GitHub.<br>
+<sub>一个粒子材质效果的在线演示，物体会碎裂消散，代码在 GitHub 上。</sub><br>
+<a href="https://x.com/AKhomssi">@AKhomssi</a>
+<br><a href="https://x.com/AKhomssi/status/2138754725243670728">Post</a> · <a href="https://csdjk.github.io/GameDev-AI">Demo</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
+<a id="xvarnir-132258"></a>
+<a href="https://x.com/xvarnir/status/2138757097257132258"><img src="https://pbs.twimg.com/amplify_video_thumb/2138754191002673152/img/LdZrk--06h1JGJ--.jpg" width="240" alt="A hotel with twelve doors for 2027"></a><br>
+<b><a href="https://x.com/xvarnir/status/2138757097257132258">A hotel with twelve doors for 2027</a></b><br>
+A hotel with twelve doors, built in code including sound, after Opus 5.6 and GPT-6.3 Astra were asked to show 2027.<br>
+<sub>一座有十二扇门的酒店，连声音都是代码做的；起因是请 Opus 5.6 和 GPT-6.3 Astra 展示 2027。</sub><br>
+<a href="https://x.com/xvarnir">@xvarnir</a>
+<br><a href="https://x.com/xvarnir/status/2138757097257132258">Post</a> · 2027-01-01
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="aiislove666-315953"></a>
+<a href="https://x.com/aiislove666/status/2131488610218315953"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488518681866240/img/vCHyPFDnH9iAIytr.jpg" width="240" alt="A pelican that used 5% of the quota"></a><br>
+<b><a href="https://x.com/aiislove666/status/2131488610218315953">A pelican that used 5% of the quota</a></b><br>
+A 6-second pelican clip; the author says it used 5% of the Plus plan's 5-hour limit.<br>
+<sub>一段 6 秒的鹈鹕视频；作者说只用了 Plus 套餐五小时额度的 5%。</sub><br>
+<a href="https://x.com/aiislove666">@aiislove666</a>
+<br><a href="https://x.com/aiislove666/status/2131488610218315953">Post</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="jasonmichalas-738328"></a>
+<a href="https://x.com/JasonMichalas/status/2131546462626738328"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546395916021760/img/0Eay3D0uG4U5s-a0.jpg" width="240" alt="A 30-second clip, no description"></a><br>
+<b><a href="https://x.com/JasonMichalas/status/2131546462626738328">A 30-second clip, no description</a></b><br>
+A 30-second video shared as made by GPT 6.3 Astra, in reply to another account; the post doesn't say what it shows.<br>
+<sub>一段 30 秒的视频，回复他人时分享，称是 GPT 6.3 Astra 做的；帖子没说内容。</sub><br>
+<a href="https://x.com/JasonMichalas">@JasonMichalas</a>
+<br><a href="https://x.com/JasonMichalas/status/2131546462626738328">Post</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="evmlord-159928"></a>
+<a href="https://x.com/EVMlord/status/2133163837696159928"><img src="https://pbs.twimg.com/amplify_video_thumb/2133163700110450689/img/6mb0f65y7jMPfAH-.jpg" width="240" alt="A browser scene in Three.js and TSL on WebGPU"></a><br>
+<b><a href="https://x.com/EVMlord/status/2133163837696159928">A browser scene in Three.js and TSL on WebGPU</a></b><br>
+A scene made with GPT-6.3 Astra using Three.js and TSL, which the author says was rendered in the browser with WebGPU and no 3D engine.<br>
+<sub>用 GPT-6.3 Astra 结合 Three.js 和 TSL 做的场景，作者说在浏览器里用 WebGPU 渲染，没有使用 3D 引擎。</sub><br>
+<a href="https://x.com/EVMlord">@EVMlord</a>
+<br><a href="https://x.com/EVMlord/status/2133163837696159928">Post</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="heynnnancylab-556327"></a>
+<a href="https://x.com/Heynnnancylab/status/2132972218334556327"><img src="https://pbs.twimg.com/amplify_video_thumb/2132715529861529600/img/KoVTivm_IKxRVHWD.jpg" width="240" alt="The Peony Pavilion, three gates on a rotating stage"></a><br>
+<b><a href="https://x.com/Heynnnancylab/status/2132972218334556327">The Peony Pavilion, three gates on a rotating stage</a></b><br>
+Part 2 of 3 of The Peony Pavilion: three gates on one rotating stage, generated with GPT-6.3 Astra.<br>
+<sub>《牡丹亭》系列第 2/3 段：一个旋转舞台上的三道门，用 GPT-6.3 Astra 生成。</sub><br>
+<a href="https://x.com/Heynnnancylab">@Heynnnancylab</a>
+<br><a href="https://x.com/Heynnnancylab/status/2132972218334556327">Post</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="blisskgh1om-358720"></a>
+<a href="https://x.com/Blisskgh1om/status/2133414257291358720"><img src="https://pbs.twimg.com/amplify_video_thumb/2133405731747745792/img/LhuycF25rU7WI6O1.jpg" width="240" alt="The story of Mount Everest in code"></a><br>
+<b><a href="https://x.com/Blisskgh1om/status/2133414257291358720">The story of Mount Everest in code</a></b><br>
+A 71.5-second film telling 460 million years of Mount Everest, from an ancient ocean to the summit, built entirely through code with GPT-6.3 Astra.<br>
+<sub>一段 71.5 秒的影片，讲述珠穆朗玛峰 4.6 亿年的历史，从远古海洋到最高峰，用 GPT-6.3 Astra 完全通过代码制作。</sub><br>
+<a href="https://x.com/Blisskgh1om">@Blisskgh1om</a>
+<br><a href="https://x.com/Blisskgh1om/status/2133414257291358720">Post</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
+<a id="oliviermichon-909287"></a>
+<a href="https://x.com/oliviermichon/status/2133666786226909287"><img src="https://pbs.twimg.com/amplify_video_thumb/2133665711566303232/img/StnqzLqC0Xl7wm0h.jpg" width="240" alt="10,000+ open-source stacked pixel assets"></a><br>
+<b><a href="https://x.com/oliviermichon/status/2133666786226909287">10,000+ open-source stacked pixel assets</a></b><br>
+An open-source set of more than 10,000 stacked pixel assets plus skills to make more, made with Nano Banana 3 and Astra 6.3.<br>
+<sub>一套开源的一万多个堆叠像素素材，并附带制作更多素材的 skills，用 Nano Banana 3 和 Astra 6.3 制作。</sub><br>
+<a href="https://x.com/oliviermichon">@oliviermichon</a>
+<br><a href="https://x.com/oliviermichon/status/2133666786226909287">Post</a> · 2026-12-17
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="wentaopeng1-397947"></a>
@@ -819,6 +964,64 @@ A still the author posted as something created with GPT-6.3 Astra.<br>
 <sub>作者贴出的一张图，并说这是用 GPT-6.3 Astra 做成的。</sub><br>
 <a href="https://x.com/tc20331025">@tc20331025</a>
 <br><a href="https://x.com/tc20331025/status/2136643000658956731">Post</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="yoshimitsukia-332530"></a>
+<a href="https://x.com/yoshimitsukia/status/2138275777414332530"><img src="https://pbs.twimg.com/media/HayuW69bIAEAGyd.jpg" width="240" alt="A second pass at procedural generation"></a><br>
+<b><a href="https://x.com/yoshimitsukia/status/2138275777414332530">A second pass at procedural generation</a></b><br>
+A second procedural-generation pass made with Codex and GPT-6.3 Astra; the post does not describe the scene.<br>
+<sub>用 Codex 和 GPT-6.3 Astra 做的第二轮程序化生成，帖子没有说明画面内容。</sub><br>
+<a href="https://x.com/yoshimitsukia">@yoshimitsukia</a>
+<br><a href="https://x.com/yoshimitsukia/status/2138275777414332530">Post</a> · 2026-12-30
+</td>
+<td width="33%" valign="top">
+<a id="MasonSpong2-065281"></a>
+<a href="https://x.com/MasonSpong2/status/2138557993210065281"><img src="https://pbs.twimg.com/amplify_video_thumb/2138557847105597440/img/ye23fWLzAGKrFWtH.jpg" width="240" alt="From NAND gates to an OS, Doom and Minecraft"></a><br>
+<b><a href="https://x.com/MasonSpong2/status/2138557993210065281">From NAND gates to an OS, Doom and Minecraft</a></b><br>
+A holiday project that builds a computer from NAND gates up to an OS, Doom, a Minecraft clone and more, running in the browser.<br>
+<sub>一个假期项目：从与非门一路做到操作系统、Doom、我的世界仿作等，可在浏览器运行。</sub><br>
+<a href="https://x.com/MasonSpong2">@MasonSpong2</a>
+<br><a href="https://x.com/MasonSpong2/status/2138557993210065281">Post</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
+<a id="TaimoorTahir_X-730207"></a>
+<a href="https://x.com/TaimoorTahir_X/status/2138502936233730207"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2138502920442130432/pu/img/qx4RGwtraoflCrl4.jpg" width="240" alt="A puzzle cube that scrambles and solves itself"></a><br>
+<b><a href="https://x.com/TaimoorTahir_X/status/2138502936233730207">A puzzle cube that scrambles and solves itself</a></b><br>
+A 3D puzzle cube from one prompt that scrambles and solves itself, built as a short HTML page.<br>
+<sub>一句提示做出的三维魔方，会自己打乱并还原，是一个很短的 HTML 页面。</sub><br>
+<a href="https://x.com/TaimoorTahir_X">@TaimoorTahir_X</a>
+<br><a href="https://x.com/TaimoorTahir_X/status/2138502936233730207">Post</a> · 2026-12-31
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="VibeCodeBench-061861"></a>
+<a href="https://x.com/VibeCodeBench/status/2138366111402061861"><img src="https://pbs.twimg.com/amplify_video_thumb/2138365981177126912/img/_m-Tk-q1VP0C464V.jpg" width="240" alt="A machine building its own heart"></a><br>
+<b><a href="https://x.com/VibeCodeBench/status/2138366111402061861">A machine building its own heart</a></b><br>
+An interactive Three.js film of a machine building its own heart: a steel spiral changes colour on a hot plate, and winding a wheel backwards removes the colour.<br>
+<sub>一段可交互的 Three.js 短片：机器在建造自己的心脏，钢螺旋在热板上变色，把轮子倒转颜色就会褪去。</sub><br>
+<a href="https://x.com/VibeCodeBench">@VibeCodeBench</a>
+<br><a href="https://x.com/VibeCodeBench/status/2138366111402061861">Post</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
+<a id="VibeCodeBench-277803"></a>
+<a href="https://x.com/VibeCodeBench/status/2138360199916277803"><img src="https://pbs.twimg.com/amplify_video_thumb/2138360103610785792/img/QaIal7pGTyU4xnwI.jpg" width="240" alt="Astra's New Year's Eve over a harbour"></a><br>
+<b><a href="https://x.com/VibeCodeBench/status/2138360199916277803">Astra's New Year's Eve over a harbour</a></b><br>
+A code-built New Year's Eve scene: a golden countdown, a city that goes dark, and harbour water that repeats each firework you light.<br>
+<sub>一段代码做成的跨年夜：金色倒计时、暗下去的城市，以及会把你点亮的烟花映在水里的港口。</sub><br>
+<a href="https://x.com/VibeCodeBench">@VibeCodeBench</a>
+<br><a href="https://x.com/VibeCodeBench/status/2138360199916277803">Post</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
+<a id="GaryStafford-064901"></a>
+<a href="https://x.com/GaryStafford/status/2138768484595064901"><img src="https://pbs.twimg.com/amplify_video_thumb/2138764788578562048/img/aq3kaXIrcub7HRoB.jpg" width="240" alt="Nucleation, twelve mathematical snowflakes"></a><br>
+<b><a href="https://x.com/GaryStafford/status/2138768484595064901">Nucleation, twelve mathematical snowflakes</a></b><br>
+Twelve snowflakes evolving over two minutes, built with GPT-6.3 Astra and Codex.<br>
+<sub>十二片在两分钟里演化的雪花，用 GPT-6.3 Astra 和 Codex 做成。</sub><br>
+<a href="https://x.com/GaryStafford">@GaryStafford</a>
+<br><a href="https://x.com/GaryStafford/status/2138768484595064901">Post</a> · 2027-01-01
 </td>
 </tr>
 </table>

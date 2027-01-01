@@ -4,12 +4,21 @@
 
 三维场景、WebGL 和空间作品。
 
-共 1089 条。本页 120 条。
+共 1127 条。本页 120 条。
 
 [上一页](3d-webgl-3.zh-CN.md) · 4 / 10 · [下一页](3d-webgl-5.zh-CN.md) · [English](3d-webgl-4.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="nft-chen-144816"></a>
+<p><em>无静帧预览</em></p>
+<b><a href="https://x.com/NFT_Chen/status/2129661460620144816">春日中国古镇</a></b><br>
+GPT-6.3 Astra 灰测生成的中国古镇：飞檐斗拱、红柱青瓦，晨雾分层，阳光穿过樱花，街上人群往来<br>
+<sub>An ancient Chinese town scene with upturned eaves, red pillars and grey tiles, layered morning mist, sunlight through cherry blossoms and crowds of people, made with GPT-6.3 Astra…</sub><br>
+<a href="https://x.com/NFT_Chen">@NFT_Chen</a>
+<br><a href="https://x.com/NFT_Chen/status/2129661460620144816">原帖</a> · 2026-12-06
+</td>
 <td width="33%" valign="top">
 <a id="anikacodes-753782"></a>
 <a href="https://x.com/AnikaCodes/status/2131977596644753782"><img src="https://pbs.twimg.com/media/HZZOUW6bgAA9d7p.jpg" width="240" alt="Blender 与 UE5 做的风景"></a><br>
@@ -28,6 +37,8 @@
 <a href="https://x.com/Jackson77li">@Jackson77li</a>
 <br><a href="https://x.com/Jackson77li/status/2131969865795674217">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="positronx-618058"></a>
 <a href="https://x.com/positronx_/status/2132041537068618058"><img src="https://pbs.twimg.com/amplify_video_thumb/2132036540050378752/img/nnoZJQpBseIXPzM4.jpg" width="240" alt="在 Blender 里花 15 小时复原的路线"></a><br>
@@ -37,8 +48,6 @@
 <a href="https://x.com/positronx_">@positronx_</a>
 <br><a href="https://x.com/positronx_/status/2132041537068618058">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xclodex-349983"></a>
 <a href="https://x.com/0xClodex/status/2134355054660349983"><img src="https://pbs.twimg.com/amplify_video_thumb/2134354480724410368/img/idn9rdJ8uYU_2sIe.jpg" width="240" alt="液压机压表：两次提示"></a><br>
@@ -57,6 +66,8 @@ Astra 6.3 用激光雷达地面数据和航拍正射影像在 Blender 里重建�
 <a href="https://x.com/bentdotai">@bentdotai</a>
 <br><a href="https://x.com/bentdotai/status/2135816799375814917">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="j_h_h_3-020933"></a>
 <a href="https://x.com/j_h_h_3/status/2135815889820020933"><img src="https://pbs.twimg.com/amplify_video_thumb/2135813953943113728/img/X5cNklVH2Br-V0Mz.jpg" width="240" alt="最丑哺乳动物纪录片开场"></a><br>
@@ -66,8 +77,6 @@ Astra 6.3 用激光雷达地面数据和航拍正射影像在 Blender 里重建�
 <a href="https://x.com/j_h_h_3">@j_h_h_3</a>
 <br><a href="https://x.com/j_h_h_3/status/2135815889820020933">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mylesbaim-751797"></a>
 <p><em>无静帧预览</em></p>
@@ -86,6 +95,8 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/Aprilzz423">@Aprilzz423</a>
 <br><a href="https://x.com/Aprilzz423/status/2131662439364354217">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="earl-med-tw-989453"></a>
 <a href="https://x.com/EARL_med_tw/status/2131750697611989453"><img src="https://pbs.twimg.com/amplify_video_thumb/2131750539675545600/img/4ERrrzjekD-rvHwY.jpg" width="240" alt="一次成片的 3DCG 介绍短片"></a><br>
@@ -95,8 +106,6 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/EARL_med_tw">@EARL_med_tw</a>
 <br><a href="https://x.com/EARL_med_tw/status/2131750697611989453">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="anikacodes-682072"></a>
 <a href="https://x.com/AnikaCodes/status/2131720984864682072"><img src="https://pbs.twimg.com/media/HZVk7TBbEAAFMg8.jpg" width="240" alt="Three.js 里的火箭发射与回收"></a><br>
@@ -115,6 +124,8 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/liyue_ai">@liyue_ai</a>
 <br><a href="https://x.com/liyue_ai/status/2131612240549921218">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tabrodi-833108"></a>
 <a href="https://x.com/TAbrodi/status/2131858945832833108"><img src="https://pbs.twimg.com/amplify_video_thumb/2131858798394363904/img/_r64KIofl2iiklym.jpg" width="240" alt="随身摄像头视角的加油站抢劫模拟"></a><br>
@@ -124,8 +135,6 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/TAbrodi">@TAbrodi</a>
 <br><a href="https://x.com/TAbrodi/status/2131858945832833108">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="itsmeajaykv-456556"></a>
 <a href="https://x.com/ItsmeAjayKV/status/2131581467738456556"><img src="https://pbs.twimg.com/amplify_video_thumb/2131580662822092800/img/OlwhHCriHdgyQRxv.jpg" width="240" alt="Three.js 做的山间湖畔小木屋"></a><br>
@@ -144,6 +153,8 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/N1njaCodex">@N1njaCodex</a>
 <br><a href="https://x.com/N1njaCodex/status/2131789493057290747">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bratdotai-161302"></a>
 <a href="https://x.com/BratDotAI/status/2134939431543161302"><img src="https://pbs.twimg.com/amplify_video_thumb/2134867558037667840/img/4BQNIyQcitr5ckA4.jpg" width="240" alt="一个 HTML 文件里的童年"></a><br>
@@ -153,8 +164,6 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/BratDotAI">@BratDotAI</a>
 <br><a href="https://x.com/BratDotAI/status/2134939431543161302">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="athensxbt-332802"></a>
 <a href="https://x.com/athensxbt/status/2135747845311332802"><img src="https://pbs.twimg.com/amplify_video_thumb/2135747627761180672/img/7NqDR5R-uKHIYvOv.jpg" width="240" alt="GPT-Ada 与拉满 Astra 6.3 的渲染对比"></a><br>
@@ -173,6 +182,8 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/_mtrx_">@_mtrx_</a>
 <br><a href="https://x.com/_mtrx_/status/2131504916921225414">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="anikacodes-812082"></a>
 <a href="https://x.com/AnikaCodes/status/2131702614626812082"><img src="https://pbs.twimg.com/media/HZVUONZbEAAQ1kY.jpg" width="240" alt="Three.js 里龙卷风摧毁小镇"></a><br>
@@ -182,8 +193,6 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/AnikaCodes">@AnikaCodes</a>
 <br><a href="https://x.com/AnikaCodes/status/2131702614626812082">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ezheng66099-158174"></a>
 <a href="https://x.com/EZheng66099/status/2131746391349158174"><img src="https://pbs.twimg.com/amplify_video_thumb/2131744723551293440/img/WP4N-9H2QGGLePTD.jpg" width="240" alt="全靠代码做成的路径追踪场景"></a><br>
@@ -202,6 +211,8 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/Michaelzsguo">@Michaelzsguo</a>
 <br><a href="https://x.com/Michaelzsguo/status/2131867205138587722">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ethanplusai-717530"></a>
 <a href="https://x.com/ethanplusai/status/2136495865258717530"><img src="https://pbs.twimg.com/amplify_video_thumb/2136493854010273792/img/yNbXEsxJDMpnbNnz.jpg" width="240" alt="Blender 钢琴演奏圣诞歌"></a><br>
@@ -211,8 +222,6 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/ethanplusai">@ethanplusai</a>
 <br><a href="https://x.com/ethanplusai/status/2136495865258717530">原帖</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xorionvega-408827"></a>
 <p><em>无静帧预览</em></p>
@@ -231,6 +240,8 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/arsh_goyal">@arsh_goyal</a>
 <br><a href="https://x.com/arsh_goyal/status/2131691881562333536">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="deepusleepy-095971"></a>
 <a href="https://x.com/Deepusleepy/status/2131826423770095971"><img src="https://pbs.twimg.com/amplify_video_thumb/2131817523259867136/img/HSw-t7b15qQ_o8_v.jpg" width="240" alt="自定义 C++ 引擎渲染的宇宙"></a><br>
@@ -240,8 +251,6 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/Deepusleepy">@Deepusleepy</a>
 <br><a href="https://x.com/Deepusleepy/status/2131826423770095971">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hakmgpt-138159"></a>
 <a href="https://x.com/hakmgpt/status/2131546873773138159"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546736870973440/img/GAuy6ljjl6H4R1yA.jpg" width="240" alt="13 个模型中最好的体素场景"></a><br>
@@ -260,6 +269,8 @@ GPT-6.3 Astra 一段提示词做出的电影感 3D 场景，风暴海面上一�
 <a href="https://x.com/skynet_tiantian">@skynet_tiantian</a>
 <br><a href="https://x.com/skynet_tiantian/status/2134956795294605708">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="two3pro-282531"></a>
 <a href="https://x.com/two3pro/status/2135301111972282531"><img src="https://pbs.twimg.com/amplify_video_thumb/2135300787974930433/img/Ydd9Apafe7sDvefz.jpg" width="240" alt="刹车踏板总成模拟"></a><br>
@@ -269,8 +280,6 @@ GPT-6.3 Astra 参考拆解和检测视频，对刹车踏板总成的可能改动
 <a href="https://x.com/two3pro">@two3pro</a>
 <br><a href="https://x.com/two3pro/status/2135301111972282531">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Voxyz_ai-155565"></a>
 <a href="https://x.com/Voxyz_ai/status/2136839465096155565"><img src="https://pbs.twimg.com/amplify_video_thumb/2136814821337190401/img/fppD-lC8eQiSXNWp.jpg" width="240" alt="根据一张正面图做出的船长模型"></a><br>
@@ -289,6 +298,8 @@ GPT-6.3 Astra 一份提示词纯代码做出的 DeepSeek 鲸鱼透明果冻手�
 <a href="https://x.com/FiniYang">@FiniYang</a>
 <br><a href="https://x.com/FiniYang/status/2129777795957940443">原帖</a> · 2026-12-07
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ai-screening-789149"></a>
 <a href="https://x.com/AI_Screening/status/2131476818129789149"><img src="https://pbs.twimg.com/amplify_video_thumb/2131476750651809792/img/sDuFLGWQtsr6WhXB.jpg" width="240" alt="Three.js 做的 3D 骑行动画"></a><br>
@@ -298,8 +309,6 @@ GPT-6.3 Astra 一份提示词纯代码做出的 DeepSeek 鲸鱼透明果冻手�
 <a href="https://x.com/AI_Screening">@AI_Screening</a>
 <br><a href="https://x.com/AI_Screening/status/2131476818129789149">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="gogofly23-462602"></a>
 <a href="https://x.com/GoGoFly23/status/2131638864691462602"><img src="https://pbs.twimg.com/amplify_video_thumb/2131638451842002944/img/CH1RhtDNmBi4624Y.jpg" width="240" alt="在 Blender 里做的三维建模"></a><br>
@@ -318,6 +327,8 @@ GPT-6.3 Astra 一份提示词纯代码做出的 DeepSeek 鲸鱼透明果冻手�
 <a href="https://x.com/Leviwoyun">@Leviwoyun</a>
 <br><a href="https://x.com/Leviwoyun/status/2131683780322836545">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="virgilerietsch-967729"></a>
 <a href="https://x.com/virgilerietsch/status/2131767113584967729"><img src="https://pbs.twimg.com/amplify_video_thumb/2131766661854232576/img/zco9v-_aPGyI3mNE.jpg" width="240" alt="沿用 Blender 卡车和机械臂的续作"></a><br>
@@ -327,8 +338,6 @@ GPT-6.3 Astra 一份提示词纯代码做出的 DeepSeek 鲸鱼透明果冻手�
 <a href="https://x.com/virgilerietsch">@virgilerietsch</a>
 <br><a href="https://x.com/virgilerietsch/status/2131767113584967729">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cfenghub-362688"></a>
 <a href="https://x.com/cfenghub/status/2131982334375362688"><img src="https://pbs.twimg.com/amplify_video_thumb/2131980387647995904/img/wY0PQpFtbaDgVk9T.jpg" width="240" alt="1:1 复原的圆明园三大件"></a><br>
@@ -347,6 +356,8 @@ GPT-6.3 Astra 一份提示词纯代码做出的 DeepSeek 鲸鱼透明果冻手�
 <a href="https://x.com/cfenghub">@cfenghub</a>
 <br><a href="https://x.com/cfenghub/status/2131969611901919373">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="manganow_ai-274094"></a>
 <a href="https://x.com/manganow_ai/status/2134244685619274094"><img src="https://pbs.twimg.com/amplify_video_thumb/2134244020042002432/img/uS_SUHeF2Aa3JRnv.jpg" width="240" alt="LUNE：可以走进去的漫画"></a><br>
@@ -356,8 +367,6 @@ LUNE 是用 GPT-6.3 Astra 制作的可漫游漫画世界，墨线会变成彩色
 <a href="https://x.com/manganow_ai">@manganow_ai</a>
 <br><a href="https://x.com/manganow_ai/status/2134244685619274094">原帖</a> · <a href="https://manganow.ai/lune">演示</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="zdz4vr-826188"></a>
 <p><em>无静帧预览</em></p>
@@ -376,6 +385,8 @@ GPT-6.3 Astra 做的海岛场景，青山、彩虹、清透见底的海水，配
 <a href="https://x.com/Justin1219666">@Justin1219666</a>
 <br><a href="https://x.com/Justin1219666/status/2131615137572491426">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mylesbaim-173449"></a>
 <a href="https://x.com/mylesBaiM/status/2131539529534173449"><img src="https://pbs.twimg.com/amplify_video_thumb/2131509362212610048/img/Orql4yRAszvl3j4X.jpg" width="240" alt="纯代码生成的 30 秒场景"></a><br>
@@ -385,8 +396,6 @@ GPT-6.3 Astra 做的海岛场景，青山、彩虹、清透见底的海水，配
 <a href="https://x.com/mylesBaiM">@mylesBaiM</a>
 <br><a href="https://x.com/mylesBaiM/status/2131539529534173449">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mrtacticalx-657193"></a>
 <a href="https://x.com/MrTacticalX/status/2131506959748657193"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506552427175936/img/gzKnPyKz8JzoM_1n.jpg" width="240" alt="在 Blender 里搭的海盗船"></a><br>
@@ -405,6 +414,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/0xfflock">@0xfflock</a>
 <br><a href="https://x.com/0xfflock/status/2131608774448496796">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="axultan-669087"></a>
 <a href="https://x.com/axultan/status/2131671043475669087"><img src="https://pbs.twimg.com/amplify_video_thumb/2131670964924768256/img/gm5HbGdCPwJZwIwJ.jpg" width="240" alt="用代码模拟的渡轮尾波"></a><br>
@@ -414,8 +425,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/axultan">@axultan</a>
 <br><a href="https://x.com/axultan/status/2131671043475669087">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cagkankantarci-670977"></a>
 <a href="https://x.com/cagkankantarci/status/2131752683010670977"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737512221487105/img/AoW2HbOZyR4ePUGd.jpg" width="240" alt="一句话做出的博斯普鲁斯渡轮场景"></a><br>
@@ -435,6 +444,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/nalltama">@nalltama</a>
 <br><a href="https://x.com/nalltama/status/2131600377439289774">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sahilpanhotra-051558"></a>
 <a href="https://x.com/SahilPanhotra/status/2131692053038051558"><img src="https://pbs.twimg.com/amplify_video_thumb/2131691489663254528/img/HanXwSZw4khXi1M7.jpg" width="240" alt="HTML 与 Three.js 做的羽毛特写"></a><br>
@@ -444,8 +455,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/SahilPanhotra">@SahilPanhotra</a>
 <br><a href="https://x.com/SahilPanhotra/status/2131692053038051558">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="taiyo-ai-gakuse-853617"></a>
 <a href="https://x.com/taiyo_ai_gakuse/status/2131774738657853617"><img src="https://pbs.twimg.com/amplify_video_thumb/2131774549851250688/img/eVyNMRnV29pQcXOx.jpg" width="240" alt="C++ 与 Metal 做的海、浪和海豚"></a><br>
@@ -464,6 +473,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/soraaoi138882">@soraaoi138882</a>
 <br><a href="https://x.com/soraaoi138882/status/2132114954522353933">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="imagineart-x-536404"></a>
 <a href="https://x.com/ImagineArt_X/status/2131715784577536404"><img src="https://pbs.twimg.com/amplify_video_thumb/2131715375343476736/img/J9azeSGT7vlmIKiQ.jpg" width="240" alt="在 Cycles 里从零搭建的地球"></a><br>
@@ -473,8 +484,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/ImagineArt_X">@ImagineArt_X</a>
 <br><a href="https://x.com/ImagineArt_X/status/2131715784577536404">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kunal-twts-711037"></a>
 <a href="https://x.com/kunal_twts/status/2131724956014711037"><img src="https://pbs.twimg.com/amplify_video_thumb/2131724541898674176/img/ulE8N4V6C3JFTe48.jpg" width="240" alt="1909 年矿井塔架遗址的电影式镜头"></a><br>
@@ -494,6 +503,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/Pulkit_Kudiwal">@Pulkit_Kudiwal</a>
 <br><a href="https://x.com/Pulkit_Kudiwal/status/2131599769500103109">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rainandust-835011"></a>
 <a href="https://x.com/Rainandust/status/2131701062138835011"><img src="https://pbs.twimg.com/amplify_video_thumb/2131694933832773633/img/ubue-ED81JNZWupN.jpg" width="240" alt="《千里江山图》的渲染初版"></a><br>
@@ -503,8 +514,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/Rainandust">@Rainandust</a>
 <br><a href="https://x.com/Rainandust/status/2131701062138835011">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="shashin-bhaskar-669851"></a>
 <a href="https://x.com/shashin_bhaskar/status/2131581310162669851"><img src="https://pbs.twimg.com/amplify_video_thumb/2131581177886863360/img/PT4F2Hz9OjjsupSc.jpg" width="240" alt="一次生成的 Blender 场景"></a><br>
@@ -523,6 +532,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/zdz4vr">@zdz4vr</a>
 <br><a href="https://x.com/zdz4vr/status/2131601771957301715">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="n1njacodex-174136"></a>
 <a href="https://x.com/N1njaCodex/status/2132129897611174136"><img src="https://pbs.twimg.com/amplify_video_thumb/2132129107974447104/img/r2HqBCenzx3JYMz5.jpg" width="240" alt="玻璃方块里的赛博朋克城市"></a><br>
@@ -532,8 +543,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/N1njaCodex">@N1njaCodex</a>
 <br><a href="https://x.com/N1njaCodex/status/2132129897611174136">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Dipper_pol-472441"></a>
 <a href="https://x.com/Dipper_pol/status/2136483201996472441"><img src="https://pbs.twimg.com/amplify_video_thumb/2136480066024452097/img/Ycp83XPWrolgpGgJ.jpg" width="240" alt="高面数三维场景和车轮火花"></a><br>
@@ -552,6 +561,17 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/0xMovez">@0xMovez</a>
 <br><a href="https://x.com/0xMovez/status/2136919328339481070">原帖</a> · <a href="https://github.com/0xCodez/Astra-3D-chrome">演示</a> · 2026-12-26
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="HamidoAI1-771334"></a>
+<a href="https://x.com/HamidoAI1/status/2138665840987771334"><img src="https://pbs.twimg.com/amplify_video_thumb/2138665705784455168/img/wgf0SVbxnfQu2t02.jpg" width="240" alt="一座 2026 玻璃豪宅的剖切展示"></a><br>
+<b><a href="https://x.com/HamidoAI1/status/2138665840987771334">一座 2026 玻璃豪宅的剖切展示</a></b><br>
+一座可交互的三维玻璃豪宅剖切，有布置好的房间、夜间模式、泳池、篮球场和环绕控制。<br>
+<sub>An interactive 3D glass mansion cutaway with furnished rooms, night mode, a pool, a basketball court and orbit controls.</sub><br>
+<a href="https://x.com/HamidoAI1">@HamidoAI1</a>
+<br><a href="https://x.com/HamidoAI1/status/2138665840987771334">原帖</a> · 2026-12-31
+</td>
 <td width="33%" valign="top">
 <a id="hajimetwi3-399138"></a>
 <a href="https://x.com/hajimetwi3/status/2131660409761399138"><img src="https://pbs.twimg.com/amplify_video_thumb/2131660049726738432/img/q0O6gVQorT8iwQqY.jpg" width="240" alt="单个 HTML 里的 3A 级篝火"></a><br>
@@ -562,8 +582,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <br><a href="https://x.com/hajimetwi3/status/2131660409761399138">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>AAA級のたき火が見たい！！</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="half-of-snow-811761"></a>
 <a href="https://x.com/half_of_snow/status/2131692091889811761"><img src="https://pbs.twimg.com/amplify_video_thumb/2131691944560799744/img/iWLlGyx7Don3NfWX.jpg" width="240" alt="纯代码建模的哈基米娘"></a><br>
@@ -573,6 +591,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/half_of_snow">@half_of_snow</a>
 <br><a href="https://x.com/half_of_snow/status/2131692091889811761">原帖</a> · <a href="https://gnejjvcq-python-half-box.apps-2.websson.cloud/app">演示</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="thexsami-245705"></a>
 <a href="https://x.com/TheXSami/status/2131667096740245705"><img src="https://pbs.twimg.com/amplify_video_thumb/2131666918297759745/img/CfaIRZMOM7whW-Ae.jpg" width="240" alt="一个 503 KB HTML 文件里的“爱的样子”"></a><br>
@@ -592,8 +612,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/alexmichael">@alexmichael</a>
 <br><a href="https://x.com/alexmichael/status/2131523768304451596">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="linlin454136-939077"></a>
 <a href="https://x.com/linlin454136/status/2131774073734939077"><img src="https://pbs.twimg.com/amplify_video_thumb/2131753644211290112/img/7mW0k84hDsMR3D_E.jpg" width="240" alt="Three.js 与 Blender 版《桃花源记》"></a><br>
@@ -603,6 +621,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/linlin454136">@linlin454136</a>
 <br><a href="https://x.com/linlin454136/status/2131774073734939077">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="skynet-tiantian-044427"></a>
 <a href="https://x.com/skynet_tiantian/status/2131707291863044427"><img src="https://pbs.twimg.com/amplify_video_thumb/2131706616273879041/img/jRelw2T9qF-kmZrJ.jpg" width="240" alt="Blender 里的雪后长城无人机航拍"></a><br>
@@ -622,8 +642,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/tetumemo">@tetumemo</a>
 <br><a href="https://x.com/tetumemo/status/2131717251414036717">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cfenghub-159426"></a>
 <a href="https://x.com/cfenghub/status/2132069405270159426"><img src="https://pbs.twimg.com/amplify_video_thumb/2131911145485463552/img/WQm04VZGEQX73W_G.jpg" width="240" alt="Midjourney 参考图做的 Blender 场景"></a><br>
@@ -633,6 +651,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/cfenghub">@cfenghub</a>
 <br><a href="https://x.com/cfenghub/status/2132069405270159426">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="haoran_yuan-537576"></a>
 <a href="https://x.com/haoran_yuan/status/2134850293439537576"><img src="https://pbs.twimg.com/amplify_video_thumb/2134844349787881472/img/Sl7v6Am_c84YHjyl.jpg" width="240" alt="布达佩斯大饭店"></a><br>
@@ -651,8 +671,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/FiniYang">@FiniYang</a>
 <br><a href="https://x.com/FiniYang/status/2129754671460016167">原帖</a> · 2026-12-07
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="zhang-baoqing-022765"></a>
 <a href="https://x.com/zhang_baoqing/status/2131515578599022765"><img src="https://pbs.twimg.com/amplify_video_thumb/2131515226524934144/img/X5NhRjm-Odsoty3Q.jpg" width="240" alt="西湖雪景，1080p 与 4K 双版本"></a><br>
@@ -662,6 +680,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/zhang_baoqing">@zhang_baoqing</a>
 <br><a href="https://x.com/zhang_baoqing/status/2131515578599022765">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="haileyailabs-713222"></a>
 <a href="https://x.com/HaileyAILabs/status/2131620194858713222"><img src="https://pbs.twimg.com/amplify_video_thumb/2131619655106318336/img/wy0kVY8y0nnor8u3.jpg" width="240" alt="562 KB 单个 HTML 里的电影感 3D 动画"></a><br>
@@ -680,8 +700,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/lionman888888">@lionman888888</a>
 <br><a href="https://x.com/lionman888888/status/2131652965874499639">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sakatayasha-120295"></a>
 <a href="https://x.com/sakatayasha/status/2131608384076120295"><img src="https://pbs.twimg.com/amplify_video_thumb/2131608222519988224/img/MpL9fDVcQHb33jtz.jpg" width="240" alt="单个 HTML 文件里的日式浮空城堡岛"></a><br>
@@ -691,6 +709,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/sakatayasha">@sakatayasha</a>
 <br><a href="https://x.com/sakatayasha/status/2131608384076120295">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="smalkalbani-933078"></a>
 <a href="https://x.com/smalkalbani/status/2131619564802933078"><img src="https://pbs.twimg.com/amplify_video_thumb/2131619441754738690/img/6QbuRCNJmRJOMXTD.jpg" width="240" alt="纯代码的迪拜哈利法塔交互 3D"></a><br>
@@ -709,8 +729,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/YxzRainy">@YxzRainy</a>
 <br><a href="https://x.com/YxzRainy/status/2129286544410485062">原帖</a> · 2026-12-05
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="qingzhoucloud-717438"></a>
 <a href="https://x.com/qingzhoucloud/status/2129759305578717438"><img src="https://pbs.twimg.com/amplify_video_thumb/2129757832673419264/img/8ztg4ug-eYV3unAO.jpg" width="240" alt="爱迪生灯泡里的透明水母"></a><br>
@@ -720,6 +738,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/qingzhoucloud">@qingzhoucloud</a>
 <br><a href="https://x.com/qingzhoucloud/status/2129759305578717438">原帖</a> · 2026-12-07
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="densitylucky-340545"></a>
 <a href="https://x.com/Densitylucky/status/2131481879480340545"><img src="https://pbs.twimg.com/amplify_video_thumb/2131481587900649472/img/dgEWHHORYzEt_KgV.jpg" width="240" alt="WebGPU 实时渲染的鹈鹕骑自行车"></a><br>
@@ -738,8 +758,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/HamidoAI1">@HamidoAI1</a>
 <br><a href="https://x.com/HamidoAI1/status/2131467201219637474">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="i-nyan-do-it-335229"></a>
 <a href="https://x.com/i_nyan_do_it/status/2131523718409335229"><img src="https://pbs.twimg.com/amplify_video_thumb/2131523696636633088/img/z3EI7cWW_7s5qLci.jpg" width="240" alt="由图片在 Three.js 里复原的猫"></a><br>
@@ -749,6 +767,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/i_nyan_do_it">@i_nyan_do_it</a>
 <br><a href="https://x.com/i_nyan_do_it/status/2131523718409335229">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="fmartigarro-544707"></a>
 <a href="https://x.com/fmartigarro/status/2131642356189544707"><img src="https://pbs.twimg.com/amplify_video_thumb/2131642289243959296/img/Q3hrhHowOg8peH3C.jpg" width="240" alt="一段日式风景小动画"></a><br>
@@ -767,8 +787,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a>
 <br><a href="https://x.com/JaydenDavisNC/status/2131637150374306186">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="leodev-969975"></a>
 <a href="https://x.com/leodev/status/2131550136706969975"><img src="https://pbs.twimg.com/amplify_video_thumb/2131550099377733632/img/rgXI69BGWiROsuYP.jpg" width="240" alt="用代码重现波士顿动力 Atlas 起身"></a><br>
@@ -778,6 +796,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/leodev">@leodev</a>
 <br><a href="https://x.com/leodev/status/2131550136706969975">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mulight-195180"></a>
 <a href="https://x.com/Mulight/status/2131669070844195180"><img src="https://pbs.twimg.com/amplify_video_thumb/2131667825769279488/img/jeg2ED63W7zRdRt_.jpg" width="240" alt="Codex 参照视频操作 Blender"></a><br>
@@ -797,8 +817,26 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <br><a href="https://x.com/Ayu_AI_0912/status/2131940923269583051">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>Three.jsで宇宙から地球にダイブして、夜の東京スカイツリーをドローンでぐるっと一周する</p></details>
 </td>
+<td width="33%" valign="top">
+<a id="askKlaus-779951"></a>
+<a href="https://x.com/askKlaus/status/2138578683283779951"><img src="https://pbs.twimg.com/amplify_video_thumb/2138577829931474944/img/s4pRhT_ZljEBB-GS.jpg" width="240" alt="雨中的一场武士对决"></a><br>
+<b><a href="https://x.com/askKlaus/status/2138578683283779951">雨中的一场武士对决</a></b><br>
+一场 Three.js 武士对决，有雨、水和代码编排的动作，模型来自 Tripo，声音来自 ElevenLabs。<br>
+<sub>A Three.js samurai fight with rain, water and coded choreography, using Tripo models and ElevenLabs sound.</sub><br>
+<a href="https://x.com/askKlaus">@askKlaus</a>
+<br><a href="https://x.com/askKlaus/status/2138578683283779951">原帖</a> · 2026-12-31
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a id="phppco-322567"></a>
+<a href="https://x.com/phppco/status/2138455370100322567"><img src="https://pbs.twimg.com/amplify_video_thumb/2138385992923144193/img/w3wyzNCEfUU0yX9d.jpg" width="240" alt="十四平方英里的旧金山"></a><br>
+<b><a href="https://x.com/phppco/status/2138455370100322567">十四平方英里的旧金山</a></b><br>
+一座可探索的三维旧金山，把城市拆成街区并同时跑许多沙箱做成；Worldkit 已开源。<br>
+<sub>An explorable 3D San Francisco built by splitting the city into blocks and running many sandboxes at once; Worldkit is open source.</sub><br>
+<a href="https://x.com/phppco">@phppco</a>
+<br><a href="https://x.com/phppco/status/2138455370100322567">原帖</a> · <a href="http://Worldkit.build">演示</a> · 2026-12-31
+</td>
 <td width="33%" valign="top">
 <a id="alexmichael-357008"></a>
 <a href="https://x.com/alexmichael/status/2131469660067357008"><img src="https://pbs.twimg.com/amplify_video_thumb/2131469629448957952/img/bPRD7Sn2ltYtDlKO.jpg" width="240" alt="把 3D 零件转成工程图"></a><br>
@@ -817,6 +855,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/cats_juice">@cats_juice</a>
 <br><a href="https://x.com/cats_juice/status/2131682750428275027">原帖</a> · <a href="https://covelet.oooo.so/">演示</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="finiyang-276391"></a>
 <a href="https://x.com/FiniYang/status/2131605852285276391"><img src="https://pbs.twimg.com/amplify_video_thumb/2131605176138289152/img/Ct9Gs6yIn0fHfclI.jpg" width="240" alt="591 KB 文件里的 96 万三角面场景"></a><br>
@@ -826,8 +866,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/FiniYang">@FiniYang</a>
 <br><a href="https://x.com/FiniYang/status/2131605852285276391">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ihamadfahad7-724619"></a>
 <a href="https://x.com/iHamadFahad7/status/2131760381676724619"><img src="https://pbs.twimg.com/amplify_video_thumb/2131760236423696384/img/ysm2TfvplV9mNUBh.jpg" width="240" alt="在 Blender 中重建 60 年前消失的建筑群"></a><br>
@@ -846,6 +884,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/RJasonHA">@RJasonHA</a>
 <br><a href="https://x.com/RJasonHA/status/2135331610597917042">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shippuhayate41-652429"></a>
 <a href="https://x.com/shippuhayate41/status/2136293352496652429"><img src="https://pbs.twimg.com/media/HaV9LAXaoAAccNv.jpg" width="240" alt="游戏原创角色的三维模型"></a><br>
@@ -855,8 +895,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/shippuhayate41">@shippuhayate41</a>
 <br><a href="https://x.com/shippuhayate41/status/2136293352496652429">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="qingzhoucloud-959651"></a>
 <a href="https://x.com/qingzhoucloud/status/2129748616155959651"><img src="https://pbs.twimg.com/amplify_video_thumb/2129746932851752960/img/u-ZAAcO9X6LtqYEZ.jpg" width="240" alt="23 KB HTML 里的东京雨夜漫步"></a><br>
@@ -875,6 +913,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/CodeByNZ">@CodeByNZ</a>
 <br><a href="https://x.com/CodeByNZ/status/2131784327570559268">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="deon-talk-516138"></a>
 <a href="https://x.com/deon_talk/status/2131737958080516138"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737782276280320/img/MtVOEfWqLsBmve9C.jpg" width="240" alt="用 GPT-6.3 Astra 重做角色模型"></a><br>
@@ -884,8 +924,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/deon_talk">@deon_talk</a>
 <br><a href="https://x.com/deon_talk/status/2131737958080516138">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="enesozcanileai-206089"></a>
 <a href="https://x.com/enesozcanileai/status/2131781339867206089"><img src="https://pbs.twimg.com/amplify_video_thumb/2131781294468009984/img/By2GbG7r-BTciF1Q.jpg" width="240" alt="只凭平面图生成的可漫游 3D 房屋"></a><br>
@@ -905,6 +943,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/guochen622">@guochen622</a>
 <br><a href="https://x.com/guochen622/status/2131582309966946761">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hqmank-230196"></a>
 <a href="https://x.com/hqmank/status/2131735194445230196"><img src="https://pbs.twimg.com/amplify_video_thumb/2131734810569895936/img/WK94FncfJlpDZN6z.jpg" width="240" alt="一句话生成的梦想别墅"></a><br>
@@ -914,8 +954,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/hqmank">@hqmank</a>
 <br><a href="https://x.com/hqmank/status/2131735194445230196">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pokebenchtv-453164"></a>
 <a href="https://x.com/PokeBenchTV/status/2131612210279453164"><img src="https://pbs.twimg.com/amplify_video_thumb/2131610485745221632/img/sbZ2D8N0ueouwaUc.jpg" width="240" alt="33 KB HTML 里的深圳天际线"></a><br>
@@ -935,6 +973,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <br><a href="https://x.com/sammy_capital/status/2132089370416992640">原帖</a> · <a href="https://github.com/FreeCAD/FreeCAD">演示</a> · 2026-12-13
 <details><summary>提示词</summary><p>Build an Amalfi cliffside villa with a terrace and pool in Blender, from Python only. No downloaded models, no image textures</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lummox_eth-107508"></a>
 <a href="https://x.com/Lummox_eth/status/2134347067099107508"><img src="https://pbs.twimg.com/amplify_video_thumb/2134346909967949824/img/SmVKWebSdc_QTxSb.jpg" width="240" alt="桥梁预算、一辆自卸车，和第二次设计"></a><br>
@@ -944,8 +984,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/Lummox_eth">@Lummox_eth</a>
 <br><a href="https://x.com/Lummox_eth/status/2134347067099107508">原帖</a> · <a href="https://github.com/anastruct/anaStruct">演示</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="PromptoReality-423421"></a>
 <a href="https://x.com/PromptoReality/status/2136453165281423421"><img src="https://pbs.twimg.com/amplify_video_thumb/2136453133484310528/img/yXhfGJFliPh3g-zT.jpg" width="240" alt="人物模型与参考视频对照"></a><br>
@@ -964,6 +1002,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/ErikTaveras">@ErikTaveras</a>
 <br><a href="https://x.com/ErikTaveras/status/2131852695719813397">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jurilog-999698"></a>
 <a href="https://x.com/jurilog/status/2131682310407999698"><img src="https://pbs.twimg.com/amplify_video_thumb/2131681498566922240/img/o2_QOZU42PGYCnjk.jpg" width="240" alt="让模型配合 C++ 做 3D 建模"></a><br>
@@ -973,8 +1013,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/jurilog">@jurilog</a>
 <br><a href="https://x.com/jurilog/status/2131682310407999698">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="maymunakli-488561"></a>
 <a href="https://x.com/maymunakli/status/2131852518036488561"><img src="https://pbs.twimg.com/amplify_video_thumb/2131851994360868864/img/slb0IbIw9Z1gT7Hw.jpg" width="240" alt="一甩就掉糖粉的土耳其软糖盘"></a><br>
@@ -994,6 +1032,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/positronx_">@positronx_</a>
 <br><a href="https://x.com/positronx_/status/2131650792449003776">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="reinhart0413-980415"></a>
 <a href="https://x.com/reinhart0413/status/2131777345513980415"><img src="https://pbs.twimg.com/amplify_video_thumb/2131744685211471872/img/ZYatIG5OE2xsfvdg.jpg" width="240" alt="由 908 个程序化部件搭成的 EVA-01"></a><br>
@@ -1003,8 +1043,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/reinhart0413">@reinhart0413</a>
 <br><a href="https://x.com/reinhart0413/status/2131777345513980415">原帖</a> · <a href="https://forgeax.github.io/">演示</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="densitylucky-371027"></a>
 <a href="https://x.com/Densitylucky/status/2134967176956371027"><img src="https://pbs.twimg.com/amplify_video_thumb/2134966903680778240/img/7LZwOwx64ZfuybDn.jpg" width="240" alt="沙漏里的千年一岁"></a><br>
@@ -1023,6 +1061,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/GazvodaMatjaz">@GazvodaMatjaz</a>
 <br><a href="https://x.com/GazvodaMatjaz/status/2136035949863641298">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="vibe-walking-147604"></a>
 <a href="https://x.com/vibe_walking/status/2132124921451147604"><img src="https://pbs.twimg.com/amplify_video_thumb/2132124530210689024/img/Rrbz6QZIGj5HhsVP.jpg" width="240" alt="只用三样工具做的 3D 作品"></a><br>
@@ -1032,8 +1072,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/vibe_walking">@vibe_walking</a>
 <br><a href="https://x.com/vibe_walking/status/2132124921451147604">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tiantianquan05-757594"></a>
 <a href="https://x.com/tiantianquan05/status/2136157311802757594"><img src="https://pbs.twimg.com/amplify_video_thumb/2136156920415395841/img/sBOvX0hU_qgknqMd.jpg" width="240" alt="一个日式小场景"></a><br>
@@ -1052,6 +1090,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/eyaadh">@eyaadh</a>
 <br><a href="https://x.com/eyaadh/status/2136729335985996036">原帖</a> · 2026-12-26
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="densitylucky-497964"></a>
 <a href="https://x.com/Densitylucky/status/2131532192828497964"><img src="https://pbs.twimg.com/amplify_video_thumb/2131525399058485248/img/RFQouckgK7m7qHV6.jpg" width="240" alt="仅 49 KB 的可玩造山造海与陨石撞击场景"></a><br>
@@ -1061,8 +1101,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/Densitylucky">@Densitylucky</a>
 <br><a href="https://x.com/Densitylucky/status/2131532192828497964">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="saudisavvy-329375"></a>
 <a href="https://x.com/SaudiSavvy/status/2131524628833329375"><img src="https://pbs.twimg.com/amplify_video_thumb/2131524545311813632/img/a3Xf0h_IZwHjKO4I.jpg" width="240" alt="一座塔的渲染与建模"></a><br>
@@ -1081,6 +1119,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/imjustnewatai">@imjustnewatai</a>
 <br><a href="https://x.com/imjustnewatai/status/2131901796905807980">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kunal-twts-119409"></a>
 <a href="https://x.com/kunal_twts/status/2131610924415119409"><img src="https://pbs.twimg.com/amplify_video_thumb/2131610809688363008/img/STPB9EDaLRg8qVkZ.jpg" width="240" alt="1916 年圣路上泥雨中的卡车车队"></a><br>
@@ -1090,8 +1130,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/kunal_twts">@kunal_twts</a>
 <br><a href="https://x.com/kunal_twts/status/2131610924415119409">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="qinghuanchi-333047"></a>
 <a href="https://x.com/qinghuanchi/status/2131639081499333047"><img src="https://pbs.twimg.com/amplify_video_thumb/2131637756317327361/img/W10xbDqlQTUmIu1U.jpg" width="240" alt="《箱中之城》Blender 场景"></a><br>
@@ -1110,6 +1148,8 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/sayhi2ai_jp">@sayhi2ai_jp</a>
 <br><a href="https://x.com/sayhi2ai_jp/status/2131860344729640984">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="takamasa045-562347"></a>
 <a href="https://x.com/takamasa045/status/2131894038605562347"><img src="https://pbs.twimg.com/amplify_video_thumb/2131893866894917632/img/sHb3dkiPaMdosFu5.jpg" width="240" alt="《雷鸟之空》：Ultra 档打磨的山景"></a><br>
@@ -1119,8 +1159,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <a href="https://x.com/takamasa045">@takamasa045</a>
 <br><a href="https://x.com/takamasa045/status/2131894038605562347">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="techikansh-219704"></a>
 <a href="https://x.com/techikansh/status/2131546624195219704"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546042852089856/img/inykRMOR-w97a-wM.jpg" width="240" alt="可漫游的半人马座与太阳系"></a><br>
@@ -1138,45 +1176,6 @@ Blender 里的一艘海盗船场景。作者说用了 19 分钟，花费 3.57 �
 <sub>A 16-second Eastern dragon made by someone else, who reportedly said they hadn't started trying in earnest.</sub><br>
 <a href="https://x.com/windcoming2026">@windcoming2026</a>
 <br><a href="https://x.com/windcoming2026/status/2132111295755251811">原帖</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="haruk9an-351215"></a>
-<a href="https://x.com/Haruk9an/status/2133927682207351215"><img src="https://pbs.twimg.com/amplify_video_thumb/2133926101231575040/img/KCORLf1qhocWP0NU.jpg" width="240" alt="INFINITE TRAIN：穿越四个世界的列车"></a><br>
-<b><a href="https://x.com/Haruk9an/status/2133927682207351215">INFINITE TRAIN：穿越四个世界的列车</a></b><br>
-INFINITE TRAIN 是一段 30 秒的实时 3D 旅程，穿过四个不可能的世界，从阿尔卑斯清晨到海底咖啡、恐龙和土星，用 GPT-6.3 Astra 和 Three.js 制作。<br>
-<sub>INFINITE TRAIN, a 30-second real-time 3D journey through four impossible worlds, from an Alpine morning to coffee beneath the ocean, dinosaurs and Saturn, built with GPT-6.3 Astra…</sub><br>
-<a href="https://x.com/Haruk9an">@Haruk9an</a>
-<br><a href="https://x.com/Haruk9an/status/2133927682207351215">原帖</a> · 2026-12-18
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="leo114119-409359"></a>
-<a href="https://x.com/leo114119/status/2134483934465409359"><img src="https://pbs.twimg.com/amplify_video_thumb/2134444259814064128/img/Ll4zQxABvuiMDN0d.jpg" width="240" alt="用 C++ 重画的九个 Sora 1.0 镜头"></a><br>
-<b><a href="https://x.com/leo114119/status/2134483934465409359">用 C++ 重画的九个 Sora 1.0 镜头</a></b><br>
-作者说 GPT-6.3 Astra 写了一个 C++ 渲染器，复刻 Sora 1.0 的九个名场面。作者也写明放大后毛发和轮廓仍和原片有差别。<br>
-<sub>The author says GPT-6.3 Astra wrote a C++ renderer that recreates nine well-known shots from Sora 1.0. They note that fur and outlines still differ from the originals when zoomed…</sub><br>
-<a href="https://x.com/leo114119">@leo114119</a>
-<br><a href="https://x.com/leo114119/status/2134483934465409359">原帖</a> · 2026-12-20
-</td>
-<td width="33%" valign="top">
-<a id="if1ynne-128162"></a>
-<a href="https://x.com/if1ynne/status/2135700200304128162"><img src="https://pbs.twimg.com/media/HaOHB8ebEAA7XAm.jpg" width="240" alt="两小时 Blender 1:1 精细复刻大同悬空寺"></a><br>
-<b><a href="https://x.com/if1ynne/status/2135700200304128162">两小时 Blender 1:1 精细复刻大同悬空寺</a></b><br>
-仅用一句提示词、耗时两小时让 GPT-6.3 Astra 在 Blender 中 1:1 复刻山西大同悬空寺。<br>
-<sub>A 1:1 Blender recreation of Shanxi's Datong Hanging Temple built in two hours from a single prompt with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/if1ynne">@if1ynne</a>
-<br><a href="https://x.com/if1ynne/status/2135700200304128162">原帖</a> · 2026-12-23
-<details><summary>提示词</summary><p>帮我用 Blender 1:1 精细复刻山西大同悬空寺。</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="phosphenq-388815"></a>
-<a href="https://x.com/phosphenq/status/2135798246010388815"><img src="https://pbs.twimg.com/amplify_video_thumb/2135797896758906880/img/i72eoNIMDkm5TpTi.jpg" width="240" alt="零外部资产纯代码循环在浏览器标签页跑出 Blender 级 3D"></a><br>
-<b><a href="https://x.com/phosphenq/status/2135798246010388815">零外部资产纯代码循环在浏览器标签页跑出 Blender 级 3D</a></b><br>
-零外部 3D 模型资产，通过单提示词循环迭代让 GPT-6.3 Astra 在浏览器中纯代码渲染出的高质量 3D 场景。<br>
-<sub>A browser-based 3D scene coded with zero external 3D models via an iterative prompt loop with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/phosphenq">@phosphenq</a>
-<br><a href="https://x.com/phosphenq/status/2135798246010388815">原帖</a> · 2026-12-24
 </td>
 </tr>
 </table>

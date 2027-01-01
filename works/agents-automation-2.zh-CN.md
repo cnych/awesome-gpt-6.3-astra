@@ -4,12 +4,30 @@
 
 智能体和自动化流程。
 
-共 137 条。本页 17 条。
+共 139 条。本页 19 条。
 
 [上一页](agents-automation.zh-CN.md) · 2 / 2 · [English](agents-automation-2.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="valleyredcrypto-424666"></a>
+<a href="https://x.com/ValleyRedcrypto/status/2135065588376424666"><img src="https://pbs.twimg.com/amplify_video_thumb/2135065301649657856/img/KLw3uFYaLJ5qEakS.jpg" width="240" alt="Astra 与 Grok Bot 的自动交易系统"></a><br>
+<b><a href="https://x.com/ValleyRedcrypto/status/2135065588376424666">Astra 与 Grok Bot 的自动交易系统</a></b><br>
+作者说用 GPT-6.3 Astra 和 Grok Bot 搭的自动交易系统，并报告了在 Hyperliquid 上的首次隔夜运行结果。<br>
+<sub>An automated trading system the author says they built with GPT-6.3 Astra and Grok Bot, with a reported first overnight run on Hyperliquid.</sub><br>
+<a href="https://x.com/ValleyRedcrypto">@ValleyRedcrypto</a>
+<br><a href="https://x.com/ValleyRedcrypto/status/2135065588376424666">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="m1lo_exe-902230"></a>
+<a href="https://x.com/m1lo_exe/status/2136095816183902230"><img src="https://pbs.twimg.com/amplify_video_thumb/2136095709627584513/img/5RHMUDORxcpUN9HH.jpg" width="240" alt="两个智能体重头复刻新款 S 级"></a><br>
+<b><a href="https://x.com/m1lo_exe/status/2136095816183902230">两个智能体重头复刻新款 S 级</a></b><br>
+Opus 5.6 和 Astra 6.3 从零复刻新款奔驰 S 级：Astra 检查线条、缝隙和灯光，Opus 从四个垫块上的绿盒子开始建；Astra 曾因尾灯只有两颗星、真车是三颗而把稿退回。<br>
+<sub>Opus 5.6 and Astra 6.3 rebuilt the new S-Class from zero; Astra sent it back because the tail light had two stars instead of three.</sub><br>
+<a href="https://x.com/m1lo_exe">@m1lo_exe</a>
+<br><a href="https://x.com/m1lo_exe/status/2136095816183902230">原帖</a> · 2026-12-24
+</td>
 <td width="33%" valign="top">
 <a id="diptohq-858493"></a>
 <a href="https://x.com/diptohq/status/2133241571004858493"><img src="https://pbs.twimg.com/amplify_video_thumb/2133241300996493312/img/el7ls3Pz7DMQQgcI.jpg" width="240" alt="Mirage：在房间里和 Codex 对话"></a><br>
@@ -19,6 +37,8 @@
 <a href="https://x.com/diptohq">@diptohq</a>
 <br><a href="https://x.com/diptohq/status/2133241571004858493">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="brandonwie-122853"></a>
 <a href="https://x.com/BrandonWie/status/2134423433501122853"><img src="https://pbs.twimg.com/media/HZ7-yGbbMAApOUA.jpg" width="240" alt="Relay：几个智能体共用一个聊天"></a><br>
@@ -37,8 +57,6 @@ GPT-6.3 Astra 编写的纯 C 推理引擎，运行在手机 Hexagon NPU 上，�
 <a href="https://x.com/0xAI42exe">@0xAI42exe</a>
 <br><a href="https://x.com/0xAI42exe/status/2135437714388406571">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="montanehuang-877058"></a>
 <a href="https://x.com/montanehuang/status/2135754647893877058"><img src="https://pbs.twimg.com/media/HaO5INYboAAft8w.jpg" width="240" alt="用 Codex GPT-6.3 Astra 蒸馏打造的个人数字分身"></a><br>
@@ -48,6 +66,8 @@ GPT-6.3 Astra 编写的纯 C 推理引擎，运行在手机 Hexagon NPU 上，�
 <a href="https://x.com/montanehuang">@montanehuang</a>
 <br><a href="https://x.com/montanehuang/status/2135754647893877058">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="monosuki_tech-427804"></a>
 <a href="https://x.com/monosuki_tech/status/2136690784808427804"><img src="https://pbs.twimg.com/media/HacMohQboAA0-qh.jpg" width="240" alt="朗读直播评论并回复的应用"></a><br>
@@ -66,8 +86,6 @@ Lie Studio 是开源工作站：智能体听参考音频，写出能编译成多
 <a href="https://x.com/Cd_10001">@Cd_10001</a>
 <br><a href="https://x.com/Cd_10001/status/2134336458832125953">原帖</a> · <a href="https://lie-landingpage.vercel.app">演示</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="stoyanbuilds-442115"></a>
 <a href="https://x.com/StoyanBuilds/status/2135318194298442115"><img src="https://pbs.twimg.com/media/HaIslCJW8AAat_3.jpg" width="240" alt="同步三星手机和 Garmin 手表"></a><br>
@@ -77,6 +95,8 @@ GPT-6.3 Astra 搭建安卓运动记录与 Garmin 手表之间的连接，安装�
 <a href="https://x.com/StoyanBuilds">@StoyanBuilds</a>
 <br><a href="https://x.com/StoyanBuilds/status/2135318194298442115">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ArcArkArc-829661"></a>
 <a href="https://x.com/ArcArkArc/status/2135867412725829661"><img src="https://pbs.twimg.com/amplify_video_thumb/2135867360443510784/img/l1khWasBQSU4c8uI.jpg" width="240" alt="Neva：循环展示头发与眼睛的角色短片"></a><br>
@@ -95,8 +115,6 @@ GPT-6.3 Astra 搭建安卓运动记录与 Garmin 手表之间的连接，安装�
 <a href="https://x.com/PurrsLike">@PurrsLike</a>
 <br><a href="https://x.com/PurrsLike/status/2136925532637761984">原帖</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Ubermensch_555-274401"></a>
 <a href="https://x.com/Ubermensch_555/status/2136914856712274401"><img src="https://pbs.twimg.com/amplify_video_thumb/2136913247424987136/img/WEN9SWod8EjPmGeK.jpg" width="240" alt="医疗自动化原型的三十秒短片"></a><br>
@@ -106,6 +124,8 @@ GPT-6.3 Astra 搭建安卓运动记录与 Garmin 手表之间的连接，安装�
 <a href="https://x.com/Ubermensch_555">@Ubermensch_555</a>
 <br><a href="https://x.com/Ubermensch_555/status/2136914856712274401">原帖</a> · 2026-12-26
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="teflonnas-075190"></a>
 <a href="https://x.com/TefloNNas/status/2134805648567075190"><img src="https://pbs.twimg.com/amplify_video_thumb/2134805580967489536/img/aeb6T4sxvKqLeeUX.jpg" width="240" alt="AREA WARS：民俗与格斗"></a><br>
@@ -124,8 +144,6 @@ AREA WARS 是用 GPT-6.3 Astra 做的浏览器格斗游戏。作者展示两分�
 <a href="https://x.com/wangyez4ai">@wangyez4ai</a>
 <br><a href="https://x.com/wangyez4ai/status/2135082095513129207">原帖</a> · <a href="https://youtu.be/775E6s2-5NY">演示</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Andrealvgame-038395"></a>
 <a href="https://x.com/Andrealvgame/status/2136007217057038395"><img src="https://pbs.twimg.com/amplify_video_thumb/2136006946553815040/img/TNjXtxi_cd6f1MeP.jpg" width="240" alt="改提示词后的课程演示"></a><br>
@@ -135,6 +153,8 @@ AREA WARS 是用 GPT-6.3 Astra 做的浏览器格斗游戏。作者展示两分�
 <a href="https://x.com/Andrealvgame">@Andrealvgame</a>
 <br><a href="https://x.com/Andrealvgame/status/2136007217057038395">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="TAAFTResearch-389668"></a>
 <a href="https://x.com/TAAFTResearch/status/2136108539093389668"><img src="https://pbs.twimg.com/media/HaT7WCVWAAAr0Ee.jpg" width="240" alt="无主管智能体团队做出 SMT 逻辑求解器"></a><br>
@@ -153,8 +173,6 @@ AREA WARS 是用 GPT-6.3 Astra 做的浏览器格斗游戏。作者展示两分�
 <a href="https://x.com/VDdLbEXEqrTdTdA">@VDdLbEXEqrTdTdA</a>
 <br><a href="https://x.com/VDdLbEXEqrTdTdA/status/2135781413870047363">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="therealdelairj-216912"></a>
 <a href="https://x.com/therealdelairj/status/2136243195407216912"><img src="https://pbs.twimg.com/media/HaV12KlXQAEqUMi.jpg" width="240" alt="核对 237 个本地技能文件夹的来源"></a><br>
@@ -164,6 +182,8 @@ GPT 6.3 Astra 为作者 Mac 上 237 个技能文件夹对照各自来源做的�
 <a href="https://x.com/therealdelairj">@therealdelairj</a>
 <br><a href="https://x.com/therealdelairj/status/2136243195407216912">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="synestiq-230564"></a>
 <a href="https://x.com/synestiq/status/2136827398683230564"><img src="https://pbs.twimg.com/amplify_video_thumb/2136827307742445568/img/VHVCkv8F0mxAWqiO.jpg" width="240" alt="一套多智能体系统，并剪好了视频"></a><br>
@@ -173,6 +193,7 @@ GPT 6.3 Astra 为作者 Mac 上 237 个技能文件夹对照各自来源做的�
 <a href="https://x.com/synestiq">@synestiq</a>
 <br><a href="https://x.com/synestiq/status/2136827398683230564">原帖</a> · 2026-12-26
 </td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
