@@ -4,7 +4,7 @@
 
 别人写的笔记和报道。
 
-共 14 条。本页 14 条。
+共 15 条。本页 15 条。
 
 <table>
 <tr>
@@ -27,6 +27,17 @@
 <br><a href="https://x.com/THE0129/status/2131930575191814148">原帖</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="BLCNYY-779340"></a>
+<a href="https://x.com/BLCNYY/status/2138343392987779340"><img src="https://pbs.twimg.com/media/HazrzoHW0AAWwhs.jpg" width="240" alt="《Whisker Bay》被 MIT CSAIL 论文引用"></a><br>
+<b><a href="https://x.com/BLCNYY/status/2138343392987779340">《Whisker Bay》被 MIT CSAIL 论文引用</a></b><br>
+作者说一篇 MIT CSAIL 论文引用了用 GPT-6.3 Astra 做的开放世界猫咪游戏 Whisker Bay，并引用了回复里的试玩链接。<br>
+<sub>The author says an MIT CSAIL paper cited Whisker Bay, the open-world cat game built with GPT-6.3 Astra, including the play link from a reply.</sub><br>
+<a href="https://x.com/BLCNYY">@BLCNYY</a>
+<br><a href="https://x.com/BLCNYY/status/2138343392987779340">原帖</a> · 2026-12-31
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="ernest-goe-358915"></a>
 <a href="https://x.com/ernest_goe/status/2131600379217358915"><img src="https://pbs.twimg.com/amplify_video_thumb/2131600325471883264/img/vN6QHi8swaqOyBWQ.jpg" width="240" alt="Medium 模式下的 Astra 测评"></a><br>
 <b><a href="https://x.com/ernest_goe/status/2131600379217358915">Medium 模式下的 Astra 测评</a></b><br>
@@ -35,8 +46,6 @@
 <a href="https://x.com/ernest_goe">@ernest_goe</a>
 <br><a href="https://x.com/ernest_goe/status/2131600379217358915">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="moxifystudio-349657"></a>
 <a href="https://x.com/moxifystudio/status/2136862101075349657"><img src="https://pbs.twimg.com/amplify_video_thumb/2136829901311225856/img/gWw8Fs9hIHJnXEms.jpg" width="240" alt="一段关于 Astra 发布的视觉故事"></a><br>
@@ -55,6 +64,8 @@ Every 的首日评测，和 Claude Opus 5.5、Fable 5.2 比写作、编程和 3D
 @Katie Parrott (Every)
 <br><a href="https://every.to/vibe-check/gpt-6-3">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="flavio-copes-deep-dive"></a>
 <p><em>无静帧预览</em></p>
@@ -64,8 +75,6 @@ Every 的首日评测，和 Claude Opus 5.5、Fable 5.2 比写作、编程和 3D
 @Flavio Copes
 <br><a href="https://flaviocopes.com/gpt-6-3-astra">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="how-i-ai-claire-vo"></a>
 <p><em>无静帧预览</em></p>
@@ -84,6 +93,8 @@ Every 的首日评测，和 Claude Opus 5.5、Fable 5.2 比写作、编程和 3D
 @swyx (Latent Space)
 <br><a href="https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="matt-shumer-review"></a>
 <p><em>无静帧预览</em></p>
@@ -93,8 +104,6 @@ Every 的首日评测，和 Claude Opus 5.5、Fable 5.2 比写作、编程和 3D
 @Matt Shumer
 <br><a href="https://somethingbig.ai/gpt-6-3-review">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="matthew-berman-early-notes"></a>
 <p><em>无静帧预览</em></p>
@@ -113,6 +122,8 @@ Every 的首日评测，和 Claude Opus 5.5、Fable 5.2 比写作、编程和 3D
 <a href="https://github.com/simonw">@Simon Willison</a>
 <br><a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="the-verge-6-3"></a>
 <p><em>无静帧预览</em></p>
@@ -122,8 +133,6 @@ Every 的首日评测，和 Claude Opus 5.5、Fable 5.2 比写作、编程和 3D
 @Emma Roth (The Verge)
 <br><a href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chatgpt-codex-changelog"></a>
 <p><em>无静帧预览</em></p>
@@ -142,6 +151,5 @@ Every 的首日评测，和 Claude Opus 5.5、Fable 5.2 比写作、编程和 3D
 <a href="https://x.com/tinkerersanky">@tinkerersanky</a>
 <br><a href="https://x.com/tinkerersanky/status/2135899321279406161">原帖</a> · 2026-12-24
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 Data visualization.
 
-34 works. This page shows 34.
+36 works. This page shows 36.
 
 <table>
 <tr>
@@ -279,6 +279,15 @@ A travel route visualization of a 1,000 km winter rental-car trip across Hokkaid
 <br><a href="https://x.com/skjune12/status/2135872147268743333">Post</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
+<a id="saniksinX-788971"></a>
+<a href="https://x.com/saniksinX/status/2138350577297788971"><img src="https://pbs.twimg.com/amplify_video_thumb/2138350538529882112/img/_WmMtFnVYcqrRz14.jpg" width="240" alt="Bitcoin's 2026 price as a rollercoaster"></a><br>
+<b><a href="https://x.com/saniksinX/status/2138350577297788971">Bitcoin's 2026 price as a rollercoaster</a></b><br>
+Two rival models built one piece: Opus 5.6 turned Bitcoin's 2026 price into a day-by-day rollercoaster, and GPT-6.3 Astra drew the crab.<br>
+<sub>两个模型合做一件作品：Opus 5.6 把比特币 2026 年价格按日做成过山车，GPT-6.3 Astra 画了那只螃蟹。</sub><br>
+<a href="https://x.com/saniksinX">@saniksinX</a>
+<br><a href="https://x.com/saniksinX/status/2138350577297788971">Post</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
 <a id="itscuthulhu-876159"></a>
 <a href="https://x.com/ItsCuthulhu/status/2135469389960876159"><img src="https://pbs.twimg.com/amplify_video_thumb/2135468619165310977/img/ZmbOFSVcCdktZbGk.jpg" width="240" alt="States and the constitution"></a><br>
 <b><a href="https://x.com/ItsCuthulhu/status/2135469389960876159">States and the constitution</a></b><br>
@@ -287,6 +296,8 @@ A piece created by GPT-6.3 Astra asking which states align most with the constit
 <a href="https://x.com/ItsCuthulhu">@ItsCuthulhu</a>
 <br><a href="https://x.com/ItsCuthulhu/status/2135469389960876159">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="neonorion55-502348"></a>
 <a href="https://x.com/NeonOrion55/status/2135625918559502348"><img src="https://pbs.twimg.com/amplify_video_thumb/2135625455801663488/img/65qCHWAn5g-TeHaE.jpg" width="240" alt="Buried Ohio river valley model from 32,376 bedrock records"></a><br>
@@ -296,8 +307,6 @@ A geological model built with GPT-6.3 Astra using 32,376 bedrock records to loca
 <a href="https://x.com/NeonOrion55">@NeonOrion55</a>
 <br><a href="https://x.com/NeonOrion55/status/2135625918559502348">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="farbodfjavan-071273"></a>
 <a href="https://x.com/Farbodfjavan/status/2135266227539071273"><img src="https://pbs.twimg.com/amplify_video_thumb/2135265613312663552/img/JaJypkjeNW-7Lzzu.jpg" width="240" alt="University Beside University"></a><br>
@@ -316,6 +325,8 @@ A fracture simulation written by GPT-6.3 Astra that tested 12 snapping methods a
 <a href="https://x.com/0xchimeleo">@0xchimeleo</a>
 <br><a href="https://x.com/0xchimeleo/status/2135818221408366606">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xorvex-481544"></a>
 <a href="https://x.com/0xOrvex/status/2135792750297481544"><img src="https://pbs.twimg.com/amplify_video_thumb/2135792631988858880/img/T1cP9ezo7ap_zwT6.jpg" width="240" alt="Interactive NBA iconic game analytics dashboard in Codex"></a><br>
@@ -325,8 +336,6 @@ An interactive NBA performance analytics dashboard built with GPT-6.3 Astra in C
 <a href="https://x.com/0xOrvex">@0xOrvex</a>
 <br><a href="https://x.com/0xOrvex/status/2135792750297481544">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="abyssalld-622129"></a>
 <a href="https://x.com/abyssallD/status/2135791103546622129"><img src="https://pbs.twimg.com/amplify_video_thumb/2135790953029943297/img/QHvVNAQsVFjNXrik.jpg" width="240" alt="Why tattoos last forever: animated biology explainer"></a><br>
@@ -336,7 +345,14 @@ An animated biological explainer created with GPT-6.3 Astra following a drop of 
 <a href="https://x.com/abyssallD">@abyssallD</a>
 <br><a href="https://x.com/abyssallD/status/2135791103546622129">Post</a> · 2026-12-24
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="shraddhac92-474361"></a>
+<a href="https://x.com/shraddhac92/status/2138329505538474361"><img src="https://pbs.twimg.com/amplify_video_thumb/2138327746208235520/img/lpjyYp1HqMhMpw36.jpg" width="240" alt="A tracker for AI data centers"></a><br>
+<b><a href="https://x.com/shraddhac92/status/2138329505538474361">A tracker for AI data centers</a></b><br>
+A site that tracks which AI data centers are being built or already live, which GPU providers they use, and a small news feed.<br>
+<sub>一个追踪哪些 AI 数据中心在建或已上线、使用哪家 GPU 供应商的站点，并带一个小新闻栏。</sub><br>
+<a href="https://x.com/shraddhac92">@shraddhac92</a>
+<br><a href="https://x.com/shraddhac92/status/2138329505538474361">Post</a> · <a href="https://ai-data-center-viz.shraddha-chaurasia.chatgpt.site/">Demo</a> · 2026-12-31
+</td>
 </tr>
 </table>

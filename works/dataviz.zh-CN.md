@@ -4,7 +4,7 @@
 
 数据可视化。
 
-共 34 条。本页 34 条。
+共 36 条。本页 36 条。
 
 <table>
 <tr>
@@ -279,6 +279,15 @@ Astra 6.3 从人体内部可视化精子的整段旅程，说明最先到达卵�
 <br><a href="https://x.com/skjune12/status/2135872147268743333">原帖</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
+<a id="saniksinX-788971"></a>
+<a href="https://x.com/saniksinX/status/2138350577297788971"><img src="https://pbs.twimg.com/amplify_video_thumb/2138350538529882112/img/_WmMtFnVYcqrRz14.jpg" width="240" alt="把比特币 2026 年价格做成过山车"></a><br>
+<b><a href="https://x.com/saniksinX/status/2138350577297788971">把比特币 2026 年价格做成过山车</a></b><br>
+两个模型合做一件作品：Opus 5.6 把比特币 2026 年价格按日做成过山车，GPT-6.3 Astra 画了那只螃蟹。<br>
+<sub>Two rival models built one piece: Opus 5.6 turned Bitcoin's 2026 price into a day-by-day rollercoaster, and GPT-6.3 Astra drew the crab.</sub><br>
+<a href="https://x.com/saniksinX">@saniksinX</a>
+<br><a href="https://x.com/saniksinX/status/2138350577297788971">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
 <a id="itscuthulhu-876159"></a>
 <a href="https://x.com/ItsCuthulhu/status/2135469389960876159"><img src="https://pbs.twimg.com/amplify_video_thumb/2135468619165310977/img/ZmbOFSVcCdktZbGk.jpg" width="240" alt="各州与宪法"></a><br>
 <b><a href="https://x.com/ItsCuthulhu/status/2135469389960876159">各州与宪法</a></b><br>
@@ -287,6 +296,8 @@ GPT-6.3 Astra 做的作品，比较哪些州与宪法最一致、哪些州权利
 <a href="https://x.com/ItsCuthulhu">@ItsCuthulhu</a>
 <br><a href="https://x.com/ItsCuthulhu/status/2135469389960876159">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="neonorion55-502348"></a>
 <a href="https://x.com/NeonOrion55/status/2135625918559502348"><img src="https://pbs.twimg.com/amplify_video_thumb/2135625455801663488/img/65qCHWAn5g-TeHaE.jpg" width="240" alt="基于 32,376 条基岩记录建模俄亥俄地下古河谷"></a><br>
@@ -296,8 +307,6 @@ GPT-6.3 Astra 做的作品，比较哪些州与宪法最一致、哪些州权利
 <a href="https://x.com/NeonOrion55">@NeonOrion55</a>
 <br><a href="https://x.com/NeonOrion55/status/2135625918559502348">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="farbodfjavan-071273"></a>
 <a href="https://x.com/Farbodfjavan/status/2135266227539071273"><img src="https://pbs.twimg.com/amplify_video_thumb/2135265613312663552/img/JaJypkjeNW-7Lzzu.jpg" width="240" alt="University Beside University"></a><br>
@@ -316,6 +325,8 @@ GPT-6.3 Astra 自写物理断裂模拟器、测试 12 种折法并运行 45,600 
 <a href="https://x.com/0xchimeleo">@0xchimeleo</a>
 <br><a href="https://x.com/0xchimeleo/status/2135818221408366606">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xorvex-481544"></a>
 <a href="https://x.com/0xOrvex/status/2135792750297481544"><img src="https://pbs.twimg.com/amplify_video_thumb/2135792631988858880/img/T1cP9ezo7ap_zwT6.jpg" width="240" alt="在 Codex 中打造的 NBA 经典战役交互式数据分析看板"></a><br>
@@ -325,8 +336,6 @@ GPT-6.3 Astra 自写物理断裂模拟器、测试 12 种折法并运行 45,600 
 <a href="https://x.com/0xOrvex">@0xOrvex</a>
 <br><a href="https://x.com/0xOrvex/status/2135792750297481544">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="abyssalld-622129"></a>
 <a href="https://x.com/abyssallD/status/2135791103546622129"><img src="https://pbs.twimg.com/amplify_video_thumb/2135790953029943297/img/QHvVNAQsVFjNXrik.jpg" width="240" alt="为什么纹身能永久留存？皮肤免疫机制动画科普"></a><br>
@@ -336,7 +345,14 @@ GPT-6.3 Astra 自写物理断裂模拟器、测试 12 种折法并运行 45,600 
 <a href="https://x.com/abyssallD">@abyssallD</a>
 <br><a href="https://x.com/abyssallD/status/2135791103546622129">原帖</a> · 2026-12-24
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="shraddhac92-474361"></a>
+<a href="https://x.com/shraddhac92/status/2138329505538474361"><img src="https://pbs.twimg.com/amplify_video_thumb/2138327746208235520/img/lpjyYp1HqMhMpw36.jpg" width="240" alt="追踪 AI 数据中心的站点"></a><br>
+<b><a href="https://x.com/shraddhac92/status/2138329505538474361">追踪 AI 数据中心的站点</a></b><br>
+一个追踪哪些 AI 数据中心在建或已上线、使用哪家 GPU 供应商的站点，并带一个小新闻栏。<br>
+<sub>A site that tracks which AI data centers are being built or already live, which GPU providers they use, and a small news feed.</sub><br>
+<a href="https://x.com/shraddhac92">@shraddhac92</a>
+<br><a href="https://x.com/shraddhac92/status/2138329505538474361">原帖</a> · <a href="https://ai-data-center-viz.shraddha-chaurasia.chatgpt.site/">演示</a> · 2026-12-31
+</td>
 </tr>
 </table>

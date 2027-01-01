@@ -4,12 +4,21 @@
 
 创意编程，以及没有更窄分类的代码作品。
 
-共 684 条。本页 120 条。
+共 705 条。本页 120 条。
 
 [上一页](creative-coding.zh-CN.md) · 2 / 6 · [下一页](creative-coding-3.zh-CN.md) · [English](creative-coding-2.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="arvin010717-456925"></a>
+<a href="https://x.com/Arvin010717/status/2132086884981456925"><img src="https://pbs.twimg.com/amplify_video_thumb/2131698572240568320/img/ALDhlvtlGK0CpZZn.jpg" width="240" alt="GPT-6.3 做的赛博朋克世界"></a><br>
+<b><a href="https://x.com/Arvin010717/status/2132086884981456925">GPT-6.3 做的赛博朋克世界</a></b><br>
+一段 30 秒的赛博朋克场景，作者觉得还差点什么。<br>
+<sub>A 30-second cyberpunk scene; the author says it still feels like it is missing something.</sub><br>
+<a href="https://x.com/Arvin010717">@Arvin010717</a>
+<br><a href="https://x.com/Arvin010717/status/2132086884981456925">原帖</a> · 2026-12-13
+</td>
 <td width="33%" valign="top">
 <a id="shinshin86-038346"></a>
 <a href="https://x.com/shinshin86/status/2131737080695038346"><img src="https://pbs.twimg.com/amplify_video_thumb/2131664041760456704/img/HR-498Gn1dM8U7mc.jpg" width="240" alt="AITuber OnAir 接入 GPT-6.3 Astra"></a><br>
@@ -28,6 +37,8 @@
 <a href="https://x.com/bpassivepower">@bpassivepower</a>
 <br><a href="https://x.com/bpassivepower/status/2131999175982317580">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yamachan-ai-log-592919"></a>
 <a href="https://x.com/yamachan_ai_log/status/2131921918324592919"><img src="https://pbs.twimg.com/amplify_video_thumb/2131920822751432704/img/bzSPakzMZ8eRsYEC.jpg" width="240" alt="用 PowerPoint 形状搭成的商业模式幻灯片"></a><br>
@@ -37,8 +48,15 @@
 <a href="https://x.com/yamachan_ai_log">@yamachan_ai_log</a>
 <br><a href="https://x.com/yamachan_ai_log/status/2131921918324592919">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="DeryaTR_-310838"></a>
+<a href="https://x.com/DeryaTR_/status/2138316707500310838"><img src="https://pbs.twimg.com/media/HazTsc0XQAATqXn.jpg" width="240" alt="当日的一幅 AI 作品"></a><br>
+<b><a href="https://x.com/DeryaTR_/status/2138316707500310838">当日的一幅 AI 作品</a></b><br>
+作者当作当日 AI 作品发布的一幅画，由 GPT-6.3 Astra 做成。<br>
+<sub>A piece the author posted as AI art of the day, created by GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/DeryaTR_">@DeryaTR_</a>
+<br><a href="https://x.com/DeryaTR_/status/2138316707500310838">原帖</a> · 2026-12-31
+</td>
 <td width="33%" valign="top">
 <a id="cou194982032450-572387"></a>
 <a href="https://x.com/COU194982032450/status/2130217315572572387"><img src="https://pbs.twimg.com/amplify_video_thumb/2130021445581574144/img/zpWTvGyUcWifUYqw.jpg" width="240" alt="概括 6.2 到 6.3 进步的短片"></a><br>
@@ -48,6 +66,8 @@
 <a href="https://x.com/COU194982032450">@COU194982032450</a>
 <br><a href="https://x.com/COU194982032450/status/2130217315572572387">原帖</a> · 2026-12-08
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="adamholtererer-497151"></a>
 <a href="https://x.com/AdamHoltererer/status/2131484004314497151"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483976191582208/img/MRlu6m6G3dabmdgt.jpg" width="240" alt="西瓜篮球测试"></a><br>
@@ -66,8 +86,6 @@
 <a href="https://x.com/alexyz">@alexyz</a>
 <br><a href="https://x.com/alexyz/status/2134761963599360244">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="racer-xid-561683"></a>
 <a href="https://x.com/racer_xID/status/2131701360504561683"><img src="https://pbs.twimg.com/amplify_video_thumb/2131698962369228800/img/QnpQSloypIvzR3IC.jpg" width="240" alt="在 adalagent 上做的 30 秒作品"></a><br>
@@ -77,6 +95,8 @@
 <a href="https://x.com/racer_xID">@racer_xID</a>
 <br><a href="https://x.com/racer_xID/status/2131701360504561683">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="realfedeuru-615420"></a>
 <a href="https://x.com/RealFedeURU/status/2134952268621615420"><img src="https://pbs.twimg.com/amplify_video_thumb/2134204596591460352/img/l2bpOrOfdtcX5PAG.jpg" width="240" alt="48 小时做成的作品"></a><br>
@@ -95,8 +115,6 @@
 <a href="https://x.com/yohakujpn">@yohakujpn</a>
 <br><a href="https://x.com/yohakujpn/status/2131633165035073588">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="eta1ia-998517"></a>
 <a href="https://x.com/eta1ia/status/2131648736870998517"><img src="https://pbs.twimg.com/amplify_video_thumb/2131648481697861632/img/XTtgwY-uwsYUdz_U.jpg" width="240" alt="模型自己完成的 14 秒作品"></a><br>
@@ -106,6 +124,8 @@
 <a href="https://x.com/eta1ia">@eta1ia</a>
 <br><a href="https://x.com/eta1ia/status/2131648736870998517">原帖</a> · <a href="https://github.com/aRySt0cat/elf-mn1-mac-sdk">演示</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="theleefishman-820462"></a>
 <a href="https://x.com/TheLeeFishman/status/2131554105214820462"><img src="https://pbs.twimg.com/amplify_video_thumb/2131553963954601984/img/427XLGdAD5QpUFYg.jpg" width="240" alt="20 分钟做成的 83 秒视频"></a><br>
@@ -124,8 +144,6 @@
 <a href="https://x.com/Angaisb_">@Angaisb_</a>
 <br><a href="https://x.com/Angaisb_/status/2131782398870217077">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="busyworksbeats-171887"></a>
 <a href="https://x.com/BusyWorksBeats/status/2132033192442171887"><img src="https://pbs.twimg.com/amplify_video_thumb/2132032964615659521/img/3wBbnblKZxUCXezt.jpg" width="240" alt="一段嘻哈采样节拍"></a><br>
@@ -135,6 +153,8 @@
 <a href="https://x.com/BusyWorksBeats">@BusyWorksBeats</a>
 <br><a href="https://x.com/BusyWorksBeats/status/2132033192442171887">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="j4kcdq-435618"></a>
 <a href="https://x.com/j4kcdq/status/2131504229978435618"><img src="https://pbs.twimg.com/amplify_video_thumb/2131501157050929152/img/BwkjcWXWPoHW_nOo.jpg" width="240" alt="一轮纯代码从零完成的作品"></a><br>
@@ -154,8 +174,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/gabrielchua/status/2131581548998840666">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Without any skills/imagegen/referencing old chats, create the coolest visual you can create in a single HTML file &lt;100KB</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="anikacodes-871739"></a>
 <a href="https://x.com/AnikaCodes/status/2131496466455871739"><img src="https://pbs.twimg.com/amplify_video_thumb/2131496389792374784/img/glCqIh8K6pW-D-tZ.jpg" width="240" alt="骑马的鹈鹕"></a><br>
@@ -165,6 +183,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/AnikaCodes">@AnikaCodes</a>
 <br><a href="https://x.com/AnikaCodes/status/2131496466455871739">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xaditin-810993"></a>
 <a href="https://x.com/0xaditin/status/2131775281010810993"><img src="https://pbs.twimg.com/amplify_video_thumb/2131774859076374528/img/kChidO7iB5Cuke17.jpg" width="240" alt="12 分钟做出的 20 秒作品"></a><br>
@@ -183,8 +203,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/HaileyAILabs">@HaileyAILabs</a>
 <br><a href="https://x.com/HaileyAILabs/status/2134543146277376356">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="michaellee009-382173"></a>
 <a href="https://x.com/MichaelLee009/status/2129485302754382173"><img src="https://pbs.twimg.com/amplify_video_thumb/2129480784755232768/img/RZA_2sbR_oUP6QOY.jpg" width="240" alt="骑自行车的鹈鹕"></a><br>
@@ -194,6 +212,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/MichaelLee009">@MichaelLee009</a>
 <br><a href="https://x.com/MichaelLee009/status/2129485302754382173">原帖</a> · 2026-12-06
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yassineyousfi-919305"></a>
 <a href="https://x.com/yassineyousfi_/status/2131512217782919305"><img src="https://pbs.twimg.com/amplify_video_thumb/2131511730966798336/img/f6epLaV_ijj2onQl.jpg" width="240" alt="一段没说明内容的一次生成视频"></a><br>
@@ -212,8 +232,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/MannaAGI">@MannaAGI</a>
 <br><a href="https://x.com/MannaAGI/status/2131965580093886862">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="prasenx-327580"></a>
 <a href="https://x.com/prasenx/status/2132115499186327580"><img src="https://pbs.twimg.com/amplify_video_thumb/2132114403487309825/img/Ga7BCVj3RK9xtbN7.jpg" width="240" alt="40 分钟做成并公开代码的项目"></a><br>
@@ -223,6 +241,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/prasenx">@prasenx</a>
 <br><a href="https://x.com/prasenx/status/2132115499186327580">原帖</a> · <a href="https://github.com/StarKnightt/storm-run">演示</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="baku-lab-937234"></a>
 <a href="https://x.com/baku_lab/status/2131621123678937234"><img src="https://pbs.twimg.com/amplify_video_thumb/2131620833147904000/img/CZejioyb-r_22x3t.jpg" width="240" alt="十分钟完成的作品，提示词在回复里"></a><br>
@@ -241,8 +261,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/nezu_jpn">@nezu_jpn</a>
 <br><a href="https://x.com/nezu_jpn/status/2131959805829153035">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mr-zeey-713335"></a>
 <a href="https://x.com/Mr__Zeey/status/2131894910911713335"><img src="https://pbs.twimg.com/amplify_video_thumb/2131894861641236480/img/kKLHDYCLO2qz2xiy.jpg" width="240" alt="声称只用 6.9 秒的短片"></a><br>
@@ -252,6 +270,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/Mr__Zeey">@Mr__Zeey</a>
 <br><a href="https://x.com/Mr__Zeey/status/2131894910911713335">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="codebypoonam-699435"></a>
 <a href="https://x.com/CodeByPoonam/status/2131713738000699435"><img src="https://pbs.twimg.com/amplify_video_thumb/2131713718732083200/img/nk4uyxh0lzTS08Q9.jpg" width="240" alt="模型画的萨姆·奥特曼肖像"></a><br>
@@ -270,8 +290,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/mixededits1">@mixededits1</a>
 <br><a href="https://x.com/mixededits1/status/2131731637255987623">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="saimagnate-143757"></a>
 <a href="https://x.com/saimagnate/status/2131849858332143757"><img src="https://pbs.twimg.com/amplify_video_thumb/2131849796306489344/img/kDIcWNcmw__1PHDw.jpg" width="240" alt="一次生成的 72 秒作品"></a><br>
@@ -281,6 +299,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/saimagnate">@saimagnate</a>
 <br><a href="https://x.com/saimagnate/status/2131849858332143757">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yxzrainy-893180"></a>
 <a href="https://x.com/YxzRainy/status/2132042344832893180"><img src="https://pbs.twimg.com/amplify_video_thumb/2132041261565820928/img/ggwxYl27CKyOI-_m.jpg" width="240" alt="小青蛙要去海的尽头"></a><br>
@@ -299,8 +319,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/DeryaTR_">@DeryaTR_</a>
 <br><a href="https://x.com/DeryaTR_/status/2136912629876548036">原帖</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="harshithlucky3-056178"></a>
 <a href="https://x.com/HarshithLucky3/status/2131464672671056178"><img src="https://pbs.twimg.com/amplify_video_thumb/2131464556270784512/img/rTdaWuzxCFi752PX.jpg" width="240" alt="转发的官方发布视频"></a><br>
@@ -310,6 +328,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/HarshithLucky3">@HarshithLucky3</a>
 <br><a href="https://x.com/HarshithLucky3/status/2131464672671056178">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pankajkumar-dev-105422"></a>
 <a href="https://x.com/pankajkumar_dev/status/2132011939501105422"><img src="https://pbs.twimg.com/amplify_video_thumb/2132010254242353152/img/67yaIl52sOJMJvYS.jpg" width="240" alt="一段 44 秒的 GPT-6.3 Astra 作品"></a><br>
@@ -328,8 +348,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/zdz4vr">@zdz4vr</a>
 <br><a href="https://x.com/zdz4vr/status/2131967190723440724">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="anniezeng0726-009317"></a>
 <a href="https://x.com/anniezeng0726/status/2131952225862009317"><img src="https://pbs.twimg.com/amplify_video_thumb/2131952153145286656/img/eC9kR1N1utOWAq-v.jpg" width="240" alt="四岁半孩子眼中的游乐园"></a><br>
@@ -339,6 +357,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/anniezeng0726">@anniezeng0726</a>
 <br><a href="https://x.com/anniezeng0726/status/2131952225862009317">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xpeepai-871131"></a>
 <a href="https://x.com/0xpeepai/status/2134648653599871131"><img src="https://pbs.twimg.com/amplify_video_thumb/2134648579503325184/img/i6OeKigjihtpUG12.jpg" width="240" alt="公交站上和巨型机器人的打斗"></a><br>
@@ -357,8 +377,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/NFT_Chen">@NFT_Chen</a>
 <br><a href="https://x.com/NFT_Chen/status/2131539385703350534">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="evgenia-vibes-946673"></a>
 <a href="https://x.com/evgenia_vibes/status/2132115223246946673"><img src="https://pbs.twimg.com/amplify_video_thumb/2132115152732307456/img/Pb_BKFHhiwoFyOSH.jpg" width="240" alt="一段视觉错觉视频"></a><br>
@@ -368,6 +386,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/evgenia_vibes">@evgenia_vibes</a>
 <br><a href="https://x.com/evgenia_vibes/status/2132115223246946673">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="majed-191805"></a>
 <a href="https://x.com/Majed_/status/2131999403351191805"><img src="https://pbs.twimg.com/amplify_video_thumb/2131999021132582912/img/V2s1iUSnI0ljZ0I9.jpg" width="240" alt="暂停就会消失的马：视错觉视频"></a><br>
@@ -386,8 +406,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/haribote0073">@haribote0073</a>
 <br><a href="https://x.com/haribote0073/status/2131778793962721782">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="senneko1320-216923"></a>
 <a href="https://x.com/SenNeko1320/status/2131656246856216923"><img src="https://pbs.twimg.com/amplify_video_thumb/2131656227004583936/img/Vw0JBN1TMddNEr73.jpg" width="240" alt="已经可以操作的作品，下一步加声音"></a><br>
@@ -397,6 +415,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/SenNeko1320">@SenNeko1320</a>
 <br><a href="https://x.com/SenNeko1320/status/2131656246856216923">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="avinxshkd-742914"></a>
 <a href="https://x.com/avinxshKD/status/2131659647358742914"><img src="https://pbs.twimg.com/amplify_video_thumb/2131659620167159808/img/O2gwCInxH1FfnXXu.jpg" width="240" alt="一次生成的作品"></a><br>
@@ -414,6 +434,15 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <sub>A 10-second generation for the author's peacock test, which they call the best they have seen; the post gives no further detail.</sub><br>
 <a href="https://x.com/SahilPanhotra">@SahilPanhotra</a>
 <br><a href="https://x.com/SahilPanhotra/status/2131670940987818235">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="DeryaTR_-283409"></a>
+<a href="https://x.com/DeryaTR_/status/2138277034317283409"><img src="https://pbs.twimg.com/media/HayvnzubwAAyiBl.jpg" width="240" alt="当日的一幅 AI 画"></a><br>
+<b><a href="https://x.com/DeryaTR_/status/2138277034317283409">当日的一幅 AI 画</a></b><br>
+作者当作当日 AI 画发布的一幅画，由 GPT-6.3 Astra 做成。<br>
+<sub>A painting the author posted as the AI painting of the day, created by GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/DeryaTR_">@DeryaTR_</a>
+<br><a href="https://x.com/DeryaTR_/status/2138277034317283409">原帖</a> · 2026-12-30
 </td>
 </tr>
 <tr>
@@ -710,6 +739,15 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="HunteronAI-496599"></a>
+<a href="https://x.com/HunteronAI/status/2138585771682496599"><img src="https://pbs.twimg.com/amplify_video_thumb/2138585533185933312/img/CqHqZRC7nwi0qXgx.jpg" width="240" alt="一个 Three.js 文件里的雨、浪和闪电"></a><br>
+<b><a href="https://x.com/HunteronAI/status/2138585771682496599">一个 Three.js 文件里的雨、浪和闪电</a></b><br>
+一个 Three.js 文件，里面有雨、浪和闪电，由一句提示做成，没有用图片。<br>
+<sub>A single Three.js file with rain, waves and lightning, made from one prompt and no images.</sub><br>
+<a href="https://x.com/HunteronAI">@HunteronAI</a>
+<br><a href="https://x.com/HunteronAI/status/2138585771682496599">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
 <a id="0x_vetra-654804"></a>
 <a href="https://x.com/0X_Vetra/status/2134652576343654804"><img src="https://pbs.twimg.com/amplify_video_thumb/2134652032740913152/img/PG5Q1j75LgShVlce.jpg" width="240" alt="雨巷、便当，和一滴雨"></a><br>
 <b><a href="https://x.com/0X_Vetra/status/2134652576343654804">雨巷、便当，和一滴雨</a></b><br>
@@ -727,6 +765,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/JamesMalsawm">@JamesMalsawm</a>
 <br><a href="https://x.com/JamesMalsawm/status/2131592379694256242">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="linlin454136-038613"></a>
 <a href="https://x.com/linlin454136/status/2131742257846038613"><img src="https://pbs.twimg.com/amplify_video_thumb/2131742087746043904/img/BnxsI1ep9tlB7Hfg.jpg" width="240" alt="被模型补全创作的九寨沟照片"></a><br>
@@ -736,8 +776,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/linlin454136">@linlin454136</a>
 <br><a href="https://x.com/linlin454136/status/2131742257846038613">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chasebrowe32432-985663"></a>
 <a href="https://x.com/ChaseBrowe32432/status/2131836992593985663"><img src="https://pbs.twimg.com/amplify_video_thumb/2131836895051321344/img/0xAgRgn67GbKxo6H.jpg" width="240" alt="让模型做水的结果"></a><br>
@@ -756,6 +794,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/Jason23818126">@Jason23818126</a>
 <br><a href="https://x.com/Jason23818126/status/2131738622248489442">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rezait00-952483"></a>
 <a href="https://x.com/RezAIT00/status/2132828176459952483"><img src="https://pbs.twimg.com/amplify_video_thumb/2132828097107943424/img/Stv1QE8cukX-MUSQ.jpg" width="240" alt="Anima：单 HTML 文件的弓弦演奏场景"></a><br>
@@ -765,8 +805,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/RezAIT00">@RezAIT00</a>
 <br><a href="https://x.com/RezAIT00/status/2132828176459952483">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="awed-urshy-928475"></a>
 <a href="https://x.com/Awed_Urshy/status/2131552175704928475"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551799752773632/img/_cSqC91GOgIazyZR.jpg" width="240" alt="故意提的难题，成品超过八分钟"></a><br>
@@ -785,6 +823,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/Naoki_GPT">@Naoki_GPT</a>
 <br><a href="https://x.com/Naoki_GPT/status/2132109511490199739">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pradeepxkapoor-506474"></a>
 <a href="https://x.com/pradeepXkapoor/status/2135028792607506474"><img src="https://pbs.twimg.com/amplify_video_thumb/2135027933320527872/img/2zaKKCHYicawFD7Y.jpg" width="240" alt="材质研究 1"></a><br>
@@ -794,8 +834,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a>
 <br><a href="https://x.com/pradeepXkapoor/status/2135028792607506474">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sadkatwt-086747"></a>
 <a href="https://x.com/sadkatwt/status/2136761643313086747"><img src="https://pbs.twimg.com/amplify_video_thumb/2136759749354090496/img/XJ7kZKKbxojXeDnq.jpg" width="240" alt="用 C++ 和 OpenGL 做的粒子场"></a><br>
@@ -814,6 +852,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/piazzzzzz">@piazzzzzz</a>
 <br><a href="https://x.com/piazzzzzz/status/2129225143725719981">原帖</a> · 2026-12-05
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mylifcc-455311"></a>
 <a href="https://x.com/mylifcc/status/2131475693368455311"><img src="https://pbs.twimg.com/amplify_video_thumb/2131475492297752576/img/ePzLn5pSXQUQwiw4.jpg" width="240" alt="鹈鹕测试结果"></a><br>
@@ -823,8 +863,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/mylifcc">@mylifcc</a>
 <br><a href="https://x.com/mylifcc/status/2131475693368455311">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sictwen-143910"></a>
 <a href="https://x.com/SICTWen/status/2131714354190143910"><img src="https://pbs.twimg.com/amplify_video_thumb/2131713827360415746/img/0SXMUlYbqwuk9JLW.jpg" width="240" alt="耗掉两份 Plus 额度的作品"></a><br>
@@ -843,6 +881,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/MrTacticalX">@MrTacticalX</a>
 <br><a href="https://x.com/MrTacticalX/status/2131520787115049238">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rameadows-660619"></a>
 <a href="https://x.com/rameadows/status/2131555190398660619"><img src="https://pbs.twimg.com/amplify_video_thumb/2131554121492914176/img/P-HYLGFcZrZGmYsD.jpg" width="240" alt="查找、设计并 3D 打印的零件"></a><br>
@@ -852,8 +892,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/rameadows">@rameadows</a>
 <br><a href="https://x.com/rameadows/status/2131555190398660619">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="leapofcode-589552"></a>
 <a href="https://x.com/Leapofcode/status/2132090979251589552"><img src="https://pbs.twimg.com/amplify_video_thumb/2132090849916014592/img/JoFaZdUNYjgLiL_c.jpg" width="240" alt="10 分钟做出的小型操作系统"></a><br>
@@ -872,6 +910,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/ethanplusai">@ethanplusai</a>
 <br><a href="https://x.com/ethanplusai/status/2135847498535121028">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="anikacodes-637258"></a>
 <a href="https://x.com/AnikaCodes/status/2132140238709637258"><img src="https://pbs.twimg.com/amplify_video_thumb/2132140180903723008/img/V7Bwu-X4pn-xd2DK.jpg" width="240" alt="一段没有说明的 10 秒短片"></a><br>
@@ -881,8 +921,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/AnikaCodes">@AnikaCodes</a>
 <br><a href="https://x.com/AnikaCodes/status/2132140238709637258">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xricker-096066"></a>
 <a href="https://x.com/0xRicker/status/2134694504196096066"><img src="https://pbs.twimg.com/amplify_video_thumb/2134693455343333376/img/ORJKl_F8yirB8yPL.jpg" width="240" alt="Grok Bot 指挥 Astra 做满 24 小时"></a><br>
@@ -902,6 +940,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <br><a href="https://x.com/nayuengin/status/2131482349670166902">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>単一の HTML ファイルだけで動く、映画のようなコードアニメーションを作ってください。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mtrx-091724"></a>
 <a href="https://x.com/_mtrx_/status/2131900358184091724"><img src="https://pbs.twimg.com/amplify_video_thumb/2131899115512487936/img/LPmwcUBmVYTLd9cp.jpg" width="240" alt="纯着色器代码写成的短片"></a><br>
@@ -911,8 +951,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/_mtrx_">@_mtrx_</a>
 <br><a href="https://x.com/_mtrx_/status/2131900358184091724">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ox-tobiiii-834240"></a>
 <a href="https://x.com/ox_tobiiii/status/2131685994449834240"><img src="https://pbs.twimg.com/amplify_video_thumb/2131615122963529728/img/kNNOzV1GpyUUTxM_.jpg" width="240" alt="一段没有说明的近 3 分钟作品"></a><br>
@@ -931,6 +969,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/GMIDave">@GMIDave</a>
 <br><a href="https://x.com/GMIDave/status/2131494187036037170">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kuroqnt-345519"></a>
 <a href="https://x.com/kuroqnt/status/2130418826458345519"><img src="https://pbs.twimg.com/amplify_video_thumb/2130418217214451713/img/xlJ1Y64f_KexRl2q.jpg" width="240" alt="关于两个新模型代号的爆料"></a><br>
@@ -940,8 +980,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/kuroqnt">@kuroqnt</a>
 <br><a href="https://x.com/kuroqnt/status/2130418826458345519">原帖</a> · 2026-12-08
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="akiweb8528-025228"></a>
 <a href="https://x.com/akiweb8528/status/2131559428508025228"><img src="https://pbs.twimg.com/amplify_video_thumb/2131559089314615296/img/X3QpxCvkOhrBvAfs.jpg" width="240" alt="请它推荐影像作品得到的和伞"></a><br>
@@ -961,6 +999,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/laotangmeigu">@laotangmeigu</a>
 <br><a href="https://x.com/laotangmeigu/status/2132078700195909977">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ashizawakamome-871469"></a>
 <a href="https://x.com/AshizawaKamome/status/2135730585410871469"><img src="https://pbs.twimg.com/amplify_video_thumb/2135729784319782913/img/a9xbDh0JQyLYi6oh.jpg" width="240" alt="拉动细绳演奏小说的交互式机械文学装置"></a><br>
@@ -970,8 +1010,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/AshizawaKamome">@AshizawaKamome</a>
 <br><a href="https://x.com/AshizawaKamome/status/2135730585410871469">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cjackyp1-414152"></a>
 <a href="https://x.com/CJackyp1/status/2131799491569414152"><img src="https://pbs.twimg.com/amplify_video_thumb/2131798521292705793/img/FBPQwk8Bhny2Hqz3.jpg" width="240" alt="一支宣传该模型的片子"></a><br>
@@ -990,6 +1028,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/ElliotChen">@ElliotChen</a>
 <br><a href="https://x.com/ElliotChen/status/2131647654858023241">原帖</a> · <a href="https://cloud-swords.everminddevtool.chatgpt.site/">演示</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="drsamuelbhume-328876"></a>
 <a href="https://x.com/DrSamuelBHume/status/2132094562814328876"><img src="https://pbs.twimg.com/amplify_video_thumb/2132093619976708096/img/N-8KDalpohnqhfpw.jpg" width="240" alt="一段没有说明的 76 秒作品"></a><br>
@@ -999,8 +1039,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/DrSamuelBHume">@DrSamuelBHume</a>
 <br><a href="https://x.com/DrSamuelBHume/status/2132094562814328876">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="theaidesk-134583"></a>
 <a href="https://x.com/theaidesk_/status/2132049707493134583"><img src="https://pbs.twimg.com/amplify_video_thumb/2132049650584879104/img/tK1ktuxxv_Adp_fR.jpg" width="240" alt="用 Python 画出的 11.6 万笔画作"></a><br>
@@ -1019,6 +1057,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/gofelixpy">@gofelixpy</a>
 <br><a href="https://x.com/gofelixpy/status/2134293084091601357">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sopersone-282828"></a>
 <a href="https://x.com/sopersone/status/2134641083762282828"><img src="https://pbs.twimg.com/amplify_video_thumb/2134641041592795136/img/rHV_3d-kS2sTvdnx.jpg" width="240" alt="卫生纸朝上还是朝下，再加上一只猫"></a><br>
@@ -1028,8 +1068,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/sopersone">@sopersone</a>
 <br><a href="https://x.com/sopersone/status/2134641083762282828">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="alaymanguy-616837"></a>
 <a href="https://x.com/alaymanguy/status/2131725784167616837"><img src="https://pbs.twimg.com/amplify_video_thumb/2131725259388968960/img/QhAeLSYjrlTYFrDx.jpg" width="240" alt="一段一次生成的作品"></a><br>
@@ -1048,6 +1086,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/cosimo_dauve">@cosimo_dauve</a>
 <br><a href="https://x.com/cosimo_dauve/status/2131552117123146091">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cryy666666-536242"></a>
 <a href="https://x.com/CryY666666/status/2131778642682536242"><img src="https://pbs.twimg.com/amplify_video_thumb/2131777809987375104/img/5ZnKNImVYeVXEkPz.jpg" width="240" alt="作者吐槽降智的一次输出"></a><br>
@@ -1057,8 +1097,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/CryY666666">@CryY666666</a>
 <br><a href="https://x.com/CryY666666/status/2131778642682536242">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="orcdev-722545"></a>
 <a href="https://x.com/orcdev/status/2131801747240722545"><img src="https://pbs.twimg.com/amplify_video_thumb/2131801190832783360/img/albVnDg513vKMpF3.jpg" width="240" alt="一个提示词做的四元素"></a><br>
@@ -1077,6 +1115,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/grmchn4ai">@grmchn4ai</a>
 <br><a href="https://x.com/grmchn4ai/status/2131913181648044124">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sharestepai-481744"></a>
 <a href="https://x.com/SharestepAI/status/2132128730705481744"><img src="https://pbs.twimg.com/amplify_video_thumb/2021208139119607808/img/LVpIiOwHOt_wkn8i.jpg" width="240" alt="耗时五小时的近 3 分钟作品"></a><br>
@@ -1086,8 +1126,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/SharestepAI">@SharestepAI</a>
 <br><a href="https://x.com/SharestepAI/status/2132128730705481744">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="airekeblz-773400"></a>
 <a href="https://x.com/airekeblz/status/2131719325484773400"><img src="https://pbs.twimg.com/amplify_video_thumb/2131719266017878016/img/YuYn3bh12yfL_Qmg.jpg" width="240" alt="一次跑通的 SVG 与 3D 代码测试"></a><br>
@@ -1106,6 +1144,8 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/ambassador_grim">@ambassador_grim</a>
 <br><a href="https://x.com/ambassador_grim/status/2131709683698389276">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cnyzgkc-538126"></a>
 <a href="https://x.com/cnyzgkc/status/2131784953285538126"><img src="https://pbs.twimg.com/amplify_video_thumb/2131784777963548672/img/IsTAkBTleIGJ5Sm7.jpg" width="240" alt="用他人提示词一次生成的作品"></a><br>
@@ -1115,8 +1155,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <a href="https://x.com/cnyzgkc">@cnyzgkc</a>
 <br><a href="https://x.com/cnyzgkc/status/2131784953285538126">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="innopro-806161"></a>
 <a href="https://x.com/innopro_/status/2131579743006806161"><img src="https://pbs.twimg.com/amplify_video_thumb/2131579283646578689/img/EjilAh6evNuycI36.jpg" width="240" alt="附演示链接的 1 分钟作品"></a><br>
@@ -1134,44 +1172,6 @@ Extra High 档位的提示测试：不借助技能、图像生成或旧对话，
 <sub>A 20-second visual about one bitcoin payment moving between Satoshi's phone and Matthew Prince's wallet, marking the failures possible along the way.</sub><br>
 <a href="https://x.com/nickbrutyan">@nickbrutyan</a>
 <br><a href="https://x.com/nickbrutyan/status/2132110822298321154">原帖</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="0xsero-100631"></a>
-<a href="https://x.com/0xSero/status/2135384642933100631"><img src="https://pbs.twimg.com/amplify_video_thumb/2135384508643868672/img/WIXEWmiSoEP9gZgy.jpg" width="240" alt="12 小时做的 12 小时以上体验"></a><br>
-<b><a href="https://x.com/0xSero/status/2135384642933100631">12 小时做的 12 小时以上体验</a></b><br>
-作者说 GPT-6.3 Astra 用 12 小时做出的一个 12 小时以上的体验。<br>
-<sub>An experience of more than 12 hours that the author says GPT-6.3 Astra made in 12 hours.</sub><br>
-<a href="https://x.com/0xSero">@0xSero</a>
-<br><a href="https://x.com/0xSero/status/2135384642933100631">原帖</a> · 2026-12-22
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="korodesign-646435"></a>
-<a href="https://x.com/korodesign/status/2131897286309646435"><img src="https://pbs.twimg.com/amplify_video_thumb/2131893516070723585/img/niCWaY7fIdJKHx2e.jpg" width="240" alt="配 Lyria 3.5 歌曲的动画短片"></a><br>
-<b><a href="https://x.com/korodesign/status/2131897286309646435">配 Lyria 3.5 歌曲的动画短片</a></b><br>
-一段约一分钟的动画。作者说歌曲用 Lyria 3.5 制作，整体 30 分钟交付。<br>
-<sub>A roughly one-minute anime piece. The author says the song was made with Lyria 3.5 and the whole thing was delivered in 30 minutes.</sub><br>
-<a href="https://x.com/korodesign">@korodesign</a>
-<br><a href="https://x.com/korodesign/status/2131897286309646435">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="leonyann777-514203"></a>
-<a href="https://x.com/leonyann777/status/2131563045885514203"><img src="https://pbs.twimg.com/amplify_video_thumb/2131561945623093248/img/at_6R50LdENPFiEq.jpg" width="240" alt="纯代码画出的水墨杭州"></a><br>
-<b><a href="https://x.com/leonyann777/status/2131563045885514203">纯代码画出的水墨杭州</a></b><br>
-一段 42 秒的水墨风杭州画面，纯代码直接输出，作者觉得还不错。<br>
-<sub>A 42-second ink-wash style Hangzhou scene output directly in pure code, which the author calls not bad.</sub><br>
-<a href="https://x.com/leonyann777">@leonyann777</a>
-<br><a href="https://x.com/leonyann777/status/2131563045885514203">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="michaellee009-207217"></a>
-<a href="https://x.com/MichaelLee009/status/2131592226841207217"><img src="https://pbs.twimg.com/amplify_video_thumb/2131575072498577408/img/_JkP-W622K56PxAe.jpg" width="240" alt="一段像 3A 游戏画面的一分钟视频"></a><br>
-<b><a href="https://x.com/MichaelLee009/status/2131592226841207217">一段像 3A 游戏画面的一分钟视频</a></b><br>
-一段 60 秒的视频，作者觉得画面接近 3A 游戏，帖子没说内容和做法。<br>
-<sub>A 60-second video the author likens to AAA game graphics; the post doesn't say what it shows or how it was made.</sub><br>
-<a href="https://x.com/MichaelLee009">@MichaelLee009</a>
-<br><a href="https://x.com/MichaelLee009/status/2131592226841207217">原帖</a> · 2026-12-12
 </td>
 </tr>
 </table>

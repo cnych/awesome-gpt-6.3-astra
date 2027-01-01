@@ -4,7 +4,7 @@
 
 用这个模型讲清楚一件事：讲解、模拟、课程。
 
-共 218 条。本页 120 条。
+共 228 条。本页 120 条。
 
 1 / 2 · [下一页](use-cases-2.zh-CN.md) · [English](use-cases.md)
 
@@ -855,6 +855,15 @@ GPT-6.3 Astra 观看在射门前停下的点球片段，并猜测球会飞向哪
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="Raw_0xDEADBEEF-303818"></a>
+<a href="https://x.com/Raw_0xDEADBEEF/status/2138593637638303818"><img src="https://pbs.twimg.com/media/Ha3PW73WkAAkuWZ.jpg" width="240" alt="Astra 猜测一幅画的提示词"></a><br>
+<b><a href="https://x.com/Raw_0xDEADBEEF/status/2138593637638303818">Astra 猜测一幅画的提示词</a></b><br>
+作者请 GPT-6.3 Astra 猜测一幅画背后的提示词，并贴出了它给出的那句话。<br>
+<sub>The author asked GPT-6.3 Astra to guess the prompt behind a painting and posted the sentence it returned.</sub><br>
+<a href="https://x.com/Raw_0xDEADBEEF">@Raw_0xDEADBEEF</a>
+<br><a href="https://x.com/Raw_0xDEADBEEF/status/2138593637638303818">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
 <a id="mylifcc-289598"></a>
 <a href="https://x.com/mylifcc/status/2131647357578289598"><img src="https://pbs.twimg.com/amplify_video_thumb/2131646738100531200/img/aIu2zp4mTfi7jwmo.jpg" width="240" alt="28 秒演示 Astra 的数学建模"></a><br>
 <b><a href="https://x.com/mylifcc/status/2131647357578289598">28 秒演示 Astra 的数学建模</a></b><br>
@@ -872,6 +881,8 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 <a href="https://x.com/StargreyIA">@StargreyIA</a>
 <br><a href="https://x.com/StargreyIA/status/2135832999455326575">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ivanfioravanti-842410"></a>
 <a href="https://x.com/ivanfioravanti/status/2136149128245842410"><img src="https://pbs.twimg.com/amplify_video_thumb/2136149064190136320/img/3F_w6Gbj9lP6XxE6.jpg" width="240" alt="Astra 6.3 High 的 poly-graphic-bench 演示"></a><br>
@@ -881,8 +892,6 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 <a href="https://x.com/ivanfioravanti">@ivanfioravanti</a>
 <br><a href="https://x.com/ivanfioravanti/status/2136149128245842410">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="theteknosaur-277895"></a>
 <a href="https://x.com/theteknosaur/status/2135084134515277895"><img src="https://pbs.twimg.com/amplify_video_thumb/2135048464757362688/img/gYYJ60H6LHnxeYqr.jpg" width="240" alt="从咖啡液面振动识别歌曲"></a><br>
@@ -901,6 +910,8 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 <a href="https://x.com/cmdr_chara">@cmdr_chara</a>
 <br><a href="https://x.com/cmdr_chara/status/2136216202838003738">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="AlbanBrooke-816257"></a>
 <a href="https://x.com/AlbanBrooke/status/2136920673406816257"><img src="https://pbs.twimg.com/media/HafdibfWgAAutNy.jpg" width="240" alt="四十小时后还在生长的家谱"></a><br>
@@ -910,8 +921,6 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 <a href="https://x.com/AlbanBrooke">@AlbanBrooke</a>
 <br><a href="https://x.com/AlbanBrooke/status/2136920673406816257">原帖</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="abhineetbiju-536963"></a>
 <a href="https://x.com/AbhineetBiju/status/2131507483747536963"><img src="https://pbs.twimg.com/amplify_video_thumb/2131494166647738368/img/fUcIClywt8Oq0Ez3.jpg" width="240" alt="红黑树的电影感讲解片"></a><br>
@@ -930,6 +939,8 @@ Astra 数学建模能力的 28 秒演示，帖子没有更多细节。<br>
 <a href="https://x.com/NoraBestAI">@NoraBestAI</a>
 <br><a href="https://x.com/NoraBestAI/status/2131688516191207784">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="SpikeCalls-069531"></a>
 <a href="https://x.com/SpikeCalls/status/2135845504043069531"><img src="https://pbs.twimg.com/amplify_video_thumb/2135845431066165248/img/OPQULXjifcRGy87U.jpg" width="240" alt="马桶水花波塞冬之吻解说"></a><br>
@@ -939,8 +950,6 @@ GPT-6.3 Astra 讲解马桶上溅、俗称波塞冬之吻的现象，并提到极
 <a href="https://x.com/SpikeCalls">@SpikeCalls</a>
 <br><a href="https://x.com/SpikeCalls/status/2135845504043069531">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sattoga-304366"></a>
 <a href="https://x.com/sattoga/status/2135858247458304366"><img src="https://pbs.twimg.com/media/HaQXmS8XcAAxNRK.jpg" width="240" alt="让模型标出报价里的推测"></a><br>
@@ -959,6 +968,8 @@ GPT-6.3 Astra 先比较两份虚构报价，再把自己的判断分成写在报
 <a href="https://x.com/Dansee16">@Dansee16</a>
 <br><a href="https://x.com/Dansee16/status/2136255394527789138">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="geklopyx-173066"></a>
 <a href="https://x.com/geklopyx/status/2136139423209173066"><img src="https://pbs.twimg.com/amplify_video_thumb/2136139206321635328/img/MgOHly9brjc_9l2L.jpg" width="240" alt="刷手机时的颈部扭矩模型"></a><br>
@@ -968,8 +979,6 @@ GPT-6.3 Astra 做的刷手机颈部受力模型，同一头部和手机、六个
 <a href="https://x.com/geklopyx">@geklopyx</a>
 <br><a href="https://x.com/geklopyx/status/2136139423209173066">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="BitSharC-553752"></a>
 <a href="https://x.com/BitSharC/status/2136079443768553752"><img src="https://pbs.twimg.com/media/HaQMkgfbIAAcu9X.jpg" width="240" alt="Arena 网页开发成绩汇总"></a><br>
@@ -988,6 +997,8 @@ GPT-6.3 Astra 做的刷手机颈部受力模型，同一头部和手机、六个
 <a href="https://x.com/CEOAlexColon">@CEOAlexColon</a>
 <br><a href="https://x.com/CEOAlexColon/status/2135999259023757457">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nyx_vesper1-278359"></a>
 <a href="https://x.com/nyx_vesper1/status/2135981894571278359"><img src="https://pbs.twimg.com/amplify_video_thumb/2135981586415824896/img/g482l7jLiHm1wyST.jpg" width="240" alt="弹珠台路径统计与两万次模拟"></a><br>
@@ -997,8 +1008,6 @@ GPT-6.3 Astra 做的刷手机颈部受力模型，同一头部和手机、六个
 <a href="https://x.com/nyx_vesper1">@nyx_vesper1</a>
 <br><a href="https://x.com/nyx_vesper1/status/2135981894571278359">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="decoded08-289091"></a>
 <a href="https://x.com/Decoded08/status/2132076811538289091"><img src="https://pbs.twimg.com/amplify_video_thumb/2132076787983081472/img/E9jTpyymMdldFe3N.jpg" width="240" alt="带故障按钮的重试风暴模拟器"></a><br>
@@ -1018,6 +1027,8 @@ GPT-6.3 Astra 做的刷手机颈部受力模型，同一头部和手机、六个
 <a href="https://x.com/AshwaniK39">@AshwaniK39</a>
 <br><a href="https://x.com/AshwaniK39/status/2135958116982534642">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="Liuhua-122811"></a>
 <a href="https://x.com/Liuhua/status/2136062168584122811"><img src="https://pbs.twimg.com/amplify_video_thumb/2136061671659745280/img/YMKBvlmg_HcNXcgg.jpg" width="240" alt="全力做出的圣诞树"></a><br>
@@ -1027,8 +1038,6 @@ GPT-6.3 Astra 做的刷手机颈部受力模型，同一头部和手机、六个
 <a href="https://x.com/Liuhua">@Liuhua</a>
 <br><a href="https://x.com/Liuhua/status/2136062168584122811">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="SpikeCalls-011735"></a>
 <a href="https://x.com/SpikeCalls/status/2136041105758011735"><img src="https://pbs.twimg.com/amplify_video_thumb/2136040910479675392/img/Cp3vI62i2_wY-Ly-.jpg" width="240" alt="为何躲不开掉落的手机"></a><br>
@@ -1047,6 +1056,8 @@ GPT-6.3 Astra 做的刷手机颈部受力模型，同一头部和手机、六个
 <a href="https://x.com/TylerCLaprade">@TylerCLaprade</a>
 <br><a href="https://x.com/TylerCLaprade/status/2135892373217669413">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="SpikeCalls-013683"></a>
 <a href="https://x.com/SpikeCalls/status/2136205551621013683"><img src="https://pbs.twimg.com/amplify_video_thumb/2136205329939542016/img/yzOloCUhV64DK5dJ.jpg" width="240" alt="脚趾撞伤为何迟一秒才疼"></a><br>
@@ -1056,8 +1067,6 @@ GPT-6.3 Astra 解释脚趾撞伤为何要等一秒才疼：痛觉以每秒一米
 <a href="https://x.com/SpikeCalls">@SpikeCalls</a>
 <br><a href="https://x.com/SpikeCalls/status/2136205551621013683">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="dilemma017-018221"></a>
 <a href="https://x.com/dilemma017/status/2136158457896018221"><img src="https://pbs.twimg.com/media/HaUogYKXgAAVn9b.jpg" width="240" alt="圣诞音乐盒时钟"></a><br>
@@ -1076,6 +1085,8 @@ GPT-6.3 Astra 解释脚趾撞伤为何要等一秒才疼：痛觉以每秒一米
 <a href="https://x.com/shivamdesignin">@shivamdesignin</a>
 <br><a href="https://x.com/shivamdesignin/status/2136314304333058152">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="Lumesssss-749008"></a>
 <a href="https://x.com/Lumesssss/status/2135757467002749008"><img src="https://pbs.twimg.com/amplify_video_thumb/2135757104493277184/img/JO7OAEmwdqXFaTvv.jpg" width="240" alt="红车驶出挤满的 7×7 停车场"></a><br>
@@ -1085,8 +1096,6 @@ Opus 5.6 与 Astra 6.3 做同一道题：把困在挤满的 7×7 停车场里的
 <a href="https://x.com/Lumesssss">@Lumesssss</a>
 <br><a href="https://x.com/Lumesssss/status/2135757467002749008">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="andreaa_wwe-627799"></a>
 <a href="https://x.com/andreaa_wwe/status/2135728548656627799"><img src="https://pbs.twimg.com/amplify_video_thumb/2135727063751405568/img/JdPPkbAoGk91d_3b.jpg" width="240" alt="迪卡普里奥、桑切斯与贝索斯视线追踪演示"></a><br>
@@ -1105,6 +1114,8 @@ Opus 5.6 与 Astra 6.3 做同一道题：把困在挤满的 7×7 停车场里的
 <a href="https://x.com/TheAister">@TheAister</a>
 <br><a href="https://x.com/TheAister/status/2135812684956274813">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="anion_ex-504696"></a>
 <a href="https://x.com/anion_ex/status/2136109908806504696"><img src="https://pbs.twimg.com/amplify_video_thumb/2136107270169899010/img/HZjxEavwie0Pwmi6.jpg" width="240" alt="全用生成音效的 Sound 宣传片"></a><br>
@@ -1114,8 +1125,6 @@ Opus 5.6 与 Astra 6.3 做同一道题：把困在挤满的 7×7 停车场里的
 <a href="https://x.com/anion_ex">@anion_ex</a>
 <br><a href="https://x.com/anion_ex/status/2136109908806504696">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="boyuedu-115802"></a>
 <a href="https://x.com/boyuedu/status/2135901734967115802"><img src="https://pbs.twimg.com/amplify_video_thumb/2135901364110938112/img/NZFz9aRumAFXQg8I.jpg" width="240" alt="写给计算与人工智能史的情书"></a><br>
@@ -1134,6 +1143,8 @@ Opus 5.6 与 Astra 6.3 做同一道题：把困在挤满的 7×7 停车场里的
 <a href="https://x.com/DsclsdAwareness">@DsclsdAwareness</a>
 <br><a href="https://x.com/DsclsdAwareness/status/2136209965861789716">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="fayl1ze-631573"></a>
 <a href="https://x.com/fayl1ze/status/2136203867939631573"><img src="https://pbs.twimg.com/amplify_video_thumb/2136203797563129856/img/ZBlCRLNEiWEFD5qO.jpg" width="240" alt="马桶痕迹为何冲三次还在"></a><br>
@@ -1143,8 +1154,6 @@ Opus 5.6 与 Astra 6.3 做同一道题：把困在挤满的 7×7 停车场里的
 <a href="https://x.com/fayl1ze">@fayl1ze</a>
 <br><a href="https://x.com/fayl1ze/status/2136203867939631573">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="santi_-767222"></a>
 <a href="https://x.com/santi_/status/2134056010658767222"><img src="https://pbs.twimg.com/amplify_video_thumb/2134054872093990912/img/vYwknZbF69KhWyu-.jpg" width="240" alt="免费儿童学习应用"></a><br>
@@ -1162,15 +1171,6 @@ Opus 5.6 与 Astra 6.3 做同一道题：把困在挤满的 7×7 停车场里的
 <sub>A brand robot for Needrix that the author made with Astra 6.3, shown along with the making process.</sub><br>
 <a href="https://x.com/Needrixcom">@Needrixcom</a>
 <br><a href="https://x.com/Needrixcom/status/2135725562966781968">原帖</a> · 2026-12-23
-</td>
-<td width="33%" valign="top">
-<a id="Ziricote521-737982"></a>
-<a href="https://x.com/Ziricote521/status/2136068444252737982"><img src="https://pbs.twimg.com/amplify_video_thumb/2136068172071817216/img/ijTsmIg0dm-7HTfa.jpg" width="240" alt="两首 Suno 曲子重构成的第三首歌"></a><br>
-<b><a href="https://x.com/Ziricote521/status/2136068444252737982">两首 Suno 曲子重构成的第三首歌</a></b><br>
-把两首分别指定和弦与风格生成的 Suno 曲子混在一起做成的新歌；GPT Astra-6.3 负责解析、拉齐 BPM、调整偏 Suno 的音色，再重构成第三首歌而不是简单混搭，并加上空间里的声音位置变化，作者说没有打开 DAW。<br>
-<sub>A third song rebuilt from two Suno tracks, with GPT Astra-6.3 handling BPM, tone, reconstruction, and spatial placement, and no DAW opened.</sub><br>
-<a href="https://x.com/Ziricote521">@Ziricote521</a>
-<br><a href="https://x.com/Ziricote521/status/2136068444252737982">原帖</a> · 2026-12-24
 </td>
 </tr>
 </table>

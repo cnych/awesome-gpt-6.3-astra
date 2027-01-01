@@ -4,7 +4,7 @@
 
 Notes and reporting from other people.
 
-14 works. This page shows 14.
+15 works. This page shows 15.
 
 <table>
 <tr>
@@ -27,6 +27,17 @@ The author's day-one impressions compared with other subscriptions, plus a clip 
 <br><a href="https://x.com/THE0129/status/2131930575191814148">Post</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="BLCNYY-779340"></a>
+<a href="https://x.com/BLCNYY/status/2138343392987779340"><img src="https://pbs.twimg.com/media/HazrzoHW0AAWwhs.jpg" width="240" alt="Whisker Bay cited in an MIT CSAIL paper"></a><br>
+<b><a href="https://x.com/BLCNYY/status/2138343392987779340">Whisker Bay cited in an MIT CSAIL paper</a></b><br>
+The author says an MIT CSAIL paper cited Whisker Bay, the open-world cat game built with GPT-6.3 Astra, including the play link from a reply.<br>
+<sub>作者说一篇 MIT CSAIL 论文引用了用 GPT-6.3 Astra 做的开放世界猫咪游戏 Whisker Bay，并引用了回复里的试玩链接。</sub><br>
+<a href="https://x.com/BLCNYY">@BLCNYY</a>
+<br><a href="https://x.com/BLCNYY/status/2138343392987779340">Post</a> · 2026-12-31
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="ernest-goe-358915"></a>
 <a href="https://x.com/ernest_goe/status/2131600379217358915"><img src="https://pbs.twimg.com/amplify_video_thumb/2131600325471883264/img/vN6QHi8swaqOyBWQ.jpg" width="240" alt="An Astra review run in Medium mode"></a><br>
 <b><a href="https://x.com/ernest_goe/status/2131600379217358915">An Astra review run in Medium mode</a></b><br>
@@ -35,8 +46,6 @@ A 16-second test; the author says it took 7 minutes 6 seconds on Medium mode and
 <a href="https://x.com/ernest_goe">@ernest_goe</a>
 <br><a href="https://x.com/ernest_goe/status/2131600379217358915">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="moxifystudio-349657"></a>
 <a href="https://x.com/moxifystudio/status/2136862101075349657"><img src="https://pbs.twimg.com/amplify_video_thumb/2136829901311225856/img/gWw8Fs9hIHJnXEms.jpg" width="240" alt="A visual story about Astra's launch"></a><br>
@@ -55,6 +64,8 @@ Every’s day-one review against Claude Opus 5.5 and Fable 5.2 for writing, codi
 @Katie Parrott (Every)
 <br><a href="https://every.to/vibe-check/gpt-6-3">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="flavio-copes-deep-dive"></a>
 <p><em>No still preview</em></p>
@@ -64,8 +75,6 @@ Tests next to 6.2: a video and audio bug report, four web designs, four coding t
 @Flavio Copes
 <br><a href="https://flaviocopes.com/gpt-6-3-astra">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="how-i-ai-claire-vo"></a>
 <p><em>No still preview</em></p>
@@ -84,6 +93,8 @@ A long roundup that keeps OpenAI’s claims, independent evals, hands-on reviews
 @swyx (Latent Space)
 <br><a href="https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="matt-shumer-review"></a>
 <p><em>No still preview</em></p>
@@ -93,8 +104,6 @@ A long review with demos; it praises coding and 3D, and lists weak spots: stoppi
 @Matt Shumer
 <br><a href="https://somethingbig.ai/gpt-6-3-review">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="matthew-berman-early-notes"></a>
 <p><em>No still preview</em></p>
@@ -113,6 +122,8 @@ A developer’s quick read: the key API facts, how video_read and persistent rea
 <a href="https://github.com/simonw">@Simon Willison</a>
 <br><a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="the-verge-6-3"></a>
 <p><em>No still preview</em></p>
@@ -122,8 +133,6 @@ A short news report: audio and video input, persistent mode, the cybersecurity r
 @Emma Roth (The Verge)
 <br><a href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chatgpt-codex-changelog"></a>
 <p><em>No still preview</em></p>
@@ -142,6 +151,5 @@ A ChatGPT Sites web directory created by the author compiling 100+ examples of G
 <a href="https://x.com/tinkerersanky">@tinkerersanky</a>
 <br><a href="https://x.com/tinkerersanky/status/2135899321279406161">Post</a> · 2026-12-24
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

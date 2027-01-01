@@ -4,11 +4,41 @@
 
 动画、影像和带声音的作品。
 
-共 1501 条。本页 120 条。
+共 1550 条。本页 120 条。
 
 [上一页](animation-video-3.zh-CN.md) · 4 / 13 · [下一页](animation-video-5.zh-CN.md) · [English](animation-video-4.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="tiantianquan05-279072"></a>
+<a href="https://x.com/tiantianquan05/status/2135401923889279072"><img src="https://pbs.twimg.com/amplify_video_thumb/2135401635547578368/img/FyuXQuRVjA5aTuV4.jpg" width="240" alt="秦始皇葬礼还原"></a><br>
+<b><a href="https://x.com/tiantianquan05/status/2135401923889279072">秦始皇葬礼还原</a></b><br>
+用 GPT-6.3 Astra、约 10 亿 token 做的第一人称还原，跟随秦始皇陵送葬队伍进入地宫。<br>
+<sub>A first-person recreation of Qin Shi Huang's funeral procession going into the underground palace, made with GPT-6.3 Astra using about 1 billion tokens.</sub><br>
+<a href="https://x.com/tiantianquan05">@tiantianquan05</a>
+<br><a href="https://x.com/tiantianquan05/status/2135401923889279072">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="neiro-suno05-874816"></a>
+<a href="https://x.com/neiro_suno05/status/2131685789813874816"><img src="https://pbs.twimg.com/amplify_video_thumb/2131685725594882048/img/p5ipbk6F66Ybgp5O.jpg" width="240" alt="由音源、歌词和角色设定生成的 MV"></a><br>
+<b><a href="https://x.com/neiro_suno05/status/2131685789813874816">由音源、歌词和角色设定生成的 MV</a></b><br>
+作者给模型音源、歌词和角色设定，要求做《关系性理论》的 MV；作者说用的是第一次的输出。<br>
+<sub>The author gave the model a song, lyrics and a character sheet and asked for a music video of Relationship Theory; they say the first output was used.</sub><br>
+<a href="https://x.com/neiro_suno05">@neiro_suno05</a>
+<br><a href="https://x.com/neiro_suno05/status/2131685789813874816">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>キャラクターシートを自由に使って、『関係性理論』のMVを作って！</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="techpassionatex-792222"></a>
+<a href="https://x.com/TechPassionateX/status/2131648986771792222"><img src="https://pbs.twimg.com/amplify_video_thumb/2131648385086377986/img/fvD_nakMOLadtF5C.jpg" width="240" alt="用 C++ 写的 3D 渲染器"></a><br>
+<b><a href="https://x.com/TechPassionateX/status/2131648986771792222">用 C++ 写的 3D 渲染器</a></b><br>
+一段 102 秒的视频，作者说模型用 C++ 写了个 3D 渲染器，每一帧都由代码渲染。<br>
+<sub>A 102-second video in which the model wrote a 3D renderer in C++ and every frame was rendered in code, per the author.</sub><br>
+<a href="https://x.com/TechPassionateX">@TechPassionateX</a>
+<br><a href="https://x.com/TechPassionateX/status/2131648986771792222">原帖</a> · 2026-12-12
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="cshapiro-504647"></a>
@@ -488,6 +518,15 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <br><a href="https://x.com/Corki_0x/status/2135794697868066906">原帖</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
+<a id="simoncraftunity-741954"></a>
+<a href="https://x.com/simoncraftunity/status/2138440675171741954"><img src="https://pbs.twimg.com/amplify_video_thumb/2138440170697572352/img/Q51yAVN80g6Q8Kst.jpg" width="240" alt="一部开发中游戏的预告"></a><br>
+<b><a href="https://x.com/simoncraftunity/status/2138440675171741954">一部开发中游戏的预告</a></b><br>
+作者用 GPT-6.3 Astra 为一部仍在开发的游戏做的预告。<br>
+<sub>A trailer the author made with GPT-6.3 Astra for a game still in development.</sub><br>
+<a href="https://x.com/simoncraftunity">@simoncraftunity</a>
+<br><a href="https://x.com/simoncraftunity/status/2138440675171741954">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
 <a id="double-asa-976055"></a>
 <a href="https://x.com/double_asa/status/2131772863501976055"><img src="https://pbs.twimg.com/amplify_video_thumb/2131772810985091072/img/kooqKsjOxSusUSaK.jpg" width="240" alt="接入 Apple Music 试听的音乐作品"></a><br>
 <b><a href="https://x.com/double_asa/status/2131772863501976055">接入 Apple Music 试听的音乐作品</a></b><br>
@@ -496,6 +535,8 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/double_asa">@double_asa</a>
 <br><a href="https://x.com/double_asa/status/2131772863501976055">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bass-deepsea-727887"></a>
 <a href="https://x.com/bass_deepsea/status/2131994158772727887"><img src="https://pbs.twimg.com/amplify_video_thumb/2131993993588469761/img/d6_GRJlykdv-_v9s.jpg" width="240" alt="MoonJelly《Halation》的贝斯谱视频"></a><br>
@@ -505,8 +546,6 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/bass_deepsea">@bass_deepsea</a>
 <br><a href="https://x.com/bass_deepsea/status/2131994158772727887">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="layton-gott-626372"></a>
 <a href="https://x.com/Layton_Gott/status/2131954650966626372"><img src="https://pbs.twimg.com/amplify_video_thumb/2131953107168800768/img/emdJr4T3pgTk3WEj.jpg" width="240" alt="关于开源权重 AI 的 30 秒短片"></a><br>
@@ -525,6 +564,8 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/GBallarani">@GBallarani</a>
 <br><a href="https://x.com/GBallarani/status/2131503155833868389">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nihui-474058"></a>
 <a href="https://x.com/nihui/status/2131803134431474058"><img src="https://pbs.twimg.com/amplify_video_thumb/2131803096087228417/img/QJglBsaVp4HLf9fn.jpg" width="240" alt="由一首 mp3 生成的完整吉他演奏视频"></a><br>
@@ -534,8 +575,6 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/nihui">@nihui</a>
 <br><a href="https://x.com/nihui/status/2131803134431474058">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vaibhavlab-975420"></a>
 <a href="https://x.com/VaibhavLab/status/2132090668444975420"><img src="https://pbs.twimg.com/amplify_video_thumb/2132081043297767424/img/NlAfFB8k7OSAUixN.jpg" width="240" alt="由 380 万三角面场景做的影片"></a><br>
@@ -555,6 +594,8 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/_vztu">@_vztu</a>
 <br><a href="https://x.com/_vztu/status/2135835354079129958">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="soya-da-yoot-618469"></a>
 <a href="https://x.com/soya_da_yoot/status/2131551594852618469"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551504666447872/img/7naCCXEdAXa_xBsJ.jpg" width="240" alt="用 Blender、fal 和 Suno 自导的 MV"></a><br>
@@ -564,8 +605,6 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/soya_da_yoot">@soya_da_yoot</a>
 <br><a href="https://x.com/soya_da_yoot/status/2131551594852618469">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hqmank-876843"></a>
 <a href="https://x.com/hqmank/status/2131993802176876843"><img src="https://pbs.twimg.com/amplify_video_thumb/2131993405848965120/img/3UtGXsEQ54RGF7Gc.jpg" width="240" alt="Astra 解读五人 YC 圆桌视频"></a><br>
@@ -584,6 +623,8 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/karatademada">@karatademada</a>
 <br><a href="https://x.com/karatademada/status/2131662962473459932">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ali8bit-291227"></a>
 <a href="https://x.com/Ali8bit/status/2131533199289291227"><img src="https://pbs.twimg.com/amplify_video_thumb/2131533008872067072/img/FK8asAwN5Z5eznRM.jpg" width="240" alt="为作者本职工作做的预告片"></a><br>
@@ -593,8 +634,6 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/Ali8bit">@Ali8bit</a>
 <br><a href="https://x.com/Ali8bit/status/2131533199289291227">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mnat-012681"></a>
 <a href="https://x.com/_mnat_/status/2131525857152012681"><img src="https://pbs.twimg.com/amplify_video_thumb/2131525720367374336/img/sJAdfOXdP49d-mPh.jpg" width="240" alt="用生成的波形骗过 Astra 的音频输入"></a><br>
@@ -613,6 +652,17 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/umorakk">@umorakk</a>
 <br><a href="https://x.com/umorakk/status/2131792895959064599">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="RezAIT00-320436"></a>
+<a href="https://x.com/RezAIT00/status/2138316088404320436"><img src="https://pbs.twimg.com/amplify_video_thumb/2138314618606891008/img/G42ka-ud9YRHpJQh.jpg" width="240" alt="一部准备拍一整年的电影预告"></a><br>
+<b><a href="https://x.com/RezAIT00/status/2138316088404320436">一部准备拍一整年的电影预告</a></b><br>
+一段电影短预告，用 GPT-6.3 Astra 和二十多个持续模式智能体做成；配音来自 ElevenLabs。<br>
+<sub>A short film trailer made with GPT-6.3 Astra and more than twenty agents in persistent mode; the voice is by ElevenLabs.</sub><br>
+<a href="https://x.com/RezAIT00">@RezAIT00</a>
+<br><a href="https://x.com/RezAIT00/status/2138316088404320436">原帖</a> · 2026-12-31
+</td>
 <td width="33%" valign="top">
 <a id="midori-tatsuta-721911"></a>
 <a href="https://x.com/midori_tatsuta/status/2131689961577721911"><img src="https://pbs.twimg.com/amplify_video_thumb/2131689074100695040/img/r60fs-TdDAfajnAt.jpg" width="240" alt="由角色设定做的 MV，改了一次"></a><br>
@@ -622,8 +672,6 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/midori_tatsuta">@midori_tatsuta</a>
 <br><a href="https://x.com/midori_tatsuta/status/2131689961577721911">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="coolish-712177"></a>
 <a href="https://x.com/coolish/status/2131717019678712177"><img src="https://pbs.twimg.com/amplify_video_thumb/2131716607168937984/img/1tZzwMoxKMNBs0zK.jpg" width="240" alt="由七段发球视频做的网球分析"></a><br>
@@ -633,6 +681,8 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/coolish">@coolish</a>
 <br><a href="https://x.com/coolish/status/2131717019678712177">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="j4kcdq-202535"></a>
 <a href="https://x.com/j4kcdq/status/2131609992218202535"><img src="https://pbs.twimg.com/amplify_video_thumb/2131511142505971712/img/Plf4H0in6m6b1R3z.jpg" width="240" alt="一轮代码做出的星际穿梭短片"></a><br>
@@ -651,8 +701,6 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/_simonsmith">@_simonsmith</a>
 <br><a href="https://x.com/_simonsmith/status/2131566674365104305">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="eris-create-lab-985108"></a>
 <a href="https://x.com/Eris_Create_Lab/status/2131921938301985108"><img src="https://pbs.twimg.com/amplify_video_thumb/2131921605807026176/img/OYAxbpKhyxYmUvH0.jpg" width="240" alt="用 GPT Image 修复 Grok 视频的融化帧"></a><br>
@@ -662,6 +710,8 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/Eris_Create_Lab">@Eris_Create_Lab</a>
 <br><a href="https://x.com/Eris_Create_Lab/status/2131921938301985108">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sarischerika-907938"></a>
 <a href="https://x.com/sarischerika/status/2136479013329907938"><img src="https://pbs.twimg.com/amplify_video_thumb/2136478701814771713/img/dwzm29aRsBlSrUp9.jpg" width="240" alt="圣诞三维动画《いちごのお返し》"></a><br>
@@ -681,8 +731,6 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <br><a href="https://x.com/mixededits1/status/2131770319195247013">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Abu Dhabi Verstappenin geçişinin analizini video yap</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="artiv3rse-067072"></a>
 <a href="https://x.com/ARTiV3RSE/status/2134337905242067072"><img src="https://pbs.twimg.com/amplify_video_thumb/2134337847960252416/img/LDjl3kR9bS_P-Xbj.jpg" width="240" alt="会走路的 Midjourney 肖像"></a><br>
@@ -692,6 +740,8 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a>
 <br><a href="https://x.com/ARTiV3RSE/status/2134337905242067072">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dobokuya77-678349"></a>
 <a href="https://x.com/dobokuya77/status/2134473781372678349"><img src="https://pbs.twimg.com/amplify_video_thumb/2134473750599090176/img/LH5cYobdo-iHtBxJ.jpg" width="240" alt="从二维施工图做出的四维施工视频"></a><br>
@@ -710,8 +760,6 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/sarischerika">@sarischerika</a>
 <br><a href="https://x.com/sarischerika/status/2136836267052794172">原帖</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mylifcc-382874"></a>
 <a href="https://x.com/mylifcc/status/2131525055855382874"><img src="https://pbs.twimg.com/amplify_video_thumb/2131524625800810496/img/i67pD3O04XNSxwW0.jpg" width="240" alt="由模型当导演的 1 分钟短片"></a><br>
@@ -721,6 +769,8 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/mylifcc">@mylifcc</a>
 <br><a href="https://x.com/mylifcc/status/2131525055855382874">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="eman-graphic-360676"></a>
 <a href="https://x.com/Eman_graphic/status/2131837626034360676"><img src="https://pbs.twimg.com/amplify_video_thumb/2131837520824438784/img/ClGtxz5D_UUXWplz.jpg" width="240" alt="别墅房产宣传视频"></a><br>
@@ -740,8 +790,6 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <br><a href="https://x.com/kuga_rage/status/2131864402873966995">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>人が涙するようなMVを作ってください</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="leo114119-277497"></a>
 <a href="https://x.com/leo114119/status/2131713172155277497"><img src="https://pbs.twimg.com/amplify_video_thumb/2131702569949126656/img/x9KeoyyH-uQxdPdB.jpg" width="240" alt="纯 Python 做的 60 秒春日动画"></a><br>
@@ -751,6 +799,8 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/leo114119">@leo114119</a>
 <br><a href="https://x.com/leo114119/status/2131713172155277497">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lifesinger-653065"></a>
 <a href="https://x.com/lifesinger/status/2131722896481653065"><img src="https://pbs.twimg.com/amplify_video_thumb/2131722181088620544/img/Owv8qHTT8ly3qJF9.jpg" width="240" alt="一天视频里最拿得出手的一支"></a><br>
@@ -769,8 +819,6 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/SurrexLabs">@SurrexLabs</a>
 <br><a href="https://x.com/SurrexLabs/status/2132083122229608811">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="takumi-k-jpn-996625"></a>
 <a href="https://x.com/takumi_k_jpn/status/2132128189438996625"><img src="https://pbs.twimg.com/amplify_video_thumb/2132128006361743360/img/Qhlf8d4JSsRbwBGX.jpg" width="240" alt="由视频文件夹生成的一分钟 PV"></a><br>
@@ -780,6 +828,8 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/takumi_k_jpn">@takumi_k_jpn</a>
 <br><a href="https://x.com/takumi_k_jpn/status/2132128189438996625">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="anikacodes-224690"></a>
 <a href="https://x.com/AnikaCodes/status/2134559689111224690"><img src="https://pbs.twimg.com/amplify_video_thumb/2134559598216626176/img/vyMV7CGPwpmAlMbq.jpg" width="240" alt="一支讲「对上眼」的视频"></a><br>
@@ -798,8 +848,6 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/routeking_">@routeking_</a>
 <br><a href="https://x.com/routeking_/status/2134626536514855149">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="RainG999-534780"></a>
 <a href="https://x.com/RainG999/status/2136280771929534780"><img src="https://pbs.twimg.com/amplify_video_thumb/2136273721522540544/img/7MPNksnRXJ2t9lZJ.jpg" width="240" alt="一次被当成导演测试的特效镜头"></a><br>
@@ -809,6 +857,8 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/RainG999">@RainG999</a>
 <br><a href="https://x.com/RainG999/status/2136280771929534780">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="umorakk-988545"></a>
 <a href="https://x.com/umorakk/status/2131493078405988545"><img src="https://pbs.twimg.com/amplify_video_thumb/2131492816895238144/img/jg4BS3S7ntFR2DiB.jpg" width="240" alt="模型写本、Seedance 成片的短片"></a><br>
@@ -827,8 +877,6 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/yumu19">@yumu19</a>
 <br><a href="https://x.com/yumu19/status/2132118343926833272">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="la-licorne9-975861"></a>
 <a href="https://x.com/la_licorne9/status/2131778417229975861"><img src="https://pbs.twimg.com/amplify_video_thumb/2131776237265694720/img/QxbJLfB3mEYqhyJD.jpg" width="240" alt="用现有应用素材做的健身视频"></a><br>
@@ -838,6 +886,8 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/la_licorne9">@la_licorne9</a>
 <br><a href="https://x.com/la_licorne9/status/2131778417229975861">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kanaworks-ai-590871"></a>
 <a href="https://x.com/KanaWorks_AI/status/2132097748585590871"><img src="https://pbs.twimg.com/amplify_video_thumb/2132097381143609344/img/HsT9SxB6ENw2RgTX.jpg" width="240" alt="Midjourney V9 与 Astra 做的夜晚短片"></a><br>
@@ -857,8 +907,6 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <br><a href="https://x.com/REd8358/status/2131902168026497205">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>添付した曲ファイルを解析して、この曲に合ったMVを作成してください。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="zichan_aiart-323117"></a>
 <a href="https://x.com/Zichan_AIart/status/2135706779493323117"><img src="https://pbs.twimg.com/media/HaON-6-asAAdZ3v.jpg" width="240" alt="《鸣潮》女漂泊者对战《咒术回战》宿傩跨界打戏"></a><br>
@@ -868,6 +916,8 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/Zichan_AIart">@Zichan_AIart</a>
 <br><a href="https://x.com/Zichan_AIart/status/2135706779493323117">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="founder-kai-772943"></a>
 <a href="https://x.com/founder_kai/status/2131700621841772943"><img src="https://pbs.twimg.com/amplify_video_thumb/2131700491428012032/img/Ey_LCohejCNWERv1.jpg" width="240" alt="一支关于前所未见之物的视频"></a><br>
@@ -887,8 +937,6 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/GptRainy">@GptRainy</a>
 <br><a href="https://x.com/GptRainy/status/2131803641153740920">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cfenghub-943045"></a>
 <a href="https://x.com/cfenghub/status/2131925320290943045"><img src="https://pbs.twimg.com/amplify_video_thumb/2131864622886260736/img/SB3ZgGNGix7nvuzj.jpg" width="240" alt="一句话出的 4K 电影感片段"></a><br>
@@ -898,6 +946,8 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/cfenghub">@cfenghub</a>
 <br><a href="https://x.com/cfenghub/status/2131925320290943045">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="edgeoftheweb-049719"></a>
 <a href="https://x.com/_EdgeOfTheWeb/status/2131905024234049719"><img src="https://pbs.twimg.com/amplify_video_thumb/2131904885587140608/img/APJ552VPxSYezIAu.jpg" width="240" alt="一段没有说明的 3 分多钟视频"></a><br>
@@ -916,8 +966,6 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/jjking321">@jjking321</a>
 <br><a href="https://x.com/jjking321/status/2131844521164247139">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kurumiku0712-100369"></a>
 <a href="https://x.com/kurumiku0712/status/2131611209661100369"><img src="https://pbs.twimg.com/amplify_video_thumb/2131609371985723392/img/-qFUtyHG06eOCMu2.jpg" width="240" alt="一个提示词做出的 CG 短片"></a><br>
@@ -927,6 +975,8 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/kurumiku0712">@kurumiku0712</a>
 <br><a href="https://x.com/kurumiku0712/status/2131611209661100369">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="macarray-901518"></a>
 <a href="https://x.com/MacArray/status/2131643772970901518"><img src="https://pbs.twimg.com/amplify_video_thumb/2131642351819137024/img/3u6KfHUvjAbSllFY.jpg" width="240" alt="用 86 年前黑白电影测试视听感知"></a><br>
@@ -945,8 +995,6 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/meszmatew">@meszmatew</a>
 <br><a href="https://x.com/meszmatew/status/2131816429435641972">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rjasonha-053868"></a>
 <a href="https://x.com/RJasonHA/status/2131714675285053868"><img src="https://pbs.twimg.com/amplify_video_thumb/2131711010918789120/img/RKiCVQryvYWK-b7C.jpg" width="240" alt="跳出屏幕的 OpenAI 周年视频"></a><br>
@@ -956,6 +1004,8 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/RJasonHA">@RJasonHA</a>
 <br><a href="https://x.com/RJasonHA/status/2131714675285053868">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="taherdhanera-424293"></a>
 <a href="https://x.com/taherdhanera/status/2131717518012424293"><img src="https://pbs.twimg.com/amplify_video_thumb/2131717161106456576/img/vvKFGyXfietWQR7t.jpg" width="240" alt="科赫利被淘汰的球路追踪解说"></a><br>
@@ -974,8 +1024,6 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <a href="https://x.com/adnaannasir_">@adnaannasir_</a>
 <br><a href="https://x.com/adnaannasir_/status/2132084497864630342">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lanzhiai-904142"></a>
 <a href="https://x.com/LanzhiAI/status/2132009158559904142"><img src="https://pbs.twimg.com/amplify_video_thumb/2132008047660748800/img/DwcUlTGVeEzPfSEI.jpg" width="240" alt="许飞《父亲写的散文诗》完整 MV"></a><br>
@@ -986,6 +1034,8 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <br><a href="https://x.com/LanzhiAI/status/2132009158559904142">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>给我生成一个许飞父亲写的散文诗，音频你自行下载，要有歌词字幕</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xCarnagee-540584"></a>
 <a href="https://x.com/0xCarnagee/status/2136149796125540584"><img src="https://pbs.twimg.com/amplify_video_thumb/2136149464712679424/img/25ANjS-qeZSUPq2K.jpg" width="240" alt="短片《The Sun》"></a><br>
@@ -994,6 +1044,15 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <sub>A short film titled The Sun, made with GPT Astra 6.3 using what the author calls Ada's working teachings.</sub><br>
 <a href="https://x.com/0xCarnagee">@0xCarnagee</a>
 <br><a href="https://x.com/0xCarnagee/status/2136149796125540584">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="HoraceLuBFA-787803"></a>
+<a href="https://x.com/HoraceLuBFA/status/2138269529356787803"><img src="https://pbs.twimg.com/media/HayoWS3bUAAwc6H.jpg" width="240" alt="《RINGBACK》，一部后室同人短片"></a><br>
+<b><a href="https://x.com/HoraceLuBFA/status/2138269529356787803">《RINGBACK》，一部后室同人短片</a></b><br>
+一部五分半的后室同人短片：两部电话共用一根线，第三部电话响起；每个镜头都在 Blender 里渲染。<br>
+<sub>A five-and-a-half-minute Backrooms fan film in which two phones share one wire and a third phone rings; every shot was rendered in Blender.</sub><br>
+<a href="https://x.com/HoraceLuBFA">@HoraceLuBFA</a>
+<br><a href="https://x.com/HoraceLuBFA/status/2138269529356787803">原帖</a> · 2026-12-30
 </td>
 <td width="33%" valign="top">
 <a id="heypreeti-605441"></a>
@@ -1120,64 +1179,6 @@ GPT-6.3 Astra 用很短的提示词做出的瓶中世界，玻璃瓶里有帆船
 <sub>A 14-second video of a chain-reaction contraption built in Three.js with matching music; the author says it came from one shot.</sub><br>
 <a href="https://x.com/midori_tatsuta">@midori_tatsuta</a>
 <br><a href="https://x.com/midori_tatsuta/status/2131606258474188871">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="mixie3d-779023"></a>
-<a href="https://x.com/mixie3D/status/2131725636045779023"><img src="https://pbs.twimg.com/amplify_video_thumb/2131725525479727104/img/U8fPOD7T2rS44v9d.jpg" width="240" alt="在 Mixar 里做的 3D 动画"></a><br>
-<b><a href="https://x.com/mixie3D/status/2131725636045779023">在 Mixar 里做的 3D 动画</a></b><br>
-一段 15 秒的 Mixar 动画，帖子强调肌肉、步伐和逐帧细节；没说具体内容。<br>
-<sub>A 15-second animation made in Mixar, with the post stressing muscles, steps and frames; it doesn't say what is shown.</sub><br>
-<a href="https://x.com/mixie3D">@mixie3D</a>
-<br><a href="https://x.com/mixie3D/status/2131725636045779023">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="tiabitcoin-792937"></a>
-<a href="https://x.com/tiabitcoin/status/2131504187267792937"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503270061654016/img/po8aRDQlevKdiiEF.jpg" width="240" alt="配莫扎特第 25 号交响曲的油画短片"></a><br>
-<b><a href="https://x.com/tiabitcoin/status/2131504187267792937">配莫扎特第 25 号交响曲的油画短片</a></b><br>
-配莫扎特第 25 号交响曲的古典油画短片；Astra 在 Codex 里当导演，剧本、画面、图生视频等交给 Claude Code、Midjourney、Kling 等工具。<br>
-<sub>A classical oil-painting film set to Mozart's Symphony No. 25; Astra in Codex directed, with Claude Code, Midjourney, Kling 4.0, Antigravity, OpenCV and FFmpeg on other jobs.</sub><br>
-<a href="https://x.com/tiabitcoin">@tiabitcoin</a>
-<br><a href="https://x.com/tiabitcoin/status/2131504187267792937">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="akiweb8528-662513"></a>
-<a href="https://x.com/akiweb8528/status/2131667791476662513"><img src="https://pbs.twimg.com/amplify_video_thumb/2131667046383722496/img/XXGNa-HO-kFS2iBP.jpg" width="240" alt="配乔普林拉格泰姆的动画《脚尖拉格泰姆》"></a><br>
-<b><a href="https://x.com/akiweb8528/status/2131667791476662513">配乔普林拉格泰姆的动画《脚尖拉格泰姆》</a></b><br>
-一段 29 秒的动画《脚尖拉格泰姆》，配乐是 Kevin MacLeod 的 Fig Leaf Rag（CC BY 4.0），出自乔普林风格。<br>
-<sub>A 29-second animation titled Toe Ragtime, set to Kevin MacLeod's Fig Leaf Rag (CC BY 4.0), after Scott Joplin.</sub><br>
-<a href="https://x.com/akiweb8528">@akiweb8528</a>
-<br><a href="https://x.com/akiweb8528/status/2131667791476662513">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="ghentomusic-397635"></a>
-<a href="https://x.com/GhentoMusic/status/2132085607950397635"><img src="https://pbs.twimg.com/amplify_video_thumb/2132082706939072512/img/yEmk6s4YVC_eO2TA.jpg" width="240" alt="用 Remotion 做的解说风格视频"></a><br>
-<b><a href="https://x.com/GhentoMusic/status/2132085607950397635">用 Remotion 做的解说风格视频</a></b><br>
-用 Remotion 做的 131 秒解说风格视频，作者说一次成片。<br>
-<sub>A 131-second explainer-style video made with Remotion; the author says it was one shot.</sub><br>
-<a href="https://x.com/GhentoMusic">@GhentoMusic</a>
-<br><a href="https://x.com/GhentoMusic/status/2132085607950397635">原帖</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="leo114119-003979"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://x.com/leo114119/status/2129377477391003979">纯代码做的初音未来动画 MV</a></b><br>
-GPT-6.3 Astra 灰测用纯代码生成的初音未来《余响》动画 MV，画面审美不错，但头部晃动还有点乱<br>
-<sub>An animated music video for the Hatsune Miku song 余响 (Echo), generated in pure code by GPT-6.3 Astra in gray testing; the head motion is still jittery.</sub><br>
-<a href="https://x.com/leo114119">@leo114119</a>
-<br><a href="https://x.com/leo114119/status/2129377477391003979">原帖</a> · 2026-12-06
-</td>
-<td width="33%" valign="top">
-<a id="shaunralston-324770"></a>
-<a href="https://x.com/shaunralston/status/2131844639913324770"><img src="https://pbs.twimg.com/amplify_video_thumb/2131844326523330560/img/0YwGDsPxwU-7z54z.jpg" width="240" alt="逐声部解析的 Pentatonix 演出"></a><br>
-<b><a href="https://x.com/shaunralston/status/2131844639913324770">逐声部解析的 Pentatonix 演出</a></b><br>
-一段 76 秒的作品，模型把 Pentatonix 的现场演出按音高和声部拆解。<br>
-<sub>A 76-second piece where the model takes a live Pentatonix performance and breaks the a cappella into pitches and individual voices.</sub><br>
-<a href="https://x.com/shaunralston">@shaunralston</a>
-<br><a href="https://x.com/shaunralston/status/2131844639913324770">原帖</a> · 2026-12-12
 </td>
 </tr>
 </table>

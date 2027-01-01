@@ -4,7 +4,7 @@
 
 三维场景、WebGL 和空间作品。
 
-共 1089 条。本页 120 条。
+共 1127 条。本页 120 条。
 
 [上一页](3d-webgl-2.zh-CN.md) · 3 / 10 · [下一页](3d-webgl-4.zh-CN.md) · [English](3d-webgl-3.md)
 
@@ -469,6 +469,17 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <br><a href="https://x.com/0xGoldTooth/status/2136904360680370295">原帖</a> · 2026-12-26
 </td>
 <td width="33%" valign="top">
+<a id="heyroussev-394690"></a>
+<a href="https://x.com/heyroussev/status/2138300027290394690"><img src="https://pbs.twimg.com/amplify_video_thumb/2138299838563340289/img/qEdEkcXDXVNmYIjZ.jpg" width="240" alt="索菲亚塞尔迪卡地铁站的节日模拟"></a><br>
+<b><a href="https://x.com/heyroussev/status/2138300027290394690">索菲亚塞尔迪卡地铁站的节日模拟</a></b><br>
+用 GPT-6.3 Astra 做的索菲亚塞尔迪卡地铁站浏览器模拟。<br>
+<sub>A browser simulation of Serdika Metro station in Sofia, made with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/heyroussev">@heyroussev</a>
+<br><a href="https://x.com/heyroussev/status/2138300027290394690">原帖</a> · <a href="https://serdika-metro.pages.dev/">演示</a> · 2026-12-30
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="julianwhatif-751784"></a>
 <a href="https://x.com/julianwhatif/status/2131514770813751784"><img src="https://pbs.twimg.com/amplify_video_thumb/2131514495939870720/img/2EmDiIX8yVJ1A5y9.jpg" width="240" alt="完全自由发挥的 Blender 3D 世界"></a><br>
 <b><a href="https://x.com/julianwhatif/status/2131514770813751784">完全自由发挥的 Blender 3D 世界</a></b><br>
@@ -477,8 +488,6 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <a href="https://x.com/julianwhatif">@julianwhatif</a>
 <br><a href="https://x.com/julianwhatif/status/2131514770813751784">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="j4kcdq-026558"></a>
 <a href="https://x.com/j4kcdq/status/2131649968801026558"><img src="https://pbs.twimg.com/amplify_video_thumb/2131649867542052864/img/2vgEfEj3UkcTJ8PA.jpg" width="240" alt="写实风格的 3D 人物"></a><br>
@@ -497,6 +506,8 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <a href="https://x.com/KrishnaBuildsAI">@KrishnaBuildsAI</a>
 <br><a href="https://x.com/KrishnaBuildsAI/status/2131698233122636147">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lucian-03-730286"></a>
 <a href="https://x.com/lucian__03/status/2131599875028730286"><img src="https://pbs.twimg.com/amplify_video_thumb/2131599579934228480/img/QzRn7qBnL6tpAgrD.jpg" width="240" alt="按「做你最拿手的」生成的 Three.js 作品"></a><br>
@@ -507,8 +518,6 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <br><a href="https://x.com/lucian__03/status/2131599875028730286">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Three.js로 네가 가장 자신 있는 걸 만들어봐.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="zyphorrl-921551"></a>
 <a href="https://x.com/Zyphorrl/status/2131781987471921551"><img src="https://pbs.twimg.com/amplify_video_thumb/2131781900184305664/img/fhTp0CBxqdXax_gE.jpg" width="240" alt="山坡上木椅的四季"></a><br>
@@ -527,6 +536,8 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <a href="https://x.com/0xCortexl">@0xCortexl</a>
 <br><a href="https://x.com/0xCortexl/status/2131745735674655173">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nicekate8888-793036"></a>
 <a href="https://x.com/nicekate8888/status/2131605609774793036"><img src="https://pbs.twimg.com/amplify_video_thumb/2131605160279646208/img/3Tv5bNFm6xmR4Wty.jpg" width="240" alt="在 Blender 里复原海晏堂水法十二时"></a><br>
@@ -536,8 +547,6 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <a href="https://x.com/nicekate8888">@nicekate8888</a>
 <br><a href="https://x.com/nicekate8888/status/2131605609774793036">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="safinazelhadry-638582"></a>
 <a href="https://x.com/Safinazelhadry/status/2131540408186638582"><img src="https://pbs.twimg.com/amplify_video_thumb/2131540154192125952/img/Tc5eNykVf_8TMk53.jpg" width="240" alt="由模型操作 Blender 做成的场景"></a><br>
@@ -556,6 +565,8 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <a href="https://x.com/hajimetwi3">@hajimetwi3</a>
 <br><a href="https://x.com/hajimetwi3/status/2131995460676308997">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pvyyu42928466-886992"></a>
 <a href="https://x.com/pvyyu42928466/status/2134959347616886992"><img src="https://pbs.twimg.com/amplify_video_thumb/2134958742663999488/img/LCdVckwOyDr8v7UA.jpg" width="240" alt="霓虹港"></a><br>
@@ -565,8 +576,6 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <a href="https://x.com/pvyyu42928466">@pvyyu42928466</a>
 <br><a href="https://x.com/pvyyu42928466/status/2134959347616886992">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="teddyaisi-728598"></a>
 <a href="https://x.com/teddyaisi/status/2135676165377728598"><img src="https://pbs.twimg.com/amplify_video_thumb/2135674514751320064/img/0PQTG3scar4TXCb1.jpg" width="240" alt="UE 5.9 雨夜水族馆火车站 3D 场景"></a><br>
@@ -585,6 +594,8 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <a href="https://x.com/Leviwoyun">@Leviwoyun</a>
 <br><a href="https://x.com/Leviwoyun/status/2131620077044994372">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="npceo-225234"></a>
 <a href="https://x.com/npceo_/status/2131960215453225234"><img src="https://pbs.twimg.com/amplify_video_thumb/2131959727563460609/img/L3SQR0LGwqYdpcsr.jpg" width="240" alt="把作者本人重建成 3D 的失败尝试"></a><br>
@@ -594,8 +605,6 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <a href="https://x.com/npceo_">@npceo_</a>
 <br><a href="https://x.com/npceo_/status/2131960215453225234">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hajimetwi3-981154"></a>
 <a href="https://x.com/hajimetwi3/status/2131760961291981154"><img src="https://pbs.twimg.com/amplify_video_thumb/2131759330764726273/img/Ju7b1Z1n00nD8cvP.jpg" width="240" alt="给 VRM 做的可爱舞蹈动画"></a><br>
@@ -614,6 +623,8 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <a href="https://x.com/0X_Vetra">@0X_Vetra</a>
 <br><a href="https://x.com/0X_Vetra/status/2132130748630995250">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xpeepai-983758"></a>
 <a href="https://x.com/0xpeepai/status/2132111561002983758"><img src="https://pbs.twimg.com/amplify_video_thumb/2132039114220294145/img/IBADq_yjuDShM49u.jpg" width="240" alt="第一人称的两支步枪动画"></a><br>
@@ -623,8 +634,6 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <a href="https://x.com/0xpeepai">@0xpeepai</a>
 <br><a href="https://x.com/0xpeepai/status/2132111561002983758">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="eianlu-633532"></a>
 <a href="https://x.com/EianLu/status/2131667270367633532"><img src="https://pbs.twimg.com/media/HZU0CZ2asAARMj8.jpg" width="240" alt="代码加 Blender 打造的福特野马 GTD"></a><br>
@@ -643,6 +652,8 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <a href="https://x.com/Maidaboii">@Maidaboii</a>
 <br><a href="https://x.com/Maidaboii/status/2131640162723532981">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="maxt3chno-635400"></a>
 <a href="https://x.com/maxt3chno/status/2131496336981635400"><img src="https://pbs.twimg.com/amplify_video_thumb/2131496132320604160/img/s6EligVxrsut-MLf.jpg" width="240" alt="Blender 场景，额度消耗比 6.2 更低"></a><br>
@@ -652,8 +663,6 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <a href="https://x.com/maxt3chno">@maxt3chno</a>
 <br><a href="https://x.com/maxt3chno/status/2131496336981635400">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mmaxfan-227372"></a>
 <a href="https://x.com/MMaxFan/status/2131762477323227372"><img src="https://pbs.twimg.com/amplify_video_thumb/2131701645067382784/img/8C_eIoBCtGcZ-yP1.jpg" width="240" alt="纯代码 3D 互动村庄"></a><br>
@@ -672,6 +681,8 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <a href="https://x.com/zer0point_eth">@zer0point_eth</a>
 <br><a href="https://x.com/zer0point_eth/status/2135004863738069493">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zrymiller-663107"></a>
 <a href="https://x.com/ZryMiller/status/2131519443230663107"><img src="https://pbs.twimg.com/amplify_video_thumb/2131515684190560256/img/SXoqdLosxW3Bb3P2.jpg" width="240" alt="几轮迭代后的 Three.js 作品"></a><br>
@@ -681,8 +692,6 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <a href="https://x.com/ZryMiller">@ZryMiller</a>
 <br><a href="https://x.com/ZryMiller/status/2131519443230663107">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="j4kcdq-411303"></a>
 <a href="https://x.com/j4kcdq/status/2136760967258411303"><img src="https://pbs.twimg.com/media/HadMxMsa4AAbKLX.jpg" width="240" alt="纯代码写出的霜之哀伤"></a><br>
@@ -701,6 +710,8 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <a href="https://x.com/abhshkdz">@abhshkdz</a>
 <br><a href="https://x.com/abhshkdz/status/2131557001876664658">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pixverse-555994"></a>
 <a href="https://x.com/PixVerse/status/2132083404447555994"><img src="https://pbs.twimg.com/amplify_video_thumb/2132083376232505345/img/Bj0KqoI9Eoq39Sxj.jpg" width="240" alt="Blender 搭建、PixVerse 渲染的场景"></a><br>
@@ -710,8 +721,6 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <a href="https://x.com/PixVerse">@PixVerse</a>
 <br><a href="https://x.com/PixVerse/status/2132083404447555994">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="oicai777-053203"></a>
 <a href="https://x.com/Oicai777/status/2135286414095053203"><img src="https://pbs.twimg.com/amplify_video_thumb/2135285677424250880/img/nDZRSLd2xCnXKnCv.jpg" width="240" alt="《桃花源记》"></a><br>
@@ -730,6 +739,8 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <a href="https://x.com/krishnerkar">@krishnerkar</a>
 <br><a href="https://x.com/krishnerkar/status/2132120669861405155">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shiqway92-799752"></a>
 <a href="https://x.com/shiqway92/status/2132120250367799752"><img src="https://pbs.twimg.com/amplify_video_thumb/2132037427950690304/img/mECu2MA68gmoWc68.jpg" width="240" alt="由旧轴承照片出发的机械工程演示"></a><br>
@@ -739,8 +750,6 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <a href="https://x.com/shiqway92">@shiqway92</a>
 <br><a href="https://x.com/shiqway92/status/2132120250367799752">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="zavrenn-521898"></a>
 <a href="https://x.com/zavrenn/status/2131843124456521898"><img src="https://pbs.twimg.com/amplify_video_thumb/2131841484064272384/img/bMmhVFxhfWP6-Iot.jpg" width="240" alt="纯 Three.js 搭的迷你城市"></a><br>
@@ -759,6 +768,8 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <a href="https://x.com/shenfanlaogou">@shenfanlaogou</a>
 <br><a href="https://x.com/shenfanlaogou/status/2131538187952771177">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="painn-x-289810"></a>
 <a href="https://x.com/painn_x/status/2131712900297289810"><img src="https://pbs.twimg.com/amplify_video_thumb/2131712148682256384/img/Nh0A7E_saVDlVP9j.jpg" width="240" alt="19 分钟做出的写实 3D 海洋"></a><br>
@@ -768,8 +779,6 @@ Blender 里的三维鸟，有骨骼、网格和近百万根被风吹动的毛，
 <a href="https://x.com/painn_x">@painn_x</a>
 <br><a href="https://x.com/painn_x/status/2131712900297289810">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="afrop-afr-229668"></a>
 <a href="https://x.com/afrop_afr/status/2131907185756229668"><img src="https://pbs.twimg.com/amplify_video_thumb/2131901182587420672/img/iJCq6RYExf1ScxRa.jpg" width="240" alt="莫奈带你看作品的 3D 空间"></a><br>
@@ -788,6 +797,8 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/Safinazelhadry">@Safinazelhadry</a>
 <br><a href="https://x.com/Safinazelhadry/status/2134379672796549219">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="stevenqian-992693"></a>
 <a href="https://x.com/stevenqian/status/2131949132201992693"><img src="https://pbs.twimg.com/amplify_video_thumb/2131948648061878273/img/ZuKteejfAE_ji4Lu.jpg" width="240" alt="由三张参考照片做的 3D 模型"></a><br>
@@ -797,8 +808,6 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/stevenqian">@stevenqian</a>
 <br><a href="https://x.com/stevenqian/status/2131949132201992693">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hayashimon1-728953"></a>
 <a href="https://x.com/hayashimon1/status/2131535987293728953"><img src="https://pbs.twimg.com/amplify_video_thumb/2131535882754928641/img/Sb0pRElBHRV5nWq-.jpg" width="240" alt="通过 Blender MCP 做的点唱机动画"></a><br>
@@ -817,6 +826,8 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/amypretzel">@amypretzel</a>
 <br><a href="https://x.com/amypretzel/status/2131640382660427815">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rahmanbarik-284040"></a>
 <a href="https://x.com/Rahmanbarik/status/2134929368531284040"><img src="https://pbs.twimg.com/amplify_video_thumb/2134903401549078528/img/QHfIW08YW2Rbgsq1.jpg" width="240" alt="Three.js 里的首尔雪巷"></a><br>
@@ -826,8 +837,6 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/Rahmanbarik">@Rahmanbarik</a>
 <br><a href="https://x.com/Rahmanbarik/status/2134929368531284040">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="qingzhoucloud-852788"></a>
 <a href="https://x.com/qingzhoucloud/status/2129488949894852788"><img src="https://pbs.twimg.com/amplify_video_thumb/2129488865723596800/img/6ZwHYMjxQzpkIEHp.jpg" width="240" alt="建造中的埃菲尔铁塔"></a><br>
@@ -846,6 +855,8 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/SahilPanhotra">@SahilPanhotra</a>
 <br><a href="https://x.com/SahilPanhotra/status/2131706622993117595">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nft-chen-811787"></a>
 <a href="https://x.com/NFT_Chen/status/2131474037880811787"><img src="https://pbs.twimg.com/amplify_video_thumb/2131473608929374209/img/TI_3QauRLZqwIjY5.jpg" width="240" alt="还原成 3D 轨迹的网球对打"></a><br>
@@ -855,8 +866,6 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/NFT_Chen">@NFT_Chen</a>
 <br><a href="https://x.com/NFT_Chen/status/2131474037880811787">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="dave392750-368783"></a>
 <a href="https://x.com/dave392750/status/2131635488050368783"><img src="https://pbs.twimg.com/amplify_video_thumb/2131635174517686272/img/pwNIR7YJbTYCnlSi.jpg" width="240" alt="Blender 里的 5 分钟攀登珠峰"></a><br>
@@ -876,6 +885,8 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <br><a href="https://x.com/robinebers/status/2131542467845726327">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>i want you to build a true-to-life Dubai walkthrough, quite realistic. with the most up-to-date information stores. i want to be able to walk around</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xdeliriumm-689845"></a>
 <a href="https://x.com/0xDeliriumm/status/2132049088673689845"><img src="https://pbs.twimg.com/amplify_video_thumb/2132048978090856448/img/O8REl33a_mYLkQxo.jpg" width="240" alt="用代码渲染的有机自然场景"></a><br>
@@ -885,8 +896,6 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/0xDeliriumm">@0xDeliriumm</a>
 <br><a href="https://x.com/0xDeliriumm/status/2132049088673689845">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="izharhussan53-786950"></a>
 <a href="https://x.com/IzharHussan53/status/2131961106595786950"><img src="https://pbs.twimg.com/amplify_video_thumb/2131960984030056448/img/_MiANnxJ5sfHWTkJ.jpg" width="240" alt="纯代码做的 16 秒短片"></a><br>
@@ -905,6 +914,8 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/evanpunk2077">@evanpunk2077</a>
 <br><a href="https://x.com/evanpunk2077/status/2133433508026794332">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="himupreti-526423"></a>
 <a href="https://x.com/HimUpreti/status/2131766026706526423"><img src="https://pbs.twimg.com/media/HZVb0keacAEu8DO.jpg" width="240" alt="用 Codex 复原的凯达尔纳特神庙"></a><br>
@@ -914,8 +925,6 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/HimUpreti">@HimUpreti</a>
 <br><a href="https://x.com/HimUpreti/status/2131766026706526423">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="trentct-420682"></a>
 <a href="https://x.com/trentct/status/2131689800948420682"><img src="https://pbs.twimg.com/amplify_video_thumb/2131688884493012992/img/yJjECDeyuqy7uxos.jpg" width="240" alt="在 Blender 里重建圆明园方壶胜境"></a><br>
@@ -935,6 +944,8 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/snakajima">@snakajima</a>
 <br><a href="https://x.com/snakajima/status/2136128180822093852">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="maxt3chno-433486"></a>
 <a href="https://x.com/maxt3chno/status/2131172317036433486"><img src="https://pbs.twimg.com/amplify_video_thumb/2131171987900760064/img/vRwWOi3H_TIOJXC5.jpg" width="240" alt="Blender 里的赛博朋克摩托（GPT-6.2 测试）"></a><br>
@@ -944,8 +955,6 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/maxt3chno">@maxt3chno</a>
 <br><a href="https://x.com/maxt3chno/status/2131172317036433486">原帖</a> · 2026-12-10
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="imagineart-x-183072"></a>
 <a href="https://x.com/ImagineArt_X/status/2131518868980183072"><img src="https://pbs.twimg.com/amplify_video_thumb/2131518811878965248/img/6CECPNK3chet23jo.jpg" width="240" alt="可交互的 3D PS5 手柄"></a><br>
@@ -964,6 +973,8 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/lucian__03">@lucian__03</a>
 <br><a href="https://x.com/lucian__03/status/2131695712278819034">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="thebuggeddev-682219"></a>
 <a href="https://x.com/thebuggeddev/status/2131791788654682219"><img src="https://pbs.twimg.com/amplify_video_thumb/2131790377749483520/img/Y5hO8EzosSplt8AY.jpg" width="240" alt="附演示链接的 1 分钟 3D 作品"></a><br>
@@ -973,8 +984,6 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/thebuggeddev">@thebuggeddev</a>
 <br><a href="https://x.com/thebuggeddev/status/2131791788654682219">原帖</a> · <a href="https://ink-valley.thebuggeddev.chatgpt.site/">演示</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="argofowl-246978"></a>
 <a href="https://x.com/argofowl/status/2131788938046246978"><img src="https://pbs.twimg.com/amplify_video_thumb/2131788885445451776/img/vD8UXbnMcqgx0B5H.jpg" width="240" alt="可拆开探索的东京雨巷照片"></a><br>
@@ -993,6 +1002,8 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a>
 <br><a href="https://x.com/pradeepXkapoor/status/2136465987604263361">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lemomo-ai-948433"></a>
 <a href="https://x.com/lemomo_ai/status/2131968231044948433"><img src="https://pbs.twimg.com/amplify_video_thumb/2131967518382477312/img/xFp6BRN5nxgUa0JC.jpg" width="240" alt="用自写 Metal 渲染器做的转场演示"></a><br>
@@ -1002,8 +1013,6 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/lemomo_ai">@lemomo_ai</a>
 <br><a href="https://x.com/lemomo_ai/status/2131968231044948433">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="irs-mcvr-754171"></a>
 <a href="https://x.com/irs_mcvr/status/2132000836515754171"><img src="https://pbs.twimg.com/amplify_video_thumb/2132000742190051328/img/RJfkUW_jwhvFxqxe.jpg" width="240" alt="用 Astra 做的 Blender 场景"></a><br>
@@ -1022,6 +1031,8 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a>
 <br><a href="https://x.com/KanaWorks_AI/status/2132079941500252534">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="midori-tatsuta-305510"></a>
 <a href="https://x.com/midori_tatsuta/status/2131536175278305510"><img src="https://pbs.twimg.com/amplify_video_thumb/2131535802689806337/img/ODx6apUotTut3MeW.jpg" width="240" alt="用 Astra 和 Blender 做的水族馆"></a><br>
@@ -1031,8 +1042,6 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/midori_tatsuta">@midori_tatsuta</a>
 <br><a href="https://x.com/midori_tatsuta/status/2131536175278305510">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="timjayas-104667"></a>
 <a href="https://x.com/TimJayas/status/2131494412199104667"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493717102280705/img/eTIYREw22oRUar1H.jpg" width="240" alt="纯代码做出的岩浆怪物"></a><br>
@@ -1051,6 +1060,8 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a>
 <br><a href="https://x.com/KanaWorks_AI/status/2132125489657794954">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lievancool-203424"></a>
 <a href="https://x.com/LiEvancool/status/2134938156248203424"><img src="https://pbs.twimg.com/amplify_video_thumb/2134933262900551680/img/djgVHyUwB9yYXLwJ.jpg" width="240" alt="应县木塔"></a><br>
@@ -1060,8 +1071,6 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/LiEvancool">@LiEvancool</a>
 <br><a href="https://x.com/LiEvancool/status/2134938156248203424">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sumusgame-176465"></a>
 <a href="https://x.com/SumusGame/status/2135685756245176465"><img src="https://pbs.twimg.com/amplify_video_thumb/2135685653862191104/img/YxM7Um0pG4L6aOAM.jpg" width="240" alt="逆运动学与极光降雪下的 3D 驯鹿动画"></a><br>
@@ -1080,6 +1089,8 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/alina_aalx">@alina_aalx</a>
 <br><a href="https://x.com/alina_aalx/status/2131513993315406069">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="andreysuperior-905929"></a>
 <a href="https://x.com/andreysuperior/status/2131892022847905929"><img src="https://pbs.twimg.com/amplify_video_thumb/2131887991509458944/img/xKC_s1738yJ5me-Y.jpg" width="240" alt="在 Blender 里上色的蘑菇巫师"></a><br>
@@ -1089,8 +1100,6 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/andreysuperior">@andreysuperior</a>
 <br><a href="https://x.com/andreysuperior/status/2131892022847905929">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="liuhua-663524"></a>
 <a href="https://x.com/Liuhua/status/2131767279247663524"><img src="https://pbs.twimg.com/amplify_video_thumb/2131760878727172096/img/k0pt4Qu9rgIi57tM.jpg" width="240" alt="作者觉得退步了的 Three.js 动画"></a><br>
@@ -1109,6 +1118,8 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/AIiswonder">@AIiswonder</a>
 <br><a href="https://x.com/AIiswonder/status/2132037140984860883">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gavinpurcell-911318"></a>
 <a href="https://x.com/gavinpurcell/status/2131545110831911318"><img src="https://pbs.twimg.com/amplify_video_thumb/2131544800595959808/img/BxDRN1kCHstsQFNu.jpg" width="240" alt="按共享提示词在 Blender 里生成的场景"></a><br>
@@ -1118,8 +1129,6 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/gavinpurcell">@gavinpurcell</a>
 <br><a href="https://x.com/gavinpurcell/status/2131545110831911318">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ohmahahm-224214"></a>
 <a href="https://x.com/ohmahahm/status/2131602523828224214"><img src="https://pbs.twimg.com/amplify_video_thumb/2131602337592668160/img/WeRjNnadstI0D4aC.jpg" width="240" alt="牙钻工作时口腔内部的 3D 动画"></a><br>
@@ -1138,6 +1147,8 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/princess414141">@princess414141</a>
 <br><a href="https://x.com/princess414141/status/2131771811931238722">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sahilpanhotra-925516"></a>
 <a href="https://x.com/SahilPanhotra/status/2131803875627925516"><img src="https://pbs.twimg.com/amplify_video_thumb/2131802945360674816/img/Nqdm7v78G36G3XRa.jpg" width="240" alt="横跨 3D 广场楼群的错视壁画"></a><br>
@@ -1147,8 +1158,6 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <a href="https://x.com/SahilPanhotra">@SahilPanhotra</a>
 <br><a href="https://x.com/SahilPanhotra/status/2131803875627925516">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kanaworks-ai-950264"></a>
 <a href="https://x.com/KanaWorks_AI/status/2131946503723950264"><img src="https://pbs.twimg.com/amplify_video_thumb/2131946309871706112/img/5eYDtsCkylpjw9NA.jpg" width="240" alt="全靠代码搭成的 24 秒飞车追逐"></a><br>
@@ -1166,15 +1175,6 @@ GPT-6.3 Astra 在 Blender 中复原的亚历山大城，呈现大图书馆仍在
 <sub>A 43-second zombie city that someone else is said to have built in 50 minutes; the post doesn't describe it further.</sub><br>
 <a href="https://x.com/neil_xbt">@neil_xbt</a>
 <br><a href="https://x.com/neil_xbt/status/2132131931617907196">原帖</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="nft-chen-144816"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://x.com/NFT_Chen/status/2129661460620144816">春日中国古镇</a></b><br>
-GPT-6.3 Astra 灰测生成的中国古镇：飞檐斗拱、红柱青瓦，晨雾分层，阳光穿过樱花，街上人群往来<br>
-<sub>An ancient Chinese town scene with upturned eaves, red pillars and grey tiles, layered morning mist, sunlight through cherry blossoms and crowds of people, made with GPT-6.3 Astra…</sub><br>
-<a href="https://x.com/NFT_Chen">@NFT_Chen</a>
-<br><a href="https://x.com/NFT_Chen/status/2129661460620144816">原帖</a> · 2026-12-06
 </td>
 </tr>
 </table>

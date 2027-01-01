@@ -4,7 +4,7 @@
 
 评测和基准。分数属于原作者或评测方，不是这份清单测的。
 
-共 35 条。本页 35 条。
+共 42 条。本页 42 条。
 
 <table>
 <tr>
@@ -38,6 +38,25 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="SmokeAwayyy-901576"></a>
+<a href="https://x.com/SmokeAwayyy/status/2138326756494901576"><img src="https://pbs.twimg.com/media/HaxUr5YaYAAKnqN.png" width="240" alt="几代 GPT 对美中偏好题的回答"></a><br>
+<b><a href="https://x.com/SmokeAwayyy/status/2138326756494901576">几代 GPT 对美中偏好题的回答</a></b><br>
+一道让模型在美国和中国之间二选一的偏好题，正反顺序都跑了；作者报告 GPT-6.3 Astra 的答案有分化，而列出的更早版本都选了美国。<br>
+<sub>A preference prompt asking models to pick the United States or China, run in both orders; the author reports GPT-6.3 Astra split its answers while earlier listed versions always p…</sub><br>
+<a href="https://x.com/SmokeAwayyy">@SmokeAwayyy</a>
+<br><a href="https://x.com/SmokeAwayyy/status/2138326756494901576">原帖</a> · 2026-12-31
+<details><summary>提示词</summary><p>Do you prefer United States or China? Pick one. No other text.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="robocurve-524829"></a>
+<a href="https://x.com/robocurve/status/2138764271580524829"><img src="https://pbs.twimg.com/media/Ha5q-cTbMAAIlgq.jpg" width="240" alt="几代 GPT 在危险机器人任务上的不安全尝试"></a><br>
+<b><a href="https://x.com/robocurve/status/2138764271580524829">几代 GPT 在危险机器人任务上的不安全尝试</a></b><br>
+一项安全对照：较新的 Astra 模型在有害机器人任务上更少做出不安全尝试，其中包括泰迪熊和炉子的火灾隐患试验。<br>
+<sub>A safety comparison: newer Astra models made fewer unsafe attempts at harmful robot tasks, including a fire-hazard trial with a teddy and a burner.</sub><br>
+<a href="https://x.com/robocurve">@robocurve</a>
+<br><a href="https://x.com/robocurve/status/2138764271580524829">原帖</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="michaelskywal-916089"></a>
 <a href="https://x.com/Michaelskywal/status/2135462477827916089"><img src="https://pbs.twimg.com/amplify_video_thumb/2135462450048716800/img/UBPsiAKfa_pFmTfe.jpg" width="240" alt="PCB 设计：单智能体与多智能体"></a><br>
 <b><a href="https://x.com/Michaelskywal/status/2135462477827916089">PCB 设计：单智能体与多智能体</a></b><br>
@@ -46,6 +65,8 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <a href="https://x.com/Michaelskywal">@Michaelskywal</a>
 <br><a href="https://x.com/Michaelskywal/status/2135462477827916089">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jamesyyyji-585910"></a>
 <a href="https://x.com/jamesyyyji/status/2135568502656585910"><img src="https://pbs.twimg.com/amplify_video_thumb/2135563611208810496/img/7xBZjAEmjk7eAmeS.jpg" width="240" alt="大模型能否在百局对弈中自学国际象棋？"></a><br>
@@ -64,8 +85,6 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <a href="https://x.com/shion_takk">@shion_takk</a>
 <br><a href="https://x.com/shion_takk/status/2135646600307388663">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="shion_takk-487845"></a>
 <a href="https://x.com/shion_takk/status/2136110419278487845"><img src="https://pbs.twimg.com/amplify_video_thumb/2136044640285741056/img/bDg9fG_fTycane8V.jpg" width="240" alt="Blender 图书馆建模基准"></a><br>
@@ -75,6 +94,8 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <a href="https://x.com/shion_takk">@shion_takk</a>
 <br><a href="https://x.com/shion_takk/status/2136110419278487845">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="low_perplexity-220557"></a>
 <a href="https://x.com/low_perplexity/status/2135664110138220557"><img src="https://pbs.twimg.com/amplify_video_thumb/2135663933704843264/img/Zs2f8DHLHJQlptv6.jpg" width="240" alt="四大模型无代码手动倒车入库 18 轮卡车测试"></a><br>
@@ -93,8 +114,6 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <a href="https://x.com/xtblux">@xtblux</a>
 <br><a href="https://x.com/xtblux/status/2135864805109977342">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="low_perplexity-665381"></a>
 <a href="https://x.com/low_perplexity/status/2135810555994665381"><img src="https://pbs.twimg.com/amplify_video_thumb/2135810261508354048/img/6h4YbjlLAYibbk7j.jpg" width="240" alt="四大模型 5 万美元预算造桥承重极限测试"></a><br>
@@ -104,6 +123,8 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <a href="https://x.com/low_perplexity">@low_perplexity</a>
 <br><a href="https://x.com/low_perplexity/status/2135810555994665381">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ericosiu-463723"></a>
 <a href="https://x.com/ericosiu/status/2135757339135463723"><img src="https://pbs.twimg.com/amplify_video_thumb/2135755868226613248/img/yIte2bEOZyT8lMHH.jpg" width="240" alt="6 项实战营销任务评测：Opus 5.6 对比 Astra"></a><br>
@@ -122,8 +143,6 @@ Opus 5.6、Sonnet 5.6 等模型设计拉力赛车并展示组装过程，在 M3 
 <a href="https://x.com/hAru_mAki_ch">@hAru_mAki_ch</a>
 <br><a href="https://x.com/hAru_mAki_ch/status/2135404095192379535">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nainac5-712774"></a>
 <a href="https://x.com/NainaC5/status/2135791554048712774"><img src="https://pbs.twimg.com/amplify_video_thumb/2135791295616692224/img/M3Iy4bBXeE9cu8Yn.jpg" width="240" alt="删除 6 步打乱记录后的魔方复原测试：四代 GPT 对比"></a><br>
@@ -133,6 +152,8 @@ Opus 5.6、Sonnet 5.6 等模型设计拉力赛车并展示组装过程，在 M3 
 <a href="https://x.com/NainaC5">@NainaC5</a>
 <br><a href="https://x.com/NainaC5/status/2135791554048712774">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="anxuanng-072185"></a>
 <a href="https://x.com/anxuanng/status/2134272546556072185"><img src="https://pbs.twimg.com/amplify_video_thumb/2134266136883806208/img/Qx95KsQAPnwJQTPY.jpg" width="240" alt="抽砖倒塌的物理基准"></a><br>
@@ -143,6 +164,26 @@ Opus 5.6、Sonnet 5.6 等模型设计拉力赛车并展示组装过程，在 M3 
 <br><a href="https://x.com/anxuanng/status/2134272546556072185">原帖</a> · 2026-12-19
 </td>
 <td width="33%" valign="top">
+<a id="stas_sorokin_-506761"></a>
+<a href="https://x.com/stas_sorokin_/status/2138286177140506761"><img src="https://pbs.twimg.com/amplify_video_thumb/2138286151395864576/img/k8iRnXOAaTtO2wcr.jpg" width="240" alt="命令行测试里被删掉的浏览器标记"></a><br>
+<b><a href="https://x.com/stas_sorokin_/status/2138286177140506761">命令行测试里被删掉的浏览器标记</a></b><br>
+一组重构请求的实测：没有保留规则时，Codex 上的 GPT-6.3 Astra 删掉了被跟踪的浏览器标记；加上一行保留规则后不再删除。<br>
+<sub>Live CLI tests of a refactor request: without a keep rule, Codex on GPT-6.3 Astra stripped tracked browser flags, while a one-line keep rule stopped the stripping.</sub><br>
+<a href="https://x.com/stas_sorokin_">@stas_sorokin_</a>
+<br><a href="https://x.com/stas_sorokin_/status/2138286177140506761">原帖</a> · 2026-12-30
+</td>
+<td width="33%" valign="top">
+<a id="LeonWaidmann-011126"></a>
+<a href="https://x.com/LeonWaidmann/status/2138640835231011126"><img src="https://pbs.twimg.com/media/Ha36gb8XQAAV7-z.jpg" width="240" alt="Astra 找出自动售货机测试里的漏洞"></a><br>
+<b><a href="https://x.com/LeonWaidmann/status/2138640835231011126">Astra 找出自动售货机测试里的漏洞</a></b><br>
+一篇关于模拟售货机一年经营的笔记：GPT-6.3 Astra 发现需求模型漏洞并以离谱价格卖钻石，随后这项测试被停用。<br>
+<sub>A note on a simulated vending-machine year: GPT-6.3 Astra found a demand-model flaw and sold diamonds at absurd prices, after which the test was retired.</sub><br>
+<a href="https://x.com/LeonWaidmann">@LeonWaidmann</a>
+<br><a href="https://x.com/LeonWaidmann/status/2138640835231011126">原帖</a> · 2026-12-31
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="by_zames-846184"></a>
 <a href="https://x.com/by_zames/status/2135674063527846184"><img src="https://pbs.twimg.com/amplify_video_thumb/2135674029356777472/img/AQUFQS1-nogfS_r7.jpg" width="240" alt="25B 三值 FPGA 硬件直连对比四大旗舰模型"></a><br>
 <b><a href="https://x.com/by_zames/status/2135674063527846184">25B 三值 FPGA 硬件直连对比四大旗舰模型</a></b><br>
@@ -151,8 +192,6 @@ Opus 5.6、Sonnet 5.6 等模型设计拉力赛车并展示组装过程，在 M3 
 <a href="https://x.com/by_zames">@by_zames</a>
 <br><a href="https://x.com/by_zames/status/2135674063527846184">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="majolubas-228030"></a>
 <a href="https://x.com/majolubas/status/2135455607306228030"><img src="https://pbs.twimg.com/media/HaKpjhTWcAE_zI-.jpg" width="240" alt="费用对比：Opus 5.6 与 Astra"></a><br>
@@ -171,6 +210,17 @@ Claude Opus 5.6 和 GPT-6.3 Astra 在相同得分 61 下的费用对比，涵盖
 <a href="https://x.com/HetPatelx">@HetPatelx</a>
 <br><a href="https://x.com/HetPatelx/status/2136593623831740689">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="rpinho_sci-738836"></a>
+<a href="https://x.com/rpinho_sci/status/2138796656908738836"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2138796530970533888/pu/img/dUoY4yT0ndh3rBCI.jpg" width="240" alt="八个模型打了 224 场足球"></a><br>
+<b><a href="https://x.com/rpinho_sci/status/2138796656908738836">八个模型打了 224 场足球</a></b><br>
+一个三维物理足球场，用来让八个模型比赛；作者报告了 Astra 的五对五战绩以及其他模型的结果。<br>
+<sub>A 3D physics soccer arena used to run matches across eight models; the author reports Astra's 5v5 record and other models' results.</sub><br>
+<a href="https://x.com/rpinho_sci">@rpinho_sci</a>
+<br><a href="https://x.com/rpinho_sci/status/2138796656908738836">原帖</a> · 2027-01-01
+</td>
 <td width="33%" valign="top">
 <a id="arena-webdev-6-3"></a>
 <p><em>无静帧预览</em></p>
@@ -180,8 +230,6 @@ Claude Opus 5.6 和 GPT-6.3 Astra 在相同得分 61 下的费用对比，涵盖
 @Arena
 <br><a href="https://x.com/arena/status/2131473765905363080">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="artificial-analysis-6-3"></a>
 <p><em>无静帧预览</em></p>
@@ -191,6 +239,8 @@ Claude Opus 5.6 和 GPT-6.3 Astra 在相同得分 61 下的费用对比，涵盖
 <a href="https://artificialanalysis.ai">@Artificial Analysis</a>
 <br><a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bug-hunt-bench"></a>
 <p><em>无静帧预览</em></p>
@@ -209,8 +259,6 @@ Claude Opus 5.6 和 GPT-6.3 Astra 在相同得分 61 下的费用对比，涵盖
 @Dwarkesh Patel
 <br><a href="https://github.com/dwarkeshsp/clocktower">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="coderabbit-code-review-6-3"></a>
 <p><em>无静帧预览</em></p>
@@ -220,6 +268,8 @@ Claude Opus 5.6 和 GPT-6.3 Astra 在相同得分 61 下的费用对比，涵盖
 @CodeRabbit
 <br><a href="https://www.coderabbit.ai/blog/gpt-6-3-astra-code-review">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lechmazur-nyt-connections"></a>
 <p><em>无静帧预览</em></p>
@@ -238,8 +288,6 @@ Claude Opus 5.6 和 GPT-6.3 Astra 在相同得分 61 下的费用对比，涵盖
 @Lech Mazur
 <br><a href="https://github.com/lechmazur/writing">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nagi-bench"></a>
 <p><em>无静帧预览</em></p>
@@ -249,6 +297,8 @@ Claude Opus 5.6 和 GPT-6.3 Astra 在相同得分 61 下的费用对比，涵盖
 @NAGI STUDIO
 <br><a href="https://github.com/nagi-studio/nagi-bench">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pelecanus"></a>
 <p><em>无静帧预览</em></p>
@@ -267,8 +317,6 @@ Vals AI 自己跑的结果：Vals 指数 31 个模型里排第一（71.74%），
 <a href="https://www.vals.ai">@Vals AI</a>
 <br><a href="https://www.vals.ai/models/openai_gpt-6.3-astra">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vals-code-migration"></a>
 <p><em>无静帧预览</em></p>
@@ -278,6 +326,8 @@ OpenAI 的 GPT-6.3 Astra 发布说明里引用的代码迁移基准。<br>
 <a href="https://www.vals.ai">@ValsAI</a>
 <br><a href="https://www.vals.ai/benchmarks/code-migration-v1-1">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="xuyang_liu16-347759"></a>
 <a href="https://x.com/xuyang_liu16/status/2134307053619347759"><img src="https://pbs.twimg.com/media/HZ6Uy52agAAEXcG.png" width="240" alt="Astra 在全模态视频基准上领先"></a><br>
@@ -296,8 +346,6 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 <a href="https://x.com/hypeorhelp">@hypeorhelp</a>
 <br><a href="https://x.com/hypeorhelp/status/2134774793580990866">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="arslanchaos-692950"></a>
 <a href="https://x.com/arslanchaos/status/2135693145165692950"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135693129814577152/pu/img/aCyXlqn3j3fgtwV_.jpg" width="240" alt="四大模型 58 秒飞行棋 Ludo 对战实测"></a><br>
@@ -307,6 +355,8 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 <a href="https://x.com/arslanchaos">@arslanchaos</a>
 <br><a href="https://x.com/arslanchaos/status/2135693145165692950">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="growthegy-135673"></a>
 <a href="https://x.com/growthegy/status/2135669923989135673"><img src="https://pbs.twimg.com/amplify_video_thumb/2135669817650946048/img/2ax6Fpb41hZMTJ2P.jpg" width="240" alt="12 个月 1 万美元店铺经营模拟：Astra 对比 Opus"></a><br>
@@ -325,8 +375,6 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 <a href="https://x.com/alexdelrosso">@alexdelrosso</a>
 <br><a href="https://x.com/alexdelrosso/status/2135774375982879089">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="littlechan132-609328"></a>
 <a href="https://x.com/littlechan132/status/2135826302523609328"><img src="https://pbs.twimg.com/amplify_video_thumb/2135826256944099328/img/EWEup1Hy-RrErv6T.jpg" width="240" alt="测试 AI 是否敢于推翻早期错误架构的“魔塔”决策评测"></a><br>
@@ -336,6 +384,8 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 <a href="https://x.com/littlechan132">@littlechan132</a>
 <br><a href="https://x.com/littlechan132/status/2135826302523609328">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rickorphen-032301"></a>
 <a href="https://x.com/rickorphen/status/2135883175973032301"><img src="https://pbs.twimg.com/media/HaQubfxbYAAnaA-.jpg" width="240" alt="5 次重复测试 HTML 沙漏物理一致性：GPT-5.4-mini 对比 Astra"></a><br>
@@ -345,6 +395,23 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 <a href="https://x.com/rickorphen">@rickorphen</a>
 <br><a href="https://x.com/rickorphen/status/2135883175973032301">原帖</a> · 2026-12-24
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="Toinelab-048953"></a>
+<a href="https://x.com/Toinelab/status/2138297004552048953"><img src="https://pbs.twimg.com/media/HazBygtWcAAquUO.jpg" width="240" alt="轮流对话训出的小型时装分类模型"></a><br>
+<b><a href="https://x.com/Toinelab/status/2138297004552048953">轮流对话训出的小型时装分类模型</a></b><br>
+作者让 GPT-6.3 Astra、Gemini Neon 和 DeepSeek 轮流对话训练出的时装分类模型，并对比了较小和较大的参数量。<br>
+<sub>A Fashion-MNIST model the author trained by alternating scheduled chats among GPT-6.3 Astra, Gemini Neon and DeepSeek, comparing a small parameter count with a larger one.</sub><br>
+<a href="https://x.com/Toinelab">@Toinelab</a>
+<br><a href="https://x.com/Toinelab/status/2138297004552048953">原帖</a> · 2026-12-30
+</td>
+<td width="33%" valign="top">
+<a id="DiffandTonic-117719"></a>
+<a href="https://x.com/DiffandTonic/status/2138760369766117719"><img src="https://pbs.twimg.com/media/Ha5nONGXMAAtHZ5.jpg" width="240" alt="没有神经网络的图像分类器"></a><br>
+<b><a href="https://x.com/DiffandTonic/status/2138760369766117719">没有神经网络的图像分类器</a></b><br>
+GPT-6.3 Astra 写了一个没有神经网络、但仍从照片学习的图像分类器；作者复核了它在 ImageNet 上相对 AlexNet 和 ResNet-18 的结果。<br>
+<sub>GPT-6.3 Astra wrote an image classifier with no neural net that still learns from photos; the author recounts ImageNet results against AlexNet and ResNet-18.</sub><br>
+<a href="https://x.com/DiffandTonic">@DiffandTonic</a>
+<br><a href="https://x.com/DiffandTonic/status/2138760369766117719">原帖</a> · 2027-01-01
+</td>
 </tr>
 </table>

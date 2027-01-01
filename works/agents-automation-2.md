@@ -4,12 +4,30 @@
 
 Agents and automation.
 
-137 works. This page shows 17.
+139 works. This page shows 19.
 
 [Previous](agents-automation.md) · 2 / 2 · [简体中文](agents-automation-2.zh-CN.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="valleyredcrypto-424666"></a>
+<a href="https://x.com/ValleyRedcrypto/status/2135065588376424666"><img src="https://pbs.twimg.com/amplify_video_thumb/2135065301649657856/img/KLw3uFYaLJ5qEakS.jpg" width="240" alt="An automated trading system with Astra and Grok Bot"></a><br>
+<b><a href="https://x.com/ValleyRedcrypto/status/2135065588376424666">An automated trading system with Astra and Grok Bot</a></b><br>
+An automated trading system the author says they built with GPT-6.3 Astra and Grok Bot, with a reported first overnight run on Hyperliquid.<br>
+<sub>作者说用 GPT-6.3 Astra 和 Grok Bot 搭的自动交易系统，并报告了在 Hyperliquid 上的首次隔夜运行结果。</sub><br>
+<a href="https://x.com/ValleyRedcrypto">@ValleyRedcrypto</a>
+<br><a href="https://x.com/ValleyRedcrypto/status/2135065588376424666">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="m1lo_exe-902230"></a>
+<a href="https://x.com/m1lo_exe/status/2136095816183902230"><img src="https://pbs.twimg.com/amplify_video_thumb/2136095709627584513/img/5RHMUDORxcpUN9HH.jpg" width="240" alt="Two agents rebuild the new S-Class from zero"></a><br>
+<b><a href="https://x.com/m1lo_exe/status/2136095816183902230">Two agents rebuild the new S-Class from zero</a></b><br>
+Opus 5.6 and Astra 6.3 rebuilt the new S-Class from zero; Astra sent it back because the tail light had two stars instead of three.<br>
+<sub>Opus 5.6 和 Astra 6.3 从零复刻新款奔驰 S 级：Astra 检查线条、缝隙和灯光，Opus 从四个垫块上的绿盒子开始建；Astra 曾因尾灯只有两颗星、真车是三颗而把稿退回。</sub><br>
+<a href="https://x.com/m1lo_exe">@m1lo_exe</a>
+<br><a href="https://x.com/m1lo_exe/status/2136095816183902230">Post</a> · 2026-12-24
+</td>
 <td width="33%" valign="top">
 <a id="diptohq-858493"></a>
 <a href="https://x.com/diptohq/status/2133241571004858493"><img src="https://pbs.twimg.com/amplify_video_thumb/2133241300996493312/img/el7ls3Pz7DMQQgcI.jpg" width="240" alt="Mirage, talking to a Codex thread in a room"></a><br>
@@ -19,6 +37,8 @@ A Mirage demo made with GPT-6.3 Astra where the author walks up to a Codex threa
 <a href="https://x.com/diptohq">@diptohq</a>
 <br><a href="https://x.com/diptohq/status/2133241571004858493">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="brandonwie-122853"></a>
 <a href="https://x.com/BrandonWie/status/2134423433501122853"><img src="https://pbs.twimg.com/media/HZ7-yGbbMAApOUA.jpg" width="240" alt="Relay, one chat for several agents"></a><br>
@@ -37,8 +57,6 @@ A custom inference engine in pure C for a phone's Hexagon NPU, coded by GPT-6.3 
 <a href="https://x.com/0xAI42exe">@0xAI42exe</a>
 <br><a href="https://x.com/0xAI42exe/status/2135437714388406571">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="montanehuang-877058"></a>
 <a href="https://x.com/montanehuang/status/2135754647893877058"><img src="https://pbs.twimg.com/media/HaO5INYboAAft8w.jpg" width="240" alt="Personal digital twin distilled with Codex GPT-6.3 Astra"></a><br>
@@ -48,6 +66,8 @@ An experiment distilling the author's persona into an evolving digital twin usin
 <a href="https://x.com/montanehuang">@montanehuang</a>
 <br><a href="https://x.com/montanehuang/status/2135754647893877058">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="monosuki_tech-427804"></a>
 <a href="https://x.com/monosuki_tech/status/2136690784808427804"><img src="https://pbs.twimg.com/media/HacMohQboAA0-qh.jpg" width="240" alt="An app that reads live comments and replies"></a><br>
@@ -66,8 +86,6 @@ Lie Studio is an open-source workstation where an agent listens to reference aud
 <a href="https://x.com/Cd_10001">@Cd_10001</a>
 <br><a href="https://x.com/Cd_10001/status/2134336458832125953">Post</a> · <a href="https://lie-landingpage.vercel.app">Demo</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="stoyanbuilds-442115"></a>
 <a href="https://x.com/StoyanBuilds/status/2135318194298442115"><img src="https://pbs.twimg.com/media/HaIslCJW8AAat_3.jpg" width="240" alt="Syncing a Galaxy phone and a Garmin watch"></a><br>
@@ -77,6 +95,8 @@ GPT-6.3 Astra builds the connection between an Android workout log and a Garmin 
 <a href="https://x.com/StoyanBuilds">@StoyanBuilds</a>
 <br><a href="https://x.com/StoyanBuilds/status/2135318194298442115">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ArcArkArc-829661"></a>
 <a href="https://x.com/ArcArkArc/status/2135867412725829661"><img src="https://pbs.twimg.com/amplify_video_thumb/2135867360443510784/img/l1khWasBQSU4c8uI.jpg" width="240" alt="Neva, a looping character study of hair and eyes"></a><br>
@@ -95,8 +115,6 @@ A live dashboard of the author's agent teams, with art and animation from Astra 
 <a href="https://x.com/PurrsLike">@PurrsLike</a>
 <br><a href="https://x.com/PurrsLike/status/2136925532637761984">Post</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Ubermensch_555-274401"></a>
 <a href="https://x.com/Ubermensch_555/status/2136914856712274401"><img src="https://pbs.twimg.com/amplify_video_thumb/2136913247424987136/img/WEN9SWod8EjPmGeK.jpg" width="240" alt="A 30-second film of a healthcare prototype"></a><br>
@@ -106,6 +124,8 @@ A 30-second film of a healthcare automation prototype, which the author says GPT
 <a href="https://x.com/Ubermensch_555">@Ubermensch_555</a>
 <br><a href="https://x.com/Ubermensch_555/status/2136914856712274401">Post</a> · 2026-12-26
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="teflonnas-075190"></a>
 <a href="https://x.com/TefloNNas/status/2134805648567075190"><img src="https://pbs.twimg.com/amplify_video_thumb/2134805580967489536/img/aeb6T4sxvKqLeeUX.jpg" width="240" alt="AREA WARS, folklore and a fighting game"></a><br>
@@ -124,8 +144,6 @@ A simulated supply-chain swarm built with GPT-6.3 Astra: 120,000 gift sets, boxe
 <a href="https://x.com/wangyez4ai">@wangyez4ai</a>
 <br><a href="https://x.com/wangyez4ai/status/2135082095513129207">Post</a> · <a href="https://youtu.be/775E6s2-5NY">Demo</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Andrealvgame-038395"></a>
 <a href="https://x.com/Andrealvgame/status/2136007217057038395"><img src="https://pbs.twimg.com/amplify_video_thumb/2136006946553815040/img/TNjXtxi_cd6f1MeP.jpg" width="240" alt="Course Demo from a Revised Prompt"></a><br>
@@ -135,6 +153,8 @@ A demo in which GPT 6.3 Astra outputs a course from a revised prompt, while the 
 <a href="https://x.com/Andrealvgame">@Andrealvgame</a>
 <br><a href="https://x.com/Andrealvgame/status/2136007217057038395">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="TAAFTResearch-389668"></a>
 <a href="https://x.com/TAAFTResearch/status/2136108539093389668"><img src="https://pbs.twimg.com/media/HaT7WCVWAAAr0Ee.jpg" width="240" alt="Boss-Free Agents Build an SMT Logic Solver"></a><br>
@@ -153,8 +173,6 @@ A work-in-progress automated manga creation app linking GPT-6.3 Astra with Comfy
 <a href="https://x.com/VDdLbEXEqrTdTdA">@VDdLbEXEqrTdTdA</a>
 <br><a href="https://x.com/VDdLbEXEqrTdTdA/status/2135781413870047363">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="therealdelairj-216912"></a>
 <a href="https://x.com/therealdelairj/status/2136243195407216912"><img src="https://pbs.twimg.com/media/HaV12KlXQAEqUMi.jpg" width="240" alt="A source check across 237 local skill folders"></a><br>
@@ -164,6 +182,8 @@ A source check GPT 6.3 Astra built for 237 skill folders on the author's Mac, fi
 <a href="https://x.com/therealdelairj">@therealdelairj</a>
 <br><a href="https://x.com/therealdelairj/status/2136243195407216912">Post</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="synestiq-230564"></a>
 <a href="https://x.com/synestiq/status/2136827398683230564"><img src="https://pbs.twimg.com/amplify_video_thumb/2136827307742445568/img/VHVCkv8F0mxAWqiO.jpg" width="240" alt="A multi-agent system that also cut the video"></a><br>
@@ -173,6 +193,7 @@ A multi-agent system built from scratch, with Astra 6.3 generating the audio and
 <a href="https://x.com/synestiq">@synestiq</a>
 <br><a href="https://x.com/synestiq/status/2136827398683230564">Post</a> · 2026-12-26
 </td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

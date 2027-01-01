@@ -4,12 +4,340 @@
 
 动画、影像和带声音的作品。
 
-共 1501 条。本页 120 条。
+共 1550 条。本页 120 条。
 
 [上一页](animation-video-11.zh-CN.md) · 12 / 13 · [下一页](animation-video-13.zh-CN.md) · [English](animation-video-12.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="BlackManbn-945482"></a>
+<a href="https://x.com/BlackManbn/status/2136405340375945482"><img src="https://pbs.twimg.com/amplify_video_thumb/2136380835939143680/img/4mtBya1P_g9ZuCKp.jpg" width="240" alt="一镜到底短片《借个光》"></a><br>
+<b><a href="https://x.com/BlackManbn/status/2136405340375945482">一镜到底短片《借个光》</a></b><br>
+作者用代码做的一镜到底短片，内容是请对方等自己想办法把光借过去。<br>
+<sub>A one-shot short made in code, about asking the other side of the world to wait until dawn.</sub><br>
+<a href="https://x.com/BlackManbn">@BlackManbn</a>
+<br><a href="https://x.com/BlackManbn/status/2136405340375945482">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="Chiyo_memo_-517539"></a>
+<a href="https://x.com/Chiyo_memo_/status/2136430655244517539"><img src="https://pbs.twimg.com/amplify_video_thumb/2136425653792915456/img/aGxVLfbYhlUBOy9v.jpg" width="240" alt="只保留音效的圣诞短片"></a><br>
+<b><a href="https://x.com/Chiyo_memo_/status/2136430655244517539">只保留音效的圣诞短片</a></b><br>
+作者和 GPT-6.3 Astra 做的圣诞短片，最后选用了只有音效的版本。<br>
+<sub>A Christmas clip the author made with GPT-6.3 Astra, then kept in a version that uses sound effects only.</sub><br>
+<a href="https://x.com/Chiyo_memo_">@Chiyo_memo_</a>
+<br><a href="https://x.com/Chiyo_memo_/status/2136430655244517539">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="Kevinchenz8-268063"></a>
+<a href="https://x.com/Kevinchenz8/status/2136397362109268063"><img src="https://pbs.twimg.com/amplify_video_thumb/2136397028381134848/img/deqIqODceaArJVya.jpg" width="240" alt="指挥官召来雷霆的短片"></a><br>
+<b><a href="https://x.com/Kevinchenz8/status/2136397362109268063">指挥官召来雷霆的短片</a></b><br>
+作者做的节日短片，指挥官下令后，名叫宙斯的角色召来雷霆。<br>
+<sub>A holiday clip in which a commander gives the call and a figure named Zeus brings the thunder.</sub><br>
+<a href="https://x.com/Kevinchenz8">@Kevinchenz8</a>
+<br><a href="https://x.com/Kevinchenz8/status/2136397362109268063">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="NicholasAyers-838248"></a>
+<a href="https://x.com/NicholasAyers/status/2136133233930838248"><img src="https://pbs.twimg.com/media/HaUQr8FbUAEmiJ_.jpg" width="240" alt="Astra 做的应用、网站与看板界面"></a><br>
+<b><a href="https://x.com/NicholasAyers/status/2136133233930838248">Astra 做的应用、网站与看板界面</a></b><br>
+作者展示 Astra 6.3 做的应用界面、带视频的网站和营销报表看板，并认为它在界面审美上明显强于 Claude Fable。<br>
+<sub>A showcase of Astra 6.3 UI work covering an app interface, a website with videos, and a marketing reporting dashboard, which the author compared favorably with Claude Fable.</sub><br>
+<a href="https://x.com/NicholasAyers">@NicholasAyers</a>
+<br><a href="https://x.com/NicholasAyers/status/2136133233930838248">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="PuddingsClips-222855"></a>
+<a href="https://x.com/PuddingsClips/status/2136341167130222855"><img src="https://pbs.twimg.com/amplify_video_thumb/2135982880274984960/img/HnwGXDlY9YiBDC8e.jpg" width="240" alt="机甲音乐剪辑 Trench 44"></a><br>
+<b><a href="https://x.com/PuddingsClips/status/2136341167130222855">机甲音乐剪辑 Trench 44</a></b><br>
+作者做的机甲音乐剪辑，场景是战壕墓地，制作时用了 Astra 6.3 和动画工作室工具。<br>
+<sub>A mecha music edit set in a trench graveyard, made with Astra 6.3 and an anime studio tool.</sub><br>
+<a href="https://x.com/PuddingsClips">@PuddingsClips</a>
+<br><a href="https://x.com/PuddingsClips/status/2136341167130222855">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="RYU1CH1000-460301"></a>
+<a href="https://x.com/RYU1CH1000/status/2136460541061460301"><img src="https://pbs.twimg.com/amplify_video_thumb/2136458748592074752/img/LHigxB99GwfMCjXz.jpg" width="240" alt="飞向星空之外的短片"></a><br>
+<b><a href="https://x.com/RYU1CH1000/status/2136460541061460301">飞向星空之外的短片</a></b><br>
+作者发出的太空短片，配文是越过群星、进入未知。<br>
+<sub>A space clip the author posted with the line about going beyond the stars.</sub><br>
+<a href="https://x.com/RYU1CH1000">@RYU1CH1000</a>
+<br><a href="https://x.com/RYU1CH1000/status/2136460541061460301">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="Yuinkou-960437"></a>
+<a href="https://x.com/Yuinkou/status/2136146574610960437"><img src="https://pbs.twimg.com/media/HaUd-1paQAAokuv.jpg" width="240" alt="想象中的最终幻想14动画"></a><br>
+<b><a href="https://x.com/Yuinkou/status/2136146574610960437">想象中的最终幻想14动画</a></b><br>
+作者个人制作的短片，想象《最终幻想14》如果有自己的动画会是什么样。<br>
+<sub>A personal animation imagining a Final Fantasy XIV anime, made with GPT-6.3 Astra and another video model.</sub><br>
+<a href="https://x.com/Yuinkou">@Yuinkou</a>
+<br><a href="https://x.com/Yuinkou/status/2136146574610960437">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="andyzhu-348518"></a>
+<a href="https://x.com/andyzhu/status/2136288984519348518"><img src="https://pbs.twimg.com/amplify_video_thumb/2136288613608640512/img/mtp3DtNabRkBvl5M.jpg" width="240" alt="一支关于沙漏的三分钟短片"></a><br>
+<b><a href="https://x.com/andyzhu/status/2136288984519348518">一支关于沙漏的三分钟短片</a></b><br>
+作者只用一句话要求做一支三分钟短片，题目是沙漏与活过的人。<br>
+<sub>A three-minute short the author requested in one sentence, about an hourglass and the people who lived.</sub><br>
+<a href="https://x.com/andyzhu">@andyzhu</a>
+<br><a href="https://x.com/andyzhu/status/2136288984519348518">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="divlams-852137"></a>
+<a href="https://x.com/divlams/status/2136258975389852137"><img src="https://pbs.twimg.com/amplify_video_thumb/2136257895197290496/img/YfIA8phlpjhZezFf.jpg" width="240" alt="OpenAI 报告讲解视频"></a><br>
+<b><a href="https://x.com/divlams/status/2136258975389852137">OpenAI 报告讲解视频</a></b><br>
+圣诞夜作者读到一份很长的 OpenAI 报告后，请 GPT-6.3 Astra 做成的讲解视频。<br>
+<sub>An explainer video GPT-6.3 Astra made of a long OpenAI report the author found fascinating on Christmas Eve.</sub><br>
+<a href="https://x.com/divlams">@divlams</a>
+<br><a href="https://x.com/divlams/status/2136258975389852137">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="ivanborisov_agi-924458"></a>
+<a href="https://x.com/ivanborisov_agi/status/2136308930577924458"><img src="https://pbs.twimg.com/amplify_video_thumb/2136307133071200256/img/KQsS0eecmn7A_bjA.jpg" width="240" alt="同一场狼群追逐拍了两版"></a><br>
+<b><a href="https://x.com/ivanborisov_agi/status/2136308930577924458">同一场狼群追逐拍了两版</a></b><br>
+一场三维狼群追逐，作者分别做了宽幅和竖幅，并调整镜头让动作留在画面里。<br>
+<sub>A 3D wolf-chase film rendered in both wide and vertical frames, with the camera adjusted so the action stays in view.</sub><br>
+<a href="https://x.com/ivanborisov_agi">@ivanborisov_agi</a>
+<br><a href="https://x.com/ivanborisov_agi/status/2136308930577924458">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="pilot856-658913"></a>
+<a href="https://x.com/pilot856/status/2136188246174658913"><img src="https://pbs.twimg.com/amplify_video_thumb/2136188087957102592/img/soIASuHT2ksBRmp_.jpg" width="240" alt="圣诞致谢短片"></a><br>
+<b><a href="https://x.com/pilot856/status/2136188246174658913">圣诞致谢短片</a></b><br>
+作者称用 Astra 制作的圣诞视频，用以庆祝节日并感谢 Tibo 带来 GPT-6.3 Astra。<br>
+<sub>A Christmas video the author says they made with Astra to celebrate the holiday and thank Tibo for GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/pilot856">@pilot856</a>
+<br><a href="https://x.com/pilot856/status/2136188246174658913">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="Aelioren-981097"></a>
+<a href="https://x.com/Aelioren/status/2136818219830981097"><img src="https://pbs.twimg.com/amplify_video_thumb/2136817500092538880/img/16tbo_VgUVvGBhj8.jpg" width="240" alt="黄金和祖母绿做成的蛇"></a><br>
+<b><a href="https://x.com/Aelioren/status/2136818219830981097">黄金和祖母绿做成的蛇</a></b><br>
+用 GPT-6.3 Astra 做的黄金与祖母绿蛇，并配了声音。<br>
+<sub>A gold-and-emerald snake piece with sound, made with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/Aelioren">@Aelioren</a>
+<br><a href="https://x.com/Aelioren/status/2136818219830981097">原帖</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="Andr1ycp-724453"></a>
+<a href="https://x.com/Andr1ycp/status/2136817089616724453"><img src="https://pbs.twimg.com/amplify_video_thumb/2136817060701143041/img/Tj8AP2PMdYFcL8xZ.jpg" width="240" alt="一段滑下雪坡的单板"></a><br>
+<b><a href="https://x.com/Andr1ycp/status/2136817089616724453">一段滑下雪坡的单板</a></b><br>
+一段连续的滑下雪坡画面，作者说是 GPT-6.3 Astra 一次做成的。<br>
+<sub>A continuous snowboard run down a snowy slope, which the author says GPT-6.3 Astra made in one go.</sub><br>
+<a href="https://x.com/Andr1ycp">@Andr1ycp</a>
+<br><a href="https://x.com/Andr1ycp/status/2136817089616724453">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="GoopityGoopGoop-421255"></a>
+<a href="https://x.com/GoopityGoopGoop/status/2136757018455421255"><img src="https://pbs.twimg.com/amplify_video_thumb/2136756842944757760/img/zcQ7C6CptKnPr5w1.jpg" width="240" alt="模型和动画都写成代码"></a><br>
+<b><a href="https://x.com/GoopityGoopGoop/status/2136757018455421255">模型和动画都写成代码</a></b><br>
+作者说用 Astra 6.3 从零做成的作品，模型和动画都是代码。<br>
+<sub>A piece the author says was made from scratch with Astra 6.3, with models and animations in code.</sub><br>
+<a href="https://x.com/GoopityGoopGoop">@GoopityGoopGoop</a>
+<br><a href="https://x.com/GoopityGoopGoop/status/2136757018455421255">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="Justadotabs-375121"></a>
+<a href="https://x.com/Justadotabs/status/2136859541870375121"><img src="https://pbs.twimg.com/amplify_video_thumb/2136859094032035840/img/9wYWG9uOkQuDaI_H.jpg" width="240" alt="《The Last Light》：灯塔机器人短片"></a><br>
+<b><a href="https://x.com/Justadotabs/status/2136859541870375121">《The Last Light》：灯塔机器人短片</a></b><br>
+《The Last Light》，一段没有对白的三点五分钟三维短片，讲一座孤独的灯塔机器人，用 Astra 6.3 做成。<br>
+<sub>The Last Light, a 3.5-minute 3D short with no dialogue, about a lonely lighthouse robot, built with Astra 6.3.</sub><br>
+<a href="https://x.com/Justadotabs">@Justadotabs</a>
+<br><a href="https://x.com/Justadotabs/status/2136859541870375121">原帖</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="MrRichRobinson-753932"></a>
+<a href="https://x.com/MrRichRobinson/status/2136932646336753932"><img src="https://pbs.twimg.com/amplify_video_thumb/2136931691960602624/img/EUGxm1sHFxzCgHjp.jpg" width="240" alt="给孩子做的黏土圣诞视频"></a><br>
+<b><a href="https://x.com/MrRichRobinson/status/2136932646336753932">给孩子做的黏土圣诞视频</a></b><br>
+受一部黏土圣诞节目启发、给孩子做的视频，经过多次修改后用 GPT-6.3 Astra 完成。<br>
+<sub>A Christmas video inspired by a claymation holiday show, made with GPT-6.3 Astra after a lot of iteration.</sub><br>
+<a href="https://x.com/MrRichRobinson">@MrRichRobinson</a>
+<br><a href="https://x.com/MrRichRobinson/status/2136932646336753932">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="_karanchordia-379155"></a>
+<a href="https://x.com/_karanchordia/status/2136863391499379155"><img src="https://pbs.twimg.com/media/Haep7KKbEAAE859.jpg" width="240" alt="一句话做出的带旁白品牌视频"></a><br>
+<b><a href="https://x.com/_karanchordia/status/2136863391499379155">一句话做出的带旁白品牌视频</a></b><br>
+作者说 GPT-6.3 Astra 用一句话做成的品牌视频，有旁白，也放进了标志。<br>
+<sub>A brand video the author says GPT-6.3 Astra made from one sentence, with narration and the logo.</sub><br>
+<a href="https://x.com/_karanchordia">@_karanchordia</a>
+<br><a href="https://x.com/_karanchordia/status/2136863391499379155">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="_karanchordia-736790"></a>
+<a href="https://x.com/_karanchordia/status/2136791179685736790"><img src="https://pbs.twimg.com/amplify_video_thumb/2136791152565383168/img/XjrzTazi5mE24x9T.jpg" width="240" alt="一条提示词做出的品牌视频"></a><br>
+<b><a href="https://x.com/_karanchordia/status/2136791179685736790">一条提示词做出的品牌视频</a></b><br>
+作者说 GPT-6.3 Astra 用一条提示词做成的品牌视频，并跟上了品牌规范和界面。<br>
+<sub>A brand video the author says GPT-6.3 Astra made in one shot, matching the brand kit and UI.</sub><br>
+<a href="https://x.com/_karanchordia">@_karanchordia</a>
+<br><a href="https://x.com/_karanchordia/status/2136791179685736790">原帖</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="ankiit_shaw-199913"></a>
+<a href="https://x.com/ankiit_shaw/status/2136892299678199913"><img src="https://pbs.twimg.com/amplify_video_thumb/2135808753811468288/img/yAs81i_8hvyQ6DYm.jpg" width="240" alt="作者说由 Astra 剪的口播"></a><br>
+<b><a href="https://x.com/ankiit_shaw/status/2136892299678199913">作者说由 Astra 剪的口播</a></b><br>
+作者说完全由 Astra 6.3 做成的口播视频。<br>
+<sub>A talking-head video the author says was made entirely with Astra 6.3.</sub><br>
+<a href="https://x.com/ankiit_shaw">@ankiit_shaw</a>
+<br><a href="https://x.com/ankiit_shaw/status/2136892299678199913">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="mementomaybe-617614"></a>
+<a href="https://x.com/mementomaybe/status/2136922307742617614"><img src="https://pbs.twimg.com/amplify_video_thumb/2136921273821237248/img/IQYY_CWuGpGmM0Q_.jpg" width="240" alt="用 Three.js 写成的 2hollis 同人视频"></a><br>
+<b><a href="https://x.com/mementomaybe/status/2136922307742617614">用 Three.js 写成的 2hollis 同人视频</a></b><br>
+一段 2hollis 的 4K 同人视频，每个镜头都由 Astra 6.3 用 Three.js 写成。<br>
+<sub>A 4K fan video for 2hollis, with every shot coded in Three.js by Astra 6.3.</sub><br>
+<a href="https://x.com/mementomaybe">@mementomaybe</a>
+<br><a href="https://x.com/mementomaybe/status/2136922307742617614">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="sohailmehra-485455"></a>
+<a href="https://x.com/sohailmehra/status/2136554573565485455"><img src="https://pbs.twimg.com/amplify_video_thumb/2136390781183164416/img/SDSpl5zAU1xi78f5.jpg" width="240" alt="引擎里实时渲染的圣诞短片"></a><br>
+<b><a href="https://x.com/sohailmehra/status/2136554573565485455">引擎里实时渲染的圣诞短片</a></b><br>
+作者用自研引擎工具实时渲染的圣诞短片，并在普通笔记本上运行。<br>
+<sub>A Christmas cinematic rendered live in the author's own engine tools, running on a modest laptop.</sub><br>
+<a href="https://x.com/sohailmehra">@sohailmehra</a>
+<br><a href="https://x.com/sohailmehra/status/2136554573565485455">原帖</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="thenightshield-389428"></a>
+<a href="https://x.com/thenightshield/status/2136871672846389428"><img src="https://pbs.twimg.com/amplify_video_thumb/2136871549265461248/img/FF-Tpy5c-SsW71VR.jpg" width="240" alt="昆虫眼里的人"></a><br>
+<b><a href="https://x.com/thenightshield/status/2136871672846389428">昆虫眼里的人</a></b><br>
+作者用 Astra 6.3 做的一段片子，表现昆虫可能怎样看人。<br>
+<sub>A clip the author made in Astra 6.3 to show how insects might see humans.</sub><br>
+<a href="https://x.com/thenightshield">@thenightshield</a>
+<br><a href="https://x.com/thenightshield/status/2136871672846389428">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="tio_steph-661165"></a>
+<a href="https://x.com/tio_steph/status/2136892612883661165"><img src="https://pbs.twimg.com/amplify_video_thumb/2136892439365316608/img/SFVRMT3CfFKkXs76.jpg" width="240" alt="用自建剪辑框架做的视频"></a><br>
+<b><a href="https://x.com/tio_steph/status/2136892612883661165">用自建剪辑框架做的视频</a></b><br>
+作者用 GPT-6.3 Astra 和一套类似 HyperFrames、Remotion 的自建剪辑框架做成的视频。<br>
+<sub>A video the author made with GPT-6.3 Astra and a custom editing framework similar to HyperFrames and Remotion.</sub><br>
+<a href="https://x.com/tio_steph">@tio_steph</a>
+<br><a href="https://x.com/tio_steph/status/2136892612883661165">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="vicxrx_-903285"></a>
+<a href="https://x.com/vicxrx_/status/2136961456096903285"><img src="https://pbs.twimg.com/media/HagDEksXUAAvPf2.jpg" width="240" alt="从拼图自己的视角解开圣诞拼图"></a><br>
+<b><a href="https://x.com/vicxrx_/status/2136961456096903285">从拼图自己的视角解开圣诞拼图</a></b><br>
+GPT-6.3 Astra 解开一幅圣诞拼图，并从拼图自己的视角做成的短视频。<br>
+<sub>A short video of GPT-6.3 Astra solving a Christmas jigsaw and showing the puzzle from its own point of view.</sub><br>
+<a href="https://x.com/vicxrx_">@vicxrx_</a>
+<br><a href="https://x.com/vicxrx_/status/2136961456096903285">原帖</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="yitian911-099580"></a>
+<a href="https://x.com/yitian911/status/2136902251298099580"><img src="https://pbs.twimg.com/amplify_video_thumb/2136901923399983105/img/wburIB2Jgwfx8GCg.jpg" width="240" alt="碎开再合上的蝴蝶剑"></a><br>
+<b><a href="https://x.com/yitian911/status/2136902251298099580">碎开再合上的蝴蝶剑</a></b><br>
+用 GPT-6.3 Astra 做的九秒三维镜头，一把七星蝴蝶剑碎开后再合上。<br>
+<sub>A nine-second 3D shot of a seven-star butterfly sword that breaks apart and comes back together, made with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/yitian911">@yitian911</a>
+<br><a href="https://x.com/yitian911/status/2136902251298099580">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="DreadCanvas-630433"></a>
+<a href="https://x.com/DreadCanvas/status/2138511219564630433"><img src="https://pbs.twimg.com/amplify_video_thumb/2138511072239693824/img/63Gw21DADUI5y8Rs.jpg" width="240" alt="一段终于动起来的 Blender 长镜头"></a><br>
+<b><a href="https://x.com/DreadCanvas/status/2138511219564630433">一段终于动起来的 Blender 长镜头</a></b><br>
+GPT-6.3 Astra 用一句长提示在持续模式里跑了数小时之后，从 Blender 成片里剪出的一段。<br>
+<sub>A short cut from a Blender render after GPT-6.3 Astra ran for hours in persistent mode from one long prompt.</sub><br>
+<a href="https://x.com/DreadCanvas">@DreadCanvas</a>
+<br><a href="https://x.com/DreadCanvas/status/2138511219564630433">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
+<a id="Earthwalker17X-279098"></a>
+<a href="https://x.com/Earthwalker17X/status/2138651539271279098"><img src="https://pbs.twimg.com/amplify_video_thumb/2138638213178888193/img/PLkggtl9uQq4b_uD.jpg" width="240" alt="一只萤火虫飞进硅基神殿"></a><br>
+<b><a href="https://x.com/Earthwalker17X/status/2138651539271279098">一只萤火虫飞进硅基神殿</a></b><br>
+一部两分钟跨年短片，完全用代码做成，跟随一只萤火虫穿过由算法、机械、数据和光构成的殿堂。<br>
+<sub>A two-minute New Year short, made entirely in code, following a firefly through a temple of algorithms, machines, data and light.</sub><br>
+<a href="https://x.com/Earthwalker17X">@Earthwalker17X</a>
+<br><a href="https://x.com/Earthwalker17X/status/2138651539271279098">原帖</a> · 2026-12-31
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="Kojirase_Kuma-830387"></a>
+<a href="https://x.com/Kojirase_Kuma/status/2138455547032830387"><img src="https://pbs.twimg.com/amplify_video_thumb/2138454165642977281/img/N8d9EANQwMEBJLyX.jpg" width="240" alt="从马年变到羊年的新年问候"></a><br>
+<b><a href="https://x.com/Kojirase_Kuma/status/2138455547032830387">从马年变到羊年的新年问候</a></b><br>
+一段新年问候动画，去年的生肖变成今年的生肖；画面、音乐和音效都由代码生成。<br>
+<sub>A New Year greeting animation in which last year's zodiac animal turns into this year's; picture, music and effects were generated in code.</sub><br>
+<a href="https://x.com/Kojirase_Kuma">@Kojirase_Kuma</a>
+<br><a href="https://x.com/Kojirase_Kuma/status/2138455547032830387">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
+<a id="raxemdev-152084"></a>
+<a href="https://x.com/raxemdev/status/2138383600412152084"><img src="https://pbs.twimg.com/amplify_video_thumb/2138383438679781376/img/oa5ewbGc4Bhf7lP6.jpg" width="240" alt="用 Blender 做出的 2027 之后的 AI 想象"></a><br>
+<b><a href="https://x.com/raxemdev/status/2138383600412152084">用 Blender 做出的 2027 之后的 AI 想象</a></b><br>
+一段 Blender 短片，提示只问 2027 之后 AI 会走向哪里，不做检索，只让模型给出自己的想象。<br>
+<sub>A short Blender piece from the prompt asking where AI is headed after 2027, with no research, only the model's own vision.</sub><br>
+<a href="https://x.com/raxemdev">@raxemdev</a>
+<br><a href="https://x.com/raxemdev/status/2138383600412152084">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
+<a id="PiyushGoya66633-027241"></a>
+<a href="https://x.com/PiyushGoya66633/status/2138699027978027241"><img src="https://pbs.twimg.com/amplify_video_thumb/2138698786839101440/img/UduJNewdcs5w7rFh.jpg" width="240" alt="一段 CueSpec 动态图形视频"></a><br>
+<b><a href="https://x.com/PiyushGoya66633/status/2138699027978027241">一段 CueSpec 动态图形视频</a></b><br>
+一段给 CueSpec 做的动态图形视频，由并不熟悉动态图形的作者用 GPT-6.3 Astra 和 ElevenLabs 音乐做成。<br>
+<sub>A motion-graphics video for CueSpec, made with GPT-6.3 Astra and ElevenLabs music by someone new to motion graphics.</sub><br>
+<a href="https://x.com/PiyushGoya66633">@PiyushGoya66633</a>
+<br><a href="https://x.com/PiyushGoya66633/status/2138699027978027241">原帖</a> · 2027-01-01
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="guilhacerda-965255"></a>
+<a href="https://x.com/guilhacerda/status/2131507405443965255"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506976169345024/img/ad5_92cN6wL5iPXf.jpg" width="240" alt="只用 Motion 做的视频"></a><br>
+<b><a href="https://x.com/guilhacerda/status/2131507405443965255">只用 Motion 做的视频</a></b><br>
+一段 45 秒的视频，作者说只用 Motion 制作，人声来自 ElevenLabs v4。<br>
+<sub>A 45-second video the author says was made only in Motion, with voice from ElevenLabs v4.</sub><br>
+<a href="https://x.com/guilhacerda">@guilhacerda</a>
+<br><a href="https://x.com/guilhacerda/status/2131507405443965255">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="yungui_ml-455213"></a>
+<a href="https://x.com/yungui_ml/status/2132849451790455213"><img src="https://pbs.twimg.com/amplify_video_thumb/2132843394095570944/img/-1ezxl79-qOH4aHy.jpg" width="240" alt="用 Blender 和云端 GPU 做的短片"></a><br>
+<b><a href="https://x.com/yungui_ml/status/2132849451790455213">用 Blender 和云端 GPU 做的短片</a></b><br>
+用 GPT-6.3 Astra、Blender 和云端 GPU 做的短片。作者说渲染花了几个小时。<br>
+<sub>A short film made with GPT-6.3 Astra, Blender and a cloud GPU. The author says rendering took several hours.</sub><br>
+<a href="https://x.com/yungui_ml">@yungui_ml</a>
+<br><a href="https://x.com/yungui_ml/status/2132849451790455213">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="zac_aicrypto-657587"></a>
+<a href="https://x.com/Zac_AICrypto/status/2132833227232657587"><img src="https://pbs.twimg.com/amplify_video_thumb/2132832599135617024/img/QGmUE3fs0GkBMb9t.jpg" width="240" alt="一句话生成的城市宣传片"></a><br>
+<b><a href="https://x.com/Zac_AICrypto/status/2132833227232657587">一句话生成的城市宣传片</a></b><br>
+一支用 GPT-6.3 Astra 做的城市宣传片。作者说一句话、大约 20 分钟出片。<br>
+<sub>A city promo film made with GPT-6.3 Astra. The author says one sentence and about 20 minutes produced it.</sub><br>
+<a href="https://x.com/Zac_AICrypto">@Zac_AICrypto</a>
+<br><a href="https://x.com/Zac_AICrypto/status/2132833227232657587">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="alfaladoradora-785602"></a>
+<a href="https://x.com/alfaladoradora/status/2133185213534785602"><img src="https://pbs.twimg.com/media/HZqYnYWWIAApTry.jpg" width="240" alt="一部 71 秒影片的制作说明"></a><br>
+<b><a href="https://x.com/alfaladoradora/status/2133185213534785602">一部 71 秒影片的制作说明</a></b><br>
+一部用 GPT-6.3 Astra Persistent 制作的 71 秒影片的幕后说明，列出了搭建阶段、图层、可导出的 3D 模型和一个小型交互展。<br>
+<sub>A behind-the-scenes note on a 71-second film made with GPT-6.3 Astra Persistent, listing construction stages, layers, exportable 3D models and a small interactive exhibit.</sub><br>
+<a href="https://x.com/alfaladoradora">@alfaladoradora</a>
+<br><a href="https://x.com/alfaladoradora/status/2133185213534785602">原帖</a> · 2026-12-16
+</td>
 <td width="33%" valign="top">
 <a id="ethanaidev-424460"></a>
 <a href="https://x.com/EthanAIDev/status/2133006516995424460"><img src="https://pbs.twimg.com/amplify_video_thumb/2133006353933418496/img/VPYjfZe_nG_4tWF2.jpg" width="240" alt="《北城好风光》：家乡宣传片"></a><br>
@@ -28,6 +356,8 @@
 <a href="https://x.com/jinghengAn">@jinghengAn</a>
 <br><a href="https://x.com/jinghengAn/status/2133009378823512326">原帖</a> · <a href="https://astra-cinema.loyalball65.chatgpt.site/watch/sushi/">演示</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jinghengan-720618"></a>
 <a href="https://x.com/jinghengAn/status/2133010766458720618"><img src="https://pbs.twimg.com/amplify_video_thumb/2133010536464015360/img/yoi5ftn0HbX2LikC.jpg" width="240" alt="回应孩子磁带提问的说唱 MV"></a><br>
@@ -37,8 +367,6 @@
 <a href="https://x.com/jinghengAn">@jinghengAn</a>
 <br><a href="https://x.com/jinghengAn/status/2133010766458720618">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mant0928-779663"></a>
 <a href="https://x.com/Mant0928/status/2132912080944779663"><img src="https://pbs.twimg.com/amplify_video_thumb/2132908540503441408/img/ova2mhEecVZhcNKO.jpg" width="240" alt="《十二水图》：120 秒三维短片"></a><br>
@@ -57,6 +385,8 @@
 <a href="https://x.com/nomura6221">@nomura6221</a>
 <br><a href="https://x.com/nomura6221/status/2133140088037019890">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pixsnack-206242"></a>
 <a href="https://x.com/PixSnack/status/2132907217712206242"><img src="https://pbs.twimg.com/amplify_video_thumb/2132906601870995456/img/1Ep9tbT6KQonvjoH.jpg" width="240" alt="一根吹不灭的生日蜡烛"></a><br>
@@ -66,8 +396,6 @@
 <a href="https://x.com/PixSnack">@PixSnack</a>
 <br><a href="https://x.com/PixSnack/status/2132907217712206242">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sunny_eko_miao-040707"></a>
 <a href="https://x.com/sunny_eko_miao/status/2133074815062040707"><img src="https://pbs.twimg.com/amplify_video_thumb/2133074348433117184/img/8_pB-lNsT9Ab_zz1.jpg" width="240" alt="绑定骨骼的悟空女团舞蹈"></a><br>
@@ -86,6 +414,8 @@
 <a href="https://x.com/AIFantasyModel">@AIFantasyModel</a>
 <br><a href="https://x.com/AIFantasyModel/status/2133481433423585645">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="anikhurana2007-697827"></a>
 <a href="https://x.com/Anikhurana2007/status/2133232165630697827"><img src="https://pbs.twimg.com/media/HZrDWBDaYAE9IuR.jpg" width="240" alt="一份分镜"></a><br>
@@ -95,8 +425,6 @@
 <a href="https://x.com/Anikhurana2007">@Anikhurana2007</a>
 <br><a href="https://x.com/Anikhurana2007/status/2133232165630697827">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="donkyi9uoz-760458"></a>
 <a href="https://x.com/donkyi9uoz/status/2133353984060760458"><img src="https://pbs.twimg.com/amplify_video_thumb/2133284010273206272/img/4OKDUYE4cFHsNUP4.jpg" width="240" alt="Glass Animals 的粉丝自制 MV"></a><br>
@@ -115,6 +443,8 @@ SANTA EXPRESS 是一个微缩圣诞世界，用 GPT-6.3 Astra、Three.js、GSAP 
 <a href="https://x.com/Method_Shift">@Method_Shift</a>
 <br><a href="https://x.com/Method_Shift/status/2133377264054333656">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pixsnack-887370"></a>
 <a href="https://x.com/PixSnack/status/2133248676021887370"><img src="https://pbs.twimg.com/amplify_video_thumb/2133248479732592641/img/QgjTdw23RHA9yGaQ.jpg" width="240" alt="《The Receipt Ate the Store》"></a><br>
@@ -124,8 +454,6 @@ SANTA EXPRESS 是一个微缩圣诞世界，用 GPT-6.3 Astra、Three.js、GSAP 
 <a href="https://x.com/PixSnack">@PixSnack</a>
 <br><a href="https://x.com/PixSnack/status/2133248676021887370">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rocky80748190-955537"></a>
 <a href="https://x.com/Rocky80748190/status/2133304248112955537"><img src="https://pbs.twimg.com/media/HZsE1QkagAAVt1b.jpg" width="240" alt="POLE POLE：GTA 风格的桑给巴尔之旅"></a><br>
@@ -144,6 +472,8 @@ SANTA EXPRESS 是一个微缩圣诞世界，用 GPT-6.3 Astra、Three.js、GSAP 
 <a href="https://x.com/_SnowPoint_">@_SnowPoint_</a>
 <br><a href="https://x.com/_SnowPoint_/status/2134048886276886646">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chrischart-338764"></a>
 <a href="https://x.com/chrischart/status/2133942725158338764"><img src="https://pbs.twimg.com/amplify_video_thumb/2133942646313791488/img/Kz9_YMZjG_8opEeP.jpg" width="240" alt="Cinema 4D 中制作的弹珠轨道"></a><br>
@@ -153,8 +483,6 @@ SANTA EXPRESS 是一个微缩圣诞世界，用 GPT-6.3 Astra、Three.js、GSAP 
 <a href="https://x.com/chrischart">@chrischart</a>
 <br><a href="https://x.com/chrischart/status/2133942725158338764">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="davidzhu249808-962907"></a>
 <a href="https://x.com/Davidzhu249808/status/2134055748409962907"><img src="https://pbs.twimg.com/amplify_video_thumb/2134052025029795841/img/_PvywVRl2q1sb0bI.jpg" width="240" alt="代码逐帧渲染的毛笔字"></a><br>
@@ -173,6 +501,8 @@ SANTA EXPRESS 是一个微缩圣诞世界，用 GPT-6.3 Astra、Three.js、GSAP 
 <a href="https://x.com/Phoenix_AlphaX">@Phoenix_AlphaX</a>
 <br><a href="https://x.com/Phoenix_AlphaX/status/2133906323985338377">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="princess414141-435823"></a>
 <a href="https://x.com/princess414141/status/2134073453594435823"><img src="https://pbs.twimg.com/amplify_video_thumb/2134072626813308928/img/DWzMHFmOGSRnLkUT.jpg" width="240" alt="Firefly 代码制作的音乐视频"></a><br>
@@ -182,8 +512,6 @@ Firefly 是一部用 GPT Astra 通过代码和 AI 插画制作的音乐视频，
 <a href="https://x.com/princess414141">@princess414141</a>
 <br><a href="https://x.com/princess414141/status/2134073453594435823">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sandradavi46914-718021"></a>
 <a href="https://x.com/sandradavi46914/status/2133751658110718021"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133751620554895360/pu/img/xmqNnt3IUcrwG9HJ.jpg" width="240" alt="30 秒汽车追逐"></a><br>
@@ -202,6 +530,8 @@ Firefly 是一部用 GPT Astra 通过代码和 AI 插画制作的音乐视频，
 <a href="https://x.com/vernalroot">@vernalroot</a>
 <br><a href="https://x.com/vernalroot/status/2133719243174850799">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="drd8m-808421"></a>
 <a href="https://x.com/drd8m/status/2134408464432808421"><img src="https://pbs.twimg.com/amplify_video_thumb/2134408278893318144/img/WWQD0gltzZjKVJ7W.jpg" width="240" alt="《Fold the Sea》：克苏鲁短片里的三个镜头"></a><br>
@@ -211,8 +541,6 @@ Firefly 是一部用 GPT Astra 通过代码和 AI 插画制作的音乐视频，
 <a href="https://x.com/drd8m">@drd8m</a>
 <br><a href="https://x.com/drd8m/status/2134408464432808421">原帖</a> · <a href="https://youtu.be/4KhAdfUF0rs">演示</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mizugame_22-221614"></a>
 <a href="https://x.com/mizugame_22/status/2134093259790221614"><img src="https://pbs.twimg.com/amplify_video_thumb/2134092123997904896/img/KBvBggZ5_GoQy01K.jpg" width="240" alt="Unreal Engine 中的 1987 年九龙城寨"></a><br>
@@ -231,6 +559,8 @@ Firefly 是一部用 GPT Astra 通过代码和 AI 插画制作的音乐视频，
 <a href="https://x.com/SmolderingWick_">@SmolderingWick_</a>
 <br><a href="https://x.com/SmolderingWick_/status/2134313170076602535">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="toyosatojack-521327"></a>
 <a href="https://x.com/ToyosatoJack/status/2134343608610521327"><img src="https://pbs.twimg.com/amplify_video_thumb/2134343475915362304/img/fGbKO8VDL68hz0Ht.jpg" width="240" alt="只用以前的 Sora 素材剪的音 MAD"></a><br>
@@ -240,8 +570,6 @@ Firefly 是一部用 GPT Astra 通过代码和 AI 插画制作的音乐视频，
 <a href="https://x.com/ToyosatoJack">@ToyosatoJack</a>
 <br><a href="https://x.com/ToyosatoJack/status/2134343608610521327">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="traskimedia-206921"></a>
 <a href="https://x.com/TraskiMedia/status/2134319028114206921"><img src="https://pbs.twimg.com/amplify_video_thumb/2134318526198378496/img/3t0QwJZfqtkDEbog.jpg" width="240" alt="作者说整支都由 Astra 做成的视频"></a><br>
@@ -260,6 +588,8 @@ Firefly 是一部用 GPT Astra 通过代码和 AI 插画制作的音乐视频，
 <a href="https://x.com/zy_fou">@zy_fou</a>
 <br><a href="https://x.com/zy_fou/status/2134279508664463476">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="akashbcm-095662"></a>
 <a href="https://x.com/Akashbcm/status/2134715011717095662"><img src="https://pbs.twimg.com/amplify_video_thumb/2134650983154081792/img/m_1cBYljZgywXYdt.jpg" width="240" alt="看过别人的片子后，用提示做的 Blender 追车"></a><br>
@@ -269,8 +599,6 @@ Firefly 是一部用 GPT Astra 通过代码和 AI 插画制作的音乐视频，
 <a href="https://x.com/Akashbcm">@Akashbcm</a>
 <br><a href="https://x.com/Akashbcm/status/2134715011717095662">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="alexanchukov-628837"></a>
 <a href="https://x.com/alexanchukov/status/2134676590667628837"><img src="https://pbs.twimg.com/media/HZ_lBgYXgAAIUE2.jpg" width="240" alt="完整渲染前先出一张分镜总表"></a><br>
@@ -289,6 +617,8 @@ Firefly 是一部用 GPT Astra 通过代码和 AI 插画制作的音乐视频，
 <a href="https://x.com/bobfartsnow">@bobfartsnow</a>
 <br><a href="https://x.com/bobfartsnow/status/2134774898463756387">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cashiki_offcial-398405"></a>
 <a href="https://x.com/cashiki_offcial/status/2134731115248398405"><img src="https://pbs.twimg.com/amplify_video_thumb/2134731053571162112/img/YAIRaW0HXqYEoMiL.jpg" width="240" alt="一稿、47 分钟的 4K 视频"></a><br>
@@ -298,8 +628,6 @@ Firefly 是一部用 GPT Astra 通过代码和 AI 插画制作的音乐视频，
 <a href="https://x.com/cashiki_offcial">@cashiki_offcial</a>
 <br><a href="https://x.com/cashiki_offcial/status/2134731115248398405">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hayato__k-069749"></a>
 <a href="https://x.com/hayato__k/status/2134656111232069749"><img src="https://pbs.twimg.com/amplify_video_thumb/2134655389211967489/img/b1QV7ayL8ZhlsVdh.jpg" width="240" alt="NAGI / REWIND：走进音乐视频"></a><br>
@@ -318,6 +646,8 @@ Firefly 是一部用 GPT Astra 通过代码和 AI 插画制作的音乐视频，
 <a href="https://x.com/kanta13jp1">@kanta13jp1</a>
 <br><a href="https://x.com/kanta13jp1/status/2134749817662513486">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lathinker89-870903"></a>
 <a href="https://x.com/LAThinker89/status/2134785514087870903"><img src="https://pbs.twimg.com/amplify_video_thumb/2134784265351262208/img/vLXHvyN5E03lKrdg.jpg" width="240" alt="第一次做特效：撞向土星"></a><br>
@@ -327,8 +657,6 @@ Firefly 是一部用 GPT Astra 通过代码和 AI 插画制作的音乐视频，
 <a href="https://x.com/LAThinker89">@LAThinker89</a>
 <br><a href="https://x.com/LAThinker89/status/2134785514087870903">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mrmintelligence-380977"></a>
 <a href="https://x.com/MrMIntelligence/status/2134764347876380977"><img src="https://pbs.twimg.com/amplify_video_thumb/2134764243673055232/img/Ioa7qXQRGbwNWlna.jpg" width="240" alt="带重力开关的雪景球"></a><br>
@@ -347,6 +675,8 @@ Firefly 是一部用 GPT Astra 通过代码和 AI 插画制作的音乐视频，
 <a href="https://x.com/nodify_at">@nodify_at</a>
 <br><a href="https://x.com/nodify_at/status/2134631981040505206">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="onallai-368742"></a>
 <a href="https://x.com/OnallAI/status/2134560890582368742"><img src="https://pbs.twimg.com/amplify_video_thumb/2134559327759572992/img/wL4HjTYAaoZ5-lxx.jpg" width="240" alt="20 秒的水墨龙"></a><br>
@@ -356,8 +686,6 @@ Firefly 是一部用 GPT Astra 通过代码和 AI 插画制作的音乐视频，
 <a href="https://x.com/OnallAI">@OnallAI</a>
 <br><a href="https://x.com/OnallAI/status/2134560890582368742">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ploveras-945930"></a>
 <a href="https://x.com/ploveras/status/2134629558657945930"><img src="https://pbs.twimg.com/amplify_video_thumb/2134626809820205056/img/uPufd02k2de-oPn6.jpg" width="240" alt="一支关于模型如何思考「神」的视频"></a><br>
@@ -376,6 +704,8 @@ Motion Director 是作者给 GPT-6.3 Astra 做的视频技能，随后又用它�
 <a href="https://x.com/SaaSyGPT">@SaaSyGPT</a>
 <br><a href="https://x.com/SaaSyGPT/status/2134741454467535081">原帖</a> · <a href="https://eilloworks.com/motion-director/">演示</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="666loneranger-811569"></a>
 <a href="https://x.com/666LoneRanger/status/2134906621205811569"><img src="https://pbs.twimg.com/amplify_video_thumb/2134906512577630208/img/ruKC889MOplwCSIg.jpg" width="240" alt="大圣斗诗仙"></a><br>
@@ -385,8 +715,6 @@ Motion Director 是作者给 GPT-6.3 Astra 做的视频技能，随后又用它�
 <a href="https://x.com/666LoneRanger">@666LoneRanger</a>
 <br><a href="https://x.com/666LoneRanger/status/2134906621205811569">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aimusheng-053096"></a>
 <a href="https://x.com/aimusheng/status/2134949171883053096"><img src="https://pbs.twimg.com/amplify_video_thumb/2134948922074533888/img/8OLFd6yhxfkJaPdL.jpg" width="240" alt="最后一格电"></a><br>
@@ -405,6 +733,8 @@ Motion Director 是作者给 GPT-6.3 Astra 做的视频技能，随后又用它�
 <a href="https://x.com/Allin1828">@Allin1828</a>
 <br><a href="https://x.com/Allin1828/status/2135029525188628526">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bddjr08-170111"></a>
 <a href="https://x.com/bddjr08/status/2134867224708170111"><img src="https://pbs.twimg.com/amplify_video_thumb/2134866527094771712/img/Wb9VoMmqBsBrdWFg.jpg" width="240" alt="用 Scratch 做的 Neurotoxin MV"></a><br>
@@ -414,8 +744,6 @@ Motion Director 是作者给 GPT-6.3 Astra 做的视频技能，随后又用它�
 <a href="https://x.com/bddjr08">@bddjr08</a>
 <br><a href="https://x.com/bddjr08/status/2134867224708170111">原帖</a> · <a href="https://scratch.mit.edu/projects/1453232589/">演示</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="brunonunuesb1-433438"></a>
 <a href="https://x.com/BrunonunuesB1/status/2134848261932433438"><img src="https://pbs.twimg.com/amplify_video_thumb/2134848233624969216/img/88H-hInvceJpPCEY.jpg" width="240" alt="游戏开场过场"></a><br>
@@ -434,6 +762,8 @@ Motion Director 是作者给 GPT-6.3 Astra 做的视频技能，随后又用它�
 <a href="https://x.com/caesarleon_SX">@caesarleon_SX</a>
 <br><a href="https://x.com/caesarleon_SX/status/2135024154168684743">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="calderveyne-375124"></a>
 <a href="https://x.com/CalderVeyne/status/2134869232131375124"><img src="https://pbs.twimg.com/amplify_video_thumb/2134868127582416896/img/SmS9rdwYOzt5AJfp.jpg" width="240" alt="《死神永生》里的一颗太阳黑子"></a><br>
@@ -443,8 +773,6 @@ Motion Director 是作者给 GPT-6.3 Astra 做的视频技能，随后又用它�
 <a href="https://x.com/CalderVeyne">@CalderVeyne</a>
 <br><a href="https://x.com/CalderVeyne/status/2134869232131375124">原帖</a> · <a href="https://youtu.be/jzpUu4gayns">演示</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="haodongpb-097274"></a>
 <a href="https://x.com/HaoDongpb/status/2135033422729097274"><img src="https://pbs.twimg.com/amplify_video_thumb/2135032750180888576/img/8-WWoiUVpZ98srsz.jpg" width="240" alt="黄山的 75 秒电影"></a><br>
@@ -463,6 +791,8 @@ Motion Director 是作者给 GPT-6.3 Astra 做的视频技能，随后又用它�
 <a href="https://x.com/huijin253999">@huijin253999</a>
 <br><a href="https://x.com/huijin253999/status/2135020518143373487">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="link0ldy-077104"></a>
 <a href="https://x.com/Link0ldy/status/2134847827323077104"><img src="https://pbs.twimg.com/amplify_video_thumb/2134847270806040577/img/A9jUNNvLNUyyjrdD.jpg" width="240" alt="Blender 里的两分钟一镜到底"></a><br>
@@ -472,8 +802,6 @@ Motion Director 是作者给 GPT-6.3 Astra 做的视频技能，随后又用它�
 <a href="https://x.com/Link0ldy">@Link0ldy</a>
 <br><a href="https://x.com/Link0ldy/status/2134847827323077104">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="n0tanti-696588"></a>
 <a href="https://x.com/N0tANTi/status/2134841473237696588"><img src="https://pbs.twimg.com/amplify_video_thumb/2134841336515928064/img/g_tJhQ3yqdXh-_KS.jpg" width="240" alt="代码写成的 44 秒哥特世界"></a><br>
@@ -492,6 +820,8 @@ Haven: The Last Ferry 是用 GPT-6.3 Astra 做的免费冒险。作者写了黄�
 <a href="https://x.com/QuocTra52902655">@QuocTra52902655</a>
 <br><a href="https://x.com/QuocTra52902655/status/2134809600256000431">原帖</a> · <a href="https://chaos536.itch.io/haven-the-last-ferry">演示</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="smileofflinehq-504539"></a>
 <a href="https://x.com/SmileOfflineHQ/status/2135027560056504539"><img src="https://pbs.twimg.com/amplify_video_thumb/2135026156470468609/img/eGOnT-RTMbzCwH5v.jpg" width="240" alt="Blender 与 Godot 的一集作品"></a><br>
@@ -501,8 +831,6 @@ Haven: The Last Ferry 是用 GPT-6.3 Astra 做的免费冒险。作者写了黄�
 <a href="https://x.com/SmileOfflineHQ">@SmileOfflineHQ</a>
 <br><a href="https://x.com/SmileOfflineHQ/status/2135027560056504539">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="stellar520520-722340"></a>
 <a href="https://x.com/Stellar520520/status/2134945837289722340"><img src="https://pbs.twimg.com/amplify_video_thumb/2134945615322726400/img/ziOxzjezUP84whck.jpg" width="240" alt="听北京"></a><br>
@@ -521,6 +849,8 @@ Haven: The Last Ferry 是用 GPT-6.3 Astra 做的免费冒险。作者写了黄�
 <a href="https://x.com/Unf0ld_ing">@Unf0ld_ing</a>
 <br><a href="https://x.com/Unf0ld_ing/status/2134875474950295671">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="unf0ld_ing-364804"></a>
 <a href="https://x.com/Unf0ld_ing/status/2134878605461364804"><img src="https://pbs.twimg.com/amplify_video_thumb/2134878323465699328/img/4Oqf2dp1EiV15RsB.jpg" width="240" alt="末班车"></a><br>
@@ -530,8 +860,6 @@ Haven: The Last Ferry 是用 GPT-6.3 Astra 做的免费冒险。作者写了黄�
 <a href="https://x.com/Unf0ld_ing">@Unf0ld_ing</a>
 <br><a href="https://x.com/Unf0ld_ing/status/2134878605461364804">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="westfall_x-208838"></a>
 <a href="https://x.com/westfall_x/status/2134952401736208838"><img src="https://pbs.twimg.com/amplify_video_thumb/2134949823132344320/img/ze_c4Ssjlq1gc-Ju.jpg" width="240" alt="《中国太阳》：一次远航"></a><br>
@@ -550,6 +878,8 @@ Haven: The Last Ferry 是用 GPT-6.3 Astra 做的免费冒险。作者写了黄�
 <a href="https://x.com/wpppc2022">@wpppc2022</a>
 <br><a href="https://x.com/wpppc2022/status/2134997332731072884">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="xulong2222-654025"></a>
 <a href="https://x.com/xulong2222/status/2135018359519654025"><img src="https://pbs.twimg.com/media/HaEb3sOaMAAo-iL.jpg" width="240" alt="《钟声里的一秒》"></a><br>
@@ -559,8 +889,6 @@ Haven: The Last Ferry 是用 GPT-6.3 Astra 做的免费冒险。作者写了黄�
 <a href="https://x.com/xulong2222">@xulong2222</a>
 <br><a href="https://x.com/xulong2222/status/2135018359519654025">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="zblender8619-698786"></a>
 <a href="https://x.com/ZBlender8619/status/2135021443381698786"><img src="https://pbs.twimg.com/amplify_video_thumb/2135021375761080320/img/tBeyIITlVu72TjtH.jpg" width="240" alt="哈尔滨：冰雪与音乐之城"></a><br>
@@ -579,6 +907,8 @@ Haven: The Last Ferry 是用 GPT-6.3 Astra 做的免费冒险。作者写了黄�
 <a href="https://x.com/CHONGGUANG01">@CHONGGUANG01</a>
 <br><a href="https://x.com/CHONGGUANG01/status/2135249706209198103">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="daniel_cazares-534875"></a>
 <a href="https://x.com/daniel_cazares/status/2135046472928534875"><img src="https://pbs.twimg.com/amplify_video_thumb/2135046034514722816/img/QmBfpi-Y6Y5nzK-N.jpg" width="240" alt="你是我的世界"></a><br>
@@ -588,8 +918,6 @@ Haven: The Last Ferry 是用 GPT-6.3 Astra 做的免费冒险。作者写了黄�
 <a href="https://x.com/daniel_cazares">@daniel_cazares</a>
 <br><a href="https://x.com/daniel_cazares/status/2135046472928534875">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="fanchou99460678-883492"></a>
 <a href="https://x.com/FanChou99460678/status/2135247793354883492"><img src="https://pbs.twimg.com/amplify_video_thumb/2135246733164838912/img/n1VDSu3yTqxwz8Lo.jpg" width="240" alt="《四象觉醒》"></a><br>
@@ -608,6 +936,8 @@ GPT-6.3 Astra 负责做图和写脚本、再由 Seedance 2.5 生成的视频。<
 <a href="https://x.com/fmrxtt">@fmrxtt</a>
 <br><a href="https://x.com/fmrxtt/status/2135314631350739378">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="halfyang-471206"></a>
 <a href="https://x.com/HalfYang/status/2135377403371471206"><img src="https://pbs.twimg.com/amplify_video_thumb/2135376641321013248/img/7Y5nvkPC9XeLLQmw.jpg" width="240" alt="闽南《送王船》"></a><br>
@@ -617,8 +947,6 @@ GPT-6.3 Astra 负责做图和写脚本、再由 Seedance 2.5 生成的视频。<
 <a href="https://x.com/HalfYang">@HalfYang</a>
 <br><a href="https://x.com/HalfYang/status/2135377403371471206">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="harisisahacc-382508"></a>
 <a href="https://x.com/harisisahacc/status/2135348427240382508"><img src="https://pbs.twimg.com/amplify_video_thumb/2135348275721162752/img/enqlIALPpIzqydRY.jpg" width="240" alt="不用拍摄的 UGC 风格视频"></a><br>
@@ -637,6 +965,8 @@ GPT-6.3 Astra 在持续模式下夜里自行策划并制作的一分钟音乐喜
 <a href="https://x.com/HoraceLuBFA">@HoraceLuBFA</a>
 <br><a href="https://x.com/HoraceLuBFA/status/2135173491129483665">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="huarin_ou-218436"></a>
 <a href="https://x.com/Huarin_Ou/status/2135312484194218436"><img src="https://pbs.twimg.com/amplify_video_thumb/2135312154106699777/img/WhvNPEI2VcP-bsgr.jpg" width="240" alt="WebGPU 五分钟圣诞动画"></a><br>
@@ -646,8 +976,6 @@ GPT-6.3 Astra 在持续模式下夜里自行策划并制作的一分钟音乐喜
 <a href="https://x.com/Huarin_Ou">@Huarin_Ou</a>
 <br><a href="https://x.com/Huarin_Ou/status/2135312484194218436">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jeffrey068ri-996018"></a>
 <a href="https://x.com/jeffrey068ri/status/2135092914325996018"><img src="https://pbs.twimg.com/amplify_video_thumb/2135092784285745152/img/CSzY37t-wc2tlauo.jpg" width="240" alt="玛莲妮亚之战的动画"></a><br>
@@ -666,6 +994,8 @@ GPT-6.3 Astra 在持续模式下夜里自行策划并制作的一分钟音乐喜
 <a href="https://x.com/KJLKurt">@KJLKurt</a>
 <br><a href="https://x.com/KJLKurt/status/2135099841940476379">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="metafrontier0-353639"></a>
 <a href="https://x.com/metafrontier0/status/2135068308009353639"><img src="https://pbs.twimg.com/amplify_video_thumb/2135068075128995840/img/gKN-t20I3823Qd4H.jpg" width="240" alt="澡堂、巴塞罗那，和一座藏起来的花园"></a><br>
@@ -675,8 +1005,6 @@ GPT-6.3 Astra 在持续模式下夜里自行策划并制作的一分钟音乐喜
 <a href="https://x.com/metafrontier0">@metafrontier0</a>
 <br><a href="https://x.com/metafrontier0/status/2135068308009353639">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mrgafish-078076"></a>
 <a href="https://x.com/MrGafish/status/2135203712562078076"><img src="https://pbs.twimg.com/amplify_video_thumb/2135203377781112832/img/AZdDDX9N9T_th-jo.jpg" width="240" alt="Skydive 广告"></a><br>
@@ -695,6 +1023,8 @@ GPT-6.3 Astra 在持续模式下夜里自行策划并制作的一分钟音乐喜
 <a href="https://x.com/SelimPy">@SelimPy</a>
 <br><a href="https://x.com/SelimPy/status/2135149851583082898">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="spencertedf6xv-631113"></a>
 <a href="https://x.com/SpencerTedf6xv/status/2135338748380631113"><img src="https://pbs.twimg.com/amplify_video_thumb/2135338557892149248/img/6s06dG5jMBmhXYik.jpg" width="240" alt="32 秒 WhatsHot 宣传视频"></a><br>
@@ -704,8 +1034,6 @@ GPT-6.3 Astra 在持续模式下夜里自行策划并制作的一分钟音乐喜
 <a href="https://x.com/SpencerTedf6xv">@SpencerTedf6xv</a>
 <br><a href="https://x.com/SpencerTedf6xv/status/2135338748380631113">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="still_uptho-427390"></a>
 <a href="https://x.com/still_uptho/status/2135238739966427390"><img src="https://pbs.twimg.com/amplify_video_thumb/2135238588665401344/img/f6w3PEZHfx_0Vjy2.jpg" width="240" alt="Astra 全程制作的视频"></a><br>
@@ -724,6 +1052,8 @@ GPT-6.3 Astra 在持续模式下夜里自行策划并制作的一分钟音乐喜
 <a href="https://x.com/PuddingsClips">@PuddingsClips</a>
 <br><a href="https://x.com/PuddingsClips/status/2135722109515046968">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="_blue_sweater_-902011"></a>
 <a href="https://x.com/_blue_sweater_/status/2135717614143902011"><img src="https://pbs.twimg.com/amplify_video_thumb/2135715586919305216/img/vtQcE97uHWZXiNvc.jpg" width="240" alt="耗时 5 亿 Token 重建杭州云栖竹径四季短片"></a><br>
@@ -733,8 +1063,6 @@ GPT-6.3 Astra 在持续模式下夜里自行策划并制作的一分钟音乐喜
 <a href="https://x.com/_blue_sweater_">@_blue_sweater_</a>
 <br><a href="https://x.com/_blue_sweater_/status/2135717614143902011">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="alexqmcd-377293"></a>
 <a href="https://x.com/alexqmcd/status/2135479630144377293"><img src="https://pbs.twimg.com/amplify_video_thumb/2135479178577211392/img/sOJAG0JI-P5bVO-X.jpg" width="240" alt="多镜头运动的代码视频"></a><br>
@@ -753,6 +1081,8 @@ GPT-6.3 Astra 在持续模式下夜里自行策划并制作的一分钟音乐喜
 <a href="https://x.com/Atul27221124">@Atul27221124</a>
 <br><a href="https://x.com/Atul27221124/status/2135747157810684136">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ayomipooduntan-789109"></a>
 <a href="https://x.com/AyomipoOduntan/status/2135587513347789109"><img src="https://pbs.twimg.com/amplify_video_thumb/2135587320296292352/img/frvxl8m4wqFATYd7.jpg" width="240" alt="索隆大战夜见动漫跨界打斗短片"></a><br>
@@ -762,8 +1092,6 @@ GPT-6.3 Astra 在持续模式下夜里自行策划并制作的一分钟音乐喜
 <a href="https://x.com/AyomipoOduntan">@AyomipoOduntan</a>
 <br><a href="https://x.com/AyomipoOduntan/status/2135587513347789109">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="beyourselfwb-532800"></a>
 <a href="https://x.com/beyourselfwb/status/2135763777379532800"><img src="https://pbs.twimg.com/amplify_video_thumb/2135763404094926848/img/Kl7lOXZXJX-SPjHL.jpg" width="240" alt="《一条弧线串起北京的一天》创意转场短片"></a><br>
@@ -782,6 +1110,8 @@ GPT-6.3 Astra 在持续模式下夜里自行策划并制作的一分钟音乐喜
 <a href="https://x.com/Codewx_404">@Codewx_404</a>
 <br><a href="https://x.com/Codewx_404/status/2135564480067105025">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="codewx_404-187110"></a>
 <a href="https://x.com/Codewx_404/status/2135564085379187110"><img src="https://pbs.twimg.com/amplify_video_thumb/2135563762690072578/img/Oto29Min40eBcztY.jpg" width="240" alt="动画短片《小铃铛》"></a><br>
@@ -791,8 +1121,6 @@ GPT-6.3 Astra 在持续模式下夜里自行策划并制作的一分钟音乐喜
 <a href="https://x.com/Codewx_404">@Codewx_404</a>
 <br><a href="https://x.com/Codewx_404/status/2135564085379187110">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="codewx_404-202596"></a>
 <a href="https://x.com/Codewx_404/status/2135568448424202596"><img src="https://pbs.twimg.com/amplify_video_thumb/2135568295457677312/img/ncbyNDMSfvTLM3fq.jpg" width="240" alt="动画短片《Last Footprints》"></a><br>
@@ -811,6 +1139,8 @@ GPT-6.3 Astra 在持续模式下夜里自行策划并制作的一分钟音乐喜
 <a href="https://x.com/Codewx_404">@Codewx_404</a>
 <br><a href="https://x.com/Codewx_404/status/2135564788193202615">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="codewx_404-389219"></a>
 <a href="https://x.com/Codewx_404/status/2135568672932389219"><img src="https://pbs.twimg.com/amplify_video_thumb/2135568573288349696/img/pxeoXgWTDfwT9mrV.jpg" width="240" alt="动画短片《Recognition》"></a><br>
@@ -820,8 +1150,6 @@ GPT-6.3 Astra 在持续模式下夜里自行策划并制作的一分钟音乐喜
 <a href="https://x.com/Codewx_404">@Codewx_404</a>
 <br><a href="https://x.com/Codewx_404/status/2135568672932389219">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="codewx_404-670459"></a>
 <a href="https://x.com/Codewx_404/status/2135563499992670459"><img src="https://pbs.twimg.com/amplify_video_thumb/2135563314969137152/img/k-XLq0u5rNKQFuDP.jpg" width="240" alt="动画短片《易碎品海关》"></a><br>
@@ -839,334 +1167,6 @@ GPT-6.3 Astra 在持续模式下夜里自行策划并制作的一分钟音乐喜
 <sub>A short animation and score about Tom's tongs inspection, created with GPT-6.3 Astra and voiced with eSpeak NG.</sub><br>
 <a href="https://x.com/Codewx_404">@Codewx_404</a>
 <br><a href="https://x.com/Codewx_404/status/2135563065009778963">原帖</a> · 2026-12-23
-</td>
-<td width="33%" valign="top">
-<a id="fkguo9ari-376131"></a>
-<a href="https://x.com/Fkguo9ari/status/2135757715209376131"><img src="https://pbs.twimg.com/amplify_video_thumb/2135756992623112192/img/e_B90D2Lh0sI2Ebe.jpg" width="240" alt="以家乡河南为主题的电影感短片"></a><br>
-<b><a href="https://x.com/Fkguo9ari/status/2135757715209376131">以家乡河南为主题的电影感短片</a></b><br>
-用 GPT-6.3 Astra 创作的家乡河南主题电影感视觉短片。<br>
-<sub>A cinematic short film celebrating China's Henan province created with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/Fkguo9ari">@Fkguo9ari</a>
-<br><a href="https://x.com/Fkguo9ari/status/2135757715209376131">原帖</a> · 2026-12-23
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="heimatmausoleum-012921"></a>
-<p><em>无静帧预览</em></p>
-<b><a href="https://x.com/Heimatmausoleum/status/2135639327246012921">《年度最佳员工》AI 音乐视频</a></b><br>
-用 GPT-6.3 Astra 制作的主题音乐视频《Employee of the Year》。<br>
-<sub>A music video titled Employee of the Year about AI taking over jobs, made with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/Heimatmausoleum">@Heimatmausoleum</a>
-<br><a href="https://x.com/Heimatmausoleum/status/2135639327246012921">原帖</a> · <a href="https://youtu.be/2h0FJ4ApVd0">演示</a> · 2026-12-23
-</td>
-<td width="33%" valign="top">
-<a id="hikarinosunmin-522999"></a>
-<a href="https://x.com/hikarinosunmin/status/2135413452013522999"><img src="https://pbs.twimg.com/amplify_video_thumb/2135413293372354563/img/byO6EqxVo_O2A7J7.jpg" width="240" alt="动态图形 MV"></a><br>
-<b><a href="https://x.com/hikarinosunmin/status/2135413452013522999">动态图形 MV</a></b><br>
-用 GPT-6.3 Astra 做的动态图形 MV，此前用其他模型多次没达到效果，音乐来自 Suno。<br>
-<sub>A motion graphics music video made with GPT-6.3 Astra after earlier attempts with other models, with music from Suno.</sub><br>
-<a href="https://x.com/hikarinosunmin">@hikarinosunmin</a>
-<br><a href="https://x.com/hikarinosunmin/status/2135413452013522999">原帖</a> · 2026-12-23
-</td>
-<td width="33%" valign="top">
-<a id="karry1136-400138"></a>
-<a href="https://x.com/karry1136/status/2135426794371400138"><img src="https://pbs.twimg.com/amplify_video_thumb/2135426692781101056/img/UO9bcJ1IbAYxrBGl.jpg" width="240" alt="一段动画"></a><br>
-<b><a href="https://x.com/karry1136/status/2135426794371400138">一段动画</a></b><br>
-作者说用 GPT-6.3 Astra 做的动画。<br>
-<sub>An animation the author says was made with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/karry1136">@karry1136</a>
-<br><a href="https://x.com/karry1136/status/2135426794371400138">原帖</a> · 2026-12-23
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="lance82077-457970"></a>
-<a href="https://x.com/Lance82077/status/2135524156930457970"><img src="https://pbs.twimg.com/amplify_video_thumb/2135523043099471872/img/itrxQI2_E7r3vvnm.jpg" width="240" alt="洛杉矶机场为何这么堵"></a><br>
-<b><a href="https://x.com/Lance82077/status/2135524156930457970">洛杉矶机场为何这么堵</a></b><br>
-用 GPT-6.3 Astra 在 Blender 里做的 60 秒三维讲解片，解释洛杉矶机场为何这么堵，含自定义交通仿真。<br>
-<sub>A 60-second 3D explainer in Blender on why LAX traffic is so bad, made with GPT-6.3 Astra, with a custom traffic simulation.</sub><br>
-<a href="https://x.com/Lance82077">@Lance82077</a>
-<br><a href="https://x.com/Lance82077/status/2135524156930457970">原帖</a> · 2026-12-23
-</td>
-<td width="33%" valign="top">
-<a id="meliana_aps-027694"></a>
-<a href="https://x.com/Meliana_aps/status/2135408115785027694"><img src="https://pbs.twimg.com/media/HaJ-NRua0AACW1P.jpg" width="240" alt="MMD 作品"></a><br>
-<b><a href="https://x.com/Meliana_aps/status/2135408115785027694">MMD 作品</a></b><br>
-用 GPT-6.3 Astra 做的 MMD 作品。<br>
-<sub>An MMD piece made with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/Meliana_aps">@Meliana_aps</a>
-<br><a href="https://x.com/Meliana_aps/status/2135408115785027694">原帖</a> · 2026-12-23
-</td>
-<td width="33%" valign="top">
-<a id="milesyu68-909813"></a>
-<a href="https://x.com/Milesyu68/status/2135646817408909813"><img src="https://pbs.twimg.com/amplify_video_thumb/2135646508934733824/img/-mHZZ6B9_ByyRnWh.jpg" width="240" alt="纯代码调 Blender Cycles 给 5 秒手机实拍加雷神之锤特效"></a><br>
-<b><a href="https://x.com/Milesyu68/status/2135646817408909813">纯代码调 Blender Cycles 给 5 秒手机实拍加雷神之锤特效</a></b><br>
-用 Codex 中的 GPT-6.3 Astra 纯写代码调用本地 Blender Cycles，为 5 秒 iPhone 实拍视频合成雷神之锤特效。<br>
-<sub>A VFX shot adding Thor's hammer to a 5-second iPhone clip by having Codex with GPT-6.3 Astra script Blender Cycles directly.</sub><br>
-<a href="https://x.com/Milesyu68">@Milesyu68</a>
-<br><a href="https://x.com/Milesyu68/status/2135646817408909813">原帖</a> · 2026-12-23
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="mimikutti-117637"></a>
-<a href="https://x.com/mimikutti/status/2135412208742117637"><img src="https://i.ytimg.com/vi/4q_mWi1E-MQ/hqdefault.jpg" width="240" alt="《RE-CREATION》第 1 话"></a><br>
-<b><a href="https://x.com/mimikutti/status/2135412208742117637">《RE-CREATION》第 1 话</a></b><br>
-原创 AI 动画《RE-CREATION》第 1 话，用 GPT-6.3 Astra 和 Muse Video 2.0 花 3 到 4 天制作。<br>
-<sub>Episode 1 of an original AI anime, made with GPT-6.3 Astra and Muse Video 2.0 over 3 to 4 days.</sub><br>
-<a href="https://x.com/mimikutti">@mimikutti</a>
-<br><a href="https://x.com/mimikutti/status/2135412208742117637">原帖</a> · 2026-12-23
-</td>
-<td width="33%" valign="top">
-<a id="pengyu48600-943362"></a>
-<a href="https://x.com/PengYu48600/status/2135616962629943362"><img src="https://pbs.twimg.com/amplify_video_thumb/2135616119105032192/img/6ekR5GIJ2sEtU4ik.jpg" width="240" alt="《米娅和星鲸》3 分钟纯自写渲染器 3D 动画"></a><br>
-<b><a href="https://x.com/PengYu48600/status/2135616962629943362">《米娅和星鲸》3 分钟纯自写渲染器 3D 动画</a></b><br>
-GPT-6.3 Astra Max 自写渲染器耗时 21 分钟导出的 3 分钟 3D 动画短片《米娅和星鲸》声音重制版。<br>
-<sub>A 3-minute 3D animated short titled Mia and the Star Whale rendered via a custom renderer written by GPT-6.3 Astra Max in 21 minutes.</sub><br>
-<a href="https://x.com/PengYu48600">@PengYu48600</a>
-<br><a href="https://x.com/PengYu48600/status/2135616962629943362">原帖</a> · 2026-12-23
-</td>
-<td width="33%" valign="top">
-<a id="pupilcc-647795"></a>
-<a href="https://x.com/pupilcc/status/2135708499967647795"><img src="https://pbs.twimg.com/amplify_video_thumb/2135707729817939968/img/aSzojuUuSnfJpewv.jpg" width="240" alt="一句话生成的震撼产品宣传视频"></a><br>
-<b><a href="https://x.com/pupilcc/status/2135708499967647795">一句话生成的震撼产品宣传视频</a></b><br>
-仅用一句话让 GPT-6.3 Astra 生成的产品宣传视频。<br>
-<sub>A product promotional video generated from a single prompt using GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/pupilcc">@pupilcc</a>
-<br><a href="https://x.com/pupilcc/status/2135708499967647795">原帖</a> · 2026-12-23
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="raing999-862330"></a>
-<a href="https://x.com/RainG999/status/2135680564669862330"><img src="https://pbs.twimg.com/amplify_video_thumb/2135667076052459520/img/KUKIeqzVZWpYxpSZ.jpg" width="240" alt="用 Astra 给 Gemini 拍的 38 秒奔驰风宣传片"></a><br>
-<b><a href="https://x.com/RainG999/status/2135680564669862330">用 Astra 给 Gemini 拍的 38 秒奔驰风宣传片</a></b><br>
-用 GPT-6.3 Astra 制作的 38 秒奔驰广告风格 Google Gemini 概念宣传片。<br>
-<sub>A 38-second Mercedes-style promotional video for Google Gemini created with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/RainG999">@RainG999</a>
-<br><a href="https://x.com/RainG999/status/2135680564669862330">原帖</a> · 2026-12-23
-</td>
-<td width="33%" valign="top">
-<a id="serhatbuilds-878856"></a>
-<a href="https://x.com/serhatbuilds/status/2135588572853878856"><img src="https://pbs.twimg.com/amplify_video_thumb/2135588369702723584/img/edIuEQr89x2-xggj.jpg" width="240" alt="Blender 拉力赛车飞跃货运列车动画"></a><br>
-<b><a href="https://x.com/serhatbuilds/status/2135588572853878856">Blender 拉力赛车飞跃货运列车动画</a></b><br>
-用 GPT-6.3 Astra 在 Blender 中制作的拉力赛车降档飞跃货运列车带音效动画。<br>
-<sub>A Blender animation with sound effects of a rally car downshifting and jumping over a freight train, made with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/serhatbuilds">@serhatbuilds</a>
-<br><a href="https://x.com/serhatbuilds/status/2135588572853878856">原帖</a> · 2026-12-23
-</td>
-<td width="33%" valign="top">
-<a id="teremokvasilii-251497"></a>
-<a href="https://x.com/TeremokVasilii/status/2135698547681251497"><img src="https://pbs.twimg.com/amplify_video_thumb/2135694951111340033/img/dtNaTrWJ7xFTW8KK.jpg" width="240" alt="54 秒探测器潜入木星云层模拟短片"></a><br>
-<b><a href="https://x.com/TeremokVasilii/status/2135698547681251497">54 秒探测器潜入木星云层模拟短片</a></b><br>
-用 GPT-6.3 Astra 制作的 54 秒探测器穿越木星云层想象模拟短片。<br>
-<sub>A 54-second imagined probe descent into Jupiter's clouds created with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/TeremokVasilii">@TeremokVasilii</a>
-<br><a href="https://x.com/TeremokVasilii/status/2135698547681251497">原帖</a> · 2026-12-23
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="teremokvasilii-781429"></a>
-<a href="https://x.com/TeremokVasilii/status/2135699484155781429"><img src="https://pbs.twimg.com/amplify_video_thumb/2135698918029574144/img/E-a8M0FArbGQa8na.jpg" width="240" alt="金星浓雾降落想象短片与原创配乐"></a><br>
-<b><a href="https://x.com/TeremokVasilii/status/2135699484155781429">金星浓雾降落想象短片与原创配乐</a></b><br>
-用 GPT-6.3 Astra 制作的金星大气降落想象短片第一部，附带原创配乐。<br>
-<sub>Part 1 of an imagined descent to the surface of Venus with an original score, created with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/TeremokVasilii">@TeremokVasilii</a>
-<br><a href="https://x.com/TeremokVasilii/status/2135699484155781429">原帖</a> · 2026-12-23
-</td>
-<td width="33%" valign="top">
-<a id="teremokvasilii-787179"></a>
-<a href="https://x.com/TeremokVasilii/status/2135701284707787179"><img src="https://pbs.twimg.com/amplify_video_thumb/2135700207304122368/img/rTApWPr6PCT9ZwEW.jpg" width="240" alt="从地球飞往火星峡谷的想象短片"></a><br>
-<b><a href="https://x.com/TeremokVasilii/status/2135701284707787179">从地球飞往火星峡谷的想象短片</a></b><br>
-用 GPT-6.3 Astra 制作的从地球飞抵火星并深入峡谷的太空想象短片。<br>
-<sub>Part 1 of an imagined flight from Earth down into a Martian canyon, created with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/TeremokVasilii">@TeremokVasilii</a>
-<br><a href="https://x.com/TeremokVasilii/status/2135701284707787179">原帖</a> · 2026-12-23
-</td>
-<td width="33%" valign="top">
-<a id="teremokvasilii-861624"></a>
-<a href="https://x.com/TeremokVasilii/status/2135701657207861624"><img src="https://pbs.twimg.com/amplify_video_thumb/2135701586160619520/img/129vkvd3_ofdF1xL.jpg" width="240" alt="实验短片《What is real?》"></a><br>
-<b><a href="https://x.com/TeremokVasilii/status/2135701657207861624">实验短片《What is real?》</a></b><br>
-用 GPT-6.3 Astra 制作的实验短片，呈现宇宙膨胀、城市飞驰与静帧眨眼的超现实画面。<br>
-<sub>An experimental short film featuring an expanding universe and rushing city made with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/TeremokVasilii">@TeremokVasilii</a>
-<br><a href="https://x.com/TeremokVasilii/status/2135701657207861624">原帖</a> · 2026-12-23
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="yige_agrid-104625"></a>
-<a href="https://x.com/yige_agrid/status/2135640445330104625"><img src="https://pbs.twimg.com/amplify_video_thumb/2135639927652265984/img/izcqY2qwB2VIHmHH.jpg" width="240" alt="30 秒“气味语音”概念动态设计广告片"></a><br>
-<b><a href="https://x.com/yige_agrid/status/2135640445330104625">30 秒“气味语音”概念动态设计广告片</a></b><br>
-用 GPT-6.3 Astra 制作的 30 秒动态设计概念广告片，设想“把气味像语音一样发送出去”。<br>
-<sub>A 30-second motion design launch commercial imagining sending scents like voice messages, made with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/yige_agrid">@yige_agrid</a>
-<br><a href="https://x.com/yige_agrid/status/2135640445330104625">原帖</a> · 2026-12-23
-</td>
-<td width="33%" valign="top">
-<a id="yy7613-417438"></a>
-<a href="https://x.com/yy7613/status/2135505666085417438"><img src="https://pbs.twimg.com/amplify_video_thumb/2135505192305205248/img/sKFNGTyxoMMCT2ri.jpg" width="240" alt="现场演奏视频"></a><br>
-<b><a href="https://x.com/yy7613/status/2135505666085417438">现场演奏视频</a></b><br>
-用 GPT-6.3 Astra 做的现场演奏视频。<br>
-<sub>A live performance video made with GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/yy7613">@yy7613</a>
-<br><a href="https://x.com/yy7613/status/2135505666085417438">原帖</a> · 2026-12-23
-</td>
-<td width="33%" valign="top">
-<a id="zaishuiyixiatw-908459"></a>
-<a href="https://x.com/zaishuiyixiatw/status/2135711736535908459"><img src="https://pbs.twimg.com/amplify_video_thumb/2135711569556471808/img/WP3z4FHVGJAEvfKy.jpg" width="240" alt="林正英大战猗窝座港式僵尸×鬼灭跨界短片"></a><br>
-<b><a href="https://x.com/zaishuiyixiatw/status/2135711736535908459">林正英大战猗窝座港式僵尸×鬼灭跨界短片</a></b><br>
-用 GPT-6.3 Astra 结合 Kling 4.5 制作的林正英大战猗窝座港式灵异×《鬼灭之刃》跨界动画短片。<br>
-<sub>A Hong Kong horror meets Demon Slayer crossover short pitting Lam Ching-ying against Akaza, created with GPT-6.3 Astra and Kling 4.5.</sub><br>
-<a href="https://x.com/zaishuiyixiatw">@zaishuiyixiatw</a>
-<br><a href="https://x.com/zaishuiyixiatw/status/2135711736535908459">原帖</a> · 2026-12-23
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="zero_6381-252856"></a>
-<a href="https://x.com/ZERO_6381/status/2135676694296252856"><img src="https://pbs.twimg.com/amplify_video_thumb/2135676187636871168/img/d8Ve_O3ibpEu1mB_.jpg" width="240" alt="耗时两天的 Blender 科幻短片"></a><br>
-<b><a href="https://x.com/ZERO_6381/status/2135676694296252856">耗时两天的 Blender 科幻短片</a></b><br>
-用 GPT-6.3 Astra 配合 Blender 建模渲染、耗时两天制作的科幻动画短片。<br>
-<sub>A sci-fi short film modeled and rendered in Blender over two days using GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/ZERO_6381">@ZERO_6381</a>
-<br><a href="https://x.com/ZERO_6381/status/2135676694296252856">原帖</a> · 2026-12-23
-</td>
-<td width="33%" valign="top">
-<a id="13doots-874789"></a>
-<a href="https://x.com/13doots/status/2135848777319874789"><img src="https://pbs.twimg.com/amplify_video_thumb/2135848579986046976/img/6_OKyBTJv6CUIE2J.jpg" width="240" alt="用 ChatGPT-6.3 Astra 做的私人短片"></a><br>
-<b><a href="https://x.com/13doots/status/2135848777319874789">用 ChatGPT-6.3 Astra 做的私人短片</a></b><br>
-作者称用 ChatGPT-6.3 Astra 做的一段私人向视频，并说它并不炫目，也没有一级方程式赛车。<br>
-<sub>A personal video the author says was made with ChatGPT-6.3 Astra, described as not flashy and without F1 cars.</sub><br>
-<a href="https://x.com/13doots">@13doots</a>
-<br><a href="https://x.com/13doots/status/2135848777319874789">原帖</a> · 2026-12-24
-</td>
-<td width="33%" valign="top">
-<a id="BubbleBrain-624177"></a>
-<a href="https://x.com/BubbleBrain/status/2135955436549624177"><img src="https://pbs.twimg.com/amplify_video_thumb/2135955090196635648/img/iKiE7SnKj5RY7ZBW.jpg" width="240" alt="纯代码制作的ASMR视频"></a><br>
-<b><a href="https://x.com/BubbleBrain/status/2135955436549624177">纯代码制作的ASMR视频</a></b><br>
-一段由 GPT-6.3 Astra 用纯代码完成的完整ASMR短片。<br>
-<sub>A full ASMR clip generated as code by GPT-6.3 Astra, with no other production method named.</sub><br>
-<a href="https://x.com/BubbleBrain">@BubbleBrain</a>
-<br><a href="https://x.com/BubbleBrain/status/2135955436549624177">原帖</a> · 2026-12-24
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="FQdantaSI-350944"></a>
-<a href="https://x.com/FQdantaSI/status/2136078730762350944"><img src="https://pbs.twimg.com/amplify_video_thumb/2136078048218972160/img/7xl0_ICaIklV0cud.jpg" width="240" alt="可用于媒体主页的灵动交互动画"></a><br>
-<b><a href="https://x.com/FQdantaSI/status/2136078730762350944">可用于媒体主页的灵动交互动画</a></b><br>
-作者根据 LerSent 的灵感、用 GPT-6.3 Astra 做的一版交互动画；帖子说提示词在评论里，并称可以用到任何媒体主页。<br>
-<sub>An interactive animation made with GPT-6.3 Astra from a LerSent idea; the prompt is in the comments and can be reused on media homepages.</sub><br>
-<a href="https://x.com/FQdantaSI">@FQdantaSI</a>
-<br><a href="https://x.com/FQdantaSI/status/2136078730762350944">原帖</a> · 2026-12-24
-</td>
-<td width="33%" valign="top">
-<a id="abdulskasal-277501"></a>
-<a href="https://x.com/abdulskasal/status/2135816734196277501"><img src="https://pbs.twimg.com/amplify_video_thumb/2135815912284377088/img/aZb0lgVyjH5ZDTfv.jpg" width="240" alt="单条提示词 20 分钟生成的 GPT-6.3 Astra High 短片"></a><br>
-<b><a href="https://x.com/abdulskasal/status/2135816734196277501">单条提示词 20 分钟生成的 GPT-6.3 Astra High 短片</a></b><br>
-用 GPT-6.3 Astra High 单条提示词耗时 20 分钟生成的视频作品。<br>
-<sub>A video created in 20 minutes from a single prompt using GPT-6.3 Astra High.</sub><br>
-<a href="https://x.com/abdulskasal">@abdulskasal</a>
-<br><a href="https://x.com/abdulskasal/status/2135816734196277501">原帖</a> · 2026-12-24
-</td>
-<td width="33%" valign="top">
-<a id="abhishekddoshi-118372"></a>
-<a href="https://x.com/abhishekddoshi/status/2136091467500118372"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136087692622340096/pu/img/VuhuqepoKKXuTUyf.jpg" width="240" alt="用代码做成的选词讲解短片"></a><br>
-<b><a href="https://x.com/abhishekddoshi/status/2136091467500118372">用代码做成的选词讲解短片</a></b><br>
-GPT-6.3 Astra 根据“AI 如何选择下一个词”的讲解做成的短片，场景、音乐和声音都由代码生成；第一版完整成片较差，随后按原讲解重做。<br>
-<sub>A film GPT-6.3 Astra made from an explainer on how AI picks its next word, with scenes, music, and sound all in code.</sub><br>
-<a href="https://x.com/abhishekddoshi">@abhishekddoshi</a>
-<br><a href="https://x.com/abhishekddoshi/status/2136091467500118372">原帖</a> · 2026-12-24
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="alex_tctr-332215"></a>
-<a href="https://x.com/Alex_TCTR/status/2135841956060332215"><img src="https://pbs.twimg.com/amplify_video_thumb/2135840647114321920/img/W42ESYmBepyVZTpU.jpg" width="240" alt="Muse Image 2 + GPT-6.3 Astra 素描致敬动画"></a><br>
-<b><a href="https://x.com/Alex_TCTR/status/2135841956060332215">Muse Image 2 + GPT-6.3 Astra 素描致敬动画</a></b><br>
-结合 Muse Image 2 与 GPT-6.3 Astra 制作的手绘素描风格致敬动画。<br>
-<sub>A tribute drawing animation created with Muse Image 2 and GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/Alex_TCTR">@Alex_TCTR</a>
-<br><a href="https://x.com/Alex_TCTR/status/2135841956060332215">原帖</a> · 2026-12-24
-</td>
-<td width="33%" valign="top">
-<a id="bazodev-524881"></a>
-<a href="https://x.com/bazodev/status/2135917087864524881"><img src="https://pbs.twimg.com/amplify_video_thumb/2135916613333307392/img/OKEiOpXOCkQ9PN86.jpg" width="240" alt="Astra 6.3 新音频模型做的 ASMR 视频"></a><br>
-<b><a href="https://x.com/bazodev/status/2135917087864524881">Astra 6.3 新音频模型做的 ASMR 视频</a></b><br>
-作者说 Astra 6.3 用新的音频模型做了一段 ASMR 视频，帖子没有描述画面。<br>
-<sub>An ASMR video the author says Astra 6.3 made with its new audio model; the post does not describe the visuals.</sub><br>
-<a href="https://x.com/bazodev">@bazodev</a>
-<br><a href="https://x.com/bazodev/status/2135917087864524881">原帖</a> · 2026-12-24
-</td>
-<td width="33%" valign="top">
-<a id="cfyofjackie-128973"></a>
-<a href="https://x.com/cfyofjackie/status/2136093758987128973"><img src="https://pbs.twimg.com/amplify_video_thumb/2136093373551583232/img/NQ6ux3Qeb9lTapmn.jpg" width="240" alt="照着参考视频做的相近短片"></a><br>
-<b><a href="https://x.com/cfyofjackie/status/2136093758987128973">照着参考视频做的相近短片</a></b><br>
-作者看完一段参考视频后，用 GPT-6.3 Astra 按提示词和参考视频做了相近的一版。<br>
-<sub>The author remade a clip they had just studied, using GPT-6.3 Astra with a prompt and a reference video.</sub><br>
-<a href="https://x.com/cfyofjackie">@cfyofjackie</a>
-<br><a href="https://x.com/cfyofjackie/status/2136093758987128973">原帖</a> · 2026-12-24
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="draylark-143405"></a>
-<a href="https://x.com/draylark/status/2136013644530143405"><img src="https://pbs.twimg.com/amplify_video_thumb/2136012085993619456/img/OabY150ZdWjUzMg2.jpg" width="240" alt="代码渲染的人工智能感受影片"></a><br>
-<b><a href="https://x.com/draylark/status/2136013644530143405">代码渲染的人工智能感受影片</a></b><br>
-作者请 Astra 6.3 拍一部关于人类想象力未来的影片，结果它用代码渲染出一部原生 4K、带原创配乐、探讨人工智能感受的片子。<br>
-<sub>A native 4K film Astra 6.3 rendered in code with an original soundtrack, made after a request about human imagination and instead showing what it might feel like to be an AI.</sub><br>
-<a href="https://x.com/draylark">@draylark</a>
-<br><a href="https://x.com/draylark/status/2136013644530143405">原帖</a> · 2026-12-24
-</td>
-<td width="33%" valign="top">
-<a id="gambriocomodo-372437"></a>
-<a href="https://x.com/gambriocomodo/status/2135903595841372437"><img src="https://pbs.twimg.com/amplify_video_thumb/2135903436285550592/img/8LuY1CPso4UeSuUB.jpg" width="240" alt="已上架 Spotify 的原创歌曲与 MV《Time Between the Wonders》"></a><br>
-<b><a href="https://x.com/gambriocomodo/status/2135903595841372437">已上架 Spotify 的原创歌曲与 MV《Time Between the Wonders》</a></b><br>
-由 GPT-6.3 Astra 创作歌词与视频并上架 Spotify 的音乐作品《Time Between the Wonders》。<br>
-<sub>A song and music video titled Time Between the Wonders with lyrics and video created by GPT-6.3 Astra, released on Spotify.</sub><br>
-<a href="https://x.com/gambriocomodo">@gambriocomodo</a>
-<br><a href="https://x.com/gambriocomodo/status/2135903595841372437">原帖</a> · 2026-12-24
-</td>
-<td width="33%" valign="top">
-<a id="gaybible-734769"></a>
-<a href="https://x.com/gaybible/status/2135802984403734769"><img src="https://pbs.twimg.com/amplify_video_thumb/2135802366545068032/img/wuYuLBlLzG0HhL0x.jpg" width="240" alt="《权力的游戏》片头风格《三国演义》开场动画"></a><br>
-<b><a href="https://x.com/gaybible/status/2135802984403734769">《权力的游戏》片头风格《三国演义》开场动画</a></b><br>
-用 GPT-6.3 Astra 直接生成的《权力的游戏》片头风格《三国演义》开场动画。<br>
-<sub>A Game of Thrones-style opening sequence for Romance of the Three Kingdoms generated straight out of GPT-6.3 Astra.</sub><br>
-<a href="https://x.com/gaybible">@gaybible</a>
-<br><a href="https://x.com/gaybible/status/2135802984403734769">原帖</a> · 2026-12-24
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="gt12345sp-183534"></a>
-<a href="https://x.com/gt12345sp/status/2136019720080183534"><img src="https://pbs.twimg.com/amplify_video_thumb/2136019213685080064/img/gLcFE9j4XnlZXxEb.jpg" width="240" alt="雪花球圣诞故事"></a><br>
-<b><a href="https://x.com/gt12345sp/status/2136019720080183534">雪花球圣诞故事</a></b><br>
-用 GPT 6.3 Astra 创作的圣诞小故事《雪花球》，并呼应《极地特快》里的圣诞魔法。<br>
-<sub>A short Christmas story called The Snow Globe, created with GPT 6.3 Astra and framed around Polar Express holiday magic.</sub><br>
-<a href="https://x.com/gt12345sp">@gt12345sp</a>
-<br><a href="https://x.com/gt12345sp/status/2136019720080183534">原帖</a> · 2026-12-24
-</td>
-<td width="33%" valign="top">
-<a id="joyvizo-752566"></a>
-<a href="https://x.com/Joyvizo/status/2135782607526752566"><img src="https://pbs.twimg.com/amplify_video_thumb/2135782477272694784/img/KqiieP5KncsNzB3F.jpg" width="240" alt="GPT-6.3 Astra Extra High 重制《火影》卡卡西战带土名场面"></a><br>
-<b><a href="https://x.com/Joyvizo/status/2135782607526752566">GPT-6.3 Astra Extra High 重制《火影》卡卡西战带土名场面</a></b><br>
-用 GPT-6.3 Astra Extra High 档位重制的《火影忍者》卡卡西对战带土经典打斗片段。<br>
-<sub>A remastered sequence of the classic Kakashi vs Obito anime fight created with GPT-6.3 Astra on Extra High.</sub><br>
-<a href="https://x.com/Joyvizo">@Joyvizo</a>
-<br><a href="https://x.com/Joyvizo/status/2135782607526752566">原帖</a> · 2026-12-24
-</td>
-<td width="33%" valign="top">
-<a id="k620062-498530"></a>
-<a href="https://x.com/k620062/status/2135844842257498530"><img src="https://pbs.twimg.com/amplify_video_thumb/2135844282418470912/img/slOsOq5-sgO_zn5F.jpg" width="240" alt="不依赖任何技能库：AI 生图 + Python 纯自写动效短片"></a><br>
-<b><a href="https://x.com/k620062/status/2135844842257498530">不依赖任何技能库：AI 生图 + Python 纯自写动效短片</a></b><br>
-不调用 Remotion 或 HyperFrames，由 GPT-6.3 Astra 自行编写 AI 生图 + Python 混合动效管线制作的短片。<br>
-<sub>A motion graphics video where GPT-6.3 Astra wrote its own hybrid AI-image plus Python animation pipeline without relying on Remotion or HyperFrames.</sub><br>
-<a href="https://x.com/k620062">@k620062</a>
-<br><a href="https://x.com/k620062/status/2135844842257498530">原帖</a> · 2026-12-24
 </td>
 </tr>
 </table>

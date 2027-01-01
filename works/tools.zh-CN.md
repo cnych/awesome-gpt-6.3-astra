@@ -4,7 +4,7 @@
 
 客户端、SDK 和集成。
 
-共 46 条。本页 46 条。
+共 53 条。本页 53 条。
 
 <table>
 <tr>
@@ -452,7 +452,73 @@ Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以�
 <a href="https://x.com/Anzhc1">@Anzhc1</a>
 <br><a href="https://x.com/Anzhc1/status/2136658941425717526">原帖</a> · <a href="https://github.com/Anzhc/Agy-Codex-Swarms">演示</a> · 2026-12-26
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="KieranWangAI-547523"></a>
+<a href="https://x.com/KieranWangAI/status/2138426109037547523"><img src="https://pbs.twimg.com/amplify_video_thumb/2138426072077316096/img/-TfQKj_pVJfb41uH.jpg" width="240" alt="《Astra Cut Review》，给视频反馈打帧注"></a><br>
+<b><a href="https://x.com/KieranWangAI/status/2138426109037547523">《Astra Cut Review》，给视频反馈打帧注</a></b><br>
+一个审片工具：可以拖动波形、钉上逐帧意见，并把结构化的导演说明交给 GPT-6.3 Astra。<br>
+<sub>A review tool that lets you scrub a waveform, pin frame notes and hand GPT-6.3 Astra a structured director brief.</sub><br>
+<a href="https://x.com/KieranWangAI">@KieranWangAI</a>
+<br><a href="https://x.com/KieranWangAI/status/2138426109037547523">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
+<a id="RippleForMac-166646"></a>
+<a href="https://x.com/RippleForMac/status/2138537603423166646"><img src="https://pbs.twimg.com/amplify_video_thumb/2138537198970658816/img/9TW1SyRJjm3Cem9U.jpg" width="240" alt="《Ripple for Mac》，用力点按后出现的应用环"></a><br>
+<b><a href="https://x.com/RippleForMac/status/2138537603423166646">《Ripple for Mac》，用力点按后出现的应用环</a></b><br>
+一个免费开源的 Mac 应用：用力点按后光标周围出现八个应用，滑到图标上即可打开。<br>
+<sub>A free open-source Mac app: Force Click brings eight apps around the cursor, and sliding to an icon launches it.</sub><br>
+<a href="https://x.com/RippleForMac">@RippleForMac</a>
+<br><a href="https://x.com/RippleForMac/status/2138537603423166646">原帖</a> · 2026-12-31
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="routeveil-101413"></a>
+<a href="https://x.com/routeveil/status/2138586625844101413"><img src="https://pbs.twimg.com/media/Ha3IVn9XIAAn9O6.jpg" width="240" alt="用 ESP32 屏幕自制的 Stream Deck"></a><br>
+<b><a href="https://x.com/routeveil/status/2138586625844101413">用 ESP32 屏幕自制的 Stream Deck</a></b><br>
+用 ESP32 屏幕自制的控制板，可操作 Home Assistant、和 Hermes Agent 机器人语音聊天，以及调用 Mac 快捷指令。<br>
+<sub>A homemade control pad on an ESP32 display for Home Assistant, voice chat with Hermes Agent bots, and Mac shortcuts.</sub><br>
+<a href="https://x.com/routeveil">@routeveil</a>
+<br><a href="https://x.com/routeveil/status/2138586625844101413">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
+<a id="123olp-607956"></a>
+<a href="https://x.com/123olp/status/2138741247464607956"><img src="https://pbs.twimg.com/amplify_video_thumb/2138740572202598400/img/uHpyu3WAX4NUskAF.jpg" width="240" alt="把电子书做成有声剧"></a><br>
+<b><a href="https://x.com/123olp/status/2138741247464607956">把电子书做成有声剧</a></b><br>
+一条流水线：输入电子书，输出有声剧 MP3，用到 GPT-6.3 Astra 和 drama3。<br>
+<sub>A pipeline that takes an ebook and outputs an audio-drama MP3, using GPT-6.3 Astra and drama3.</sub><br>
+<a href="https://x.com/123olp">@123olp</a>
+<br><a href="https://x.com/123olp/status/2138741247464607956">原帖</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
+<a id="Anzhc1-853440"></a>
+<a href="https://x.com/Anzhc1/status/2138779396890853440"><img src="https://pbs.twimg.com/media/Ha54AjIWsAAIEt5.jpg" width="240" alt="《Topographer》，做地形图的应用"></a><br>
+<b><a href="https://x.com/Anzhc1/status/2138779396890853440">《Topographer》，做地形图的应用</a></b><br>
+一个做地形图的应用；帖中有一张图是一小群 GPT-6.3 Astra 根据粗略初始形状做成的。<br>
+<sub>An app for topographic maps; one map in the post was made by a small GPT-6.3 Astra swarm from a rough initial shape.</sub><br>
+<a href="https://x.com/Anzhc1">@Anzhc1</a>
+<br><a href="https://x.com/Anzhc1/status/2138779396890853440">原帖</a> · 2027-01-01
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="joshwallerr7-323125"></a>
+<a href="https://x.com/joshwallerr7/status/2138728135902323125"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2138728109822070785/pu/img/2KI0uy196dmzrbqk.jpg" width="240" alt="《Pip》，免费流程图工具"></a><br>
+<b><a href="https://x.com/joshwallerr7/status/2138728135902323125">《Pip》，免费流程图工具</a></b><br>
+一个用 GPT-6.3 Astra 不到一天做成的免费流程图工具，并附一段一次生成的宣传视频。<br>
+<sub>A free flowchart maker built in less than a day with GPT-6.3 Astra, plus a promo video made in one shot.</sub><br>
+<a href="https://x.com/joshwallerr7">@joshwallerr7</a>
+<br><a href="https://x.com/joshwallerr7/status/2138728135902323125">原帖</a> · <a href="https://pipcharts.com">演示</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
+<a id="nixus404-579361"></a>
+<a href="https://x.com/nixus404/status/2138708961981579361"><img src="https://pbs.twimg.com/amplify_video_thumb/2138708924203155457/img/bl4zPjws1K-veGzd.jpg" width="240" alt="《Velaria》，一次做成的照片编辑器"></a><br>
+<b><a href="https://x.com/nixus404/status/2138708961981579361">《Velaria》，一次做成的照片编辑器</a></b><br>
+作者用 GPT-6.3 Astra 和子智能体在一次持续 Codex 运行里做成的照片编辑器，当作 Photoshop 的免费替代。<br>
+<sub>A photo editor the author built in one persistent Codex run with GPT-6.3 Astra and sub-agents, as a free alternative to Photoshop.</sub><br>
+<a href="https://x.com/nixus404">@nixus404</a>
+<br><a href="https://x.com/nixus404/status/2138708961981579361">原帖</a> · 2027-01-01
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
