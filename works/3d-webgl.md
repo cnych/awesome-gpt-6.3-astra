@@ -764,7 +764,7 @@ A Three.js snowy mountain pass you can drive; the author says 44 minutes on the 
 A 77-second Blender animation that the author says took 2 hours using a skill they share for free; demo linked.<br>
 <sub>一段 77 秒 Blender 动画；作者说用时 2 小时，用的是他免费分享的技能，附演示。</sub><br>
 <a href="https://x.com/fuckscales">@fuckscales</a>
-<br><a href="https://x.com/fuckscales/status/2131810880660840745">Post</a> · <a href="https://www.fuckscales.com/">Demo</a> · 2026-12-12
+<br><a href="https://x.com/fuckscales/status/2131810880660840745">Post</a> · 2026-12-12
 </td>
 </tr>
 <tr>

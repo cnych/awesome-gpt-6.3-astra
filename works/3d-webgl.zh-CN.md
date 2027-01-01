@@ -764,7 +764,7 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 一段 77 秒 Blender 动画；作者说用时 2 小时，用的是他免费分享的技能，附演示。<br>
 <sub>A 77-second Blender animation that the author says took 2 hours using a skill they share for free; demo linked.</sub><br>
 <a href="https://x.com/fuckscales">@fuckscales</a>
-<br><a href="https://x.com/fuckscales/status/2131810880660840745">原帖</a> · <a href="https://www.fuckscales.com/">演示</a> · 2026-12-12
+<br><a href="https://x.com/fuckscales/status/2131810880660840745">原帖</a> · 2026-12-12
 </td>
 </tr>
 <tr>

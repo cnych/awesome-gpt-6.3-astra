@@ -75,7 +75,7 @@ riotthand 用 GPT-6.3 Astra 制作，不用鼠标键盘，只用手和摄像头�
 作者做的网站，由 GPT 6.3 Astra 帮你找到长相相近的人。帖子没有说明如何选定匹配。<br>
 <sub>A website the author made where GPT 6.3 Astra connects you with a looks match. The post does not describe how the match is chosen.</sub><br>
 <a href="https://x.com/ceolympics">@ceolympics</a>
-<br><a href="https://x.com/ceolympics/status/2134671300237078992">原帖</a> · <a href="https://looksmatch.you">演示</a> · 2026-12-20
+<br><a href="https://x.com/ceolympics/status/2134671300237078992">原帖</a> · 2026-12-20
 </td>
 <td width="33%" valign="top">
 <a id="tricko3d-007262"></a>
