@@ -4,12 +4,21 @@
 
 智能体和自动化流程。
 
-共 139 条。本页 19 条。
+共 141 条。本页 21 条。
 
 [上一页](agents-automation.zh-CN.md) · 2 / 2 · [English](agents-automation-2.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="hAru_mAki_ch-029237"></a>
+<a href="https://x.com/hAru_mAki_ch/status/2136726271594029237"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136726217634299904/pu/img/a12i1_XjmtRO25uj.jpg" width="240" alt="五个智能体同时驱动五套角色绑定"></a><br>
+<b><a href="https://x.com/hAru_mAki_ch/status/2136726271594029237">五个智能体同时驱动五套角色绑定</a></b><br>
+五个 GPT-6.3 Astra 智能体并行驱动五套角色绑定，零件由另一个图像模型绘制，并另做一轮对照评分。<br>
+<sub>Five character rigs animated in parallel by GPT-6.3 Astra agents, with parts drawn by another image model and a separate review pass.</sub><br>
+<a href="https://x.com/hAru_mAki_ch">@hAru_mAki_ch</a>
+<br><a href="https://x.com/hAru_mAki_ch/status/2136726271594029237">原帖</a> · 2026-12-26
+</td>
 <td width="33%" valign="top">
 <a id="valleyredcrypto-424666"></a>
 <a href="https://x.com/ValleyRedcrypto/status/2135065588376424666"><img src="https://pbs.twimg.com/amplify_video_thumb/2135065301649657856/img/KLw3uFYaLJ5qEakS.jpg" width="240" alt="Astra 与 Grok Bot 的自动交易系统"></a><br>
@@ -28,6 +37,8 @@ Opus 5.6 和 Astra 6.3 从零复刻新款奔驰 S 级：Astra 检查线条、缝
 <a href="https://x.com/m1lo_exe">@m1lo_exe</a>
 <br><a href="https://x.com/m1lo_exe/status/2136095816183902230">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="diptohq-858493"></a>
 <a href="https://x.com/diptohq/status/2133241571004858493"><img src="https://pbs.twimg.com/amplify_video_thumb/2133241300996493312/img/el7ls3Pz7DMQQgcI.jpg" width="240" alt="Mirage：在房间里和 Codex 对话"></a><br>
@@ -37,8 +48,6 @@ Opus 5.6 和 Astra 6.3 从零复刻新款奔驰 S 级：Astra 检查线条、缝
 <a href="https://x.com/diptohq">@diptohq</a>
 <br><a href="https://x.com/diptohq/status/2133241571004858493">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="brandonwie-122853"></a>
 <a href="https://x.com/BrandonWie/status/2134423433501122853"><img src="https://pbs.twimg.com/media/HZ7-yGbbMAApOUA.jpg" width="240" alt="Relay：几个智能体共用一个聊天"></a><br>
@@ -57,6 +66,8 @@ GPT-6.3 Astra 编写的纯 C 推理引擎，运行在手机 Hexagon NPU 上，�
 <a href="https://x.com/0xAI42exe">@0xAI42exe</a>
 <br><a href="https://x.com/0xAI42exe/status/2135437714388406571">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="montanehuang-877058"></a>
 <a href="https://x.com/montanehuang/status/2135754647893877058"><img src="https://pbs.twimg.com/media/HaO5INYboAAft8w.jpg" width="240" alt="用 Codex GPT-6.3 Astra 蒸馏打造的个人数字分身"></a><br>
@@ -66,8 +77,6 @@ GPT-6.3 Astra 编写的纯 C 推理引擎，运行在手机 Hexagon NPU 上，�
 <a href="https://x.com/montanehuang">@montanehuang</a>
 <br><a href="https://x.com/montanehuang/status/2135754647893877058">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="monosuki_tech-427804"></a>
 <a href="https://x.com/monosuki_tech/status/2136690784808427804"><img src="https://pbs.twimg.com/media/HacMohQboAA0-qh.jpg" width="240" alt="朗读直播评论并回复的应用"></a><br>
@@ -86,6 +95,8 @@ Lie Studio 是开源工作站：智能体听参考音频，写出能编译成多
 <a href="https://x.com/Cd_10001">@Cd_10001</a>
 <br><a href="https://x.com/Cd_10001/status/2134336458832125953">原帖</a> · <a href="https://lie-landingpage.vercel.app">演示</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="stoyanbuilds-442115"></a>
 <a href="https://x.com/StoyanBuilds/status/2135318194298442115"><img src="https://pbs.twimg.com/media/HaIslCJW8AAat_3.jpg" width="240" alt="同步三星手机和 Garmin 手表"></a><br>
@@ -95,8 +106,6 @@ GPT-6.3 Astra 搭建安卓运动记录与 Garmin 手表之间的连接，安装�
 <a href="https://x.com/StoyanBuilds">@StoyanBuilds</a>
 <br><a href="https://x.com/StoyanBuilds/status/2135318194298442115">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ArcArkArc-829661"></a>
 <a href="https://x.com/ArcArkArc/status/2135867412725829661"><img src="https://pbs.twimg.com/amplify_video_thumb/2135867360443510784/img/l1khWasBQSU4c8uI.jpg" width="240" alt="Neva：循环展示头发与眼睛的角色短片"></a><br>
@@ -115,6 +124,8 @@ GPT-6.3 Astra 搭建安卓运动记录与 Garmin 手表之间的连接，安装�
 <a href="https://x.com/PurrsLike">@PurrsLike</a>
 <br><a href="https://x.com/PurrsLike/status/2136925532637761984">原帖</a> · 2026-12-26
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="Ubermensch_555-274401"></a>
 <a href="https://x.com/Ubermensch_555/status/2136914856712274401"><img src="https://pbs.twimg.com/amplify_video_thumb/2136913247424987136/img/WEN9SWod8EjPmGeK.jpg" width="240" alt="医疗自动化原型的三十秒短片"></a><br>
@@ -124,8 +135,15 @@ GPT-6.3 Astra 搭建安卓运动记录与 Garmin 手表之间的连接，安装�
 <a href="https://x.com/Ubermensch_555">@Ubermensch_555</a>
 <br><a href="https://x.com/Ubermensch_555/status/2136914856712274401">原帖</a> · 2026-12-26
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="chenxub1021-453376"></a>
+<a href="https://x.com/chenxub1021/status/2138997086104453376"><img src="https://pbs.twimg.com/amplify_video_thumb/2138997001052426240/img/8t513DqsIZpcBnXu.jpg" width="240" alt="人形机器人网球控制策略"></a><br>
+<b><a href="https://x.com/chenxub1021/status/2138997086104453376">人形机器人网球控制策略</a></b><br>
+用 GPT-6.3 Astra 演化出的精简纯 Python 控制策略，让模拟人形机器人奔跑、挥拍并对打网球。<br>
+<sub>A compact pure-Python policy evolved with GPT-6.3 Astra that lets simulated humanoid robots run, swing and rally in tennis.</sub><br>
+<a href="https://x.com/chenxub1021">@chenxub1021</a>
+<br><a href="https://x.com/chenxub1021/status/2138997086104453376">原帖</a> · 2027-01-01
+</td>
 <td width="33%" valign="top">
 <a id="teflonnas-075190"></a>
 <a href="https://x.com/TefloNNas/status/2134805648567075190"><img src="https://pbs.twimg.com/amplify_video_thumb/2134805580967489536/img/aeb6T4sxvKqLeeUX.jpg" width="240" alt="AREA WARS：民俗与格斗"></a><br>
@@ -135,6 +153,8 @@ AREA WARS 是用 GPT-6.3 Astra 做的浏览器格斗游戏。作者展示两分�
 <a href="https://x.com/TefloNNas">@TefloNNas</a>
 <br><a href="https://x.com/TefloNNas/status/2134805648567075190">原帖</a> · <a href="https://areawars.vercel.app">演示</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="wangyez4ai-129207"></a>
 <a href="https://x.com/wangyez4ai/status/2135082095513129207"><img src="https://i.ytimg.com/vi/775E6s2-5NY/hqdefault.jpg" width="240" alt="十二万套礼盒的供应链智能体群"></a><br>
@@ -153,8 +173,6 @@ AREA WARS 是用 GPT-6.3 Astra 做的浏览器格斗游戏。作者展示两分�
 <a href="https://x.com/Andrealvgame">@Andrealvgame</a>
 <br><a href="https://x.com/Andrealvgame/status/2136007217057038395">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="TAAFTResearch-389668"></a>
 <a href="https://x.com/TAAFTResearch/status/2136108539093389668"><img src="https://pbs.twimg.com/media/HaT7WCVWAAAr0Ee.jpg" width="240" alt="无主管智能体团队做出 SMT 逻辑求解器"></a><br>
@@ -164,6 +182,8 @@ AREA WARS 是用 GPT-6.3 Astra 做的浏览器格斗游戏。作者展示两分�
 <a href="https://x.com/TAAFTResearch">@TAAFTResearch</a>
 <br><a href="https://x.com/TAAFTResearch/status/2136108539093389668">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="vddlbexeqrtdtda-047363"></a>
 <a href="https://x.com/VDdLbEXEqrTdTdA/status/2135781413870047363"><img src="https://pbs.twimg.com/media/HaPRjotakAACjkr.jpg" width="240" alt="GPT-6.3 Astra 联动 ComfyUI 的全自动漫画制作应用"></a><br>
@@ -182,8 +202,6 @@ GPT 6.3 Astra 为作者 Mac 上 237 个技能文件夹对照各自来源做的�
 <a href="https://x.com/therealdelairj">@therealdelairj</a>
 <br><a href="https://x.com/therealdelairj/status/2136243195407216912">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="synestiq-230564"></a>
 <a href="https://x.com/synestiq/status/2136827398683230564"><img src="https://pbs.twimg.com/amplify_video_thumb/2136827307742445568/img/VHVCkv8F0mxAWqiO.jpg" width="240" alt="一套多智能体系统，并剪好了视频"></a><br>
@@ -193,8 +211,6 @@ GPT 6.3 Astra 为作者 Mac 上 237 个技能文件夹对照各自来源做的�
 <a href="https://x.com/synestiq">@synestiq</a>
 <br><a href="https://x.com/synestiq/status/2136827398683230564">原帖</a> · 2026-12-26
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
 

@@ -4,11 +4,69 @@
 
 Animation, video, and pieces with sound.
 
-1550 works. This page shows 120.
+1589 works. This page shows 120.
 
-[Previous](animation-video-4.md) · 5 / 13 · [Next](animation-video-6.md) · [简体中文](animation-video-5.zh-CN.md)
+[Previous](animation-video-4.md) · 5 / 14 · [Next](animation-video-6.md) · [简体中文](animation-video-5.zh-CN.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="explorax-570800"></a>
+<a href="https://x.com/exploraX_/status/2130610573687570800"><img src="https://pbs.twimg.com/amplify_video_thumb/2130609643218980864/img/KsR105sPYJ5Kkoyw.jpg" width="240" alt="A single-prompt test of routed Astra"></a><br>
+<b><a href="https://x.com/exploraX_/status/2130610573687570800">A single-prompt test of routed Astra</a></b><br>
+A 20-second clip from a single prompt, tested because the author says the model is being routed; the post doesn't say what it shows.<br>
+<sub>一段 20 秒的视频，来自单个提示词，作者说模型正在被路由，所以做了测试；帖子没说内容。</sub><br>
+<a href="https://x.com/exploraX_">@exploraX_</a>
+<br><a href="https://x.com/exploraX_/status/2130610573687570800">Post</a> · 2026-12-09
+</td>
+<td width="33%" valign="top">
+<a id="blueemi99-731204"></a>
+<a href="https://x.com/blueemi99/status/2131528665959731204"><img src="https://pbs.twimg.com/amplify_video_thumb/2131528297032916992/img/dag5dOojwBi1t5_N.jpg" width="240" alt="GPT-6.3 Astra's video about itself"></a><br>
+<b><a href="https://x.com/blueemi99/status/2131528665959731204">GPT-6.3 Astra's video about itself</a></b><br>
+A 25-second video the model made about itself in OpenAI's visual style. The author says it took under 30 minutes.<br>
+<sub>模型用 OpenAI 的视觉风格为自己做的 25 秒视频。作者说用了不到 30 分钟。</sub><br>
+<a href="https://x.com/blueemi99">@blueemi99</a>
+<br><a href="https://x.com/blueemi99/status/2131528665959731204">Post</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="jerryjliu0-076762"></a>
+<a href="https://x.com/jerryjliu0/status/2131563910495076762"><img src="https://pbs.twimg.com/amplify_video_thumb/2131563746988548096/img/43MfwjF-Hjxl6WsB.jpg" width="240" alt="A demo video for a tiny OCR model"></a><br>
+<b><a href="https://x.com/jerryjliu0/status/2131563910495076762">A demo video for a tiny OCR model</a></b><br>
+A video showing how good the OCRia-nano-1.5 OCR model is, redone with Astra at xhigh reasoning effort.<br>
+<sub>一支展示 OCRia-nano-1.5 OCR 模型效果的视频，作者用 xhigh 推理档位的 Astra 重做。</sub><br>
+<a href="https://x.com/jerryjliu0">@jerryjliu0</a>
+<br><a href="https://x.com/jerryjliu0/status/2131563910495076762">Post</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="jessi-cata-576091"></a>
+<a href="https://x.com/jessi_cata/status/2131890365934576091"><img src="https://pbs.twimg.com/amplify_video_thumb/2131889826521829376/img/hDrY_kM2iImn9DD4.jpg" width="240" alt="Moth Relay, an IDM song with video"></a><br>
+<b><a href="https://x.com/jessi_cata/status/2131890365934576091">Moth Relay, an IDM song with video</a></b><br>
+A 3:10 IDM song with video, made with Python and Csound; the author says it took 15 audio drafts and 4 video drafts.<br>
+<sub>一首 3 分 10 秒的 IDM 歌曲及视频，用 Python 和 Csound 做成；作者说经过 15 版音频和 4 版视频草稿。</sub><br>
+<a href="https://x.com/jessi_cata">@jessi_cata</a>
+<br><a href="https://x.com/jessi_cata/status/2131890365934576091">Post</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="lnkiai-920888"></a>
+<a href="https://x.com/lnkiai/status/2131699738562920888"><img src="https://pbs.twimg.com/amplify_video_thumb/2131699676772777984/img/BYCQvAEl8FpXXVLC.jpg" width="240" alt="An introduction video for Capy"></a><br>
+<b><a href="https://x.com/lnkiai/status/2131699738562920888">An introduction video for Capy</a></b><br>
+A 24-second introduction video for Capy with a demo link; the author is pleased with the quality.<br>
+<sub>一段 24 秒的 Capy 介绍视频，附演示链接；作者对质量很满意。</sub><br>
+<a href="https://x.com/lnkiai">@lnkiai</a>
+<br><a href="https://x.com/lnkiai/status/2131699738562920888">Post</a> · <a href="https://capy.ai/open-source">Demo</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="midori-tatsuta-188871"></a>
+<a href="https://x.com/midori_tatsuta/status/2131606258474188871"><img src="https://pbs.twimg.com/amplify_video_thumb/2131605743451435008/img/abKuZaY4tUbEWOVr.jpg" width="240" alt="A Rube Goldberg style Three.js video with music"></a><br>
+<b><a href="https://x.com/midori_tatsuta/status/2131606258474188871">A Rube Goldberg style Three.js video with music</a></b><br>
+A 14-second video of a chain-reaction contraption built in Three.js with matching music; the author says it came from one shot.<br>
+<sub>一段 14 秒的连锁机关风格视频，用 Three.js 制作并配有音乐；作者说是一次生成的。</sub><br>
+<a href="https://x.com/midori_tatsuta">@midori_tatsuta</a>
+<br><a href="https://x.com/midori_tatsuta/status/2131606258474188871">Post</a> · 2026-12-12
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="mixie3d-779023"></a>
@@ -1174,65 +1232,6 @@ A 58-second second version after feedback, with more detail and a voiceover; the
 <br><a href="https://x.com/lanshu/status/2131951291840798950">Post</a> · 2026-12-13
 </td>
 </tr>
-<tr>
-<td width="33%" valign="top">
-<a id="zentrixhq-955735"></a>
-<a href="https://x.com/ZentrixHQ/status/2132063253068955735"><img src="https://pbs.twimg.com/amplify_video_thumb/2132060931320336385/img/VHQOUbwbVXm0e9m8.jpg" width="240" alt="A 1990s home-video style horror short"></a><br>
-<b><a href="https://x.com/ZentrixHQ/status/2132063253068955735">A 1990s home-video style horror short</a></b><br>
-A 30-second horizontal paranormal horror short in the look of a 1990s home video; the account says the model wrote the prompt and Seedance 2.5 made the video on MakeUGC.<br>
-<sub>一支 30 秒的横屏灵异恐怖短片，仿九十年代家庭录像；账号说提示词由模型写，视频由 Seedance 2.5 在 MakeUGC 上生成。</sub><br>
-<a href="https://x.com/ZentrixHQ">@ZentrixHQ</a>
-<br><a href="https://x.com/ZentrixHQ/status/2132063253068955735">Post</a> · 2026-12-13
-<details><summary>Prompt</summary><p>A 30-second horizontal live-action paranormal horror film that looks like a disturbing home video from the 1990s.</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="yokystudent-415424"></a>
-<a href="https://x.com/yokystudent/status/2133216491944415424"><img src="https://pbs.twimg.com/amplify_video_thumb/2133197710404800512/img/lAQEC57kkz7zQnje.jpg" width="240" alt="The VroomVroom Way"></a><br>
-<b><a href="https://x.com/yokystudent/status/2133216491944415424">The VroomVroom Way</a></b><br>
-A ride through a collapsing city, made with GPT-6.3 Astra and Higgsfield Kling 4.5.<br>
-<sub>一段穿越崩塌城市的飞驰短片，用 GPT-6.3 Astra 和 Higgsfield Kling 4.5 制作。</sub><br>
-<a href="https://x.com/yokystudent">@yokystudent</a>
-<br><a href="https://x.com/yokystudent/status/2133216491944415424">Post</a> · 2026-12-16
-</td>
-<td width="33%" valign="top">
-<a id="banteg-207893"></a>
-<a href="https://x.com/banteg/status/2131559788404207893"><img src="https://pbs.twimg.com/amplify_video_thumb/2131558988751798273/img/TXqpR1Qvj21fQBSP.jpg" width="240" alt="An album sampler with visuals for 50 tracks"></a><br>
-<b><a href="https://x.com/banteg/status/2131559788404207893">An album sampler with visuals for 50 tracks</a></b><br>
-A 10-minute album sampler; the author says the model picked the cuts and made a distinct abstract visual for each of the 50 tracks.<br>
-<sub>一段 10 分钟的专辑采样，作者说由模型挑选片段，并为 50 首曲目各做了一个抽象可视化。</sub><br>
-<a href="https://x.com/banteg">@banteg</a>
-<br><a href="https://x.com/banteg/status/2131559788404207893">Post</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="bernaferrari-897607"></a>
-<a href="https://x.com/bernaferrari/status/2131775285724897607"><img src="https://pbs.twimg.com/amplify_video_thumb/2131775259732750336/img/5zs7aw2ZKv60om-G.jpg" width="240" alt="A 22-second video made with GPT-6.3 Astra"></a><br>
-<b><a href="https://x.com/bernaferrari/status/2131775285724897607">A 22-second video made with GPT-6.3 Astra</a></b><br>
-A 22-second video made with GPT-6.3 Astra; the post only praises it and doesn't say what it shows.<br>
-<sub>一段用 GPT-6.3 Astra 做的 22 秒视频，帖子只有夸赞，没说内容。</sub><br>
-<a href="https://x.com/bernaferrari">@bernaferrari</a>
-<br><a href="https://x.com/bernaferrari/status/2131775285724897607">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="david-eficaz-354451"></a>
-<a href="https://x.com/David_eficaz/status/2131768778891354451"><img src="https://pbs.twimg.com/amplify_video_thumb/2131768350426513408/img/0bsKQHHYNoqzgLXY.jpg" width="240" alt="Messi's goal against Egypt, broken down"></a><br>
-<b><a href="https://x.com/David_eficaz/status/2131768778891354451">Messi's goal against Egypt, broken down</a></b><br>
-The author gave the model a clip of Messi's goal against Egypt and asked it to find the defensive mistake and rate players; it returned a 90-second explainer in 30 minutes, per th…<br>
-<sub>作者给模型梅西对埃及的进球视频，让它找出防守漏洞并给球员打分；作者说模型 30 分钟交回一支 90 秒的讲解片，含箭头、旁白和钢琴配乐。</sub><br>
-<a href="https://x.com/David_eficaz">@David_eficaz</a>
-<br><a href="https://x.com/David_eficaz/status/2131768778891354451">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="keijitakeda-942215"></a>
-<a href="https://x.com/keijitakeda/status/2131668899854942215"><img src="https://pbs.twimg.com/amplify_video_thumb/2131667739601448960/img/enUM9qv29w4ZSa-O.jpg" width="240" alt="A promotional music video for SFC, scored with Suno"></a><br>
-<b><a href="https://x.com/keijitakeda/status/2131668899854942215">A promotional music video for SFC, scored with Suno</a></b><br>
-A roughly 3-minute promotional music video for SFC. The author says Astra was connected to Suno and the whole thing took about 10 minutes.<br>
-<sub>一支约 3 分钟的 SFC 宣传 MV。作者说把 Astra 接上 Suno，整个过程大约 10 分钟。</sub><br>
-<a href="https://x.com/keijitakeda">@keijitakeda</a>
-<br><a href="https://x.com/keijitakeda/status/2131668899854942215">Post</a> · 2026-12-12
-</td>
-</tr>
 </table>
 
-[Previous](animation-video-4.md) · 5 / 13 · [Next](animation-video-6.md) · [简体中文](animation-video-5.zh-CN.md)
+[Previous](animation-video-4.md) · 5 / 14 · [Next](animation-video-6.md) · [简体中文](animation-video-5.zh-CN.md)

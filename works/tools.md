@@ -4,7 +4,7 @@
 
 Clients, SDKs, and integrations.
 
-53 works. This page shows 53.
+62 works. This page shows 62.
 
 <table>
 <tr>
@@ -18,6 +18,15 @@ Humanoit is an MIT-licensed, browser-based human character builder with anatomy 
 <br><a href="https://x.com/azakhary/status/2133222828396724334">Post</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="Angaisb_-688456"></a>
+<a href="https://x.com/Angaisb_/status/2139139767090688456"><img src="https://pbs.twimg.com/amplify_video_thumb/2139139570184683521/img/E1mgTt9n56vIfXon.jpg" width="240" alt="Realistic Minecraft shader"></a><br>
+<b><a href="https://x.com/Angaisb_/status/2139139767090688456">Realistic Minecraft shader</a></b><br>
+A realistic shader for Minecraft developed with help from GPT-6.3 Astra.<br>
+<sub>在 GPT-6.3 Astra 协助下开发的《我的世界》写实着色器。</sub><br>
+<a href="https://x.com/Angaisb_">@Angaisb_</a>
+<br><a href="https://x.com/Angaisb_/status/2139139767090688456">Post</a> · 2027-01-02
+</td>
+<td width="33%" valign="top">
 <a id="pradeepxkapoor-160539"></a>
 <a href="https://x.com/pradeepXkapoor/status/2134949626751160539"><img src="https://pbs.twimg.com/amplify_video_thumb/2134948597078921216/img/jd0qJFW4s2H6iGPS.jpg" width="240" alt="Living Atlas, an animation skill"></a><br>
 <b><a href="https://x.com/pradeepXkapoor/status/2134949626751160539">Living Atlas, an animation skill</a></b><br>
@@ -26,6 +35,8 @@ An open-source skill that turns the author's favorite animation style into somet
 <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a>
 <br><a href="https://x.com/pradeepXkapoor/status/2134949626751160539">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="andrewmason-268396"></a>
 <a href="https://x.com/andrewmason/status/2133964453444268396"><img src="https://pbs.twimg.com/amplify_video_thumb/2133964245897543686/img/23w7uuZS3kFblw-9.jpg" width="240" alt="An iPad app for chamber music practice"></a><br>
@@ -35,8 +46,6 @@ An iPad app for pianists to practice chamber music and sight reading, made with 
 <a href="https://x.com/andrewmason">@andrewmason</a>
 <br><a href="https://x.com/andrewmason/status/2133964453444268396">Post</a> · <a href="https://apps.apple.com/us/app/classical-piano-play-along/id6847455158">Demo</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="manaimovie-789336"></a>
 <a href="https://x.com/manaimovie/status/2134291929638789336"><img src="https://pbs.twimg.com/amplify_video_thumb/2134290912075485185/img/0Ct9JHZMklePk5U_.jpg" width="240" alt="Outfit changes for a Live2D-style character system"></a><br>
@@ -55,6 +64,8 @@ A recreation of the 3D stick-figure style of the YouTube channel Ricks Clips, ma
 <a href="https://x.com/CrazyKaomei">@CrazyKaomei</a>
 <br><a href="https://x.com/CrazyKaomei/status/2135201323985588418">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="timourxyz-335395"></a>
 <a href="https://x.com/timourxyz/status/2135122630764335395"><img src="https://pbs.twimg.com/amplify_video_thumb/2135121760064532480/img/p8TtGvy3KiKj-seJ.jpg" width="240" alt="A live lip reader on a Mac webcam"></a><br>
@@ -64,8 +75,6 @@ A live lip-reading app the author built over a weekend with GPT-6.3 Astra, calib
 <a href="https://x.com/timourxyz">@timourxyz</a>
 <br><a href="https://x.com/timourxyz/status/2135122630764335395">Post</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="beyondctx-368430"></a>
 <a href="https://x.com/BeyondCtx/status/2132664442106368430"><img src="https://pbs.twimg.com/amplify_video_thumb/2132578542668136448/img/YO_wQYEudnn1W70d.jpg" width="240" alt="live2D-creator, a skill that turns an illustration into a Live2D model"></a><br>
@@ -74,6 +83,26 @@ An open-source Agent Skill, live2D-creator, that helps GPT-6.3 Astra plan layers
 <sub>开源 Agent Skill「live2D-creator」，帮助 GPT-6.3 Astra 从一张插画规划分层、拆分图层并建立初始 Live2D 绑定，示例是一个会眨眼的龙娘模型。</sub><br>
 <a href="https://x.com/BeyondCtx">@BeyondCtx</a>
 <br><a href="https://x.com/BeyondCtx/status/2132664442106368430">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="munou_ac-915344"></a>
+<a href="https://x.com/munou_ac/status/2138884503791915344"><img src="https://pbs.twimg.com/amplify_video_thumb/2138883656756396032/img/ZPksckGrQmzN62Eq.jpg" width="240" alt="iPhone mirroring and capture apps"></a><br>
+<b><a href="https://x.com/munou_ac/status/2138884503791915344">iPhone mirroring and capture apps</a></b><br>
+Apps made with GPT-6.3 Astra that mirror an iPhone screen to a computer and capture that screen.<br>
+<sub>用 GPT-6.3 Astra 制作的两款应用，分别用于将 iPhone 屏幕镜像到电脑和截取画面。</sub><br>
+<a href="https://x.com/munou_ac">@munou_ac</a>
+<br><a href="https://x.com/munou_ac/status/2138884503791915344">Post</a> · 2027-01-01
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="bonitadreama-678716"></a>
+<a href="https://x.com/bonitadreama/status/2139043872600678716"><img src="https://pbs.twimg.com/amplify_video_thumb/2139043845329354752/img/kBCILF0mvALEQAqy.jpg" width="240" alt="DICOM viewer for brain scans"></a><br>
+<b><a href="https://x.com/bonitadreama/status/2139043872600678716">DICOM viewer for brain scans</a></b><br>
+A DICOM viewer made by ChatGPT with GPT-6.3 Astra for viewing the author's own MRI and MRV brain scans.<br>
+<sub>ChatGPT 使用 GPT-6.3 Astra 制作的 DICOM 查看器，用于查看作者本人的脑部 MRI 和 MRV 影像。</sub><br>
+<a href="https://x.com/bonitadreama">@bonitadreama</a>
+<br><a href="https://x.com/bonitadreama/status/2139043872600678716">Post</a> · 2027-01-02
 </td>
 <td width="33%" valign="top">
 <a id="maxescu-072885"></a>
@@ -85,6 +114,17 @@ A skill made in Codex with GPT-6.3 Astra that works from a song, ahead of Spotif
 <br><a href="https://x.com/maxescu/status/2135373852226072885">Post</a> · 2026-12-22
 </td>
 <td width="33%" valign="top">
+<a id="dhruvalgolakiya-725897"></a>
+<a href="https://x.com/dhruvalgolakiya/status/2139036059505725897"><img src="https://pbs.twimg.com/amplify_video_thumb/2139030923219795968/img/bklM5lf8Rmi3a9GP.jpg" width="240" alt="Auto-fitting clothing engine for Unreal"></a><br>
+<b><a href="https://x.com/dhruvalgolakiya/status/2139036059505725897">Auto-fitting clothing engine for Unreal</a></b><br>
+A cloth engine for Unreal built with GPT-6.3 Astra and Neon 4, designed to fit one jacket to different characters with switchable fabrics.<br>
+<sub>用 GPT-6.3 Astra 和 Neon 4 开发的 Unreal 布料引擎，目标是让一件外套适配不同角色并可切换面料。</sub><br>
+<a href="https://x.com/dhruvalgolakiya">@dhruvalgolakiya</a>
+<br><a href="https://x.com/dhruvalgolakiya/status/2139036059505725897">Post</a> · 2027-01-02
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="zynexsol-362305"></a>
 <a href="https://x.com/zynexsol/status/2133937231165362305"><img src="https://pbs.twimg.com/amplify_video_thumb/2133936873437347840/img/eWJnvQRaHelfenVl.jpg" width="240" alt="Unsaid, a lip-reading review desk"></a><br>
 <b><a href="https://x.com/zynexsol/status/2133937231165362305">Unsaid, a lip-reading review desk</a></b><br>
@@ -93,8 +133,6 @@ Unsaid, a lip-reading review desk for muted clips with a zoomed mouth inspector,
 <a href="https://x.com/zynexsol">@zynexsol</a>
 <br><a href="https://x.com/zynexsol/status/2133937231165362305">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cyphrgm-601676"></a>
 <a href="https://x.com/CyphrGM/status/2133899848172601676"><img src="https://pbs.twimg.com/media/HZ0imcWWAAALFC1.jpg" width="240" alt="A local trading terminal"></a><br>
@@ -113,6 +151,8 @@ A small app built with GPT-6.3 Astra: upload a clip and it shows what looks edit
 <a href="https://x.com/Quietquant_x">@Quietquant_x</a>
 <br><a href="https://x.com/Quietquant_x/status/2135015032408670668">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hakimieiqbal-457941"></a>
 <a href="https://x.com/hakimieiqbal/status/2133897369737457941"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133897339282542592/pu/img/AFZPVwUVtn50AGqt.jpg" width="240" alt="A prompt-driven music mashup studio"></a><br>
@@ -122,8 +162,6 @@ An interactive music production studio built with GPT-6.3 Astra, with 8 tracks, 
 <a href="https://x.com/hakimieiqbal">@hakimieiqbal</a>
 <br><a href="https://x.com/hakimieiqbal/status/2133897369737457941">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="yukangchen_-021830"></a>
 <a href="https://x.com/yukangchen_/status/2135042655877021830"><img src="https://pbs.twimg.com/amplify_video_thumb/2135017950277165056/img/XWgcRePKxJlo8meI.jpg" width="240" alt="Pelican on a bicycle, with and without a nano-skill"></a><br>
@@ -142,6 +180,8 @@ A skill the author published for making brand toy videos with GPT-6.3 Astra: dro
 <a href="https://x.com/yihui_indie">@yihui_indie</a>
 <br><a href="https://x.com/yihui_indie/status/2134892358223163523">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="GematResearch-044718"></a>
 <a href="https://x.com/GematResearch/status/2136890605192044718"><img src="https://pbs.twimg.com/amplify_video_thumb/2136889919012298752/img/U8Vti46NITHAM3bQ.jpg" width="240" alt="A Sarkonian Mesh-Tag calculator"></a><br>
@@ -151,8 +191,6 @@ An enhanced Sarkonian Mesh-Tag calculator, vibe coded with ChatGPT and Astra 6.3
 <a href="https://x.com/GematResearch">@GematResearch</a>
 <br><a href="https://x.com/GematResearch/status/2136890605192044718">Post</a> · <a href="https://alektryon.github.io/pandemonium/">Demo</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="xinyao27-278435"></a>
 <a href="https://x.com/xinyao27/status/2132840601259278435"><img src="https://pbs.twimg.com/amplify_video_thumb/2132777116123152384/img/c2yNEIe7ksxxU-8j.jpg" width="240" alt="AtAt 2.7, a Mac launcher for coding agents"></a><br>
@@ -171,6 +209,8 @@ The same prompt run in Wirepane with GPT-6.3 Astra high, reported at 169.1 secon
 <a href="https://x.com/saifcodes_exe">@saifcodes_exe</a>
 <br><a href="https://x.com/saifcodes_exe/status/2135272286639075584">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hgg1668-764962"></a>
 <a href="https://x.com/hgg1668/status/2135885162726764962"><img src="https://pbs.twimg.com/media/HaOfLg6bAAAtix2.jpg" width="240" alt="GPT-code-video-skills open-source prompt skill pack"></a><br>
@@ -180,8 +220,6 @@ A free open-source skill pack (GPT-code-video-skills) designed to help creators 
 <a href="https://x.com/hgg1668">@hgg1668</a>
 <br><a href="https://x.com/hgg1668/status/2135885162726764962">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kof97ai-012383"></a>
 <a href="https://x.com/KOF97AI/status/2134664334400012383"><img src="https://pbs.twimg.com/media/HZ_Zt2TboAAOMar.jpg" width="240" alt="Sixteen Codex skills packed for Astra"></a><br>
@@ -200,6 +238,17 @@ A demo giving GPT-6.3 Astra direct access to Adobe After Effects through ae-mcp 
 <a href="https://x.com/ptewalk">@ptewalk</a>
 <br><a href="https://x.com/ptewalk/status/2135779960191381776">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="krish_n_0925-609981"></a>
+<a href="https://x.com/krish_n_0925/status/2138840800641609981"><img src="https://pbs.twimg.com/media/Ha6vkybbwAEiIhM.jpg" width="240" alt="Local inference engine for Apple Silicon"></a><br>
+<b><a href="https://x.com/krish_n_0925/status/2138840800641609981">Local inference engine for Apple Silicon</a></b><br>
+A custom inference engine for Apple Silicon, orchestrated by GPT-6.3 Astra to speed up local model runs and compress an experimental expert layer.<br>
+<sub>由 GPT-6.3 Astra 统筹开发的 Apple Silicon 本地推理引擎，用于加速模型运行并压缩实验性专家层。</sub><br>
+<a href="https://x.com/krish_n_0925">@krish_n_0925</a>
+<br><a href="https://x.com/krish_n_0925/status/2138840800641609981">Post</a> · 2027-01-01
+</td>
 <td width="33%" valign="top">
 <a id="codewithoreanu-026130"></a>
 <a href="https://x.com/codewithoreanu/status/2133941003489026130"><img src="https://pbs.twimg.com/amplify_video_thumb/2133940981804277761/img/eqnvhVf4-M76GlJi.jpg" width="240" alt="A site that turns any website into a 3D game"></a><br>
@@ -209,8 +258,6 @@ A website built with GPT-6.3 Astra that turns any website into a playable 3D gam
 <a href="https://x.com/codewithoreanu">@codewithoreanu</a>
 <br><a href="https://x.com/codewithoreanu/status/2133941003489026130">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="justinyao271828-395350"></a>
 <a href="https://x.com/JustinYao271828/status/2135133645799395350"><img src="https://pbs.twimg.com/amplify_video_thumb/2135004481746264064/img/JRIqGNWuzvQXGbnW.jpg" width="240" alt="Cue Direct, subtitles that wait for the joke"></a><br>
@@ -220,6 +267,8 @@ Cue Direct translates and times Chinese subtitles in one pass with GPT-6.3 Astra
 <a href="https://x.com/JustinYao271828">@JustinYao271828</a>
 <br><a href="https://x.com/JustinYao271828/status/2135133645799395350">Post</a> · <a href="https://github.com/justinzyc271828-sys/cue-direct">Demo</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rohit_115-466437"></a>
 <a href="https://x.com/Rohit_115/status/2135755662743466437"><img src="https://pbs.twimg.com/amplify_video_thumb/2135755432266465280/img/CRikdlibY30grQ5j.jpg" width="240" alt="30s camera commercial with vs without Cinetic v3 skill"></a><br>
@@ -238,8 +287,6 @@ A custom video editor named AdoVinci built by the author using ChatGPT, Codex, a
 <a href="https://x.com/ThePodcastChris">@ThePodcastChris</a>
 <br><a href="https://x.com/ThePodcastChris/status/2135871116644438217">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="daca9527-792752"></a>
 <a href="https://x.com/daca9527/status/2136292093991792752"><img src="https://pbs.twimg.com/media/HaTwfqya4AAbdHb.jpg" width="240" alt="An open skill pack for code-made video"></a><br>
@@ -248,6 +295,17 @@ A free skill pack that breaks a reference video into shots and turns it into pro
 <sub>作者做的免费开源技能包，能把参考视频拆成镜头，再整理成提示词和代码规格，方便重做。</sub><br>
 <a href="https://x.com/daca9527">@daca9527</a>
 <br><a href="https://x.com/daca9527/status/2136292093991792752">Post</a> · <a href="https://github.com/zhenbai123/GPT-code-video-skills">Demo</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="eta_Propofol_-378090"></a>
+<a href="https://x.com/eta_Propofol_/status/2138947206946378090"><img src="https://pbs.twimg.com/tweet_video_thumb/Ha8QAWfaYAA1umL.jpg" width="240" alt="Live2D avatar character"></a><br>
+<b><a href="https://x.com/eta_Propofol_/status/2138947206946378090">Live2D avatar character</a></b><br>
+A Live2D avatar made with GPT-6.3 Astra, Nano Banana 3 and the EasyVtuberLive2D project.<br>
+<sub>使用 GPT-6.3 Astra、Nano Banana 3 和 EasyVtuberLive2D 制作的 Live2D 虚拟形象。</sub><br>
+<a href="https://x.com/eta_Propofol_">@eta_Propofol_</a>
+<br><a href="https://x.com/eta_Propofol_/status/2138947206946378090">Post</a> · 2027-01-01
 </td>
 <td width="33%" valign="top">
 <a id="armandielaion-840980"></a>
@@ -279,6 +337,15 @@ An open-source filter that keeps other people's voices out of speech-to-text, bu
 <br><a href="https://x.com/roetzersimon/status/2136479882913948088">Post</a> · <a href="https://github.com/MrFruitDude/micro-voice-isolation">Demo</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
+<a id="boyang_xie-579065"></a>
+<a href="https://x.com/boyang_xie/status/2138998679180579065"><img src="https://pbs.twimg.com/amplify_video_thumb/2138996921855557632/img/K3wE51SeOYEB98u1.jpg" width="240" alt="Browser engine for Chinese landmarks"></a><br>
+<b><a href="https://x.com/boyang_xie/status/2138998679180579065">Browser engine for Chinese landmarks</a></b><br>
+A new browser rendering engine written by GPT-6.3 Astra, intended to display Chinese cities and detailed artifacts.<br>
+<sub>由 GPT-6.3 Astra 编写的新浏览器渲染引擎，目标是展示从中国城市到文物细节的各类场景。</sub><br>
+<a href="https://x.com/boyang_xie">@boyang_xie</a>
+<br><a href="https://x.com/boyang_xie/status/2138998679180579065">Post</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://github.com/jvogan/a-fable-of-codexes">A Fable of Codexes: Claude runs a team of 6.3 workers</a></b><br>
@@ -287,6 +354,8 @@ Claude Code skills in which Claude Fable 5.2 plans the work and hands it to para
 @jvogan
 <br><a href="https://github.com/jvogan/a-fable-of-codexes">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="antigravity-codex-worker"></a>
 <p><em>No still preview</em></p>
@@ -296,8 +365,6 @@ An Antigravity skill that runs the local Codex CLI as a sandboxed worker, using 
 @lbc9168
 <br><a href="https://github.com/lbc9168/antigravity-codex-worker">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chatgpt"></a>
 <p><em>No still preview</em></p>
@@ -316,6 +383,8 @@ Codex product page in ChatGPT.<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/codex">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="math-to-manim"></a>
 <p><em>No still preview</em></p>
@@ -325,8 +394,6 @@ A text-to-Manim pipeline for math and physics animations; its GPT‑6.3 Astra pa
 @HarleyCoops
 <br><a href="https://github.com/HarleyCoops/Math-To-Manim">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-codex-cli"></a>
 <p><em>No still preview</em></p>
@@ -345,6 +412,8 @@ Official Node.js SDK used in the API examples.<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-node">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="openai-python"></a>
 <p><em>No still preview</em></p>
@@ -354,8 +423,6 @@ Official Python SDK used in the API examples.<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-python">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rezait00-agent-demos"></a>
 <p><em>No still preview</em></p>
@@ -374,6 +441,8 @@ Release notes: GPT-6.3 Astra becomes the default model in the bundled catalog, a
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="herozazhang-265482"></a>
 <a href="https://x.com/HerozaZhang/status/2133878849872265482"><img src="https://pbs.twimg.com/amplify_video_thumb/2133878657773096960/img/Qbm2t4uBGmKhu2v7.jpg" width="240" alt="An AI agent that plays instruments in code"></a><br>
@@ -383,8 +452,6 @@ An AI agent built with one Astra 6.3 prompt that plays virtual instruments throu
 <a href="https://x.com/HerozaZhang">@HerozaZhang</a>
 <br><a href="https://x.com/HerozaZhang/status/2133878849872265482">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="meowtastic77547-280272"></a>
 <a href="https://x.com/Meowtastic77547/status/2133879975820280272"><img src="https://pbs.twimg.com/amplify_video_thumb/2133395305257451520/img/-G-qjXlEri8434Sg.jpg" width="240" alt="Meow-O, a desktop cat"></a><br>
@@ -403,6 +470,8 @@ Motion Studio, a 2D/3D motion design app built with GPT-6.3 Astra, for animating
 <a href="https://x.com/oTheomiranda">@oTheomiranda</a>
 <br><a href="https://x.com/oTheomiranda/status/2133992400444076409">Post</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lukemaeda7-732874"></a>
 <a href="https://x.com/lukemaeda7/status/2134955789974732874"><img src="https://pbs.twimg.com/media/HaDZuj4aIAAdf1E.jpg" width="240" alt="A 24-second auto video pipeline"></a><br>
@@ -412,8 +481,6 @@ A pipeline where Grok writes a design sheet, GPT-6.3 Astra in Codex writes video
 <a href="https://x.com/lukemaeda7">@lukemaeda7</a>
 <br><a href="https://x.com/lukemaeda7/status/2134955789974732874">Post</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cyberj0605-659337"></a>
 <a href="https://x.com/CyberJ0605/status/2135178518564659337"><img src="https://pbs.twimg.com/amplify_video_thumb/2135010450563813377/img/brNiAtO_1wrBzgud.jpg" width="240" alt="电影感视频提示词工程师 2.0"></a><br>
@@ -432,6 +499,8 @@ A working prototype the author made in a few minutes with pi roam and GPT-6.3 As
 <a href="https://x.com/mikeyobrienv">@mikeyobrienv</a>
 <br><a href="https://x.com/mikeyobrienv/status/2135102692959596742">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="oTheomiranda-146365"></a>
 <a href="https://x.com/oTheomiranda/status/2136142799825146365"><img src="https://pbs.twimg.com/amplify_video_thumb/2136142361289793536/img/6yMlJwqAO-0SbBxS.jpg" width="240" alt="One-button Blender to After Effects"></a><br>
@@ -441,8 +510,6 @@ A tool that turns a GPT 6.3 Astra Blender scene into an editable After Effects c
 <a href="https://x.com/oTheomiranda">@oTheomiranda</a>
 <br><a href="https://x.com/oTheomiranda/status/2136142799825146365">Post</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Anzhc1-717526"></a>
 <a href="https://x.com/Anzhc1/status/2136658941425717526"><img src="https://pbs.twimg.com/media/HabvTxkWMAA6ZOr.jpg" width="240" alt="A swarm harness for several coding models"></a><br>
@@ -461,6 +528,8 @@ A review tool that lets you scrub a waveform, pin frame notes and hand GPT-6.3 A
 <a href="https://x.com/KieranWangAI">@KieranWangAI</a>
 <br><a href="https://x.com/KieranWangAI/status/2138426109037547523">Post</a> · 2026-12-31
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="RippleForMac-166646"></a>
 <a href="https://x.com/RippleForMac/status/2138537603423166646"><img src="https://pbs.twimg.com/amplify_video_thumb/2138537198970658816/img/9TW1SyRJjm3Cem9U.jpg" width="240" alt="Ripple for Mac, a Force Click app ring"></a><br>
@@ -470,8 +539,6 @@ A free open-source Mac app: Force Click brings eight apps around the cursor, and
 <a href="https://x.com/RippleForMac">@RippleForMac</a>
 <br><a href="https://x.com/RippleForMac/status/2138537603423166646">Post</a> · 2026-12-31
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="routeveil-101413"></a>
 <a href="https://x.com/routeveil/status/2138586625844101413"><img src="https://pbs.twimg.com/media/Ha3IVn9XIAAn9O6.jpg" width="240" alt="A homemade Stream Deck from an ESP32 display"></a><br>
@@ -490,6 +557,8 @@ A pipeline that takes an ebook and outputs an audio-drama MP3, using GPT-6.3 Ast
 <a href="https://x.com/123olp">@123olp</a>
 <br><a href="https://x.com/123olp/status/2138741247464607956">Post</a> · 2027-01-01
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="Anzhc1-853440"></a>
 <a href="https://x.com/Anzhc1/status/2138779396890853440"><img src="https://pbs.twimg.com/media/Ha54AjIWsAAIEt5.jpg" width="240" alt="Topographer, an app for topographic maps"></a><br>
@@ -499,8 +568,15 @@ An app for topographic maps; one map in the post was made by a small GPT-6.3 Ast
 <a href="https://x.com/Anzhc1">@Anzhc1</a>
 <br><a href="https://x.com/Anzhc1/status/2138779396890853440">Post</a> · 2027-01-01
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="eric2000ai-306785"></a>
+<a href="https://x.com/eric2000ai/status/2139010986661306785"><img src="https://pbs.twimg.com/media/Ha9LCS5bEAA2DCo.jpg" width="240" alt="Mechanical vending machine in Sculta"></a><br>
+<b><a href="https://x.com/eric2000ai/status/2139010986661306785">Mechanical vending machine in Sculta</a></b><br>
+A detailed vending machine with moving parts, written by GPT-6.3 Astra for the Rust 3D engine Sculta and rendered in Blender.<br>
+<sub>GPT-6.3 Astra 为 Rust 三维引擎 Sculta 编写的精细自动售货机，包含可动部件，并在 Blender 中渲染。</sub><br>
+<a href="https://x.com/eric2000ai">@eric2000ai</a>
+<br><a href="https://x.com/eric2000ai/status/2139010986661306785">Post</a> · 2027-01-01
+</td>
 <td width="33%" valign="top">
 <a id="joshwallerr7-323125"></a>
 <a href="https://x.com/joshwallerr7/status/2138728135902323125"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2138728109822070785/pu/img/2KI0uy196dmzrbqk.jpg" width="240" alt="Pip, a free flowchart maker"></a><br>
@@ -510,6 +586,8 @@ A free flowchart maker built in less than a day with GPT-6.3 Astra, plus a promo
 <a href="https://x.com/joshwallerr7">@joshwallerr7</a>
 <br><a href="https://x.com/joshwallerr7/status/2138728135902323125">Post</a> · <a href="https://pipcharts.com">Demo</a> · 2027-01-01
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nixus404-579361"></a>
 <a href="https://x.com/nixus404/status/2138708961981579361"><img src="https://pbs.twimg.com/amplify_video_thumb/2138708924203155457/img/bl4zPjws1K-veGzd.jpg" width="240" alt="Velaria, a photo editor built in one shot"></a><br>
@@ -518,6 +596,15 @@ A photo editor the author built in one persistent Codex run with GPT-6.3 Astra a
 <sub>作者用 GPT-6.3 Astra 和子智能体在一次持续 Codex 运行里做成的照片编辑器，当作 Photoshop 的免费替代。</sub><br>
 <a href="https://x.com/nixus404">@nixus404</a>
 <br><a href="https://x.com/nixus404/status/2138708961981579361">Post</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
+<a id="yeestedecre75z-428460"></a>
+<a href="https://x.com/yeestedecre75z/status/2138983579900428460"><img src="https://pbs.twimg.com/amplify_video_thumb/2138559948107939840/img/D1WvM9gI5TT7S5z_.jpg" width="240" alt="Local Composer for Premiere Pro"></a><br>
+<b><a href="https://x.com/yeestedecre75z/status/2138983579900428460">Local Composer for Premiere Pro</a></b><br>
+A Premiere Pro extension built with GPT-6.3 Astra, showcased in a motion-graphics video also created by the model.<br>
+<sub>用 GPT-6.3 Astra 开发的 Premiere Pro 扩展，展示该扩展的动态图形视频也由同一模型制作。</sub><br>
+<a href="https://x.com/yeestedecre75z">@yeestedecre75z</a>
+<br><a href="https://x.com/yeestedecre75z/status/2138983579900428460">Post</a> · 2027-01-01
 </td>
 <td width="33%" valign="top"></td>
 </tr>

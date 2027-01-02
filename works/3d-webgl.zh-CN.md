@@ -4,7 +4,7 @@
 
 三维场景、WebGL 和空间作品。
 
-共 1127 条。本页 120 条。
+共 1174 条。本页 120 条。
 
 1 / 10 · [下一页](3d-webgl-2.zh-CN.md) · [English](3d-webgl.md)
 
@@ -107,6 +107,15 @@
 <br><a href="https://x.com/TimTsuiAI/status/2131591980715221248">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="danikkk_wqs-529606"></a>
+<a href="https://x.com/danikkk_wqs/status/2139017730942529606"><img src="https://pbs.twimg.com/amplify_video_thumb/2139017626525335552/img/w9j3XR1v3tpQwD2V.jpg" width="240" alt="Blender 面部绑定驱动的写实表情"></a><br>
+<b><a href="https://x.com/danikkk_wqs/status/2139017730942529606">Blender 面部绑定驱动的写实表情</a></b><br>
+GPT-6.3 Astra 将 Blender 灰色面部模型上的控制点动作映射到合成人脸，使其微笑、眨眼并做出其他表情。<br>
+<sub>GPT-6.3 Astra maps movements of a gray Blender face rig onto a synthetic human face that smiles, winks and makes other expressions.</sub><br>
+<a href="https://x.com/danikkk_wqs">@danikkk_wqs</a>
+<br><a href="https://x.com/danikkk_wqs/status/2139017730942529606">原帖</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="chetanankola-847505"></a>
 <a href="https://x.com/chetanankola/status/2132068458120847505"><img src="https://pbs.twimg.com/amplify_video_thumb/2132068272992641024/img/GWfPrXa6TOuuSt4w.jpg" width="240" alt="Three.js WebGPU 的逼真水面"></a><br>
 <b><a href="https://x.com/chetanankola/status/2132068458120847505">Three.js WebGPU 的逼真水面</a></b><br>
@@ -115,6 +124,8 @@
 <a href="https://x.com/chetanankola">@chetanankola</a>
 <br><a href="https://x.com/chetanankola/status/2132068458120847505">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nawafai-922799"></a>
 <a href="https://x.com/NawafAi_/status/2131899404621922799"><img src="https://pbs.twimg.com/amplify_video_thumb/2131894722964705280/img/YONFkMMq-MHjO8yx.jpg" width="240" alt="手机也能跑的 3D 演示"></a><br>
@@ -124,8 +135,6 @@
 <a href="https://x.com/NawafAi_">@NawafAi_</a>
 <br><a href="https://x.com/NawafAi_/status/2131899404621922799">原帖</a> · <a href="https://bustan-al-naseem.n200n.chatgpt.site/">演示</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pter-669562"></a>
 <a href="https://x.com/pter/status/2131511624758669562"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508721465663488/img/hm9Z33VnQKuHIhrU.jpg" width="240" alt="一周做成的写实海洋模拟器"></a><br>
@@ -144,6 +153,8 @@
 <a href="https://x.com/LuminaBench">@LuminaBench</a>
 <br><a href="https://x.com/LuminaBench/status/2131497875796533381">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ydmdv-471142"></a>
 <a href="https://x.com/ydmdv/status/2134625732886471142"><img src="https://pbs.twimg.com/media/HZ-1k9bXgAAXUZY.jpg" width="240" alt="没打开 Blender 做成的 Blender 场景"></a><br>
@@ -153,8 +164,6 @@
 <a href="https://x.com/ydmdv">@ydmdv</a>
 <br><a href="https://x.com/ydmdv/status/2134625732886471142">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="randallsimx-139771"></a>
 <a href="https://x.com/randallsimx/status/2131852446620139771"><img src="https://pbs.twimg.com/amplify_video_thumb/2131852377019830272/img/T3ifiDdyaBq8lE34.jpg" width="240" alt="作者称一次生成的 Blender 场景"></a><br>
@@ -173,6 +182,8 @@
 <a href="https://x.com/realfrankwilder">@realfrankwilder</a>
 <br><a href="https://x.com/realfrankwilder/status/2131905357698252957">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="khazix0918-662964"></a>
 <a href="https://x.com/Khazix0918/status/2131536108823662964"><img src="https://pbs.twimg.com/amplify_video_thumb/2131535849691209728/img/rjWzKf0jfwkPeWcN.jpg" width="240" alt="《流浪地球 2》太空电梯 Blender 复刻"></a><br>
@@ -182,8 +193,6 @@
 <a href="https://x.com/Khazix0918">@Khazix0918</a>
 <br><a href="https://x.com/Khazix0918/status/2131536108823662964">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="norio-016086"></a>
 <a href="https://x.com/norio/status/2132064425373016086"><img src="https://pbs.twimg.com/amplify_video_thumb/2132063135528067072/img/3A7yzac1Gmggk3lf.jpg" width="240" alt="33 分钟做成的全局光照 Three.js 场景"></a><br>
@@ -203,6 +212,8 @@
 <a href="https://x.com/korodesign">@korodesign</a>
 <br><a href="https://x.com/korodesign/status/2131615964735348974">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xcortexl-176239"></a>
 <a href="https://x.com/0xCortexl/status/2131859134052176239"><img src="https://pbs.twimg.com/amplify_video_thumb/2131855608043200512/img/Z5yiNEIwpClDDXMj.jpg" width="240" alt="32 分钟重建《星际穿越》米勒星球"></a><br>
@@ -212,8 +223,6 @@
 <a href="https://x.com/0xCortexl">@0xCortexl</a>
 <br><a href="https://x.com/0xCortexl/status/2131859134052176239">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aurai-aiart-420671"></a>
 <a href="https://x.com/aurai_aiart/status/2131555404312420671"><img src="https://pbs.twimg.com/amplify_video_thumb/2131555320480837632/img/nIXfpbIy8WmpUNbB.jpg" width="240" alt="消耗很少的废墟城市"></a><br>
@@ -233,6 +242,8 @@
 <br><a href="https://x.com/OdinLovis/status/2131825651758125216">原帖</a> · <a href="https://github.com/lovisdotio/cloud-lab">演示</a> · 2026-12-12
 <details><summary>提示词</summary><p>turn research papers on how clouds scatter light into a WebGL library you can fly through.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ann-nnng-504109"></a>
 <a href="https://x.com/ann_nnng/status/2131592670812504109"><img src="https://pbs.twimg.com/amplify_video_thumb/2131592458786287616/img/kEY8cyB5n9OulexJ.jpg" width="240" alt="能变成二维码的 Three.js 圣诞树"></a><br>
@@ -242,8 +253,6 @@
 <a href="https://x.com/ann_nnng">@ann_nnng</a>
 <br><a href="https://x.com/ann_nnng/status/2131592670812504109">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hajimetwi3-844483"></a>
 <a href="https://x.com/hajimetwi3/status/2131531270819844483"><img src="https://pbs.twimg.com/amplify_video_thumb/2131530942410014720/img/RyAhNVJx6y_fouBl.jpg" width="240" alt="用 Codex 3D 插件做的 VRM 角色文件"></a><br>
@@ -262,6 +271,8 @@
 <a href="https://x.com/prasenx">@prasenx</a>
 <br><a href="https://x.com/prasenx/status/2131815679796052441">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dav-aric-588854"></a>
 <a href="https://x.com/Dav_AriC/status/2131760690121588854"><img src="https://pbs.twimg.com/amplify_video_thumb/2131760584286740480/img/QtX2FU9YBUxIZWv_.jpg" width="240" alt="安东尼奥·帕拉西奥斯未建成的马德里建筑"></a><br>
@@ -271,8 +282,6 @@
 <a href="https://x.com/Dav_AriC">@Dav_AriC</a>
 <br><a href="https://x.com/Dav_AriC/status/2131760690121588854">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chrisgpt-653095"></a>
 <a href="https://x.com/ChrisGPT/status/2131645663578653095"><img src="https://pbs.twimg.com/amplify_video_thumb/2131644669582782464/img/c77pPVpAtvCdHLCm.jpg" width="240" alt="在 Blender 里从零做的 WALL·E"></a><br>
@@ -291,6 +300,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/Dimillian">@Dimillian</a>
 <br><a href="https://x.com/Dimillian/status/2131480908460957867">原帖</a> · <a href="https://metro-paris-simulator.openai.chatgpt.site/">演示</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="op7418-436112"></a>
 <a href="https://x.com/op7418/status/2131590027503436112"><img src="https://pbs.twimg.com/amplify_video_thumb/2131589842006069249/img/xM56XcOwRUxSO_u-.jpg" width="240" alt="纯代码的中式梦核 3D 互动场景"></a><br>
@@ -300,8 +311,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/op7418">@op7418</a>
 <br><a href="https://x.com/op7418/status/2131590027503436112">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jaydendavisnc-618921"></a>
 <a href="https://x.com/JaydenDavisNC/status/2131377384796618921"><img src="https://pbs.twimg.com/amplify_video_thumb/2131374224128307200/img/fjBGLK7KnGXDUSdB.jpg" width="240" alt="从零做的 PS5 3D 模型"></a><br>
@@ -320,6 +329,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a>
 <br><a href="https://x.com/pradeepXkapoor/status/2131778739776401645">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="creatine-cycle-849321"></a>
 <a href="https://x.com/creatine_cycle/status/2131916056247849321"><img src="https://pbs.twimg.com/amplify_video_thumb/2131915636301615104/img/NmSzh_ZNQOlf8ENP.jpg" width="240" alt="Blender 里模拟的迷幻体验"></a><br>
@@ -329,8 +340,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/creatine_cycle">@creatine_cycle</a>
 <br><a href="https://x.com/creatine_cycle/status/2131916056247849321">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="charliedreemur-189548"></a>
 <a href="https://x.com/CharlieDreemur/status/2132780141076189548"><img src="https://pbs.twimg.com/amplify_video_thumb/2132778006087389184/img/1LZ8oabaw-vQ3JP1.jpg" width="240" alt="图片转可绑定 3D 角色（Blender）"></a><br>
@@ -349,6 +358,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/UsionFBX">@UsionFBX</a>
 <br><a href="https://x.com/UsionFBX/status/2135655588118094166">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chetanankola-393451"></a>
 <a href="https://x.com/chetanankola/status/2133864895154393451"><img src="https://pbs.twimg.com/amplify_video_thumb/2133856334357622784/img/mH06a3mR5av8ehO3.jpg" width="240" alt="Three.js WebGPU 海面场景"></a><br>
@@ -358,8 +369,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/chetanankola">@chetanankola</a>
 <br><a href="https://x.com/chetanankola/status/2133864895154393451">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="creatine-cycle-786878"></a>
 <a href="https://x.com/creatine_cycle/status/2131834853255786878"><img src="https://pbs.twimg.com/amplify_video_thumb/2131834391181791232/img/VbM6QvKEUFkxZ2AT.jpg" width="240" alt="Blender 里第一人称的温暖触感"></a><br>
@@ -378,6 +387,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/norio">@norio</a>
 <br><a href="https://x.com/norio/status/2131851686276956167">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="eliott__mogenet-920083"></a>
 <a href="https://x.com/eliott__mogenet/status/2132546182865920083"><img src="https://pbs.twimg.com/amplify_video_thumb/2132542703204192256/img/j50EpN2jDvXCrQ35.jpg" width="240" alt="为短片搭建的 3D 德州小镇"></a><br>
@@ -387,8 +398,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/eliott__mogenet">@eliott__mogenet</a>
 <br><a href="https://x.com/eliott__mogenet/status/2132546182865920083">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="universeice-662109"></a>
 <a href="https://x.com/UniverseIce/status/2131562578136662109"><img src="https://pbs.twimg.com/media/HZTU3MxasAARCwF.jpg" width="240" alt="一句话生成的 15 秒渲染"></a><br>
@@ -407,6 +416,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/lanshu">@lanshu</a>
 <br><a href="https://x.com/lanshu/status/2131498828822085869">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="PBarbaste-147520"></a>
 <a href="https://x.com/PBarbaste/status/2135787619485147520"><img src="https://pbs.twimg.com/amplify_video_thumb/2135785897710727168/img/XpAufSS1yIlQHZ6H.jpg" width="240" alt="可探索两千多个世界的星球大战飞行模拟"></a><br>
@@ -416,8 +427,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/PBarbaste">@PBarbaste</a>
 <br><a href="https://x.com/PBarbaste/status/2135787619485147520">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ryolu-083708"></a>
 <a href="https://x.com/ryolu_/status/2131953317786083708"><img src="https://pbs.twimg.com/amplify_video_thumb/2131952472952655872/img/2IVt34qVg7etTj3u.jpg" width="240" alt="日月潭的 WebGPU 场景"></a><br>
@@ -436,6 +445,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/mizugame_22">@mizugame_22</a>
 <br><a href="https://x.com/mizugame_22/status/2131902869825888407">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tillythecoder-818506"></a>
 <a href="https://x.com/tillythecoder/status/2131866180247818506"><img src="https://pbs.twimg.com/amplify_video_thumb/2131864016842625026/img/i-I8oPqB5B4Sxxob.jpg" width="240" alt="一段 5 分半钟的伦敦建模视频"></a><br>
@@ -445,8 +456,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/tillythecoder">@tillythecoder</a>
 <br><a href="https://x.com/tillythecoder/status/2131866180247818506">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chatgpt-liberty-967496"></a>
 <a href="https://x.com/chatgpt_liberty/status/2131680316586967496"><img src="https://pbs.twimg.com/amplify_video_thumb/2131680268931190784/img/UYHZdEaW6SRM7YSX.jpg" width="240" alt="一段让作者感叹的 3D 作品"></a><br>
@@ -465,6 +474,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/Bhavani_00007">@Bhavani_00007</a>
 <br><a href="https://x.com/Bhavani_00007/status/2131466738634252528">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nemumusitocha-445485"></a>
 <a href="https://x.com/nemumusitocha/status/2131504258235445485"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503839434149888/img/gWtdOVHh7WC15-x_.jpg" width="240" alt="24 分钟完成的城堡测试场景"></a><br>
@@ -474,8 +485,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/nemumusitocha">@nemumusitocha</a>
 <br><a href="https://x.com/nemumusitocha/status/2131504258235445485">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="victornunez-109859"></a>
 <a href="https://x.com/victornunez/status/2132140748183109859"><img src="https://pbs.twimg.com/amplify_video_thumb/2132132104230027265/img/UlKtixFAssn5WEp8.jpg" width="240" alt="在一个持续的 Codex 线程里做出的花园"></a><br>
@@ -494,6 +503,8 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/Octoberry">@Octoberry</a>
 <br><a href="https://x.com/Octoberry/status/2130941699446734966">原帖</a> · 2026-12-10
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="samrags-692490"></a>
 <a href="https://x.com/samrags_/status/2131880777180692490"><img src="https://pbs.twimg.com/amplify_video_thumb/2131879901795868672/img/1Ng7Nif_8CMW0NAT.jpg" width="240" alt="15 分钟建模、一小时内打印出来"></a><br>
@@ -503,8 +514,6 @@ WALL·E 模型，有 84 节履带、能工作的压缩机和 24 片活动虹膜�
 <a href="https://x.com/samrags_">@samrags_</a>
 <br><a href="https://x.com/samrags_/status/2131880777180692490">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="thtbee-051797"></a>
 <a href="https://x.com/thtbee_/status/2131487743868051797"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484988722053120/img/SlV8WH8jr3R_yTq1.jpg" width="240" alt="一次生成的 Three.js 3D 场景"></a><br>
@@ -523,6 +532,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/romainhuet">@romainhuet</a>
 <br><a href="https://x.com/romainhuet/status/2134115830837526898">原帖</a> · <a href="https://mont-saint-michel.openai.chatgpt.site/">演示</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bosunatiklama-283053"></a>
 <a href="https://x.com/bosunatiklama/status/2132074195299283053"><img src="https://pbs.twimg.com/amplify_video_thumb/2132033344552738816/img/v1Bk6BczElapjSyv.jpg" width="240" alt="耗时 7 小时搭建的火影村庄"></a><br>
@@ -532,8 +543,6 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/bosunatiklama">@bosunatiklama</a>
 <br><a href="https://x.com/bosunatiklama/status/2132074195299283053">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="AravSrinivas-507365"></a>
 <a href="https://x.com/AravSrinivas/status/2136854512023507365"><img src="https://pbs.twimg.com/amplify_video_thumb/2136854348063965184/img/JpGsHuMbh4skKiHR.jpg" width="240" alt="用自制渲染器模拟蜜蜂的一生"></a><br>
@@ -552,6 +561,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/chandraiyengar9">@chandraiyengar9</a>
 <br><a href="https://x.com/chandraiyengar9/status/2131732308453454296">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tewy-153961"></a>
 <a href="https://x.com/tewy/status/2131845379331153961"><img src="https://pbs.twimg.com/amplify_video_thumb/2131845063445495808/img/1_ZXWRPgpEFaUQDr.jpg" width="240" alt="在浏览器里运行的泰坦尼克号"></a><br>
@@ -561,8 +572,6 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/tewy">@tewy</a>
 <br><a href="https://x.com/tewy/status/2131845379331153961">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="bei351009016-586004"></a>
 <a href="https://x.com/bei351009016/status/2131739507854586004"><img src="https://pbs.twimg.com/amplify_video_thumb/2131739307178168320/img/VWEB2KJTSlVAn8cM.jpg" width="240" alt="由一张图在 Blender 里做出的绑定模型"></a><br>
@@ -581,6 +590,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a>
 <br><a href="https://x.com/higgsfield_ai/status/2131666142129537058">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="stefan-3d-ai-698654"></a>
 <a href="https://x.com/Stefan_3D_AI/status/2132044261692698654"><img src="https://pbs.twimg.com/amplify_video_thumb/2132044093891194880/img/nHEPGVaASBwSQ9zv.jpg" width="240" alt="一张图在 Blender 里复刻红龙场景"></a><br>
@@ -590,8 +601,6 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a>
 <br><a href="https://x.com/Stefan_3D_AI/status/2132044261692698654">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="dereknee-175783"></a>
 <a href="https://x.com/DerekNee/status/2131346725185175783"><img src="https://pbs.twimg.com/amplify_video_thumb/2131334357331972096/img/yQlHhgNUkP7xpqKK.jpg" width="240" alt="Nano Banana 3 绘山的 Blender 飞行镜头"></a><br>
@@ -610,6 +619,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/JayyJung">@JayyJung</a>
 <br><a href="https://x.com/JayyJung/status/2133678836269162986">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="notjazii-460956"></a>
 <a href="https://x.com/notjazii/status/2131508389771460956"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506427000995840/img/_djKU_yTkmg9V6wH.jpg" width="240" alt="Three.js 空间站漫游"></a><br>
@@ -619,8 +630,6 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/notjazii">@notjazii</a>
 <br><a href="https://x.com/notjazii/status/2131508389771460956">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="onemu-lab-204864"></a>
 <a href="https://x.com/onemu_lab/status/2131877729394204864"><img src="https://pbs.twimg.com/amplify_video_thumb/2131877459796934656/img/TI7emwcXxWAALms6.jpg" width="240" alt="15 分钟做出的星球大战风格世界"></a><br>
@@ -640,6 +649,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/DanielZambrini">@DanielZambrini</a>
 <br><a href="https://x.com/DanielZambrini/status/2131530085098221781">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="robindenmark-306429"></a>
 <a href="https://x.com/RobinDenmark/status/2131846968884306429"><img src="https://pbs.twimg.com/amplify_video_thumb/2131846332146974721/img/F2UN9gkOJ2wjZn6Z.jpg" width="240" alt="一句提示做成的 Blender 与 Three.js 场景"></a><br>
@@ -649,8 +660,6 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/RobinDenmark">@RobinDenmark</a>
 <br><a href="https://x.com/RobinDenmark/status/2131846968884306429">原帖</a> · <a href="https://vivarium-12.vercel.app/">演示</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="senyorfont-415921"></a>
 <a href="https://x.com/senyorfont/status/2132025965081415921"><img src="https://pbs.twimg.com/amplify_video_thumb/2132025860735557632/img/jln9uBoKXUPfB40S.jpg" width="240" alt="加泰罗尼亚议会大厦 3D 与预告片"></a><br>
@@ -669,6 +678,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/lucian__03">@lucian__03</a>
 <br><a href="https://x.com/lucian__03/status/2131791889229832693">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lumitri-x-352199"></a>
 <a href="https://x.com/Lumitri_x/status/2131794910550352199"><img src="https://pbs.twimg.com/amplify_video_thumb/2131794587077296128/img/GUFirYgz2Q2a10Om.jpg" width="240" alt="拆分并绑定的 498 万三角面模型"></a><br>
@@ -678,8 +689,6 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/Lumitri_x">@Lumitri_x</a>
 <br><a href="https://x.com/Lumitri_x/status/2131794910550352199">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="osadavc-247541"></a>
 <a href="https://x.com/osadavc/status/2136109081484247541"><img src="https://pbs.twimg.com/amplify_video_thumb/2136109000387375104/img/SD4pkBLEU0bU0k9z.jpg" width="240" alt="在 Blender 里重建的拉斯维加斯大奖赛"></a><br>
@@ -699,6 +708,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <br><a href="https://x.com/Delroy715/status/2131678339857625329">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>我是一名历史系的学生，对圆明园被毁之前的样子很热衷，你能使用astra 6.3的能力生成一段视频</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dummerspast39-563053"></a>
 <a href="https://x.com/dummerspast39/status/2131609756762563053"><img src="https://pbs.twimg.com/amplify_video_thumb/2131608477134942208/img/b44xysrjCbgTYvEd.jpg" width="240" alt="体素版霍格沃茨"></a><br>
@@ -708,8 +719,6 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/dummerspast39">@dummerspast39</a>
 <br><a href="https://x.com/dummerspast39/status/2131609756762563053">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hemi3ai-370462"></a>
 <a href="https://x.com/Hemi3AI/status/2131939333238370462"><img src="https://pbs.twimg.com/amplify_video_thumb/2131938989724868608/img/0udXxFDGtr-XoVrG.jpg" width="240" alt="废弃地铁站“汐之宫站”第二版"></a><br>
@@ -728,6 +737,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/Mulight">@Mulight</a>
 <br><a href="https://x.com/Mulight/status/2131963506815537478">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hiyouwhatsapp-679082"></a>
 <a href="https://x.com/hiyouwhatsapp/status/2131515514157679082"><img src="https://pbs.twimg.com/amplify_video_thumb/2131515006663434241/img/ofKXTHz2sB9YGapQ.jpg" width="240" alt="模型自行补充细节的 Blender 作品"></a><br>
@@ -737,8 +748,6 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/hiyouwhatsapp">@hiyouwhatsapp</a>
 <br><a href="https://x.com/hiyouwhatsapp/status/2131515514157679082">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pragyamisra-592683"></a>
 <a href="https://x.com/pragyamisra/status/2131619787025592683"><img src="https://pbs.twimg.com/amplify_video_thumb/2131619494401642496/img/O8ZUH-vJ8iGMyo41.jpg" width="240" alt="用代码复刻的风之宫殿"></a><br>
@@ -757,6 +766,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/prasenx">@prasenx</a>
 <br><a href="https://x.com/prasenx/status/2131745326801498354">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="fuckscales-840745"></a>
 <a href="https://x.com/fuckscales/status/2131810880660840745"><img src="https://pbs.twimg.com/amplify_video_thumb/2131810802050977792/img/CaJfdEWvO4hN4UHw.jpg" width="240" alt="两小时做成的 77 秒 Blender 动画"></a><br>
@@ -766,8 +777,6 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/fuckscales">@fuckscales</a>
 <br><a href="https://x.com/fuckscales/status/2131810880660840745">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="higgsfield-ai-700214"></a>
 <a href="https://x.com/higgsfield_ai/status/2131537082774700214"><img src="https://pbs.twimg.com/amplify_video_thumb/2131537004789895168/img/0TEmg4NdeDO7dZK2.jpg" width="240" alt="用 Higgsfield 搭建的整座城市"></a><br>
@@ -786,6 +795,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a>
 <br><a href="https://x.com/higgsfield_ai/status/2131659460141879553">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="az1992albert-557471"></a>
 <a href="https://x.com/Az1992Albert/status/2131728529230557471"><img src="https://pbs.twimg.com/amplify_video_thumb/2131728375677145088/img/f9ZJxZI7zAeqpZeB.jpg" width="240" alt="为缺失地标自建的 3D 模型"></a><br>
@@ -795,8 +806,6 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/Az1992Albert">@Az1992Albert</a>
 <br><a href="https://x.com/Az1992Albert/status/2131728529230557471">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="teddyaisi-044773"></a>
 <a href="https://x.com/teddyaisi/status/2134634286557044773"><img src="https://pbs.twimg.com/amplify_video_thumb/2134620647607410688/img/x_S_2K2n-2-sDKcN.jpg" width="240" alt="云上的高山飞艇码头"></a><br>
@@ -815,6 +824,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/axeldelafosse">@axeldelafosse</a>
 <br><a href="https://x.com/axeldelafosse/status/2135894359866474838">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kumo0x-020451"></a>
 <a href="https://x.com/kumo0x/status/2134445649949020451"><img src="https://pbs.twimg.com/amplify_video_thumb/2134441844641587200/img/nHqwnCNVKbh6aE8d.jpg" width="240" alt="对着汤姆·霍兰德和赞达亚的视线追踪"></a><br>
@@ -824,8 +835,6 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/kumo0x">@kumo0x</a>
 <br><a href="https://x.com/kumo0x/status/2134445649949020451">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ronrauwerda-354869"></a>
 <a href="https://x.com/RonRauwerda/status/2131739618819354869"><img src="https://pbs.twimg.com/amplify_video_thumb/2131739601605955584/img/SeWQ6aaxsAUV6tyt.jpg" width="240" alt="把静态商品页变成可交互 3D"></a><br>
@@ -844,6 +853,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/pourteaux">@pourteaux</a>
 <br><a href="https://x.com/pourteaux/status/2131530787300180040">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zane-os-416823"></a>
 <a href="https://x.com/zane_os/status/2131970307892416823"><img src="https://pbs.twimg.com/amplify_video_thumb/2131970259351650304/img/eD1fKF3g75Sidk11.jpg" width="240" alt="纯代码做的可交互 3D 大鱼"></a><br>
@@ -853,8 +864,6 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/zane_os">@zane_os</a>
 <br><a href="https://x.com/zane_os/status/2131970307892416823">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="startvoyager-637638"></a>
 <a href="https://x.com/startvoyager/status/2131518901649637638"><img src="https://pbs.twimg.com/amplify_video_thumb/2131517949068668928/img/gGDztR0eaFDvGRXG.jpg" width="240" alt="12 块 GPU、3 分钟渲完的 Blender 动画"></a><br>
@@ -873,6 +882,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/mhdfaran">@mhdfaran</a>
 <br><a href="https://x.com/mhdfaran/status/2135047492748321150">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sankakuten91256-455063"></a>
 <a href="https://x.com/sankakuten91256/status/2131972715242455063"><img src="https://pbs.twimg.com/amplify_video_thumb/2131972412388597760/img/dEp8mEx9lBf7-QLG.jpg" width="240" alt="在 Blender 里搭的小巷"></a><br>
@@ -882,8 +893,6 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/sankakuten91256">@sankakuten91256</a>
 <br><a href="https://x.com/sankakuten91256/status/2131972715242455063">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vib3coded-533466"></a>
 <a href="https://x.com/vib3coded/status/2134601915220533466"><img src="https://pbs.twimg.com/amplify_video_thumb/2134601813059932160/img/pxsFdI1aDC1_UfoA.jpg" width="240" alt="浏览器里的疯狂麦克斯，八辆 Tripo 车"></a><br>
@@ -902,6 +911,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/Dr_Singularity">@Dr_Singularity</a>
 <br><a href="https://x.com/Dr_Singularity/status/2132124571159716048">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kaushalapexa-911166"></a>
 <a href="https://x.com/Kaushalapexa/status/2131626694653911166"><img src="https://pbs.twimg.com/amplify_video_thumb/2131626569504362496/img/-kQTvX3lZVdsu7Bi.jpg" width="240" alt="印度名胜内部的电影式漫游"></a><br>
@@ -912,8 +923,6 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <br><a href="https://x.com/Kaushalapexa/status/2131626694653911166">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Turn it into a cinematic walkthrough with smooth camera movements.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="higgsfield-ai-610236"></a>
 <a href="https://x.com/higgsfield_ai/status/2131546833864610236"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546464535150592/img/2R9Sx8U08oIFQH5A.jpg" width="240" alt="模型制作的 3D 角色动画"></a><br>
@@ -932,6 +941,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/zuhayeer">@zuhayeer</a>
 <br><a href="https://x.com/zuhayeer/status/2131969782937448635">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="akionionio-392026"></a>
 <a href="https://x.com/akionionio/status/2131694775640392026"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131694715997409280/pu/img/j9ITbQ3mu2l2l3QZ.jpg" width="240" alt="由五张图纸建模的木造两层住宅"></a><br>
@@ -941,8 +952,6 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/akionionio">@akionionio</a>
 <br><a href="https://x.com/akionionio/status/2131694775640392026">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="diegocabezas01-401166"></a>
 <a href="https://x.com/diegocabezas01/status/2134635931940401166"><img src="https://pbs.twimg.com/amplify_video_thumb/2134521031423410176/img/TiGFDrqIo3C-gW-E.jpg" width="240" alt="湾区上空的飞行，随后变成迫降"></a><br>
@@ -961,6 +970,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/SPAC89">@SPAC89</a>
 <br><a href="https://x.com/SPAC89/status/2131464290754330979">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="higgsfield-ai-560344"></a>
 <a href="https://x.com/higgsfield_ai/status/2131500862757560344"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500304059502592/img/mAx_Jyl9BDL88Re7.jpg" width="240" alt="一句提示词搭出 3D 场景"></a><br>
@@ -970,8 +981,6 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a>
 <br><a href="https://x.com/higgsfield_ai/status/2131500862757560344">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ivanfioravanti-591154"></a>
 <a href="https://x.com/ivanfioravanti/status/2131777346210591154"><img src="https://pbs.twimg.com/amplify_video_thumb/2131584420427505664/img/yDFWIPFqUoeYnQtq.jpg" width="240" alt="WebGPU 中带漂浮镜头的写实水面"></a><br>
@@ -991,6 +1000,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/studio_yebisu">@studio_yebisu</a>
 <br><a href="https://x.com/studio_yebisu/status/2131918171502522832">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="argofowl-919803"></a>
 <a href="https://x.com/argofowl/status/2131518117188919803"><img src="https://pbs.twimg.com/amplify_video_thumb/2131517973630476288/img/HF8bvs5XolZIx7Pp.jpg" width="240" alt="从零做出的 Blender 场景"></a><br>
@@ -1000,8 +1011,6 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/argofowl">@argofowl</a>
 <br><a href="https://x.com/argofowl/status/2131518117188919803">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="doublenickk-193652"></a>
 <a href="https://x.com/doublenickk/status/2131898463017193652"><img src="https://pbs.twimg.com/amplify_video_thumb/2131898443442360320/img/9z67xrIzJIT3ToEp.jpg" width="240" alt="Roblox Studio 里的火龙特效"></a><br>
@@ -1020,6 +1029,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/vinicortezart">@vinicortezart</a>
 <br><a href="https://x.com/vinicortezart/status/2135753467842998612">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="higgsfield-ai-919880"></a>
 <a href="https://x.com/higgsfield_ai/status/2131668931282919880"><img src="https://pbs.twimg.com/amplify_video_thumb/2131668208381984768/img/vjOFb3WIbLrEWiFZ.jpg" width="240" alt="代码写成、Cycles 打光的夜景"></a><br>
@@ -1029,8 +1040,15 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a>
 <br><a href="https://x.com/higgsfield_ai/status/2131668931282919880">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="Dimillian-150838"></a>
+<a href="https://x.com/Dimillian/status/2138953800044150838"><img src="https://pbs.twimg.com/amplify_video_thumb/2138953123552956416/img/YQfqzqq5vGepLjyG.jpg" width="240" alt="自定义 WebGPU 写实场景"></a><br>
+<b><a href="https://x.com/Dimillian/status/2138953800044150838">自定义 WebGPU 写实场景</a></b><br>
+用 GPT-6.3 Astra 开发的自定义 WebGPU 渲染项目，本次加入噪点、微观细节和曝光调整。<br>
+<sub>A WebGPU rendering project made with GPT-6.3 Astra, updated with noise, micro details and exposure adjustments.</sub><br>
+<a href="https://x.com/Dimillian">@Dimillian</a>
+<br><a href="https://x.com/Dimillian/status/2138953800044150838">原帖</a> · <a href="https://project-backdoor.dimillian.chatgpt.site/">演示</a> · 2027-01-01
+</td>
 <td width="33%" valign="top">
 <a id="paukraft-262241"></a>
 <a href="https://x.com/paukraft/status/2131903354020262241"><img src="https://pbs.twimg.com/amplify_video_thumb/2131901525949624321/img/_MUI5cCwVhNanf8I.jpg" width="240" alt="分到 32 台云主机上渲染的 Blender 场景"></a><br>
@@ -1040,6 +1058,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/paukraft">@paukraft</a>
 <br><a href="https://x.com/paukraft/status/2131903354020262241">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="envoldev-032735"></a>
 <a href="https://x.com/EnvolDev/status/2131491100104032735"><img src="https://pbs.twimg.com/amplify_video_thumb/2131491057892462592/img/uRvTdr0srK4pD3Pu.jpg" width="240" alt="Emerald Wave 提示词下的冲浪者"></a><br>
@@ -1058,8 +1078,6 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/AIMevzulari">@AIMevzulari</a>
 <br><a href="https://x.com/AIMevzulari/status/2131660325070188855">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kanaworks-ai-917060"></a>
 <a href="https://x.com/KanaWorks_AI/status/2131642861619917060"><img src="https://pbs.twimg.com/amplify_video_thumb/2131641647280889856/img/yNRfKkvYdl_ouN41.jpg" width="240" alt="一顿午饭时间做出的整座城市"></a><br>
@@ -1069,6 +1087,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a>
 <br><a href="https://x.com/KanaWorks_AI/status/2131642861619917060">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="thtbee-949632"></a>
 <a href="https://x.com/thtbee_/status/2131501928890949632"><img src="https://pbs.twimg.com/amplify_video_thumb/2131499704160800768/img/Gco0mifLI2PBCMMz.jpg" width="240" alt="70 分钟做成的 Three.js 3D 场景"></a><br>
@@ -1087,8 +1107,6 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/Dimillian">@Dimillian</a>
 <br><a href="https://x.com/Dimillian/status/2133604243168797093">原帖</a> · <a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=renverse">演示</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="alin-zone-419696"></a>
 <a href="https://x.com/alin_zone/status/2131582405899419696"><img src="https://pbs.twimg.com/amplify_video_thumb/2131581971428237312/img/3LsZudoGBQItGcVA.jpg" width="240" alt="一次生成的 60 秒 Blender 短片"></a><br>
@@ -1098,6 +1116,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/alin_zone">@alin_zone</a>
 <br><a href="https://x.com/alin_zone/status/2131582405899419696">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dwhitedesign-700018"></a>
 <a href="https://x.com/dwhitedesign/status/2131530777359700018"><img src="https://pbs.twimg.com/amplify_video_thumb/2131530638335295488/img/RTsHmj_Kk6rrZ8Mz.jpg" width="240" alt="附代码链接的 3D 场景"></a><br>
@@ -1116,8 +1136,6 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/thegreatest_sv">@thegreatest_sv</a>
 <br><a href="https://x.com/thegreatest_sv/status/2132093428347404408">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="takuyajodai-477563"></a>
 <a href="https://x.com/takuyajodai/status/2136417420533477563"><img src="https://pbs.twimg.com/amplify_video_thumb/2136298528070934528/img/QXjY3qP3n-LG6x4A.jpg" width="240" alt="不打开 Blender 做出的章鱼场景"></a><br>
@@ -1127,6 +1145,8 @@ GPT-6.3 Astra 在 Codex 中制作的圣米歇尔山互动影片，观众可以�
 <a href="https://x.com/takuyajodai">@takuyajodai</a>
 <br><a href="https://x.com/takuyajodai/status/2136417420533477563">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dimillian-516190"></a>
 <a href="https://x.com/Dimillian/status/2133449711801516190"><img src="https://pbs.twimg.com/amplify_video_thumb/2133446331377037312/img/cSpDdeKhqiDoLn6j.jpg" width="240" alt="Afterlight 商场场景"></a><br>
@@ -1145,8 +1165,6 @@ Afterlight 中经过细化的商场场景，用 GPT-6.3 Astra 在作者自研的
 <a href="https://x.com/Angaisb_">@Angaisb_</a>
 <br><a href="https://x.com/Angaisb_/status/2136824969283920283">原帖</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="dev1yer-802203"></a>
 <a href="https://x.com/dev1yer/status/2132692041993802203"><img src="https://pbs.twimg.com/media/HZjWlBWWoAABGhn.jpg" width="240" alt="伯纳姆设想中的「太平洋巴黎」旧金山"></a><br>
@@ -1155,25 +1173,6 @@ Afterlight 中经过细化的商场场景，用 GPT-6.3 Astra 在作者自研的
 <sub>A set of images imagining a 2026 San Francisco where Daniel Burnham's 1905 plan to turn the city into the &quot;Paris of the Pacific&quot; was actually built, made with GPT-6.3 Astra.</sub><br>
 <a href="https://x.com/dev1yer">@dev1yer</a>
 <br><a href="https://x.com/dev1yer/status/2132692041993802203">原帖</a> · 2026-12-15
-</td>
-<td width="33%" valign="top">
-<a id="av1theking-068566"></a>
-<a href="https://x.com/Av1theking/status/2134673033638068566"><img src="https://pbs.twimg.com/amplify_video_thumb/2134672728166969344/img/pjSpp98ZPjIQOQJE.jpg" width="240" alt="浏览器里的铁拳，可玩仁和保罗"></a><br>
-<b><a href="https://x.com/Av1theking/status/2134673033638068566">浏览器里的铁拳，可玩仁和保罗</a></b><br>
-作者称为铁拳的浏览器格斗游戏，用 GPT-6.3 Astra 和三维模型做成。作者说可以玩仁或保罗，各有自己的连招和重拳。<br>
-<sub>A browser fighting game the author calls Tekken, built with GPT-6.3 Astra and 3D models. They say you can play as Jin or Paul, each with their own combos and power punches.</sub><br>
-<a href="https://x.com/Av1theking">@Av1theking</a>
-<br><a href="https://x.com/Av1theking/status/2134673033638068566">原帖</a> · 2026-12-20
-</td>
-<td width="33%" valign="top">
-<a id="martin-casado-778818"></a>
-<a href="https://x.com/martin_casado/status/2131870214698778818"><img src="https://pbs.twimg.com/amplify_video_thumb/2131868034231160832/img/g-mEA1EhoEr4NaOj.jpg" width="240" alt="用 Three.js 复原《萤火虫》的宁静号"></a><br>
-<b><a href="https://x.com/martin_casado/status/2131870214698778818">用 Three.js 复原《萤火虫》的宁静号</a></b><br>
-美剧《萤火虫》里的宁静号飞船，仅凭公开搜索资料用 Three.js 复原，作者说一次生成。<br>
-<sub>The ship Serenity from the series Firefly, reconstructed in Three.js using only public search results; the author says it was one shot.</sub><br>
-<a href="https://x.com/martin_casado">@martin_casado</a>
-<br><a href="https://x.com/martin_casado/status/2131870214698778818">原帖</a> · 2026-12-12
-<details><summary>提示词</summary><p>Just using public search reconstruct Serenity from Firefly</p></details>
 </td>
 </tr>
 </table>

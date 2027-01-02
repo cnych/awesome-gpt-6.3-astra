@@ -4,9 +4,9 @@
 
 Animation, video, and pieces with sound.
 
-1550 works. This page shows 120.
+1589 works. This page shows 120.
 
-[Previous](animation-video.md) · 2 / 13 · [Next](animation-video-3.md) · [简体中文](animation-video-2.zh-CN.md)
+[Previous](animation-video.md) · 2 / 14 · [Next](animation-video-3.md) · [简体中文](animation-video-2.zh-CN.md)
 
 <table>
 <tr>
@@ -1166,6 +1166,15 @@ The author asked the model for a trailer based on a landing page redesign and sa
 <br><a href="https://x.com/quintanilha/status/2131524827253293117">Post</a> · <a href="https://Programe.ai/">Demo</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
+<a id="Hizuru_Saito-272389"></a>
+<a href="https://x.com/Hizuru_Saito/status/2138905367065272389"><img src="https://pbs.twimg.com/amplify_video_thumb/2138903427652681728/img/5KHDrG9PMx3z3CLN.jpg" width="240" alt="UK drill music video with quintuplets"></a><br>
+<b><a href="https://x.com/Hizuru_Saito/status/2138905367065272389">UK drill music video with quintuplets</a></b><br>
+A New Year UK drill music video whose visuals were made by GPT-6.3 Astra and whose music combines Claude Opus 5.6 and Suno.<br>
+<sub>新年英国钻头音乐视频，画面由 GPT-6.3 Astra 制作，音乐结合了 Claude Opus 5.6 和 Suno。</sub><br>
+<a href="https://x.com/Hizuru_Saito">@Hizuru_Saito</a>
+<br><a href="https://x.com/Hizuru_Saito/status/2138905367065272389">Post</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="marmaduke091-940447"></a>
 <a href="https://x.com/marmaduke091/status/2131795862346940447"><img src="https://pbs.twimg.com/amplify_video_thumb/2131795601939456000/img/vl44xviiLYrl9E9M.jpg" width="240" alt="A 24-second edit clip"></a><br>
 <b><a href="https://x.com/marmaduke091/status/2131795862346940447">A 24-second edit clip</a></b><br>
@@ -1174,16 +1183,7 @@ A 24-second edit-style clip that the author says shows Astra is good at edits; t
 <a href="https://x.com/marmaduke091">@marmaduke091</a>
 <br><a href="https://x.com/marmaduke091/status/2131795862346940447">Post</a> · 2026-12-12
 </td>
-<td width="33%" valign="top">
-<a id="yumzlef-820684"></a>
-<a href="https://x.com/Yumzlef/status/2135081913626820684"><img src="https://pbs.twimg.com/amplify_video_thumb/2134698641730248704/img/BCVbIiCux-HPRLJc.jpg" width="240" alt="The umbrella at the JFK motorcade"></a><br>
-<b><a href="https://x.com/Yumzlef/status/2135081913626820684">The umbrella at the JFK motorcade</a></b><br>
-A concept the author built with GPT-6.3 Astra around frame 224 of the Zapruder film, asking why an umbrella was opened as JFK drove by.<br>
-<sub>作者用 GPT-6.3 Astra 围绕扎普鲁德影片第 224 帧做的概念作品，探讨肯尼迪车队经过时为何有人打开伞。</sub><br>
-<a href="https://x.com/Yumzlef">@Yumzlef</a>
-<br><a href="https://x.com/Yumzlef/status/2135081913626820684">Post</a> · 2026-12-22
-</td>
 </tr>
 </table>
 
-[Previous](animation-video.md) · 2 / 13 · [Next](animation-video-3.md) · [简体中文](animation-video-2.zh-CN.md)
+[Previous](animation-video.md) · 2 / 14 · [Next](animation-video-3.md) · [简体中文](animation-video-2.zh-CN.md)

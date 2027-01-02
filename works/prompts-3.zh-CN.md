@@ -4,12 +4,32 @@
 
 带有公开提示词的条目。它们同时出现在各自的主题分类里。
 
-共 291 条。本页 51 条。
+共 296 条。本页 56 条。
 
 [上一页](prompts-2.zh-CN.md) · 3 / 3 · [English](prompts-3.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="guntherwrite-096632"></a>
+<a href="https://x.com/GuntherWrite/status/2131526622432096632"><img src="https://pbs.twimg.com/amplify_video_thumb/2131525417194397696/img/Qa4MU5kXD5ver-EJ.jpg" width="240" alt="镜头环绕的高速公路汽车"></a><br>
+<b><a href="https://x.com/GuntherWrite/status/2131526622432096632">镜头环绕的高速公路汽车</a></b><br>
+一段 10 秒的 Blender 渲染：汽车行驶在高速上，镜头绕车旋转，来自一句提示词；作者说 V8 引擎声也是合成的。<br>
+<sub>A 10-second Blender render of a car on a highway with the camera circling it, from a one-line prompt; the author says it also synthesized the V8 engine sound.</sub><br>
+<a href="https://x.com/GuntherWrite">@GuntherWrite</a>
+<br><a href="https://x.com/GuntherWrite/status/2131526622432096632">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>Create a video of a modern car driving down a highway with the camera orbiting around it. Make it as realistic as possible</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="kureakurea01-000928"></a>
+<a href="https://x.com/kureakurea01/status/2131538314843000928"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538286971895808/img/T3x6FLPWZVcLZtM-.jpg" width="240" alt="射击游戏 UI 与 HUD 套件"></a><br>
+<b><a href="https://x.com/kureakurea01/status/2131538314843000928">射击游戏 UI 与 HUD 套件</a></b><br>
+一段 20 秒的演示：射击关卡的整套界面，含血量和魔力条、技能栏、小地图框、对话框和暂停菜单，做成带 CSS 动画的单个 HTML 文件。<br>
+<sub>A 20-second demo of a full shooter-stage UI set, with health and mana bars, skill slots, minimap frame, dialogs and pause menu, as one HTML file with CSS animation.</sub><br>
+<a href="https://x.com/kureakurea01">@kureakurea01</a>
+<br><a href="https://x.com/kureakurea01/status/2131538314843000928">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>シューティングゲームのステージ用のゲームUI一式</p></details>
+</td>
 <td width="33%" valign="top">
 <a id="paps1299315-271809"></a>
 <a href="https://x.com/PAPS1299315/status/2131511342746271809"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488231812415489/img/LQ-fdt7OGRlayMK5.jpg" width="240" alt="展示全部能力的两支视频"></a><br>
@@ -20,6 +40,8 @@
 <br><a href="https://x.com/PAPS1299315/status/2131511342746271809">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>あなたの力を試したいので、あなたの能力を最大限に活かして、動画を2本作成してください。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="baxiomai-056883"></a>
 <a href="https://x.com/BaxiomAi/status/2131552678430056883"><img src="https://pbs.twimg.com/amplify_video_thumb/2131552308672778241/img/R9JTX3vNldnvy1yC.jpg" width="240" alt="由一条推文链接做成的 2 分钟视频"></a><br>
@@ -40,8 +62,6 @@
 <br><a href="https://x.com/gavinpurcell/status/2131559222446014765">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>create the most compelling 60 second vertical video you can think of. make it insanely watchable and hook the viewer immediately.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lixf888-953614"></a>
 <a href="https://x.com/lixf888/status/2131727568734953614"><img src="https://pbs.twimg.com/amplify_video_thumb/2131727535910346752/img/MYkjYjixle4JPMDS.jpg" width="240" alt="动起来的骑车鹈鹕测试"></a><br>
@@ -52,6 +72,8 @@
 <br><a href="https://x.com/lixf888/status/2131727568734953614">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Generate an SVG of a pelican riding a bicycle</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mikumiku-aloha-884518"></a>
 <a href="https://x.com/mikumiku_aloha/status/2131550295645884518"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549418705076224/img/loh89uKtKnnBS99a.jpg" width="240" alt="给作者自制 MV 做点评"></a><br>
@@ -71,6 +93,16 @@
 <a href="https://x.com/itnavi2022">@itnavi2022</a>
 <br><a href="https://x.com/itnavi2022/status/2135711061907255416">原帖</a> · 2026-12-23
 <details><summary>提示词</summary><p>文字入りのかっこいいデザインで、GPT-6.3 Astraの文字入りポスターを描いて</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="LipuAIX-721735"></a>
+<a href="https://x.com/LipuAIX/status/2139038004081721735"><img src="https://pbs.twimg.com/media/Ha9jszYaEAAsGIw.jpg" width="240" alt="升级旧技能的提示词"></a><br>
+<b><a href="https://x.com/LipuAIX/status/2139038004081721735">升级旧技能的提示词</a></b><br>
+一组 GPT-6.3 Astra 提示词：先核对现有技能的原始需求，再重做技能并删除冗余限制。<br>
+<sub>A prompt for GPT-6.3 Astra that reviews existing skills against their original requirements and rewrites them to remove redundant constraints.</sub><br>
+<a href="https://x.com/LipuAIX">@LipuAIX</a>
+<br><a href="https://x.com/LipuAIX/status/2139038004081721735">原帖</a> · 2027-01-02
+<details><summary>提示词</summary><p>请先从我历史聊天记录以及本地已有 Skill 目录中，找出我制作各个 Skill 时的原始需求和核心规则，列一份清单给我确认；确认后，按 GPT-6.3 的能力特点，逐一帮我重做、精简并消除冗余强约束。</p></details>
 </td>
 </tr>
 <tr>
@@ -95,6 +127,18 @@
 <details><summary>提示词</summary><p>用 3D 和动画震撼我，不用图像生成功能</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="CrazystarXu-629908"></a>
+<a href="https://x.com/CrazystarXu/status/2138862531351629908"><img src="https://pbs.twimg.com/amplify_video_thumb/2138830675730223104/img/_-hYzfl-t8wLTrYK.jpg" width="240" alt="画鲤化鲲的东方幻想影像"></a><br>
+<b><a href="https://x.com/CrazystarXu/status/2138862531351629908">画鲤化鲲的东方幻想影像</a></b><br>
+用 GPT-6.3 Astra 制作的原创东方幻想动画，描绘画中鲤鱼化身为鲲。<br>
+<sub>An original Chinese mythological fantasy animation in which a painted carp becomes the Kun, made with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/CrazystarXu">@CrazystarXu</a>
+<br><a href="https://x.com/CrazystarXu/status/2138862531351629908">原帖</a> · 2027-01-01
+<details><summary>提示词</summary><p>One exquisite edge-to-edge landscape 16:9 cinematic film still 2048x1152 from an original ancient Chinese myth fantasy epic called Spirits of the Mountains and Seas. Lavish otherworldly live-action magical realism in the spirit of Chinese shanshui painting and mineral pigments, a tangible uncanny miracle in nature. Powerful graphic composition, breathtaking depth and scale, sculptural cinematic light, deep color, soft atmospheric perspective, gorgeous tactile microdetails, luminous fine edges, restrained highlights. A single immersive shot. Absolutely no graphics, text, glyphs, calligraphy, signage, logo, panels, watermarks, borders, modern items, UI, game or cartoon. Epilogue. Cinematic slightly overhead close shot looking down at an open long Chinese silk handscroll flat on a dark aged wooden table on an ancient boat. A strip of luminous river along the far top edge. On the painting three clearly distinct mythical animals together: at left a magnificent white stag with turquoise jade antlers bearing white flowers among desert dunes; at center a white nine-tailed fox and a red paper parasol on a Chinese stone arch bridge under a willow; at upper right a flying blue and gold humpback whale above mountains of clouds. One seamless landscape painted in traditional extremely refined Chinese gongbi ink, vermilion, blue and green mineral pigment and gilt on warm silk. Very few objects. Beside the scroll on lower left one tiny round gold jingle bell on red cord and one fresh white magnolia. First rays of morning light gild the weave of the silk. No hands, no people, no lettering or seals whatsoever. The image is one realistic cinematic photograph of this priceless painting.</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="sjparthi93-872391"></a>
 <a href="https://x.com/sjparthi93/status/2130992280911872391"><img src="https://pbs.twimg.com/amplify_video_thumb/2130992004859568128/img/m-m9aD88WlEb1H4a.jpg" width="240" alt="漂浮切面块里的夜间汽车工厂"></a><br>
 <b><a href="https://x.com/sjparthi93/status/2130992280911872391">漂浮切面块里的夜间汽车工厂</a></b><br>
@@ -104,8 +148,6 @@
 <br><a href="https://x.com/sjparthi93/status/2130992280911872391">原帖</a> · 2026-12-10
 <details><summary>提示词</summary><p>Build a cinematic, photorealistic 3D diorama of an automated car factory at night</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="emptiset-087309"></a>
 <a href="https://x.com/emptiset/status/2131491096069087309"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490232365367296/img/ZIPRROoznpx-VPjW.jpg" width="240" alt="一句话做出的 GameCutPro 宣传片"></a><br>
@@ -126,6 +168,8 @@
 <br><a href="https://x.com/techikansh/status/2135756062573695372">原帖</a> · 2026-12-23
 <details><summary>提示词</summary><p>Create a 3D simulation of a coastal city being destroyed by a massive tsunami.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aifindr-945604"></a>
 <a href="https://x.com/aifindr/status/2131184976833945604"><img src="https://pbs.twimg.com/amplify_video_thumb/2131184909037232128/img/JQAxrj_NzEyCWRNk.jpg" width="240" alt="圣诞集市上空的无人机飞行对比"></a><br>
@@ -136,8 +180,6 @@
 <br><a href="https://x.com/aifindr/status/2131184976833945604">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>a drone flight over a christmas market at night. three.js, 20 seconds</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="devafter5-717702"></a>
 <a href="https://x.com/DevAfter5/status/2131503409727717702"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503317138194432/img/ntUHxYl-Peca2ckb.jpg" width="240" alt="Astra light 做的 5 秒短视频"></a><br>
@@ -158,6 +200,8 @@
 <br><a href="https://x.com/Dzoni_exe/status/2131485252451262650">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>slice an orange open and reveal a miniature water park inside, with tiny people riding the slides.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mattbyrom-983522"></a>
 <a href="https://x.com/mattbyrom/status/2131512700437983522"><img src="https://pbs.twimg.com/amplify_video_thumb/2131512603566338048/img/0iL7XR0B4vx_ZN2y.jpg" width="240" alt="华莱士与格罗米特风格的圣诞短片"></a><br>
@@ -168,8 +212,6 @@
 <br><a href="https://x.com/mattbyrom/status/2131512700437983522">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>Create me a funny 10 second Wallace and Gromit style video about Christmas</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="leoncha48266927-854382"></a>
 <a href="https://x.com/leoncha48266927/status/2131562878901854382"><img src="https://pbs.twimg.com/amplify_video_thumb/2131562528266432512/img/pYzX7_-8VcguNylU.jpg" width="240" alt="纯代码渲染的飞船遇流星"></a><br>
@@ -190,6 +232,8 @@
 <br><a href="https://x.com/0xNorn/status/2134702872378183923">原帖</a> · 2026-12-20
 <details><summary>提示词</summary><p>a red supercar driving home on Christmas night. Three.js, 20 seconds.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ursdheera-294797"></a>
 <a href="https://x.com/ursdheera/status/2134571806749294797"><img src="https://pbs.twimg.com/amplify_video_thumb/2134570857255309312/img/Uk7S8S5YPkIvhFVS.jpg" width="240" alt="一张可以停在自己国家的三维世界地图"></a><br>
@@ -200,8 +244,6 @@
 <br><a href="https://x.com/ursdheera/status/2134571806749294797">原帖</a> · 2026-12-20
 <details><summary>提示词</summary><p>a 3D cinematic world map with the 7 wonders, seas, mountains, iconic towers and the best places in every country</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="wojak_the_quant-270883"></a>
 <a href="https://x.com/wojak_the_quant/status/2135701862670270883"><img src="https://pbs.twimg.com/amplify_video_thumb/2135701432196308992/img/_5zNeZY0zGiAQ5Sb.jpg" width="240" alt="程序员发展史 1 小时动画短片：Opus 5.6 对比 Astra"></a><br>
@@ -222,6 +264,30 @@
 <br><a href="https://x.com/vishalmenda189/status/2135791916411429294">原帖</a> · 2026-12-24
 <details><summary>提示词</summary><p>a speedboat through a flooded neon city.</p></details>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="na2raaaa-906218"></a>
+<a href="https://x.com/na2raaaa/status/2139140102932906218"><img src="https://pbs.twimg.com/amplify_video_thumb/2139139670789304320/img/KMtb9AcG8oNv4siH.jpg" width="240" alt="渐变笑脸的动画提示词"></a><br>
+<b><a href="https://x.com/na2raaaa/status/2139140102932906218">渐变笑脸的动画提示词</a></b><br>
+作者公开一段 GPT-6.3 Astra 提示词，用于编写 Blender 脚本，通过面部形态键制作渐变的微笑动画。<br>
+<sub>The author publishes a GPT-6.3 Astra prompt for writing a Blender script that animates a gradual smile using facial shape keys.</sub><br>
+<a href="https://x.com/na2raaaa">@na2raaaa</a>
+<br><a href="https://x.com/na2raaaa/status/2139140102932906218">原帖</a> · 2027-01-02
+<details><summary>提示词</summary><p>write a blender python script for the selected face mesh at 30 fps
+
+use only the shape keys in my screenshot and flag any missing controls before writing code
+
+frame 1 - hold a small smirk on one side
+frame 22 - start lifting the other corner of the mouth
+frame 26 - raise both cheeks and bring the lower lids up slightly
+frame 31 - part the lips into a wide grin
+frame 45 - ease back a little and hold through frame 90
+
+keep the gaze fixed and leave the upper lids alone
+
+put the timing and intensity of each movement at the top of the script so i can tweak them</p></details>
+</td>
 <td width="33%" valign="top">
 <a id="dzoni-exe-667629"></a>
 <a href="https://x.com/Dzoni_exe/status/2131122161003667629"><img src="https://pbs.twimg.com/amplify_video_thumb/2131122128086810624/img/gHPWiRPYEY6CGM6c.jpg" width="240" alt="画出我最喜欢的狗：三模型对比"></a><br>
@@ -232,8 +298,6 @@
 <br><a href="https://x.com/Dzoni_exe/status/2131122161003667629">原帖</a> · 2026-12-10
 <details><summary>提示词</summary><p>Make my favorite dog.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mechm4n-154264"></a>
 <a href="https://x.com/MechM4N/status/2131045454083154264"><img src="https://pbs.twimg.com/amplify_video_thumb/2131045410974109697/img/P5HaMf8B22QrS3gd.jpg" width="240" alt="圣诞夜红色跑车对比"></a><br>
@@ -244,6 +308,8 @@
 <br><a href="https://x.com/MechM4N/status/2131045454083154264">原帖</a> · 2026-12-10
 <details><summary>提示词</summary><p>a red supercar driving home on christmas night. three.js, 20 seconds</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="noirconseil-401346"></a>
 <a href="https://x.com/NoirConseil/status/2131143969828401346"><img src="https://pbs.twimg.com/amplify_video_thumb/2131143198143545344/img/9Wfhq4RVrL4AAVaP.jpg" width="240" alt="画出我最喜欢的鸟：三模型对比"></a><br>
@@ -264,8 +330,6 @@ GPT-6.3 Astra 写的 Three.js 镜头，在 WebGPU 上渲染：一辆银色保时
 <br><a href="https://x.com/NikoRunsIt/status/2134287640937816134">原帖</a> · 2026-12-19
 <details><summary>提示词</summary><p>a silver porsche racing the last of the light. the drone has to beat it to the other side of the bridge.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xnorn-994827"></a>
 <a href="https://x.com/0xNorn/status/2134652124851994827"><img src="https://pbs.twimg.com/amplify_video_thumb/2134651893154471937/img/kdG8ErhiHabzge9j.jpg" width="240" alt="瓶中霓虹船：Astra 与 Opus"></a><br>
@@ -276,6 +340,8 @@ GPT-6.3 Astra 写的 Three.js 镜头，在 WebGPU 上渲染：一辆银色保时
 <br><a href="https://x.com/0xNorn/status/2134652124851994827">原帖</a> · 2026-12-20
 <details><summary>提示词</summary><p>a neon ship in a bottle, one self-contained WebGL file that opens in Chrome with no server and no internet.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="benjistacked-519436"></a>
 <a href="https://x.com/benjistacked/status/2134715952969519436"><img src="https://pbs.twimg.com/amplify_video_thumb/2134715884505530368/img/75REEjdRV-MJ2Fmu.jpg" width="240" alt="三个模型拆一座楼"></a><br>
@@ -295,8 +361,6 @@ Opus 5.6 Max 与 Astra 6.3 Max 按同一提示只用代码各做了一部跳伞�
 <br><a href="https://x.com/DGLN11/status/2135742327184605264">原帖</a> · 2026-12-23
 <details><summary>提示词</summary><p>Make a short film. No voice-over. A skydiver jumps out of a plane and falls through nine worlds. The real world,Anime,Math,built with Clockwork. A felt cartoon. Five worlds of your own.Use only code. Show me your absolute limit</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kapakly33-346168"></a>
 <a href="https://x.com/kapakly33/status/2135676206368346168"><img src="https://pbs.twimg.com/amplify_video_thumb/2135676178593636352/img/BYtV_IIr96bIl-1V.jpg" width="240" alt="弹珠连锁反应点亮城市：Astra 对比 Opus 5.6"></a><br>
@@ -307,6 +371,8 @@ Opus 5.6 Max 与 Astra 6.3 Max 按同一提示只用代码各做了一部跳伞�
 <br><a href="https://x.com/kapakly33/status/2135676206368346168">原帖</a> · 2026-12-23
 <details><summary>提示词</summary><p>make a marble trigger a chain reaction that lights up a city.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lievancool-611753"></a>
 <p><em>无静帧预览</em></p>
@@ -331,8 +397,6 @@ Opus 5.6 Max 与 Astra 6.3 Max 按同一提示只用代码各做了一部跳伞�
 <br><a href="https://x.com/Saanu_ai/status/2135653071585976598">原帖</a> · 2026-12-23
 <details><summary>提示词</summary><p>create a video in which a leopard is seen running and the background is of a jungle and the view is from the side.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="yka_rp-172510"></a>
 <p><em>无静帧预览</em></p>
@@ -342,6 +406,8 @@ Opus 5.6 Max 与 Astra 6.3 Max 按同一提示只用代码各做了一部跳伞�
 <a href="https://x.com/yka_rp">@yka_rp</a>
 <br><a href="https://x.com/yka_rp/status/2135747147740172510">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="liambryceapple-392323"></a>
 <a href="https://x.com/liambryceapple/status/2135799572077392323"><img src="https://pbs.twimg.com/amplify_video_thumb/2135799277507256320/img/-DKgU-4gZmZCGYUT.jpg" width="240" alt="单文件 HTML 百万士兵大战 50 秒电影：Opus 5.6 对比 Astra"></a><br>
@@ -361,8 +427,6 @@ Opus 5.6 Max 与 Astra 6.3 Max 按同一提示只用代码各做了一部跳伞�
 <a href="https://x.com/sao_hui_">@sao_hui_</a>
 <br><a href="https://x.com/sao_hui_/status/2136960246878789949">原帖</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="master-prompt-cut-complexity"></a>
 <p><em>无静帧预览</em></p>
@@ -372,6 +436,8 @@ Owen Gretzinger 推荐的一段 gabriel1 写的提示词：让 Agent 重读之�
 @Owen Gretzinger
 <br><a href="https://x.com/owengretzinger/status/2131496499033022704">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bigasscelary-117914"></a>
 <a href="https://x.com/bigasscelary/status/2134659423931117914"><img src="https://pbs.twimg.com/amplify_video_thumb/2134656503487590400/img/IN0_QVO_0bhMMrA5.jpg" width="240" alt="同一段 15 秒 ASTRA 提示，两个模型"></a><br>
@@ -391,8 +457,6 @@ Owen Gretzinger 推荐的一段 gabriel1 写的提示词：让 Agent 重读之�
 <br><a href="https://x.com/laoyantongxue/status/2134472502034526396">原帖</a> · 2026-12-20
 <details><summary>提示词</summary><p>做一棵可旋转的点阵圣诞树，点击后让光点排成指向我指定网址的二维码。保留四周空白，提供静态下载。用两种屏幕尺寸扫码核对目标地址。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mylifenthestack-172371"></a>
 <a href="https://x.com/mylifenthestack/status/2134511613248172371"><img src="https://pbs.twimg.com/media/HZ9O_-rWoAAt4fB.png" width="240" alt="黄铜太阳系是哪个模型做的？"></a><br>
@@ -402,6 +466,8 @@ Owen Gretzinger 推荐的一段 gabriel1 写的提示词：让 Agent 重读之�
 <a href="https://x.com/mylifenthestack">@mylifenthestack</a>
 <br><a href="https://x.com/mylifenthestack/status/2134511613248172371">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="simone_dev_com-610672"></a>
 <a href="https://x.com/Simone_dev_com/status/2134696234866610672"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134696208480305152/pu/img/P5PrabgkZ2saSW3U.jpg" width="240" alt="同一参考、同一提示，两个浏览器三维结果"></a><br>
@@ -421,8 +487,6 @@ Owen Gretzinger 推荐的一段 gabriel1 写的提示词：让 Agent 重读之�
 <br><a href="https://x.com/MiloCraftAI/status/2135734651427946785">原帖</a> · 2026-12-23
 <details><summary>提示词</summary><p>3D rainy Tokyo night in one HTML file.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Vector_Devru-432647"></a>
 <a href="https://x.com/Vector_Devru/status/2135967885038432647"><img src="https://pbs.twimg.com/amplify_video_thumb/2135967829052858368/img/FhcyoWDIHF_bl4S8.jpg" width="240" alt="一句提示词做出的《剑来》白玉京"></a><br>
@@ -432,6 +496,8 @@ Owen Gretzinger 推荐的一段 gabriel1 写的提示词：让 Agent 重读之�
 <a href="https://x.com/Vector_Devru">@Vector_Devru</a>
 <br><a href="https://x.com/Vector_Devru/status/2135967885038432647">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dao_leno-570285"></a>
 <a href="https://x.com/dao_leno/status/2135976598264570285"><img src="https://pbs.twimg.com/amplify_video_thumb/2135976400045981697/img/s33AHFwZkVk7flzm.jpg" width="240" alt="Opus 与 Astra 用纯代码画出的口渴乌鸦"></a><br>
@@ -452,8 +518,6 @@ Claude Opus 5.6 和 GPT-6.3 Astra 用同一条提示词，各自用纯代码画�
 <br><a href="https://x.com/Ryan_ruq/status/2136489883904643349">原帖</a> · 2026-12-25
 <details><summary>提示词</summary><p>Make me a behind-the-scenes video.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="SeoJanie-014932"></a>
 <a href="https://x.com/SeoJanie/status/2136225022801014932"><img src="https://pbs.twimg.com/amplify_video_thumb/2136223982495883264/img/X6ypZJ-_cFo6zQBP.jpg" width="240" alt="浏览器板式网球：Opus 对阵 Astra"></a><br>
@@ -464,6 +528,8 @@ Claude Opus 5.6 和 GPT-6.3 Astra 用同一条提示词，各自用纯代码画�
 <br><a href="https://x.com/SeoJanie/status/2136225022801014932">原帖</a> · 2026-12-25
 <details><summary>提示词</summary><p>create browser padel game</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="daiyu_linai-648902"></a>
 <p><em>无静帧预览</em></p>
@@ -533,8 +599,6 @@ UI改造前后的截图对比
 <br><a href="https://x.com/daybydayf5/status/2136465338615378244">原帖</a> · 2026-12-25
 <details><summary>提示词</summary><p>Create an HTML containing a 2D animation of a pelican riding a bicycle drawn with SVG.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="joaopdemari-314740"></a>
 <a href="https://x.com/joaopdemari/status/2136198035365314740"><img src="https://pbs.twimg.com/amplify_video_thumb/2136197642367447040/img/TlEaQfMvvUo74-br.jpg" width="240" alt="讲社交媒体为何难戒的短片"></a><br>
@@ -545,6 +609,8 @@ UI改造前后的截图对比
 <br><a href="https://x.com/joaopdemari/status/2136198035365314740">原帖</a> · 2026-12-25
 <details><summary>提示词</summary><p>Make a short film explaining why social media is so hard to quit.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lefeiren129-501590"></a>
 <a href="https://x.com/lefeiren129/status/2136285098664501590"><img src="https://pbs.twimg.com/amplify_video_thumb/2136284682597916672/img/yUdC-Kw40peZO33P.jpg" width="240" alt="一支关于2050年上海的片子"></a><br>
@@ -565,8 +631,6 @@ UI改造前后的截图对比
 <br><a href="https://x.com/0x_jianghe/status/2136500072536019033">原帖</a> · 2026-12-26
 <details><summary>提示词</summary><p>夕阳下，黄石牧场的牛遇到了一只熊，相亲相爱一家人</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="qp_rexy-956968"></a>
 <a href="https://x.com/qp_rexy/status/2136514200792956968"><img src="https://pbs.twimg.com/amplify_video_thumb/2136514095624896512/img/xKGWTuDHsnJgS-Qs.jpg" width="240" alt="两个模型做的变形飞机对照"></a><br>
@@ -577,6 +641,8 @@ UI改造前后的截图对比
 <br><a href="https://x.com/qp_rexy/status/2136514200792956968">原帖</a> · 2026-12-26
 <details><summary>提示词</summary><p>a plane that transforms between water, ice, fire and metal</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="1kleos1-792353"></a>
 <a href="https://x.com/1kleos1/status/2138690023549792353"><img src="https://pbs.twimg.com/amplify_video_thumb/2138689488641564672/img/eVQqs0aq7Tf9d_8k.jpg" width="240" alt="一句让 Astra 反复挑自己毛病的提示"></a><br>
@@ -596,6 +662,7 @@ UI改造前后的截图对比
 <br><a href="https://x.com/beyrealm/status/2138744203106750948">原帖</a> · 2027-01-01
 <details><summary>提示词</summary><p>walking on the moon in a spacesuit, but i want: 1) detailed modeling 2) real lunar physics 3) first or third person, switchable 4) as realistic as possible — earth visible from the moon, sky and background as real as it gets, dust kicking up when i move. movement like the apollo astronauts. start with a demo.</p></details>
 </td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 

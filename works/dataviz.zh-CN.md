@@ -4,7 +4,7 @@
 
 数据可视化。
 
-共 36 条。本页 36 条。
+共 37 条。本页 37 条。
 
 <table>
 <tr>
@@ -163,6 +163,15 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 <br><a href="https://x.com/muratcan/status/2131772135160815676">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="qg7777-433640"></a>
+<a href="https://x.com/qg7777/status/2138924577317433640"><img src="https://pbs.twimg.com/amplify_video_thumb/2138923698413531137/img/oJ3G1XmltA_4trkn.jpg" width="240" alt="个人 2026 年 X 年度回顾"></a><br>
+<b><a href="https://x.com/qg7777/status/2138924577317433640">个人 2026 年 X 年度回顾</a></b><br>
+用 GPT-6.3 Astra 制作的可视化作品，回顾作者 2026 年在 X 上的活动。<br>
+<sub>A visual retrospective of the author's 2026 activity on X, made with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/qg7777">@qg7777</a>
+<br><a href="https://x.com/qg7777/status/2138924577317433640">原帖</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="ivanainai-725797"></a>
 <a href="https://x.com/ivanainai/status/2135878012998725797"><img src="https://pbs.twimg.com/amplify_video_thumb/2135876858352656384/img/tAlqhruMKNuqcL85.jpg" width="240" alt="为什么水浇油锅会爆燃？1,700 倍蒸汽膨胀原理解析动画"></a><br>
 <b><a href="https://x.com/ivanainai/status/2135878012998725797">为什么水浇油锅会爆燃？1,700 倍蒸汽膨胀原理解析动画</a></b><br>
@@ -171,6 +180,8 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 <a href="https://x.com/ivanainai">@ivanainai</a>
 <br><a href="https://x.com/ivanainai/status/2135878012998725797">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="johnpill2000-640866"></a>
 <a href="https://x.com/johnpill2000/status/2135811279201640866"><img src="https://pbs.twimg.com/amplify_video_thumb/2135811131524448256/img/_VhlDmUAy5kW6DhE.jpg" width="240" alt="1 万次模拟测算高速频繁变道到底能省多少时间"></a><br>
@@ -180,8 +191,6 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 <a href="https://x.com/johnpill2000">@johnpill2000</a>
 <br><a href="https://x.com/johnpill2000/status/2135811279201640866">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="grovenx-643655"></a>
 <a href="https://x.com/grovenx/status/2136228067697643655"><img src="https://pbs.twimg.com/amplify_video_thumb/2136227695784534016/img/ZtQiRtJoYSqUOdvZ.jpg" width="240" alt="可视化精子竞赛全过程"></a><br>
@@ -200,6 +209,8 @@ Astra 6.3 从人体内部可视化精子的整段旅程，说明最先到达卵�
 <a href="https://x.com/willwang_xx">@willwang_xx</a>
 <br><a href="https://x.com/willwang_xx/status/2135616403759899016">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="BrodyYanggl-809196"></a>
 <a href="https://x.com/BrodyYanggl/status/2136473398062809196"><img src="https://pbs.twimg.com/amplify_video_thumb/2136473292311830528/img/Py0EHqTRSTM_wGt_.jpg" width="240" alt="从 2023 年起的模型能力动态排名"></a><br>
@@ -209,8 +220,6 @@ Astra 6.3 从人体内部可视化精子的整段旅程，说明最先到达卵�
 <a href="https://x.com/BrodyYanggl">@BrodyYanggl</a>
 <br><a href="https://x.com/BrodyYanggl/status/2136473398062809196">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mcharles55230-348106"></a>
 <a href="https://x.com/MCharles55230/status/2135172456235348106"><img src="https://pbs.twimg.com/amplify_video_thumb/2135171327241916416/img/3TjYr4l6IWfdlaRg.jpg" width="240" alt="星舰飞到哪了，何时经过你的国家"></a><br>
@@ -229,6 +238,8 @@ Astra 6.3 从人体内部可视化精子的整段旅程，说明最先到达卵�
 <a href="https://x.com/NodePrint">@NodePrint</a>
 <br><a href="https://x.com/NodePrint/status/2136462816341320121">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shriniket73-190673"></a>
 <a href="https://x.com/shriniket73/status/2135754141465190673"><img src="https://pbs.twimg.com/amplify_video_thumb/2135753585124421632/img/3wh01YluCQLB7K4R.jpg" width="240" alt="2008–2026 全部 SpaceX 发射历史可视化视频"></a><br>
@@ -238,8 +249,6 @@ Astra 6.3 从人体内部可视化精子的整段旅程，说明最先到达卵�
 <a href="https://x.com/shriniket73">@shriniket73</a>
 <br><a href="https://x.com/shriniket73/status/2135754141465190673">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lixf888-306894"></a>
 <a href="https://x.com/lixf888/status/2135226315322306894"><img src="https://pbs.twimg.com/amplify_video_thumb/2135226121553862656/img/P3tBOIOUTaQGUstT.jpg" width="240" alt="MH370 海底地形与声呐仿真"></a><br>
@@ -258,6 +267,8 @@ Astra 6.3 从人体内部可视化精子的整段旅程，说明最先到达卵�
 <a href="https://x.com/Shraunak1422">@Shraunak1422</a>
 <br><a href="https://x.com/Shraunak1422/status/2135305754831986741">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cassielao18-374948"></a>
 <a href="https://x.com/cassielao18/status/2135742628868374948"><img src="https://pbs.twimg.com/amplify_video_thumb/2135742425285136385/img/qSZTg15Z_Bt9r2xD.jpg" width="240" alt="参议院听证会上的黄仁勋，被镜头织成一张网"></a><br>
@@ -267,8 +278,6 @@ Astra 6.3 从人体内部可视化精子的整段旅程，说明最先到达卵�
 <a href="https://x.com/cassielao18">@cassielao18</a>
 <br><a href="https://x.com/cassielao18/status/2135742628868374948">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="skjune12-743333"></a>
 <a href="https://x.com/skjune12/status/2135872147268743333"><img src="https://pbs.twimg.com/amplify_video_thumb/2135872131183644673/img/5SO1gT5dvzEMs7vv.jpg" width="240" alt="基于 Google Maps 历史记录可视化 1,000 公里北海道冬日自驾轨迹"></a><br>
@@ -287,6 +296,8 @@ Astra 6.3 从人体内部可视化精子的整段旅程，说明最先到达卵�
 <a href="https://x.com/saniksinX">@saniksinX</a>
 <br><a href="https://x.com/saniksinX/status/2138350577297788971">原帖</a> · 2026-12-31
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="itscuthulhu-876159"></a>
 <a href="https://x.com/ItsCuthulhu/status/2135469389960876159"><img src="https://pbs.twimg.com/amplify_video_thumb/2135468619165310977/img/ZmbOFSVcCdktZbGk.jpg" width="240" alt="各州与宪法"></a><br>
@@ -296,8 +307,6 @@ GPT-6.3 Astra 做的作品，比较哪些州与宪法最一致、哪些州权利
 <a href="https://x.com/ItsCuthulhu">@ItsCuthulhu</a>
 <br><a href="https://x.com/ItsCuthulhu/status/2135469389960876159">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="neonorion55-502348"></a>
 <a href="https://x.com/NeonOrion55/status/2135625918559502348"><img src="https://pbs.twimg.com/amplify_video_thumb/2135625455801663488/img/65qCHWAn5g-TeHaE.jpg" width="240" alt="基于 32,376 条基岩记录建模俄亥俄地下古河谷"></a><br>
@@ -316,6 +325,8 @@ GPT-6.3 Astra 做的作品，比较哪些州与宪法最一致、哪些州权利
 <a href="https://x.com/Farbodfjavan">@Farbodfjavan</a>
 <br><a href="https://x.com/Farbodfjavan/status/2135266227539071273">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xchimeleo-366606"></a>
 <a href="https://x.com/0xchimeleo/status/2135818221408366606"><img src="https://pbs.twimg.com/amplify_video_thumb/2135799343101698048/img/M8Wlhj8xAGVU68MF.jpg" width="240" alt="自写断裂模拟器跑 45,600 次实验破解费曼意大利面折断难题"></a><br>
@@ -325,8 +336,6 @@ GPT-6.3 Astra 自写物理断裂模拟器、测试 12 种折法并运行 45,600 
 <a href="https://x.com/0xchimeleo">@0xchimeleo</a>
 <br><a href="https://x.com/0xchimeleo/status/2135818221408366606">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xorvex-481544"></a>
 <a href="https://x.com/0xOrvex/status/2135792750297481544"><img src="https://pbs.twimg.com/amplify_video_thumb/2135792631988858880/img/T1cP9ezo7ap_zwT6.jpg" width="240" alt="在 Codex 中打造的 NBA 经典战役交互式数据分析看板"></a><br>
@@ -345,6 +354,8 @@ GPT-6.3 Astra 自写物理断裂模拟器、测试 12 种折法并运行 45,600 
 <a href="https://x.com/abyssallD">@abyssallD</a>
 <br><a href="https://x.com/abyssallD/status/2135791103546622129">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shraddhac92-474361"></a>
 <a href="https://x.com/shraddhac92/status/2138329505538474361"><img src="https://pbs.twimg.com/amplify_video_thumb/2138327746208235520/img/lpjyYp1HqMhMpw36.jpg" width="240" alt="追踪 AI 数据中心的站点"></a><br>
@@ -354,5 +365,7 @@ GPT-6.3 Astra 自写物理断裂模拟器、测试 12 种折法并运行 45,600 
 <a href="https://x.com/shraddhac92">@shraddhac92</a>
 <br><a href="https://x.com/shraddhac92/status/2138329505538474361">原帖</a> · <a href="https://ai-data-center-viz.shraddha-chaurasia.chatgpt.site/">演示</a> · 2026-12-31
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

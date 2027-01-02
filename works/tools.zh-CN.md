@@ -4,7 +4,7 @@
 
 客户端、SDK 和集成。
 
-共 53 条。本页 53 条。
+共 62 条。本页 62 条。
 
 <table>
 <tr>
@@ -18,6 +18,15 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <br><a href="https://x.com/azakhary/status/2133222828396724334">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="Angaisb_-688456"></a>
+<a href="https://x.com/Angaisb_/status/2139139767090688456"><img src="https://pbs.twimg.com/amplify_video_thumb/2139139570184683521/img/E1mgTt9n56vIfXon.jpg" width="240" alt="写实的我的世界着色器"></a><br>
+<b><a href="https://x.com/Angaisb_/status/2139139767090688456">写实的我的世界着色器</a></b><br>
+在 GPT-6.3 Astra 协助下开发的《我的世界》写实着色器。<br>
+<sub>A realistic shader for Minecraft developed with help from GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/Angaisb_">@Angaisb_</a>
+<br><a href="https://x.com/Angaisb_/status/2139139767090688456">原帖</a> · 2027-01-02
+</td>
+<td width="33%" valign="top">
 <a id="pradeepxkapoor-160539"></a>
 <a href="https://x.com/pradeepXkapoor/status/2134949626751160539"><img src="https://pbs.twimg.com/amplify_video_thumb/2134948597078921216/img/jd0qJFW4s2H6iGPS.jpg" width="240" alt="Living Atlas：一种动画风格技能"></a><br>
 <b><a href="https://x.com/pradeepXkapoor/status/2134949626751160539">Living Atlas：一种动画风格技能</a></b><br>
@@ -26,6 +35,8 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a>
 <br><a href="https://x.com/pradeepXkapoor/status/2134949626751160539">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="andrewmason-268396"></a>
 <a href="https://x.com/andrewmason/status/2133964453444268396"><img src="https://pbs.twimg.com/amplify_video_thumb/2133964245897543686/img/23w7uuZS3kFblw-9.jpg" width="240" alt="室内乐练习 iPad 应用"></a><br>
@@ -35,8 +46,6 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <a href="https://x.com/andrewmason">@andrewmason</a>
 <br><a href="https://x.com/andrewmason/status/2133964453444268396">原帖</a> · <a href="https://apps.apple.com/us/app/classical-piano-play-along/id6847455158">演示</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="manaimovie-789336"></a>
 <a href="https://x.com/manaimovie/status/2134291929638789336"><img src="https://pbs.twimg.com/amplify_video_thumb/2134290912075485185/img/0Ct9JHZMklePk5U_.jpg" width="240" alt="Live2D 风格角色系统加入换装"></a><br>
@@ -55,6 +64,8 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <a href="https://x.com/CrazyKaomei">@CrazyKaomei</a>
 <br><a href="https://x.com/CrazyKaomei/status/2135201323985588418">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="timourxyz-335395"></a>
 <a href="https://x.com/timourxyz/status/2135122630764335395"><img src="https://pbs.twimg.com/amplify_video_thumb/2135121760064532480/img/p8TtGvy3KiKj-seJ.jpg" width="240" alt="Mac 摄像头上的实时唇读"></a><br>
@@ -64,8 +75,6 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <a href="https://x.com/timourxyz">@timourxyz</a>
 <br><a href="https://x.com/timourxyz/status/2135122630764335395">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="beyondctx-368430"></a>
 <a href="https://x.com/BeyondCtx/status/2132664442106368430"><img src="https://pbs.twimg.com/amplify_video_thumb/2132578542668136448/img/YO_wQYEudnn1W70d.jpg" width="240" alt="live2D-creator：把插画变成 Live2D 模型的 Skill"></a><br>
@@ -74,6 +83,26 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <sub>An open-source Agent Skill, live2D-creator, that helps GPT-6.3 Astra plan layers, separate them and build an initial Live2D rig from a single illustration, shown with a blinking d…</sub><br>
 <a href="https://x.com/BeyondCtx">@BeyondCtx</a>
 <br><a href="https://x.com/BeyondCtx/status/2132664442106368430">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="munou_ac-915344"></a>
+<a href="https://x.com/munou_ac/status/2138884503791915344"><img src="https://pbs.twimg.com/amplify_video_thumb/2138883656756396032/img/ZPksckGrQmzN62Eq.jpg" width="240" alt="iPhone 投屏与截图工具"></a><br>
+<b><a href="https://x.com/munou_ac/status/2138884503791915344">iPhone 投屏与截图工具</a></b><br>
+用 GPT-6.3 Astra 制作的两款应用，分别用于将 iPhone 屏幕镜像到电脑和截取画面。<br>
+<sub>Apps made with GPT-6.3 Astra that mirror an iPhone screen to a computer and capture that screen.</sub><br>
+<a href="https://x.com/munou_ac">@munou_ac</a>
+<br><a href="https://x.com/munou_ac/status/2138884503791915344">原帖</a> · 2027-01-01
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="bonitadreama-678716"></a>
+<a href="https://x.com/bonitadreama/status/2139043872600678716"><img src="https://pbs.twimg.com/amplify_video_thumb/2139043845329354752/img/kBCILF0mvALEQAqy.jpg" width="240" alt="脑部医学影像查看器"></a><br>
+<b><a href="https://x.com/bonitadreama/status/2139043872600678716">脑部医学影像查看器</a></b><br>
+ChatGPT 使用 GPT-6.3 Astra 制作的 DICOM 查看器，用于查看作者本人的脑部 MRI 和 MRV 影像。<br>
+<sub>A DICOM viewer made by ChatGPT with GPT-6.3 Astra for viewing the author's own MRI and MRV brain scans.</sub><br>
+<a href="https://x.com/bonitadreama">@bonitadreama</a>
+<br><a href="https://x.com/bonitadreama/status/2139043872600678716">原帖</a> · 2027-01-02
 </td>
 <td width="33%" valign="top">
 <a id="maxescu-072885"></a>
@@ -85,6 +114,17 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <br><a href="https://x.com/maxescu/status/2135373852226072885">原帖</a> · 2026-12-22
 </td>
 <td width="33%" valign="top">
+<a id="dhruvalgolakiya-725897"></a>
+<a href="https://x.com/dhruvalgolakiya/status/2139036059505725897"><img src="https://pbs.twimg.com/amplify_video_thumb/2139030923219795968/img/bklM5lf8Rmi3a9GP.jpg" width="240" alt="Unreal 自动适配服装引擎"></a><br>
+<b><a href="https://x.com/dhruvalgolakiya/status/2139036059505725897">Unreal 自动适配服装引擎</a></b><br>
+用 GPT-6.3 Astra 和 Neon 4 开发的 Unreal 布料引擎，目标是让一件外套适配不同角色并可切换面料。<br>
+<sub>A cloth engine for Unreal built with GPT-6.3 Astra and Neon 4, designed to fit one jacket to different characters with switchable fabrics.</sub><br>
+<a href="https://x.com/dhruvalgolakiya">@dhruvalgolakiya</a>
+<br><a href="https://x.com/dhruvalgolakiya/status/2139036059505725897">原帖</a> · 2027-01-02
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="zynexsol-362305"></a>
 <a href="https://x.com/zynexsol/status/2133937231165362305"><img src="https://pbs.twimg.com/amplify_video_thumb/2133936873437347840/img/eWJnvQRaHelfenVl.jpg" width="240" alt="Unsaid：唇读审阅台"></a><br>
 <b><a href="https://x.com/zynexsol/status/2133937231165362305">Unsaid：唇读审阅台</a></b><br>
@@ -93,8 +133,6 @@ Unsaid 是一个用于无声片段的唇读审阅台，包含放大的嘴部检�
 <a href="https://x.com/zynexsol">@zynexsol</a>
 <br><a href="https://x.com/zynexsol/status/2133937231165362305">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cyphrgm-601676"></a>
 <a href="https://x.com/CyphrGM/status/2133899848172601676"><img src="https://pbs.twimg.com/media/HZ0imcWWAAALFC1.jpg" width="240" alt="本地运行的交易终端"></a><br>
@@ -113,6 +151,8 @@ Unsaid 是一个用于无声片段的唇读审阅台，包含放大的嘴部检�
 <a href="https://x.com/Quietquant_x">@Quietquant_x</a>
 <br><a href="https://x.com/Quietquant_x/status/2135015032408670668">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hakimieiqbal-457941"></a>
 <a href="https://x.com/hakimieiqbal/status/2133897369737457941"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133897339282542592/pu/img/AFZPVwUVtn50AGqt.jpg" width="240" alt="用文字提示编辑的音乐混音工作室"></a><br>
@@ -122,8 +162,6 @@ Unsaid 是一个用于无声片段的唇读审阅台，包含放大的嘴部检�
 <a href="https://x.com/hakimieiqbal">@hakimieiqbal</a>
 <br><a href="https://x.com/hakimieiqbal/status/2133897369737457941">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="yukangchen_-021830"></a>
 <a href="https://x.com/yukangchen_/status/2135042655877021830"><img src="https://pbs.twimg.com/amplify_video_thumb/2135017950277165056/img/XWgcRePKxJlo8meI.jpg" width="240" alt="鹈鹕骑车：用与不用 nano-skill"></a><br>
@@ -142,6 +180,8 @@ GPT-6.3 Astra 把鹈鹕骑自行车做成视频，对比用与不用作者的 na
 <a href="https://x.com/yihui_indie">@yihui_indie</a>
 <br><a href="https://x.com/yihui_indie/status/2134892358223163523">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="GematResearch-044718"></a>
 <a href="https://x.com/GematResearch/status/2136890605192044718"><img src="https://pbs.twimg.com/amplify_video_thumb/2136889919012298752/img/U8Vti46NITHAM3bQ.jpg" width="240" alt="一个 Sarkonian Mesh-Tag 计算器"></a><br>
@@ -151,8 +191,6 @@ GPT-6.3 Astra 把鹈鹕骑自行车做成视频，对比用与不用作者的 na
 <a href="https://x.com/GematResearch">@GematResearch</a>
 <br><a href="https://x.com/GematResearch/status/2136890605192044718">原帖</a> · <a href="https://alektryon.github.io/pandemonium/">演示</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="xinyao27-278435"></a>
 <a href="https://x.com/xinyao27/status/2132840601259278435"><img src="https://pbs.twimg.com/amplify_video_thumb/2132777116123152384/img/c2yNEIe7ksxxU-8j.jpg" width="240" alt="AtAt 2.7：在 Mac 应用里调用编程助手"></a><br>
@@ -171,6 +209,8 @@ GPT-6.3 Astra 把鹈鹕骑自行车做成视频，对比用与不用作者的 na
 <a href="https://x.com/saifcodes_exe">@saifcodes_exe</a>
 <br><a href="https://x.com/saifcodes_exe/status/2135272286639075584">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hgg1668-764962"></a>
 <a href="https://x.com/hgg1668/status/2135885162726764962"><img src="https://pbs.twimg.com/media/HaOfLg6bAAAtix2.jpg" width="240" alt="开源纯代码视频提示词技能包 GPT-code-video-skills"></a><br>
@@ -180,8 +220,6 @@ GPT-6.3 Astra 把鹈鹕骑自行车做成视频，对比用与不用作者的 na
 <a href="https://x.com/hgg1668">@hgg1668</a>
 <br><a href="https://x.com/hgg1668/status/2135885162726764962">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kof97ai-012383"></a>
 <a href="https://x.com/KOF97AI/status/2134664334400012383"><img src="https://pbs.twimg.com/media/HZ_Zt2TboAAOMar.jpg" width="240" alt="给 Astra 打包的十六套 Codex 技能"></a><br>
@@ -200,6 +238,17 @@ GPT-6.3 Astra 把鹈鹕骑自行车做成视频，对比用与不用作者的 na
 <a href="https://x.com/ptewalk">@ptewalk</a>
 <br><a href="https://x.com/ptewalk/status/2135779960191381776">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="krish_n_0925-609981"></a>
+<a href="https://x.com/krish_n_0925/status/2138840800641609981"><img src="https://pbs.twimg.com/media/Ha6vkybbwAEiIhM.jpg" width="240" alt="Apple Silicon 本地推理引擎"></a><br>
+<b><a href="https://x.com/krish_n_0925/status/2138840800641609981">Apple Silicon 本地推理引擎</a></b><br>
+由 GPT-6.3 Astra 统筹开发的 Apple Silicon 本地推理引擎，用于加速模型运行并压缩实验性专家层。<br>
+<sub>A custom inference engine for Apple Silicon, orchestrated by GPT-6.3 Astra to speed up local model runs and compress an experimental expert layer.</sub><br>
+<a href="https://x.com/krish_n_0925">@krish_n_0925</a>
+<br><a href="https://x.com/krish_n_0925/status/2138840800641609981">原帖</a> · 2027-01-01
+</td>
 <td width="33%" valign="top">
 <a id="codewithoreanu-026130"></a>
 <a href="https://x.com/codewithoreanu/status/2133941003489026130"><img src="https://pbs.twimg.com/amplify_video_thumb/2133940981804277761/img/eqnvhVf4-M76GlJi.jpg" width="240" alt="把任意网站变成 3D 游戏的工具"></a><br>
@@ -209,8 +258,6 @@ GPT-6.3 Astra 把鹈鹕骑自行车做成视频，对比用与不用作者的 na
 <a href="https://x.com/codewithoreanu">@codewithoreanu</a>
 <br><a href="https://x.com/codewithoreanu/status/2133941003489026130">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="justinyao271828-395350"></a>
 <a href="https://x.com/JustinYao271828/status/2135133645799395350"><img src="https://pbs.twimg.com/amplify_video_thumb/2135004481746264064/img/JRIqGNWuzvQXGbnW.jpg" width="240" alt="Cue Direct：让字幕等笑话说完"></a><br>
@@ -220,6 +267,8 @@ Cue Direct 用 GPT-6.3 Astra 一次完成中文字幕翻译和时间轴；作者
 <a href="https://x.com/JustinYao271828">@JustinYao271828</a>
 <br><a href="https://x.com/JustinYao271828/status/2135133645799395350">原帖</a> · <a href="https://github.com/justinzyc271828-sys/cue-direct">演示</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rohit_115-466437"></a>
 <a href="https://x.com/Rohit_115/status/2135755662743466437"><img src="https://pbs.twimg.com/amplify_video_thumb/2135755432266465280/img/CRikdlibY30grQ5j.jpg" width="240" alt="加载 Cinetic v3 技能前后对比：30 秒虚构相机广告片"></a><br>
@@ -238,8 +287,6 @@ Cue Direct 用 GPT-6.3 Astra 一次完成中文字幕翻译和时间轴；作者
 <a href="https://x.com/ThePodcastChris">@ThePodcastChris</a>
 <br><a href="https://x.com/ThePodcastChris/status/2135871116644438217">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="daca9527-792752"></a>
 <a href="https://x.com/daca9527/status/2136292093991792752"><img src="https://pbs.twimg.com/media/HaTwfqya4AAbdHb.jpg" width="240" alt="给代码视频用的开源技能包"></a><br>
@@ -248,6 +295,17 @@ Cue Direct 用 GPT-6.3 Astra 一次完成中文字幕翻译和时间轴；作者
 <sub>A free skill pack that breaks a reference video into shots and turns it into prompts and code specs for remaking the piece.</sub><br>
 <a href="https://x.com/daca9527">@daca9527</a>
 <br><a href="https://x.com/daca9527/status/2136292093991792752">原帖</a> · <a href="https://github.com/zhenbai123/GPT-code-video-skills">演示</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="eta_Propofol_-378090"></a>
+<a href="https://x.com/eta_Propofol_/status/2138947206946378090"><img src="https://pbs.twimg.com/tweet_video_thumb/Ha8QAWfaYAA1umL.jpg" width="240" alt="Live2D 虚拟主播形象"></a><br>
+<b><a href="https://x.com/eta_Propofol_/status/2138947206946378090">Live2D 虚拟主播形象</a></b><br>
+使用 GPT-6.3 Astra、Nano Banana 3 和 EasyVtuberLive2D 制作的 Live2D 虚拟形象。<br>
+<sub>A Live2D avatar made with GPT-6.3 Astra, Nano Banana 3 and the EasyVtuberLive2D project.</sub><br>
+<a href="https://x.com/eta_Propofol_">@eta_Propofol_</a>
+<br><a href="https://x.com/eta_Propofol_/status/2138947206946378090">原帖</a> · 2027-01-01
 </td>
 <td width="33%" valign="top">
 <a id="armandielaion-840980"></a>
@@ -279,6 +337,15 @@ Apple Vision Pro 应用：走进画出来的世界，用手抓住虚拟摄像机
 <br><a href="https://x.com/roetzersimon/status/2136479882913948088">原帖</a> · <a href="https://github.com/MrFruitDude/micro-voice-isolation">演示</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
+<a id="boyang_xie-579065"></a>
+<a href="https://x.com/boyang_xie/status/2138998679180579065"><img src="https://pbs.twimg.com/amplify_video_thumb/2138996921855557632/img/K3wE51SeOYEB98u1.jpg" width="240" alt="面向中国景观的浏览器渲染引擎"></a><br>
+<b><a href="https://x.com/boyang_xie/status/2138998679180579065">面向中国景观的浏览器渲染引擎</a></b><br>
+由 GPT-6.3 Astra 编写的新浏览器渲染引擎，目标是展示从中国城市到文物细节的各类场景。<br>
+<sub>A new browser rendering engine written by GPT-6.3 Astra, intended to display Chinese cities and detailed artifacts.</sub><br>
+<a href="https://x.com/boyang_xie">@boyang_xie</a>
+<br><a href="https://x.com/boyang_xie/status/2138998679180579065">原帖</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://github.com/jvogan/a-fable-of-codexes">A Fable of Codexes：Claude 指挥一队 6.3 Codex 工人</a></b><br>
@@ -287,6 +354,8 @@ Apple Vision Pro 应用：走进画出来的世界，用手抓住虚拟摄像机
 @jvogan
 <br><a href="https://github.com/jvogan/a-fable-of-codexes">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="antigravity-codex-worker"></a>
 <p><em>无静帧预览</em></p>
@@ -296,8 +365,6 @@ Apple Vision Pro 应用：走进画出来的世界，用手抓住虚拟摄像机
 @lbc9168
 <br><a href="https://github.com/lbc9168/antigravity-codex-worker">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chatgpt"></a>
 <p><em>无静帧预览</em></p>
@@ -316,6 +383,8 @@ ChatGPT 中的 Codex 产品页。<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/codex">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="math-to-manim"></a>
 <p><em>无静帧预览</em></p>
@@ -325,8 +394,6 @@ ChatGPT 中的 Codex 产品页。<br>
 @HarleyCoops
 <br><a href="https://github.com/HarleyCoops/Math-To-Manim">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-codex-cli"></a>
 <p><em>无静帧预览</em></p>
@@ -345,6 +412,8 @@ API 示例使用的官方 Node.js SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-node">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="openai-python"></a>
 <p><em>无静帧预览</em></p>
@@ -354,8 +423,6 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-python">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rezait00-agent-demos"></a>
 <p><em>无静帧预览</em></p>
@@ -374,6 +441,8 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="herozazhang-265482"></a>
 <a href="https://x.com/HerozaZhang/status/2133878849872265482"><img src="https://pbs.twimg.com/amplify_video_thumb/2133878657773096960/img/Qbm2t4uBGmKhu2v7.jpg" width="240" alt="用代码演奏乐器的 AI 智能体"></a><br>
@@ -383,8 +452,6 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://x.com/HerozaZhang">@HerozaZhang</a>
 <br><a href="https://x.com/HerozaZhang/status/2133878849872265482">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="meowtastic77547-280272"></a>
 <a href="https://x.com/Meowtastic77547/status/2133879975820280272"><img src="https://pbs.twimg.com/amplify_video_thumb/2133395305257451520/img/-G-qjXlEri8434Sg.jpg" width="240" alt="Meow-O 桌面猫咪"></a><br>
@@ -403,6 +470,8 @@ Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以�
 <a href="https://x.com/oTheomiranda">@oTheomiranda</a>
 <br><a href="https://x.com/oTheomiranda/status/2133992400444076409">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lukemaeda7-732874"></a>
 <a href="https://x.com/lukemaeda7/status/2134955789974732874"><img src="https://pbs.twimg.com/media/HaDZuj4aIAAdf1E.jpg" width="240" alt="24 秒全自动出片流程"></a><br>
@@ -412,8 +481,6 @@ Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以�
 <a href="https://x.com/lukemaeda7">@lukemaeda7</a>
 <br><a href="https://x.com/lukemaeda7/status/2134955789974732874">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cyberj0605-659337"></a>
 <a href="https://x.com/CyberJ0605/status/2135178518564659337"><img src="https://pbs.twimg.com/amplify_video_thumb/2135010450563813377/img/brNiAtO_1wrBzgud.jpg" width="240" alt="「电影感视频提示词工程师」2.0"></a><br>
@@ -432,6 +499,8 @@ Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以�
 <a href="https://x.com/mikeyobrienv">@mikeyobrienv</a>
 <br><a href="https://x.com/mikeyobrienv/status/2135102692959596742">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="oTheomiranda-146365"></a>
 <a href="https://x.com/oTheomiranda/status/2136142799825146365"><img src="https://pbs.twimg.com/amplify_video_thumb/2136142361289793536/img/6yMlJwqAO-0SbBxS.jpg" width="240" alt="一键把 Blender 场景送进后期"></a><br>
@@ -441,8 +510,6 @@ Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以�
 <a href="https://x.com/oTheomiranda">@oTheomiranda</a>
 <br><a href="https://x.com/oTheomiranda/status/2136142799825146365">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Anzhc1-717526"></a>
 <a href="https://x.com/Anzhc1/status/2136658941425717526"><img src="https://pbs.twimg.com/media/HabvTxkWMAA6ZOr.jpg" width="240" alt="把多个编程模型放进同一套集群"></a><br>
@@ -461,6 +528,8 @@ Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以�
 <a href="https://x.com/KieranWangAI">@KieranWangAI</a>
 <br><a href="https://x.com/KieranWangAI/status/2138426109037547523">原帖</a> · 2026-12-31
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="RippleForMac-166646"></a>
 <a href="https://x.com/RippleForMac/status/2138537603423166646"><img src="https://pbs.twimg.com/amplify_video_thumb/2138537198970658816/img/9TW1SyRJjm3Cem9U.jpg" width="240" alt="《Ripple for Mac》，用力点按后出现的应用环"></a><br>
@@ -470,8 +539,6 @@ Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以�
 <a href="https://x.com/RippleForMac">@RippleForMac</a>
 <br><a href="https://x.com/RippleForMac/status/2138537603423166646">原帖</a> · 2026-12-31
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="routeveil-101413"></a>
 <a href="https://x.com/routeveil/status/2138586625844101413"><img src="https://pbs.twimg.com/media/Ha3IVn9XIAAn9O6.jpg" width="240" alt="用 ESP32 屏幕自制的 Stream Deck"></a><br>
@@ -490,6 +557,8 @@ Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以�
 <a href="https://x.com/123olp">@123olp</a>
 <br><a href="https://x.com/123olp/status/2138741247464607956">原帖</a> · 2027-01-01
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="Anzhc1-853440"></a>
 <a href="https://x.com/Anzhc1/status/2138779396890853440"><img src="https://pbs.twimg.com/media/Ha54AjIWsAAIEt5.jpg" width="240" alt="《Topographer》，做地形图的应用"></a><br>
@@ -499,8 +568,15 @@ Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以�
 <a href="https://x.com/Anzhc1">@Anzhc1</a>
 <br><a href="https://x.com/Anzhc1/status/2138779396890853440">原帖</a> · 2027-01-01
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="eric2000ai-306785"></a>
+<a href="https://x.com/eric2000ai/status/2139010986661306785"><img src="https://pbs.twimg.com/media/Ha9LCS5bEAA2DCo.jpg" width="240" alt="Sculta 引擎中的机械自动售货机"></a><br>
+<b><a href="https://x.com/eric2000ai/status/2139010986661306785">Sculta 引擎中的机械自动售货机</a></b><br>
+GPT-6.3 Astra 为 Rust 三维引擎 Sculta 编写的精细自动售货机，包含可动部件，并在 Blender 中渲染。<br>
+<sub>A detailed vending machine with moving parts, written by GPT-6.3 Astra for the Rust 3D engine Sculta and rendered in Blender.</sub><br>
+<a href="https://x.com/eric2000ai">@eric2000ai</a>
+<br><a href="https://x.com/eric2000ai/status/2139010986661306785">原帖</a> · 2027-01-01
+</td>
 <td width="33%" valign="top">
 <a id="joshwallerr7-323125"></a>
 <a href="https://x.com/joshwallerr7/status/2138728135902323125"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2138728109822070785/pu/img/2KI0uy196dmzrbqk.jpg" width="240" alt="《Pip》，免费流程图工具"></a><br>
@@ -510,6 +586,8 @@ Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以�
 <a href="https://x.com/joshwallerr7">@joshwallerr7</a>
 <br><a href="https://x.com/joshwallerr7/status/2138728135902323125">原帖</a> · <a href="https://pipcharts.com">演示</a> · 2027-01-01
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nixus404-579361"></a>
 <a href="https://x.com/nixus404/status/2138708961981579361"><img src="https://pbs.twimg.com/amplify_video_thumb/2138708924203155457/img/bl4zPjws1K-veGzd.jpg" width="240" alt="《Velaria》，一次做成的照片编辑器"></a><br>
@@ -518,6 +596,15 @@ Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以�
 <sub>A photo editor the author built in one persistent Codex run with GPT-6.3 Astra and sub-agents, as a free alternative to Photoshop.</sub><br>
 <a href="https://x.com/nixus404">@nixus404</a>
 <br><a href="https://x.com/nixus404/status/2138708961981579361">原帖</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
+<a id="yeestedecre75z-428460"></a>
+<a href="https://x.com/yeestedecre75z/status/2138983579900428460"><img src="https://pbs.twimg.com/amplify_video_thumb/2138559948107939840/img/D1WvM9gI5TT7S5z_.jpg" width="240" alt="Premiere Pro 扩展 Local Composer"></a><br>
+<b><a href="https://x.com/yeestedecre75z/status/2138983579900428460">Premiere Pro 扩展 Local Composer</a></b><br>
+用 GPT-6.3 Astra 开发的 Premiere Pro 扩展，展示该扩展的动态图形视频也由同一模型制作。<br>
+<sub>A Premiere Pro extension built with GPT-6.3 Astra, showcased in a motion-graphics video also created by the model.</sub><br>
+<a href="https://x.com/yeestedecre75z">@yeestedecre75z</a>
+<br><a href="https://x.com/yeestedecre75z/status/2138983579900428460">原帖</a> · 2027-01-01
 </td>
 <td width="33%" valign="top"></td>
 </tr>

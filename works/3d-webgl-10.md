@@ -4,11 +4,301 @@
 
 3D scenes, WebGL, and spatial work.
 
-1127 works. This page shows 47.
+1174 works. This page shows 94.
 
 [Previous](3d-webgl-9.md) · 10 / 10 · [简体中文](3d-webgl-10.zh-CN.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="memoreabny-434967"></a>
+<a href="https://x.com/memoreabny/status/2136115461901434967"><img src="https://pbs.twimg.com/amplify_video_thumb/2136115347254374400/img/2b20YUVu1WYK_cni.jpg" width="240" alt="A physics scene from a Lu Xun essay"></a><br>
+<b><a href="https://x.com/memoreabny/status/2136115461901434967">A physics scene from a Lu Xun essay</a></b><br>
+A Three.js physics scene based on Lu Xun's essay, where the author added ducks that can be kept.<br>
+<sub>用 GPT-6.3 Astra 和 Three.js 把鲁迅《从百草园到三味书屋》做成可互动的物理场景，还能养鸭子。</sub><br>
+<a href="https://x.com/memoreabny">@memoreabny</a>
+<br><a href="https://x.com/memoreabny/status/2136115461901434967">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="mrmintelligence-373815"></a>
+<a href="https://x.com/MrMIntelligence/status/2135860888020373815"><img src="https://pbs.twimg.com/media/HaQZ3Y0XcAAiKTU.jpg" width="240" alt="264 km/h dual-version race car comparison"></a><br>
+<b><a href="https://x.com/MrMIntelligence/status/2135860888020373815">264 km/h dual-version race car comparison</a></b><br>
+A side-by-side comparison of two racing car builds running at 264 km/h created with GPT-6.3 Astra.<br>
+<sub>用 GPT-6.3 Astra 制作的两版时速 264 公里赛车细节对比演示。</sub><br>
+<a href="https://x.com/MrMIntelligence">@MrMIntelligence</a>
+<br><a href="https://x.com/MrMIntelligence/status/2135860888020373815">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="noise_fractal-982140"></a>
+<a href="https://x.com/noise_fractal/status/2135982541542982140"><img src="https://pbs.twimg.com/amplify_video_thumb/2135982494508105728/img/TOhg1KwUVsbb9GJQ.jpg" width="240" alt="Digital EDC Fidget Toy"></a><br>
+<b><a href="https://x.com/noise_fractal/status/2135982541542982140">Digital EDC Fidget Toy</a></b><br>
+A digital EDC fidget toy built with GPT-6.3 Astra, Sound System Card, and three.js, with adjustable and customizable sound effects.<br>
+<sub>用 GPT-6.3 Astra、Sound System Card 和 three.js 做的电子 EDC 解压玩具，支持调节并自定义音效。</sub><br>
+<a href="https://x.com/noise_fractal">@noise_fractal</a>
+<br><a href="https://x.com/noise_fractal/status/2135982541542982140">Post</a> · <a href="https://b23.tv/QTJ1b7O">Demo</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="nonauctor-263259"></a>
+<a href="https://x.com/nonauctor/status/2136082904887263259"><img src="https://pbs.twimg.com/amplify_video_thumb/2136082821189881856/img/sYxXF67PtCO44bCe.jpg" width="240" alt="Short Film Made in Blender with Astra"></a><br>
+<b><a href="https://x.com/nonauctor/status/2136082904887263259">Short Film Made in Blender with Astra</a></b><br>
+The author posted a short film they say was made in Blender using Astra 6.3, without describing the story.<br>
+<sub>作者发了一部称用 Astra 6.3 在 Blender 中制作的短片，但没有说明影片内容。</sub><br>
+<a href="https://x.com/nonauctor">@nonauctor</a>
+<br><a href="https://x.com/nonauctor/status/2136082904887263259">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="phppco-629110"></a>
+<a href="https://x.com/phppco/status/2135962431847629110"><img src="https://pbs.twimg.com/amplify_video_thumb/2135953097243721728/img/n9MWSXAOcdhaIglH.jpg" width="240" alt="WorldKit Shared 3D Hometown World"></a><br>
+<b><a href="https://x.com/phppco/status/2135962431847629110">WorldKit Shared 3D Hometown World</a></b><br>
+WorldKit is an open-source browser world that starts with San Francisco, where you can walk, drive, or jetpack, and invites other hometowns to join.<br>
+<sub>WorldKit 是开源的浏览器三维世界，先从旧金山做起，可步行、开车或喷气飞行，并邀请各地加入自己的家乡。</sub><br>
+<a href="https://x.com/phppco">@phppco</a>
+<br><a href="https://x.com/phppco/status/2135962431847629110">Post</a> · <a href="https://worldkit.build/play">Demo</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="richasassetshq-228130"></a>
+<a href="https://x.com/richasassetsHQ/status/2135790041247228130"><img src="https://pbs.twimg.com/media/HZlHeQiWgAAQ2sC.jpg" width="240" alt="Step-by-step Blender red panda sculpted via custom skill"></a><br>
+<b><a href="https://x.com/richasassetsHQ/status/2135790041247228130">Step-by-step Blender red panda sculpted via custom skill</a></b><br>
+A step-by-step Blender red panda build where GPT-6.3 Astra sculpted silhouette, face, and colors while inspecting every angle via a custom skill.<br>
+<sub>展示配合自定义技能让 GPT-6.3 Astra 在 Blender 中按剪影、面部、配色分步检查雕出的 3D 小熊猫。</sub><br>
+<a href="https://x.com/richasassetsHQ">@richasassetsHQ</a>
+<br><a href="https://x.com/richasassetsHQ/status/2135790041247228130">Post</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="rinoy_rk-105299"></a>
+<a href="https://x.com/rinoy_rk/status/2136072685428105299"><img src="https://pbs.twimg.com/amplify_video_thumb/2136071284002045953/img/66iwqbcA0ah9zWXw.jpg" width="240" alt="Christmas City in One HTML File"></a><br>
+<b><a href="https://x.com/rinoy_rk/status/2136072685428105299">Christmas City in One HTML File</a></b><br>
+A Christmas city in one HTML file under 560 KB, built with GPT-6.3 Astra, Three.js, and WebGL 2, with drone flights, snow, lights, and reflections.<br>
+<sub>用 GPT-6.3 Astra、Three.js 和 WebGL 2 做进单个不到 560 KB 的 HTML 文件里的圣诞城市，包含无人机航拍、飘雪、大量灯光和实时反射。</sub><br>
+<a href="https://x.com/rinoy_rk">@rinoy_rk</a>
+<br><a href="https://x.com/rinoy_rk/status/2136072685428105299">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="st_thiccolas_-604209"></a>
+<a href="https://x.com/st_thiccolas_/status/2135926839734604209"><img src="https://pbs.twimg.com/amplify_video_thumb/2135926468983361536/img/5IV1z0GW5VBOs6jS.jpg" width="240" alt="LiDAR Skiing Sim with Speedo Santa"></a><br>
+<b><a href="https://x.com/st_thiccolas_/status/2135926839734604209">LiDAR Skiing Sim with Speedo Santa</a></b><br>
+A realistic skiing simulator Astra 6.3 built in Unreal Engine 5 from real LiDAR scans of a California ski resort, starring a 400-pound Santa in a speedo.<br>
+<sub>Astra 6.3 在 Unreal Engine 5 中做的写实滑雪模拟，采用加州某滑雪场的真实激光雷达扫描，角色是穿泳裤的四百磅圣诞老人。</sub><br>
+<a href="https://x.com/st_thiccolas_">@st_thiccolas_</a>
+<br><a href="https://x.com/st_thiccolas_/status/2135926839734604209">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="xkingasi-488439"></a>
+<a href="https://x.com/xkingasi/status/2135910833037488439"><img src="https://pbs.twimg.com/amplify_video_thumb/2134685429639344128/img/0R3eqM0OtUNC01sb.jpg" width="240" alt="A snowy Christmas town in Three.js, with a moving toy train"></a><br>
+<b><a href="https://x.com/xkingasi/status/2135910833037488439">A snowy Christmas town in Three.js, with a moving toy train</a></b><br>
+A snowy Christmas town in Three.js with a small train whose wheel rods move, made with GPT 6.3 Astra, with a reveal in the last eight seconds.<br>
+<sub>用 GPT 6.3 Astra 和 Three.js 做的会下雪的圣诞小镇，小火车轮子上的连杆也会动，最后八秒揭晓小镇被装在哪里。</sub><br>
+<a href="https://x.com/xkingasi">@xkingasi</a>
+<br><a href="https://x.com/xkingasi/status/2135910833037488439">Post</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="yanshaoqwq-145068"></a>
+<a href="https://x.com/yanshaoqwq/status/2135815059205145068"><img src="https://pbs.twimg.com/media/HaPwbqJbUAESInW.jpg" width="240" alt="Multiplayer Christmas snowfall demo scene"></a><br>
+<b><a href="https://x.com/yanshaoqwq/status/2135815059205145068">Multiplayer Christmas snowfall demo scene</a></b><br>
+A playable browser Christmas snowfall demo scene built with GPT-6.3 Astra as a preview for a larger multiplayer world.<br>
+<sub>用 GPT-6.3 Astra 制作的圣诞雪夜 3D 网页试玩 Demo，作为更大联机场景的先行体验版。</sub><br>
+<a href="https://x.com/yanshaoqwq">@yanshaoqwq</a>
+<br><a href="https://x.com/yanshaoqwq/status/2135815059205145068">Post</a> · <a href="https://yanshaoqwq.github.io/snowfall-eve/">Demo</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="yazure-421015"></a>
+<a href="https://x.com/yazure/status/2135970657993421015"><img src="https://pbs.twimg.com/amplify_video_thumb/2135957337190096896/img/ghv85zFv-wv-gdI2.jpg" width="240" alt="Monet Water Lilies 3D Scene"></a><br>
+<b><a href="https://x.com/yazure/status/2135970657993421015">Monet Water Lilies 3D Scene</a></b><br>
+A 3D Monet Water Lilies scene made with Astra 6.3 and Three.js, framed by the author as a way to step inside one of the paintings.<br>
+<sub>用 Astra 6.3 与 Three.js 做成的莫奈《睡莲》三维场景，作者将其设想为走进画作内部的体验。</sub><br>
+<a href="https://x.com/yazure">@yazure</a>
+<br><a href="https://x.com/yazure/status/2135970657993421015">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="yyaigha-899113"></a>
+<a href="https://x.com/YYaigha/status/2135850743357899113"><img src="https://pbs.twimg.com/amplify_video_thumb/2135850634616373248/img/vuz7vltrtO3GXxoo.jpg" width="240" alt="Frostlight Three.js WebGL creative coding piece"></a><br>
+<b><a href="https://x.com/YYaigha/status/2135850743357899113">Frostlight Three.js WebGL creative coding piece</a></b><br>
+A creative coding WebGL scene titled Frostlight built with GPT-6.3 Astra and Three.js.<br>
+<sub>用 GPT-6.3 Astra 与 Three.js 打造的 WebGL 创意编程视觉作品《Frostlight》。</sub><br>
+<a href="https://x.com/YYaigha">@YYaigha</a>
+<br><a href="https://x.com/YYaigha/status/2135850743357899113">Post</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="0xYaYaYa-710313"></a>
+<a href="https://x.com/0xYaYaYa/status/2136261865185710313"><img src="https://pbs.twimg.com/amplify_video_thumb/2136261442257174528/img/5uWqbkbeiQTp8iVp.jpg" width="240" alt="Shakable Village Snow Globe"></a><br>
+<b><a href="https://x.com/0xYaYaYa/status/2136261865185710313">Shakable Village Snow Globe</a></b><br>
+A 3D snow globe with a tiny village that you can grab and shake so the snow swirls and settles on the roofs, built by GPT-6.3 Astra from a short prompt.<br>
+<sub>GPT-6.3 Astra 根据短提示做出的三维雪景球，内有迷你村庄，抓住摇晃后雪花旋起再落回屋顶。</sub><br>
+<a href="https://x.com/0xYaYaYa">@0xYaYaYa</a>
+<br><a href="https://x.com/0xYaYaYa/status/2136261865185710313">Post</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="1HSUJING1-134056"></a>
+<a href="https://x.com/1HSUJING1/status/2136374397414134056"><img src="https://pbs.twimg.com/media/HaXtGTaXIAAL-qh.jpg" width="240" alt="A Porsche CGI film made through Codex"></a><br>
+<b><a href="https://x.com/1HSUJING1/status/2136374397414134056">A Porsche CGI film made through Codex</a></b><br>
+A CGI film of a classic Porsche, modeled and edited through Codex without the author opening Blender.<br>
+<sub>作者称没有打开 Blender，通过 Codex 完成一辆经典保时捷的建模到成片。</sub><br>
+<a href="https://x.com/1HSUJING1">@1HSUJING1</a>
+<br><a href="https://x.com/1HSUJING1/status/2136374397414134056">Post</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="CaptRascal-627462"></a>
+<a href="https://x.com/CaptRascal/status/2136402744902627462"><img src="https://pbs.twimg.com/media/HaYG-FnWkAALspS.jpg" width="240" alt="Models written on the fly in WebGPU"></a><br>
+<b><a href="https://x.com/CaptRascal/status/2136402744902627462">Models written on the fly in WebGPU</a></b><br>
+A small WebGPU piece whose models are written in JavaScript at runtime, with no Blender files.<br>
+<sub>作者做的一小段 WebGPU 作品，模型由 JavaScript 在运行时写出，没有用 Blender 文件。</sub><br>
+<a href="https://x.com/CaptRascal">@CaptRascal</a>
+<br><a href="https://x.com/CaptRascal/status/2136402744902627462">Post</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="EventHorizon_XX-702431"></a>
+<a href="https://x.com/EventHorizon_XX/status/2136207925949702431"><img src="https://pbs.twimg.com/amplify_video_thumb/2136207818642595840/img/hERinoQSbKLgqar2.jpg" width="240" alt="Pompeii Streets Before Vesuvius"></a><br>
+<b><a href="https://x.com/EventHorizon_XX/status/2136207925949702431">Pompeii Streets Before Vesuvius</a></b><br>
+An 82-second digital reconstruction of Pompeii's streets as they might have looked before the AD 79 eruption, made with GPT-6.3 Astra, Codex agents, and Blender.<br>
+<sub>一部82秒的庞贝数字复原，尝试呈现公元79年维苏威火山喷发前沿街可见的景象，使用 GPT-6.3 Astra、Codex 多智能体与 Blender。</sub><br>
+<a href="https://x.com/EventHorizon_XX">@EventHorizon_XX</a>
+<br><a href="https://x.com/EventHorizon_XX/status/2136207925949702431">Post</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="GoldCodeHQ-866848"></a>
+<a href="https://x.com/GoldCodeHQ/status/2136484874101866848"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136484832171450368/pu/img/FmWVUwhRdni73UTE.jpg" width="240" alt="A volcanic bridge scene in one offline HTML file"></a><br>
+<b><a href="https://x.com/GoldCodeHQ/status/2136484874101866848">A volcanic bridge scene in one offline HTML file</a></b><br>
+An offline WebGL scene with a volcanic surge, snapping bridge cables and evacuation physics, built with GPT-6.3 Astra.<br>
+<sub>一个离线 WebGL 场景，有火山涌流、绷断的桥索和撤离物理，用 GPT-6.3 Astra 做成。</sub><br>
+<a href="https://x.com/GoldCodeHQ">@GoldCodeHQ</a>
+<br><a href="https://x.com/GoldCodeHQ/status/2136484874101866848">Post</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="Howard86242846-411921"></a>
+<a href="https://x.com/Howard86242846/status/2136407839627411921"><img src="https://pbs.twimg.com/amplify_video_thumb/2136407711428612096/img/gfBY1y6jLDcQI4kM.jpg" width="240" alt="A kitchen knife from a Chinese sitcom"></a><br>
+<b><a href="https://x.com/Howard86242846/status/2136407839627411921">A kitchen knife from a Chinese sitcom</a></b><br>
+A 3D model of a kitchen knife from the sitcom My Own Swordsman.<br>
+<sub>作者用建模做出的《武林外传》中诸葛孔方的菜刀。</sub><br>
+<a href="https://x.com/Howard86242846">@Howard86242846</a>
+<br><a href="https://x.com/Howard86242846/status/2136407839627411921">Post</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="Khushagra_Dev-076258"></a>
+<a href="https://x.com/Khushagra_Dev/status/2136474327143076258"><img src="https://pbs.twimg.com/amplify_video_thumb/2136474155256266752/img/sdVR3S73c-GKrVOt.jpg" width="240" alt="Hampi rebuilt in Blender"></a><br>
+<b><a href="https://x.com/Khushagra_Dev/status/2136474327143076258">Hampi rebuilt in Blender</a></b><br>
+A Blender rebuild of Hampi, the former capital of the Vijayanagara Empire.<br>
+<sub>作者在 Blender 里重建维查耶纳伽尔帝国故都亨比。</sub><br>
+<a href="https://x.com/Khushagra_Dev">@Khushagra_Dev</a>
+<br><a href="https://x.com/Khushagra_Dev/status/2136474327143076258">Post</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="Majdstoic-602298"></a>
+<a href="https://x.com/Majdstoic/status/2136217884942602298"><img src="https://pbs.twimg.com/amplify_video_thumb/2136217741988184064/img/nIVEPOw8cQQNN0PK.jpg" width="240" alt="Five-Minute Astra Animation"></a><br>
+<b><a href="https://x.com/Majdstoic/status/2136217884942602298">Five-Minute Astra Animation</a></b><br>
+The author posted a piece they say GPT-6.3 Astra made in five minutes, without describing the subject.<br>
+<sub>作者发布了一段称由 GPT-6.3 Astra 五分钟做成的作品，但没有说明画面内容。</sub><br>
+<a href="https://x.com/Majdstoic">@Majdstoic</a>
+<br><a href="https://x.com/Majdstoic/status/2136217884942602298">Post</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="Oderatec-078044"></a>
+<a href="https://x.com/Oderatec/status/2136340793166078044"><img src="https://pbs.twimg.com/media/HaXOlRDXEAArfo3.jpg" width="240" alt="Awka rebuilt in 3D from a phone"></a><br>
+<b><a href="https://x.com/Oderatec/status/2136340793166078044">Awka rebuilt in 3D from a phone</a></b><br>
+A 3D build of the city of Awka that the author requested from a phone, without supplying images.<br>
+<sub>作者用手机让模型检索资料，把尼日利亚城市奥卡建成三维场景，没有先提供图片。</sub><br>
+<a href="https://x.com/Oderatec">@Oderatec</a>
+<br><a href="https://x.com/Oderatec/status/2136340793166078044">Post</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="OriNizan-935219"></a>
+<a href="https://x.com/OriNizan/status/2136147944503935219"><img src="https://pbs.twimg.com/amplify_video_thumb/2136146713953943553/img/UcGOVH9iVssu73JB.jpg" width="240" alt="ChatMCP.Space VR Chat Workspace"></a><br>
+<b><a href="https://x.com/OriNizan/status/2136147944503935219">ChatMCP.Space VR Chat Workspace</a></b><br>
+ChatMCP.Space brought into VR with GPT-6.3 Astra, so on Quest you can move and resize chats and receive and view 3D models.<br>
+<sub>借助 GPT-6.3 Astra 把 ChatMCP.Space 带进虚拟现实，在 Quest 上可移动和缩放聊天，并接收、查看三维模型。</sub><br>
+<a href="https://x.com/OriNizan">@OriNizan</a>
+<br><a href="https://x.com/OriNizan/status/2136147944503935219">Post</a> · <a href="https://ChatMCP.Space">Demo</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="RayHernbrode-237234"></a>
+<a href="https://x.com/RayHernbrode/status/2136348180858237234"><img src="https://pbs.twimg.com/amplify_video_thumb/2136348032228556801/img/rtMkc__czhkBgdWU.jpg" width="240" alt="A Blender piece for an AI news tracker"></a><br>
+<b><a href="https://x.com/RayHernbrode/status/2136348180858237234">A Blender piece for an AI news tracker</a></b><br>
+A Blender piece for the author's AI news tracker, a small project for following model news and resets.<br>
+<sub>作者给自己的 AI 新闻追踪小项目做的 Blender 画面，这个站点用来跟进模型新闻和额度重置。</sub><br>
+<a href="https://x.com/RayHernbrode">@RayHernbrode</a>
+<br><a href="https://x.com/RayHernbrode/status/2136348180858237234">Post</a> · <a href="https://thetokenmonster.com">Demo</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="Ryan_ruq-453999"></a>
+<a href="https://x.com/Ryan_ruq/status/2136489879710453999"><img src="https://pbs.twimg.com/amplify_video_thumb/2136489251290398720/img/UF8IFqobtKwdZJyT.jpg" width="240" alt="A CG short about a J-36 aircraft"></a><br>
+<b><a href="https://x.com/Ryan_ruq/status/2136489879710453999">A CG short about a J-36 aircraft</a></b><br>
+A CG short about a J-36 aircraft, made from a few photos the author found online.<br>
+<sub>作者用网上找到的几张照片，做的歼-36 CG 短片。</sub><br>
+<a href="https://x.com/Ryan_ruq">@Ryan_ruq</a>
+<br><a href="https://x.com/Ryan_ruq/status/2136489879710453999">Post</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="Tito_Kiragu-757964"></a>
+<a href="https://x.com/Tito_Kiragu/status/2136150207737757964"><img src="https://pbs.twimg.com/amplify_video_thumb/2136148425963925504/img/B9IzNy-0H2ScxXPg.jpg" width="240" alt="A Blender film from NASA archival photos and audio"></a><br>
+<b><a href="https://x.com/Tito_Kiragu/status/2136150207737757964">A Blender film from NASA archival photos and audio</a></b><br>
+A Blender film made with GPT 6.3 Astra from real NASA archival photos and audio, posted for the anniversary of a historic moment.<br>
+<sub>作者与 GPT 6.3 Astra 在 Blender 里合作的影片，用了 NASA 真实档案照片和音频，用来纪念一个历史时刻的周年。</sub><br>
+<a href="https://x.com/Tito_Kiragu">@Tito_Kiragu</a>
+<br><a href="https://x.com/Tito_Kiragu/status/2136150207737757964">Post</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="aitechtrend-667809"></a>
+<a href="https://x.com/aitechtrend/status/2136507273543667809"><img src="https://pbs.twimg.com/amplify_video_thumb/2136053386290323457/img/rrFuvLI6E6Ns4kIM.jpg" width="240" alt="A world the author says took 72 hours"></a><br>
+<b><a href="https://x.com/aitechtrend/status/2136507273543667809">A world the author says took 72 hours</a></b><br>
+An explorable world the author says was built with GPT-6.3 Astra.<br>
+<sub>作者展示的一个可探索世界，并说是用 GPT-6.3 Astra 做成的。</sub><br>
+<a href="https://x.com/aitechtrend">@aitechtrend</a>
+<br><a href="https://x.com/aitechtrend/status/2136507273543667809">Post</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="aurelcorp-521449"></a>
+<a href="https://x.com/aurelcorp/status/2136467268087521449"><img src="https://pbs.twimg.com/media/HaY_bSEb0AE6Gde.jpg" width="240" alt="A cinematic ship scene split across agents"></a><br>
+<b><a href="https://x.com/aurelcorp/status/2136467268087521449">A cinematic ship scene split across agents</a></b><br>
+A cinematic ship scene the author moved into C++, with separate agents handling the ship, the gates, and the sky.<br>
+<sub>作者把电影感飞船镜头改到 C++ 里做，并让不同代理分别处理船体、门环和天空。</sub><br>
+<a href="https://x.com/aurelcorp">@aurelcorp</a>
+<br><a href="https://x.com/aurelcorp/status/2136467268087521449">Post</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="gabebusto-779150"></a>
+<a href="https://x.com/gabebusto/status/2136318251021779150"><img src="https://pbs.twimg.com/amplify_video_thumb/2136316076602380288/img/lXWe2gzytiPHOMj6.jpg" width="240" alt="A partial mech built from catalog parts"></a><br>
+<b><a href="https://x.com/gabebusto/status/2136318251021779150">A partial mech built from catalog parts</a></b><br>
+A partial mech and its weapons, built so parts can be catalogued, animated, and later remixed.<br>
+<sub>作者做的半座机甲和武器，零件可编目，网格拆开以便做关节动画，以后还能改装。</sub><br>
+<a href="https://x.com/gabebusto">@gabebusto</a>
+<br><a href="https://x.com/gabebusto/status/2136318251021779150">Post</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="noahmxiao-618051"></a>
+<a href="https://x.com/noahmxiao/status/2136385615155618051"><img src="https://pbs.twimg.com/amplify_video_thumb/2136385568124895232/img/27m8G712plppqnr6.jpg" width="240" alt="A police mech in Three.js"></a><br>
+<b><a href="https://x.com/noahmxiao/status/2136385615155618051">A police mech in Three.js</a></b><br>
+A police mech the author built with Astra 6.3 and Three.js.<br>
+<sub>作者用 Astra 6.3 和 Three.js 做的警用机甲。</sub><br>
+<a href="https://x.com/noahmxiao">@noahmxiao</a>
+<br><a href="https://x.com/noahmxiao/status/2136385615155618051">Post</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="oneasterai-361909"></a>
+<a href="https://x.com/oneasterai/status/2136340138309361909"><img src="https://pbs.twimg.com/amplify_video_thumb/2136339141327724544/img/j7lLL3EwWi-8LeDe.jpg" width="240" alt="A Gryffindor common room for Christmas"></a><br>
+<b><a href="https://x.com/oneasterai/status/2136340138309361909">A Gryffindor common room for Christmas</a></b><br>
+A Christmas Gryffindor common room with snow and a fireplace, built while waiting for a new Harry Potter series.<br>
+<sub>作者等新版哈利波特剧集时做的格兰芬多公共休息室，有圣诞装饰、落雪和壁炉。</sub><br>
+<a href="https://x.com/oneasterai">@oneasterai</a>
+<br><a href="https://x.com/oneasterai/status/2136340138309361909">Post</a> · 2026-12-25
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="tangshuai123-996138"></a>
@@ -426,6 +716,35 @@ A first AI scene built with GPT-6.3 Astra, Blender and Unreal Engine 5; the auth
 <br><a href="https://x.com/luxanzQ_Q/status/2138342446463656320">Post</a> · 2026-12-31
 </td>
 <td width="33%" valign="top">
+<a id="Aaron_Z19-787930"></a>
+<a href="https://x.com/Aaron_Z19/status/2138969788357787930"><img src="https://pbs.twimg.com/amplify_video_thumb/2138969675719639040/img/m412ANH3J8pQLmPa.jpg" width="240" alt="Thank-you video for Codex resets"></a><br>
+<b><a href="https://x.com/Aaron_Z19/status/2138969788357787930">Thank-you video for Codex resets</a></b><br>
+A 3D thank-you animation for a Codex usage reset, with sound effects, built entirely in code by GPT-6.3 Astra.<br>
+<sub>由 GPT-6.3 Astra 纯代码制作的三维动画及音效，用于感谢 Codex 重置使用额度。</sub><br>
+<a href="https://x.com/Aaron_Z19">@Aaron_Z19</a>
+<br><a href="https://x.com/Aaron_Z19/status/2138969788357787930">Post</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
+<a id="Galkurta-892178"></a>
+<a href="https://x.com/Galkurta/status/2138800276475892178"><img src="https://pbs.twimg.com/amplify_video_thumb/2138799734764740608/img/rlAjOeRvozEWsO-b.jpg" width="240" alt="First Blender scene with two models"></a><br>
+<b><a href="https://x.com/Galkurta/status/2138800276475892178">First Blender scene with two models</a></b><br>
+The author's first 3D creation, made in Blender with GPT-6.3 Astra and Opus 5.6.<br>
+<sub>作者首次尝试三维创作，使用 GPT-6.3 Astra 和 Opus 5.6 在 Blender 中完成。</sub><br>
+<a href="https://x.com/Galkurta">@Galkurta</a>
+<br><a href="https://x.com/Galkurta/status/2138800276475892178">Post</a> · 2027-01-01
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="Hakonbogen-800985"></a>
+<a href="https://x.com/Hakonbogen/status/2139008760395800985"><img src="https://pbs.twimg.com/amplify_video_thumb/2139008679139508224/img/I_-P--gl0jI1hec4.jpg" width="240" alt="Airplane on a treadmill simulator"></a><br>
+<b><a href="https://x.com/Hakonbogen/status/2139008760395800985">Airplane on a treadmill simulator</a></b><br>
+An interactive simulator made with GPT-6.3 Astra that lets players test whether a plane on a treadmill can take off.<br>
+<sub>用 GPT-6.3 Astra 制作的交互模拟器，玩家可测试飞机在跑步机上能否起飞。</sub><br>
+<a href="https://x.com/Hakonbogen">@Hakonbogen</a>
+<br><a href="https://x.com/Hakonbogen/status/2139008760395800985">Post</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="Hobert1905-496427"></a>
 <a href="https://x.com/Hobert1905/status/2138681908628496427"><img src="https://pbs.twimg.com/amplify_video_thumb/2138681870225379328/img/DMqhAzbxbw5L1RXj.jpg" width="240" alt="A rainy mountain temple in the Black Myth mood"></a><br>
 <b><a href="https://x.com/Hobert1905/status/2138681908628496427">A rainy mountain temple in the Black Myth mood</a></b><br>
@@ -435,6 +754,26 @@ A procedural Blender mountain temple in rain, with curved tiles and many materia
 <br><a href="https://x.com/Hobert1905/status/2138681908628496427">Post</a> · 2027-01-01
 </td>
 <td width="33%" valign="top">
+<a id="Irfanalyze-304774"></a>
+<a href="https://x.com/Irfanalyze/status/2138976029750304774"><img src="https://pbs.twimg.com/amplify_video_thumb/2138945301335396352/img/y9ns9K2Ru-whLqwN.jpg" width="240" alt="Four-stroke engine animation"></a><br>
+<b><a href="https://x.com/Irfanalyze/status/2138976029750304774">Four-stroke engine animation</a></b><br>
+A cinematic 3D animation of the four strokes of an internal combustion engine, created with GPT-6.3 Astra in Codex.<br>
+<sub>在 Codex 中用 GPT-6.3 Astra 制作的发动机四冲程电影感三维动画。</sub><br>
+<a href="https://x.com/Irfanalyze">@Irfanalyze</a>
+<br><a href="https://x.com/Irfanalyze/status/2138976029750304774">Post</a> · 2027-01-01
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="LettaCorp-824416"></a>
+<a href="https://x.com/LettaCorp/status/2138987353762824416"><img src="https://pbs.twimg.com/amplify_video_thumb/2134120547558588416/img/d6o918Uo5iRjF65g.jpg" width="240" alt="Once Around the Year"></a><br>
+<b><a href="https://x.com/LettaCorp/status/2138987353762824416">Once Around the Year</a></b><br>
+A continuous browser 3D loop through four seasons, a snowy lantern village and a pagoda on a jade dragon, built with GPT-6.3 Astra and Meshy 7.5.<br>
+<sub>用 GPT-6.3 Astra 和 Meshy 7.5 制作的浏览器三维循环场景，串联四季、雪夜灯笼村和玉龙驮塔。</sub><br>
+<a href="https://x.com/LettaCorp">@LettaCorp</a>
+<br><a href="https://x.com/LettaCorp/status/2138987353762824416">Post</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="SamTeo387736-942061"></a>
 <a href="https://x.com/SamTeo387736/status/2138697353892942061"><img src="https://pbs.twimg.com/amplify_video_thumb/2138695847005265920/img/Hobmt4PkerYhzlu5.jpg" width="240" alt="A home rebuilt in one continuous shot"></a><br>
 <b><a href="https://x.com/SamTeo387736/status/2138697353892942061">A home rebuilt in one continuous shot</a></b><br>
@@ -442,6 +781,44 @@ A walkable 3D home rebuilt in one continuous shot, made with GPT-6.3 Astra, Blen
 <sub>一栋可走进去的三维房子，用一镜到底重建，由 GPT-6.3 Astra、Blender 和 WebGL 2 做成。</sub><br>
 <a href="https://x.com/SamTeo387736">@SamTeo387736</a>
 <br><a href="https://x.com/SamTeo387736/status/2138697353892942061">Post</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
+<a id="fei_cao61161-862973"></a>
+<a href="https://x.com/fei_cao61161/status/2138963949898862973"><img src="https://pbs.twimg.com/amplify_video_thumb/2138946272606539776/img/ycJwTUEp5pBwqsCj.jpg" width="240" alt="Interactive cosmic galaxy in WebGL"></a><br>
+<b><a href="https://x.com/fei_cao61161/status/2138963949898862973">Interactive cosmic galaxy in WebGL</a></b><br>
+A browser-based WebGL galaxy inspired by Swallowed Star, with particle streams, orbiting planets and free camera control, built with GPT-6.3 Astra.<br>
+<sub>用 GPT-6.3 Astra 制作的 WebGL 星系，灵感来自《吞噬星空》，包含粒子流、环绕行星和自由视角。</sub><br>
+<a href="https://x.com/fei_cao61161">@fei_cao61161</a>
+<br><a href="https://x.com/fei_cao61161/status/2138963949898862973">Post</a> · 2027-01-01
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="gypis07-378729"></a>
+<a href="https://x.com/gypis07/status/2138919695101378729"><img src="https://pbs.twimg.com/amplify_video_thumb/2138919403999924224/img/fQxFEAm7tOUornnL.jpg" width="240" alt="Camera tour of a finished model"></a><br>
+<b><a href="https://x.com/gypis07/status/2138919695101378729">Camera tour of a finished model</a></b><br>
+A camera-tour video showcasing a completed 3D model, made with Neon directing GPT-6.3 Astra.<br>
+<sub>由 Neon 指挥 GPT-6.3 Astra 为已完成的三维模型制作的运镜展示视频。</sub><br>
+<a href="https://x.com/gypis07">@gypis07</a>
+<br><a href="https://x.com/gypis07/status/2138919695101378729">Post</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
+<a id="jensmansfeld-813364"></a>
+<a href="https://x.com/jensmansfeld/status/2138992344124813364"><img src="https://pbs.twimg.com/amplify_video_thumb/2138992241435668480/img/WplHxCIrrnNyXTba.jpg" width="240" alt="Turning oneself into a game character"></a><br>
+<b><a href="https://x.com/jensmansfeld/status/2138992344124813364">Turning oneself into a game character</a></b><br>
+The author iteratively recreates himself as a video game character with GPT-6.3 Astra.<br>
+<sub>作者使用 GPT-6.3 Astra 经过多轮迭代，将自己制作成电子游戏角色。</sub><br>
+<a href="https://x.com/jensmansfeld">@jensmansfeld</a>
+<br><a href="https://x.com/jensmansfeld/status/2138992344124813364">Post</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
+<a id="krisspy39-971188"></a>
+<a href="https://x.com/krisspy39/status/2138963388629971188"><img src="https://pbs.twimg.com/media/Ha8fZ0naIAA-MTg.jpg" width="240" alt="Rebuilt Computer History Museum"></a><br>
+<b><a href="https://x.com/krisspy39/status/2138963388629971188">Rebuilt Computer History Museum</a></b><br>
+A reconstruction of the Computer History Museum made by GPT-6.3 Astra in Persistent mode after the author's visit.<br>
+<sub>作者参观计算机历史博物馆后，让 GPT-6.3 Astra 在持续模式下重建的博物馆场景。</sub><br>
+<a href="https://x.com/krisspy39">@krisspy39</a>
+<br><a href="https://x.com/krisspy39/status/2138963388629971188">Post</a> · 2027-01-01
 </td>
 </tr>
 <tr>
@@ -455,6 +832,15 @@ A first-person 3D basketball court: the ball bounces into a tight space, and cli
 <br><a href="https://x.com/linmumu223/status/2138779483977273511">Post</a> · 2027-01-01
 </td>
 <td width="33%" valign="top">
+<a id="sshayahmet-361398"></a>
+<a href="https://x.com/sshayahmet/status/2138813661154361398"><img src="https://pbs.twimg.com/amplify_video_thumb/2138813421525368834/img/IJi_ViDoXek-ftb-.jpg" width="240" alt="Fireworks over a foggy Dubai"></a><br>
+<b><a href="https://x.com/sshayahmet/status/2138813661154361398">Fireworks over a foggy Dubai</a></b><br>
+A Three.js New Year scene with fireworks over a foggy Dubai, built with GPT-6.3 Astra.<br>
+<sub>用 GPT-6.3 Astra 和 Three.js 制作的新年场景，烟花绽放在雾气弥漫的迪拜上空。</sub><br>
+<a href="https://x.com/sshayahmet">@sshayahmet</a>
+<br><a href="https://x.com/sshayahmet/status/2138813661154361398">Post</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="supersickurl-026680"></a>
 <a href="https://x.com/supersickurl/status/2138681591279026680"><img src="https://pbs.twimg.com/amplify_video_thumb/2137294457732988929/img/lFsJfejHcAlr1fju.jpg" width="240" alt="A train you can ride, from one prompt"></a><br>
 <b><a href="https://x.com/supersickurl/status/2138681591279026680">A train you can ride, from one prompt</a></b><br>
@@ -463,6 +849,76 @@ A scene from one prompt in which you can ride the train.<br>
 <a href="https://x.com/supersickurl">@supersickurl</a>
 <br><a href="https://x.com/supersickurl/status/2138681591279026680">Post</a> · 2027-01-01
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="GunsTires-449825"></a>
+<a href="https://x.com/GunsTires/status/2139065102288449825"><img src="https://pbs.twimg.com/media/Ha98Mn3WIAAGd9e.jpg" width="240" alt="Refining another model's 3D work"></a><br>
+<b><a href="https://x.com/GunsTires/status/2139065102288449825">Refining another model's 3D work</a></b><br>
+GPT-6.3 Astra refines a 3D work originally created by Claude Opus 5.6.<br>
+<sub>GPT-6.3 Astra 对 Claude Opus 5.6 最初创建的三维作品进行优化。</sub><br>
+<a href="https://x.com/GunsTires">@GunsTires</a>
+<br><a href="https://x.com/GunsTires/status/2139065102288449825">Post</a> · 2027-01-02
+</td>
+<td width="33%" valign="top">
+<a id="Jul1anUHD-638687"></a>
+<a href="https://x.com/Jul1anUHD/status/2139108762262638687"><img src="https://pbs.twimg.com/amplify_video_thumb/2139107010767429632/img/v3vkbNTy0DWKTTJ_.jpg" width="240" alt="Realistic simulated airbase scene"></a><br>
+<b><a href="https://x.com/Jul1anUHD/status/2139108762262638687">Realistic simulated airbase scene</a></b><br>
+A realistic but fictional airbase scene made with GPT-6.3 Astra and Blender from reference material such as satellite images.<br>
+<sub>用 GPT-6.3 Astra 和 Blender 根据卫星图等参考资料制作的写实虚构空军基地场景。</sub><br>
+<a href="https://x.com/Jul1anUHD">@Jul1anUHD</a>
+<br><a href="https://x.com/Jul1anUHD/status/2139108762262638687">Post</a> · 2027-01-02
+</td>
+<td width="33%" valign="top">
+<a id="drelzo-592978"></a>
+<a href="https://x.com/drelzo/status/2139068387401592978"><img src="https://pbs.twimg.com/amplify_video_thumb/2135047270340984832/img/thNJbovCgipcehTC.jpg" width="240" alt="Messi's goal from a first-person view"></a><br>
+<b><a href="https://x.com/drelzo/status/2139068387401592978">Messi's goal from a first-person view</a></b><br>
+A reconstruction by GPT-6.3 Astra of Messi's 2015 goal, showing both the broadcast angle and a first-person replay.<br>
+<sub>GPT-6.3 Astra 重现梅西 2015 年的一粒进球，包含转播视角和第一人称回放。</sub><br>
+<a href="https://x.com/drelzo">@drelzo</a>
+<br><a href="https://x.com/drelzo/status/2139068387401592978">Post</a> · 2027-01-02
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="f2_eth-169795"></a>
+<a href="https://x.com/f2_eth/status/2139086465263169795"><img src="https://pbs.twimg.com/amplify_video_thumb/2139086368953307136/img/B0ZmwAxqHh3cicma.jpg" width="240" alt="Supercar concept in progress"></a><br>
+<b><a href="https://x.com/f2_eth/status/2139086465263169795">Supercar concept in progress</a></b><br>
+A work-in-progress supercar model combining styling from the Supra and Focus, being built in Blender with GPT-6.3 Astra and Claude.<br>
+<sub>正在 Blender 中用 GPT-6.3 Astra 和 Claude 制作的超级跑车模型，融合 Supra 与福克斯的造型。</sub><br>
+<a href="https://x.com/f2_eth">@f2_eth</a>
+<br><a href="https://x.com/f2_eth/status/2139086465263169795">Post</a> · 2027-01-02
+</td>
+<td width="33%" valign="top">
+<a id="felixtang4v-049355"></a>
+<a href="https://x.com/felixtang4v/status/2139047750948049355"><img src="https://pbs.twimg.com/media/Ha9slrEbcAAdiv9.jpg" width="240" alt="NULL MERIDIAN black hole simulator"></a><br>
+<b><a href="https://x.com/felixtang4v/status/2139047750948049355">NULL MERIDIAN black hole simulator</a></b><br>
+A playable browser 3D black hole simulator built with GPT-6.3 Astra, with modes for mergers, tidal forces and white holes.<br>
+<sub>用 GPT-6.3 Astra 制作的可玩浏览器三维黑洞模拟器，包含双黑洞合并、潮汐力和白洞等模式。</sub><br>
+<a href="https://x.com/felixtang4v">@felixtang4v</a>
+<br><a href="https://x.com/felixtang4v/status/2139047750948049355">Post</a> · 2027-01-02
+</td>
+<td width="33%" valign="top">
+<a id="kraleolx-624625"></a>
+<a href="https://x.com/kraleolx/status/2139119023912624625"><img src="https://pbs.twimg.com/media/Ha-kzfyWUAAQou8.jpg" width="240" alt="Iolite gemstone character"></a><br>
+<b><a href="https://x.com/kraleolx/status/2139119023912624625">Iolite gemstone character</a></b><br>
+A rigged Blender 3D character converted by GPT-6.3 Astra from the author's sketch, inspired by Land of the Lustrous.<br>
+<sub>GPT-6.3 Astra 根据作者草图制作并绑定的 Blender 三维角色，灵感来自《宝石之国》。</sub><br>
+<a href="https://x.com/kraleolx">@kraleolx</a>
+<br><a href="https://x.com/kraleolx/status/2139119023912624625">Post</a> · 2027-01-02
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="reshellostudio-620861"></a>
+<a href="https://x.com/reshellostudio/status/2139081726475620861"><img src="https://pbs.twimg.com/amplify_video_thumb/2139064301834895360/img/z3XP89V-YFk0F8b5.jpg" width="240" alt="Nintendo 3DS XL and Pokémon"></a><br>
+<b><a href="https://x.com/reshellostudio/status/2139081726475620861">Nintendo 3DS XL and Pokémon</a></b><br>
+A Three.js and Blender scene featuring a Nintendo 3DS XL and Pokémon Ultra Moon, made with GPT-6.3 Astra.<br>
+<sub>用 GPT-6.3 Astra、Three.js 和 Blender 制作的场景，展示任天堂 3DS XL 和《宝可梦究极之月》。</sub><br>
+<a href="https://x.com/reshellostudio">@reshellostudio</a>
+<br><a href="https://x.com/reshellostudio/status/2139081726475620861">Post</a> · 2027-01-02
+</td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

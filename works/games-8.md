@@ -4,11 +4,214 @@
 
 Games and other playable pieces.
 
-1262 works. This page shows 120.
+1307 works. This page shows 120.
 
 [Previous](games-7.md) · 8 / 11 · [Next](games-9.md) · [简体中文](games-8.zh-CN.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="korivash-827095"></a>
+<a href="https://x.com/Korivash/status/2133067365868827095"><img src="https://pbs.twimg.com/amplify_video_thumb/2133067163850158080/img/9MX3M3IA2q79cbx3.jpg" width="240" alt="Ridge of Fate, a browser mech action RPG"></a><br>
+<b><a href="https://x.com/Korivash/status/2133067365868827095">Ridge of Fate, a browser mech action RPG</a></b><br>
+Ridge of Fate is a free mech action RPG in the PC browser, with orbital drops, bosses and PvP, made with GPT-6.3 Astra and Claude Opus 5.5.<br>
+<sub>Ridge of Fate 是一款可在电脑浏览器免费玩的机甲动作 RPG，有轨道空降、Boss 和对战，用 GPT 6.3 Astra 和 Claude Opus 5.5 制作。</sub><br>
+<a href="https://x.com/Korivash">@Korivash</a>
+<br><a href="https://x.com/Korivash/status/2133067365868827095">Post</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="zhiyuanma7-254761"></a>
+<a href="https://x.com/ZHIYUANMA7/status/2133186118271254761"><img src="https://pbs.twimg.com/amplify_video_thumb/2133185950843056129/img/oemIVm4ljhm0ER0X.jpg" width="240" alt="A zombie horde game"></a><br>
+<b><a href="https://x.com/ZHIYUANMA7/status/2133186118271254761">A zombie horde game</a></b><br>
+A zombie horde game made with GPT-6.3 Astra.<br>
+<sub>一款用 GPT 6.3 Astra 制作的僵尸群游戏。</sub><br>
+<a href="https://x.com/ZHIYUANMA7">@ZHIYUANMA7</a>
+<br><a href="https://x.com/ZHIYUANMA7/status/2133186118271254761">Post</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="agentreplacedmy-247431"></a>
+<a href="https://x.com/AgentReplacedMy/status/2133695207535247431"><img src="https://pbs.twimg.com/amplify_video_thumb/2133695173133533184/img/uu2cMxtgxJEzDEYV.jpg" width="240" alt="Mow &amp; Grow, a multiplayer mowing world set in Austin"></a><br>
+<b><a href="https://x.com/AgentReplacedMy/status/2133695207535247431">Mow &amp; Grow, a multiplayer mowing world set in Austin</a></b><br>
+Mow &amp; Grow grew from a mowing game into a multiplayer browser world spanning Austin's streets and Texas ranches, made with GPT-6.3 Astra.<br>
+<sub>Mow &amp; Grow 从一款割草游戏扩展成多人浏览器世界，覆盖奥斯汀街道和德州牧场，用 GPT-6.3 Astra 制作。</sub><br>
+<a href="https://x.com/AgentReplacedMy">@AgentReplacedMy</a>
+<br><a href="https://x.com/AgentReplacedMy/status/2133695207535247431">Post</a> · 2026-12-17
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="emrecangulay-742730"></a>
+<a href="https://x.com/EmrecanGulay/status/2133667990910742730"><img src="https://pbs.twimg.com/amplify_video_thumb/2133667197604020224/img/Kt27B0KqufYY7QWW.jpg" width="240" alt="Santa's Nightmare, an upcoming PC game"></a><br>
+<b><a href="https://x.com/EmrecanGulay/status/2133667990910742730">Santa's Nightmare, an upcoming PC game</a></b><br>
+A first look at Santa's Nightmare, a PC game made with GPT-6.3 Astra, Unreal Engine 5.9 and ElevenLabs.<br>
+<sub>Santa's Nightmare 的首次展示，这是一款用 GPT-6.3 Astra、Unreal Engine 5.9 和 ElevenLabs 制作的 PC 游戏。</sub><br>
+<a href="https://x.com/EmrecanGulay">@EmrecanGulay</a>
+<br><a href="https://x.com/EmrecanGulay/status/2133667990910742730">Post</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
+<a id="evanpunk2077-500813"></a>
+<a href="https://x.com/evanpunk2077/status/2133359019490500813"><img src="https://pbs.twimg.com/amplify_video_thumb/2133094840066011136/img/4BxBXm9EjuORkVWm.jpg" width="240" alt="An expanded bay skate park"></a><br>
+<b><a href="https://x.com/evanpunk2077/status/2133359019490500813">An expanded bay skate park</a></b><br>
+An expansion of a bay skate park, continued with GPT-6.3 Astra, adding a wooden slope to the beach where the player can drift on sand, with wet-sand marks computed in WebGPU.<br>
+<sub>用 GPT-6.3 Astra 继续扩建的海湾滑板乐园，新增通往海边的木坡，玩家可以在沙滩上漂移，湿沙痕迹由 WebGPU 实时演算。</sub><br>
+<a href="https://x.com/evanpunk2077">@evanpunk2077</a>
+<br><a href="https://x.com/evanpunk2077/status/2133359019490500813">Post</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
+<a id="maxthepilgrim-416715"></a>
+<a href="https://x.com/maxthepilgrim/status/2133616543078416715"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133616524980088832/pu/img/OhBdyrXbEUKHLE2R.jpg" width="240" alt="Afterhour Vol. 3, a Berlin arcade level"></a><br>
+<b><a href="https://x.com/maxthepilgrim/status/2133616543078416715">Afterhour Vol. 3, a Berlin arcade level</a></b><br>
+Afterhour Vol. 3, a browser arcade experiment built with Astra 6.3 in Codex, showing a playable disco-ball garden level set in Berlin at 05:47.<br>
+<sub>Afterhour Vol. 3 是用 Astra 6.3 在 Codex 中制作的浏览器街机实验，展示凌晨 5:47 柏林场景中可玩的迪斯科球花园关卡。</sub><br>
+<a href="https://x.com/maxthepilgrim">@maxthepilgrim</a>
+<br><a href="https://x.com/maxthepilgrim/status/2133616543078416715">Post</a> · <a href="https://notanothertab.com/de/#afterhour">Demo</a> · 2026-12-17
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="pieash4-330219"></a>
+<a href="https://x.com/pieash4/status/2133625088977330219"><img src="https://pbs.twimg.com/amplify_video_thumb/2133625046463864832/img/zkhNXUH0RESGw33p.jpg" width="240" alt="Ink Bloom, a screen-printed endless runner"></a><br>
+<b><a href="https://x.com/pieash4/status/2133625088977330219">Ink Bloom, a screen-printed endless runner</a></b><br>
+Ink Bloom, an endless runner made with Remix and GPT-6.3 Astra where you steer a glossy ink pearl through a world of screen-printed paper.<br>
+<sub>Ink Bloom 是用 Remix 和 GPT-6.3 Astra 制作的无尽跑酷游戏，玩家操控一颗有光泽的墨珠穿过丝网印刷纸张构成的世界。</sub><br>
+<a href="https://x.com/pieash4">@pieash4</a>
+<br><a href="https://x.com/pieash4/status/2133625088977330219">Post</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
+<a id="_leonardoalves_-726209"></a>
+<a href="https://x.com/_LeonardoAlves_/status/2133909795874726209"><img src="https://pbs.twimg.com/amplify_video_thumb/2133909571710091264/img/Khm2jFVOHDzqen5_.jpg" width="240" alt="A Dino Crisis 2D metroidvania fan game"></a><br>
+<b><a href="https://x.com/_LeonardoAlves_/status/2133909795874726209">A Dino Crisis 2D metroidvania fan game</a></b><br>
+Raptor combat gameplay from a Dino Crisis 2D metroidvania fan game made with GPT Astra 6.3.<br>
+<sub>一段《恐龙危机》2D 银河恶魔城同人游戏的迅猛龙战斗画面，用 GPT Astra 6.3 制作。</sub><br>
+<a href="https://x.com/_LeonardoAlves_">@_LeonardoAlves_</a>
+<br><a href="https://x.com/_LeonardoAlves_/status/2133909795874726209">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="allanharding-676113"></a>
+<a href="https://x.com/allanharding/status/2133948652892676113"><img src="https://pbs.twimg.com/amplify_video_thumb/2133915045268733952/img/MA3udr4J1PmxknuB.jpg" width="240" alt="Mortar Yard, a bricklaying simulator"></a><br>
+<b><a href="https://x.com/allanharding/status/2133948652892676113">Mortar Yard, a bricklaying simulator</a></b><br>
+Mortar Yard, a relaxing bricklaying simulator built with GPT-6.3 Astra, with original music by Codex and sound design with Skydive.<br>
+<sub>Mortar Yard 是用 GPT-6.3 Astra 制作的轻松砌砖模拟器，原创音乐由 Codex 完成，音效设计使用 Skydive。</sub><br>
+<a href="https://x.com/allanharding">@allanharding</a>
+<br><a href="https://x.com/allanharding/status/2133948652892676113">Post</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="baciozzz-846893"></a>
+<a href="https://x.com/baciozzz/status/2134062438324846893"><img src="https://pbs.twimg.com/amplify_video_thumb/2134062211324919808/img/6x2TEDNU-MwtMJ1p.jpg" width="240" alt="Pinball Collapse, a pinball roguelite"></a><br>
+<b><a href="https://x.com/baciozzz/status/2134062438324846893">Pinball Collapse, a pinball roguelite</a></b><br>
+Pinball Collapse, a punk-comic pinball roguelite built with GPT-6.3 Astra, whose trailer was also edited by the model, with chain hits, two custom tracks and English and Chinese.<br>
+<sub>Pinball Collapse 是用 GPT-6.3 Astra 制作的朋克漫画风弹珠肉鸽游戏，预告片也由该模型剪辑，有连锁击打、两首原创曲目，支持中英文。</sub><br>
+<a href="https://x.com/baciozzz">@baciozzz</a>
+<br><a href="https://x.com/baciozzz/status/2134062438324846893">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="badmoodhl-850339"></a>
+<a href="https://x.com/badmoodhl/status/2133966784608850339"><img src="https://pbs.twimg.com/amplify_video_thumb/2133966536029175808/img/RN-xDr1I4msKOGlf.jpg" width="240" alt="A Suika Merge game in HTML"></a><br>
+<b><a href="https://x.com/badmoodhl/status/2133966784608850339">A Suika Merge game in HTML</a></b><br>
+A simple HTML Suika Merge game in JavaScript and CSS, made with Astra 6.3 at high effort in under 8 minutes.<br>
+<sub>一个用 JavaScript 和 CSS 写的简单 HTML 西瓜合成游戏，用 Astra 6.3 高推理强度在 8 分钟内完成。</sub><br>
+<a href="https://x.com/badmoodhl">@badmoodhl</a>
+<br><a href="https://x.com/badmoodhl/status/2133966784608850339">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="bohdanga-874989"></a>
+<a href="https://x.com/bohdanga/status/2133847223477874989"><img src="https://pbs.twimg.com/amplify_video_thumb/2133845308090068992/img/Ya86ziJb3IorjECH.jpg" width="240" alt="BombAstra, a multiplayer world from real footage"></a><br>
+<b><a href="https://x.com/bohdanga/status/2133847223477874989">BombAstra, a multiplayer world from real footage</a></b><br>
+BombAstra, a multiplayer 3D world built with GPT-6.3 Astra in 7 hours, where a filmed playground is brought into the game.<br>
+<sub>BombAstra 是一个用 GPT-6.3 Astra 在 7 小时内做出的多人 3D 世界，可以把拍摄的游乐场带进游戏。</sub><br>
+<a href="https://x.com/bohdanga">@bohdanga</a>
+<br><a href="https://x.com/bohdanga/status/2133847223477874989">Post</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="desentraai-964575"></a>
+<a href="https://x.com/Desentraai/status/2134034644420964575"><img src="https://pbs.twimg.com/amplify_video_thumb/2134034562736939008/img/-xdsMdyKVToTD6bv.jpg" width="240" alt="Moscow Rush, a browser racing game"></a><br>
+<b><a href="https://x.com/Desentraai/status/2134034644420964575">Moscow Rush, a browser racing game</a></b><br>
+Moscow Rush, a browser racing game built with GPT-6.3 Astra, from rainy Moscow City streets to a snowy pine forest, with drifting, racing and jumps.<br>
+<sub>Moscow Rush 是用 GPT-6.3 Astra 制作的浏览器赛车游戏，从雨中的莫斯科城街道到积雪的松林，可以漂移、竞速和腾空。</sub><br>
+<a href="https://x.com/Desentraai">@Desentraai</a>
+<br><a href="https://x.com/Desentraai/status/2134034644420964575">Post</a> · <a href="https://moscow-rush.desentraserver.ru">Demo</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="dyn_cole-922227"></a>
+<a href="https://x.com/dyn_cole/status/2133909111615922227"><img src="https://pbs.twimg.com/amplify_video_thumb/2133908949921300480/img/8yIBlaOc1aFYvmC9.jpg" width="240" alt="Endless Siege, a browser zombie siege"></a><br>
+<b><a href="https://x.com/dyn_cole/status/2133909111615922227">Endless Siege, a browser zombie siege</a></b><br>
+Endless Siege, a free browser game built with GPT-6.3 Astra, shown with a playtest bot that cleared 10 waves.<br>
+<sub>Endless Siege 是用 GPT-6.3 Astra 制作的免费浏览器游戏，展示中一个测试机器人连续通过了 10 波。</sub><br>
+<a href="https://x.com/dyn_cole">@dyn_cole</a>
+<br><a href="https://x.com/dyn_cole/status/2133909111615922227">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="j_propar-281679"></a>
+<a href="https://x.com/J_Propar/status/2134063837456281679"><img src="https://pbs.twimg.com/amplify_video_thumb/2134063656459554816/img/pXy89hH2ThhL8Ccp.jpg" width="240" alt="Dear Shopkeeper, a bakery game with memory"></a><br>
+<b><a href="https://x.com/J_Propar/status/2134063837456281679">Dear Shopkeeper, a bakery game with memory</a></b><br>
+Dear Shopkeeper, a game built with GPT-6.3 Astra in which customers remember you, following a regular named Mara from her first loaf to later visits.<br>
+<sub>Dear Shopkeeper 是用 GPT-6.3 Astra 制作的游戏，顾客会记住你，跟随常客 Mara 从第一次买面包到之后的来访。</sub><br>
+<a href="https://x.com/J_Propar">@J_Propar</a>
+<br><a href="https://x.com/J_Propar/status/2134063837456281679">Post</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="laytajor-813407"></a>
+<a href="https://x.com/Laytajor/status/2133746207868813407"><img src="https://pbs.twimg.com/amplify_video_thumb/2133746126259896320/img/I8JH6dihR4IvbETh.jpg" width="240" alt="Sum Seven, a number puzzle"></a><br>
+<b><a href="https://x.com/Laytajor/status/2133746207868813407">Sum Seven, a number puzzle</a></b><br>
+Sum Seven, a number puzzle built in Remix with GPT-6.3 Astra, playable on web, iOS, Android and desktop.<br>
+<sub>Sum Seven 是用 GPT-6.3 Astra 在 Remix 中制作的数字谜题，可在网页、iOS、Android 和桌面端游玩。</sub><br>
+<a href="https://x.com/Laytajor">@Laytajor</a>
+<br><a href="https://x.com/Laytajor/status/2133746207868813407">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="nicomuellerat-333542"></a>
+<a href="https://x.com/nicomuellerAT/status/2134048375343333542"><img src="https://pbs.twimg.com/amplify_video_thumb/2134048275372113920/img/eZOUb3Kf9Cdg4MEg.jpg" width="240" alt="Highmark, a ski jumping game"></a><br>
+<b><a href="https://x.com/nicomuellerAT/status/2134048375343333542">Highmark, a ski jumping game</a></b><br>
+Highmark, a single-player ski jumping game built with GPT-6.3 Astra in Codex, with timed takeoffs, pitch control and telemark landings on three hills.<br>
+<sub>Highmark 是用 GPT-6.3 Astra 在 Codex 中制作的单人跳台滑雪游戏，需要掌握起跳时机、控制姿态，并在三座跳台上完成弓步着陆。</sub><br>
+<a href="https://x.com/nicomuellerAT">@nicomuellerAT</a>
+<br><a href="https://x.com/nicomuellerAT/status/2134048375343333542">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="nicomuellerat-533504"></a>
+<a href="https://x.com/nicomuellerAT/status/2134051208461533504"><img src="https://pbs.twimg.com/amplify_video_thumb/2134051062474526720/img/VfC0CtMUoXXSJIIy.jpg" width="240" alt="Hyper Arcade Hall for Quest 3"></a><br>
+<b><a href="https://x.com/nicomuellerAT/status/2134051208461533504">Hyper Arcade Hall for Quest 3</a></b><br>
+An upgraded Hyper Arcade Hall for Quest 3, made with GPT-6.3 Astra in Codex, with a race, a maze chase and pinball multiball.<br>
+<sub>为 Quest 3 升级的 Hyper Arcade Hall，用 GPT-6.3 Astra 在 Codex 中制作，包含竞速、迷宫追逐和弹珠多球模式。</sub><br>
+<a href="https://x.com/nicomuellerAT">@nicomuellerAT</a>
+<br><a href="https://x.com/nicomuellerAT/status/2134051208461533504">Post</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="suwmiarkaai-351524"></a>
+<a href="https://x.com/suwmiarkaai/status/2133878664798351524"><img src="https://pbs.twimg.com/amplify_video_thumb/2133878626894372864/img/JmlAFNJMOkBB1Z5i.jpg" width="240" alt="A dinosaur encyclopedia adventure"></a><br>
+<b><a href="https://x.com/suwmiarkaai/status/2133878664798351524">A dinosaur encyclopedia adventure</a></b><br>
+A dinosaur adventure encyclopedia with more than 140 dinosaurs, each with its own model and sounds, built with ChatGPT Astra 6.3 for iOS, Android and Steam.<br>
+<sub>一个恐龙冒险百科，收录 140 多种恐龙，每种都有自己的模型和声音，用 ChatGPT Astra 6.3 制作，支持 iOS、Android 和 Steam。</sub><br>
+<a href="https://x.com/suwmiarkaai">@suwmiarkaai</a>
+<br><a href="https://x.com/suwmiarkaai/status/2133878664798351524">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="swaiiff_-732988"></a>
+<a href="https://x.com/swaiiff_/status/2134003826646732988"><img src="https://pbs.twimg.com/amplify_video_thumb/2134003475738677248/img/N3MvVZ8qWEdIe2Eo.jpg" width="240" alt="A browser world aiming at console quality"></a><br>
+<b><a href="https://x.com/swaiiff_/status/2134003826646732988">A browser world aiming at console quality</a></b><br>
+A browser world made with GPT-6.3 Astra, Opus 5.5, Fable and Three.js, exploring how close a browser tab can get to a AAA console game, shown at sunset, moonlight and noon.<br>
+<sub>一个用 GPT-6.3 Astra、Opus 5.5、Fable 和 Three.js 制作的浏览器世界，探索浏览器能多接近 3A 主机游戏，展示了日落、月光和正午三种光照。</sub><br>
+<a href="https://x.com/swaiiff_">@swaiiff_</a>
+<br><a href="https://x.com/swaiiff_/status/2134003826646732988">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
+<a id="voelori-970292"></a>
+<a href="https://x.com/Voelori/status/2134018179898970292"><img src="https://pbs.twimg.com/amplify_video_thumb/2134017986734223361/img/ajtiBRAVuI254aLq.jpg" width="240" alt="Nyx &amp; Luna: The Borrowed Sky"></a><br>
+<b><a href="https://x.com/Voelori/status/2134018179898970292">Nyx &amp; Luna: The Borrowed Sky</a></b><br>
+Nyx &amp; Luna: The Borrowed Sky, a 3D adventure game built with GPT-6.3 Astra from two images, with three islands, a Skytrain and a walking inn.<br>
+<sub>Nyx &amp; Luna: The Borrowed Sky 是用 GPT-6.3 Astra 根据两张图片制作的 3D 冒险游戏，有三座岛、一列空中列车和一家会走路的旅馆。</sub><br>
+<a href="https://x.com/Voelori">@Voelori</a>
+<br><a href="https://x.com/Voelori/status/2134018179898970292">Post</a> · 2026-12-18
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="zaguzovmaksim0-169805"></a>
@@ -965,209 +1168,6 @@ A 3D take on the Game of Life board game, with a spinning wheel, career choices,
 <sub>《人生游戏》棋盘的三维版本，有转盘、职业选择、梦想之家和一只小狗。</sub><br>
 <a href="https://x.com/mythicalconnect">@mythicalconnect</a>
 <br><a href="https://x.com/mythicalconnect/status/2138537502973849895">Post</a> · 2026-12-31
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="sun_vincen32465-086206"></a>
-<a href="https://x.com/sun_vincen32465/status/2138308067293086206"><img src="https://pbs.twimg.com/amplify_video_thumb/2138307420338397184/img/UHoHF4IA--3wjxNE.jpg" width="240" alt="Black and White Infernal Affairs, a pixel crime game"></a><br>
-<b><a href="https://x.com/sun_vincen32465/status/2138308067293086206">Black and White Infernal Affairs, a pixel crime game</a></b><br>
-A pixel-art undercover crime game where you can return as a hero or rise through the underworld, built with GPT-6.3 Astra and Godot.<br>
-<sub>一款像素卧底犯罪游戏，可以当英雄回来，也可以在地下世界往上爬，用 GPT-6.3 Astra 和 Godot 做成。</sub><br>
-<a href="https://x.com/sun_vincen32465">@sun_vincen32465</a>
-<br><a href="https://x.com/sun_vincen32465/status/2138308067293086206">Post</a> · 2026-12-31
-</td>
-<td width="33%" valign="top">
-<a id="sweepyqq-810989"></a>
-<a href="https://x.com/sweepyqq/status/2138614961366810989"><img src="https://pbs.twimg.com/media/Ha3i2wQWsAEKHVw.jpg" width="240" alt="An ace build for a long dirt race"></a><br>
-<b><a href="https://x.com/sweepyqq/status/2138614961366810989">An ace build for a long dirt race</a></b><br>
-An ace the author asked GPT-6.3 Astra to build for a long dirt race in Umamusume.<br>
-<sub>作者请 GPT-6.3 Astra 为《赛马娘》一场长距离泥地赛做出的王牌配置。</sub><br>
-<a href="https://x.com/sweepyqq">@sweepyqq</a>
-<br><a href="https://x.com/sweepyqq/status/2138614961366810989">Post</a> · 2026-12-31
-</td>
-<td width="33%" valign="top">
-<a id="void80258-704489"></a>
-<a href="https://x.com/void80258/status/2138349679062704489"><img src="https://pbs.twimg.com/amplify_video_thumb/2138349195690151937/img/jjGxzdJTBmSzpA8p.jpg" width="240" alt="A lantern horror game in the forest"></a><br>
-<b><a href="https://x.com/void80258/status/2138349679062704489">A lantern horror game in the forest</a></b><br>
-A browser horror game: you are a boy with a lantern looking for a grandfather who went to light a great lamp; light draws monsters, darkness brings fog.<br>
-<sub>一款浏览器恐怖游戏：你是提着灯的男孩，去找进森林点大灯却没回来的祖父；开灯会引来怪物，关灯则有雾。</sub><br>
-<a href="https://x.com/void80258">@void80258</a>
-<br><a href="https://x.com/void80258/status/2138349679062704489">Post</a> · <a href="https://aeren.voidbuilds.dev">Demo</a> · 2026-12-31
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="EatSpicyCola-754212"></a>
-<a href="https://x.com/EatSpicyCola/status/2138670305329754212"><img src="https://pbs.twimg.com/media/Ha4VTNBbMAAwxhk.jpg" width="240" alt="Hand Cricket 3D"></a><br>
-<b><a href="https://x.com/EatSpicyCola/status/2138670305329754212">Hand Cricket 3D</a></b><br>
-A 3D version of the school game hand cricket, with hand gestures, classrooms, online multiplayer and tournaments.<br>
-<sub>校园游戏手板球的三维版，有手势、教室、在线多人和锦标赛。</sub><br>
-<a href="https://x.com/EatSpicyCola">@EatSpicyCola</a>
-<br><a href="https://x.com/EatSpicyCola/status/2138670305329754212">Post</a> · <a href="https://hand-cricket-3d.pages.dev">Demo</a> · 2027-01-01
-</td>
-<td width="33%" valign="top">
-<a id="EatSpicyCola-947758"></a>
-<a href="https://x.com/EatSpicyCola/status/2138671498650947758"><img src="https://pbs.twimg.com/amplify_video_thumb/2138671448642519040/img/PKObahEK7S_gvs4s.jpg" width="240" alt="The Deserter's Blade, a browser samurai game"></a><br>
-<b><a href="https://x.com/EatSpicyCola/status/2138671498650947758">The Deserter's Blade, a browser samurai game</a></b><br>
-An open-world samurai game in the browser, with Japanese voiceovers and a story of guilt and redemption.<br>
-<sub>一款浏览器开放世界武士游戏，有日语配音，故事关于愧疚和救赎。</sub><br>
-<a href="https://x.com/EatSpicyCola">@EatSpicyCola</a>
-<br><a href="https://x.com/EatSpicyCola/status/2138671498650947758">Post</a> · <a href="https://kake-ha.pages.dev">Demo</a> · 2027-01-01
-</td>
-<td width="33%" valign="top">
-<a id="JammerGG_-186954"></a>
-<a href="https://x.com/JammerGG_/status/2138694581663186954"><img src="https://pbs.twimg.com/amplify_video_thumb/2138692388553981952/img/8hCebqIglrQNSfF3.jpg" width="240" alt="A fighting-game model you can steer"></a><br>
-<b><a href="https://x.com/JammerGG_/status/2138694581663186954">A fighting-game model you can steer</a></b><br>
-A fighting-game 3D model made by GPT-6.3 Astra, which the author controls with the keyboard.<br>
-<sub>一个由 GPT-6.3 Astra 做成的格斗游戏三维模型，作者用键盘操控。</sub><br>
-<a href="https://x.com/JammerGG_">@JammerGG_</a>
-<br><a href="https://x.com/JammerGG_/status/2138694581663186954">Post</a> · 2027-01-01
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="TheSmarmyBum-753999"></a>
-<a href="https://x.com/TheSmarmyBum/status/2138788748380753999"><img src="https://pbs.twimg.com/media/Ha6BCD4XQAABYPa.jpg" width="240" alt="One Bowl, a rainy ramen shop"></a><br>
-<b><a href="https://x.com/TheSmarmyBum/status/2138788748380753999">One Bowl, a rainy ramen shop</a></b><br>
-A small simulator: sit in a tiny ramen shop in Japan on a rainy night and eat.<br>
-<sub>一个小模拟：雨夜里坐在日本的小拉面店里吃面。</sub><br>
-<a href="https://x.com/TheSmarmyBum">@TheSmarmyBum</a>
-<br><a href="https://x.com/TheSmarmyBum/status/2138788748380753999">Post</a> · <a href="https://one-bowl-amayo.toddgoldberg.chatgpt.site/">Demo</a> · 2027-01-01
-</td>
-<td width="33%" valign="top">
-<a id="abyssalld-718344"></a>
-<a href="https://x.com/abyssallD/status/2132866553783718344"><img src="https://pbs.twimg.com/amplify_video_thumb/2132833032969072640/img/sdcd3TCabacv3blk.jpg" width="240" alt="Bottled Worlds: Japan, The Last Lighthouse"></a><br>
-<b><a href="https://x.com/abyssallD/status/2132866553783718344">Bottled Worlds: Japan, The Last Lighthouse</a></b><br>
-Bottled Worlds — Japan: The Last Lighthouse is an interactive 3D browser game inside a glass bottle, with a miniature Japanese city, an ocean and a character named Nami, built by…<br>
-<sub>《瓶中世界·日本：最后的灯塔》是一个玻璃瓶里的交互式 3D 浏览器游戏，有微缩日本城市、海洋和角色 Nami，由 GPT-6.3 Astra 制作。</sub><br>
-<a href="https://x.com/abyssallD">@abyssallD</a>
-<br><a href="https://x.com/abyssallD/status/2132866553783718344">Post</a> · <a href="https://abyssal-bottled-japan.edgedorchid4.chatgpt.site/">Demo</a> · 2026-12-15
-</td>
-<td width="33%" valign="top">
-<a id="axnaxenos-874095"></a>
-<a href="https://x.com/axnAxenos/status/2133255134490874095"><img src="https://pbs.twimg.com/amplify_video_thumb/2133255115398320128/img/P-GvARPF6ZmP7CEW.jpg" width="240" alt="A Geometry Dash level placed with Python"></a><br>
-<b><a href="https://x.com/axnAxenos/status/2133255134490874095">A Geometry Dash level placed with Python</a></b><br>
-A Geometry Dash level with 117k objects, all placed with Python code, made using GPT-6.3 Astra through a Python library and an MCP server.<br>
-<sub>一个包含 11.7 万个物件的 Geometry Dash 关卡，全部由 Python 代码摆放，通过 Python 库和 MCP 服务器用 GPT-6.3 Astra 制作。</sub><br>
-<a href="https://x.com/axnAxenos">@axnAxenos</a>
-<br><a href="https://x.com/axnAxenos/status/2133255134490874095">Post</a> · 2026-12-16
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="jinghengan-088799"></a>
-<a href="https://x.com/jinghengAn/status/2133010329475088799"><img src="https://pbs.twimg.com/media/HZn5iUNbQAA515S.jpg" width="240" alt="A midnight highway bike race against five rivals"></a><br>
-<b><a href="https://x.com/jinghengAn/status/2133010329475088799">A midnight highway bike race against five rivals</a></b><br>
-A browser game where you ride bike #07 against five rivals on a highway at midnight, with touch or keyboard, made with GPT-6.3 Astra.<br>
-<sub>一款浏览器游戏，在午夜公路上骑 07 号自行车与五名对手竞速，支持触屏或键盘，用 GPT-6.3 Astra 制作。</sub><br>
-<a href="https://x.com/jinghengAn">@jinghengAn</a>
-<br><a href="https://x.com/jinghengAn/status/2133010329475088799">Post</a> · <a href="https://nightline-zero-sprint.loyalball65.chatgpt.site">Demo</a> · 2026-12-16
-</td>
-<td width="33%" valign="top">
-<a id="lgblissed-963263"></a>
-<a href="https://x.com/LGblissed/status/2132959893027963263"><img src="https://pbs.twimg.com/amplify_video_thumb/2132959684483059712/img/sCyskKZVy8E9Da3N.jpg" width="240" alt="AETHERA, first development cycle footage"></a><br>
-<b><a href="https://x.com/LGblissed/status/2132959893027963263">AETHERA, first development cycle footage</a></b><br>
-In-game footage from the first development cycle of AETHERA, built with GPT-6.3 Astra in persistent mode.<br>
-<sub>AETHERA 第一轮开发的实机画面，用 GPT-6.3 Astra 持久模式制作。</sub><br>
-<a href="https://x.com/LGblissed">@LGblissed</a>
-<br><a href="https://x.com/LGblissed/status/2132959893027963263">Post</a> · 2026-12-16
-</td>
-<td width="33%" valign="top">
-<a id="qaisertri-139813"></a>
-<a href="https://x.com/qaisertri/status/2132966497073139813"><img src="https://pbs.twimg.com/amplify_video_thumb/2132966393779834880/img/0ZDIu3joVMmdkjV2.jpg" width="240" alt="A playable Pakistan travel game"></a><br>
-<b><a href="https://x.com/qaisertri/status/2132966497073139813">A playable Pakistan travel game</a></b><br>
-An interactive Pakistan travel game built with GPT-6.3 Astra. The author says it took 3 prompts and 30 minutes.<br>
-<sub>一个用 GPT-6.3 Astra 做的巴基斯坦互动旅行游戏。作者说用了 3 条提示词、30 分钟。</sub><br>
-<a href="https://x.com/qaisertri">@qaisertri</a>
-<br><a href="https://x.com/qaisertri/status/2132966497073139813">Post</a> · 2026-12-16
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="0xgatiti-463966"></a>
-<a href="https://x.com/0xGatiti/status/2133367322509463966"><img src="https://pbs.twimg.com/amplify_video_thumb/2133348521763913728/img/57SDkaMGx2-V25Ka.jpg" width="240" alt="An open-world ocean game from a stock photo"></a><br>
-<b><a href="https://x.com/0xGatiti/status/2133367322509463966">An open-world ocean game from a stock photo</a></b><br>
-An open-world ocean game the author says they made in one night from a stock photo, using GPT-6.3 Astra, Unreal Engine 5 and Tripo AI.<br>
-<sub>作者说用一张图库照片、在一夜里用 GPT-6.3 Astra、Unreal Engine 5 和 Tripo AI 做成的开放世界海洋游戏。</sub><br>
-<a href="https://x.com/0xGatiti">@0xGatiti</a>
-<br><a href="https://x.com/0xGatiti/status/2133367322509463966">Post</a> · 2026-12-17
-</td>
-<td width="33%" valign="top">
-<a id="_leonardoalves_-317294"></a>
-<a href="https://x.com/_LeonardoAlves_/status/2133358524491317294"><img src="https://pbs.twimg.com/media/HZs0biaWsAAjTJB.jpg" width="240" alt="A Dino Crisis-style metroidvania in progress"></a><br>
-<b><a href="https://x.com/_LeonardoAlves_/status/2133358524491317294">A Dino Crisis-style metroidvania in progress</a></b><br>
-A Dino Crisis-style metroidvania project in progress, made using GPT-6.3 Astra.<br>
-<sub>一个开发中的恐龙危机风格银河恶魔城项目，用 GPT 6.3 Astra 制作。</sub><br>
-<a href="https://x.com/_LeonardoAlves_">@_LeonardoAlves_</a>
-<br><a href="https://x.com/_LeonardoAlves_/status/2133358524491317294">Post</a> · 2026-12-17
-</td>
-<td width="33%" valign="top">
-<a id="ada_oddbuilds-139010"></a>
-<a href="https://x.com/ada_oddbuilds/status/2133661931798139010"><img src="https://pbs.twimg.com/amplify_video_thumb/2133661848105111552/img/37sTdfMX5YfJzywj.jpg" width="240" alt="AEROSTRIKE, a browser space combat game"></a><br>
-<b><a href="https://x.com/ada_oddbuilds/status/2133661931798139010">AEROSTRIKE, a browser space combat game</a></b><br>
-AEROSTRIKE is a space combat game with two custom starfighters, built with GPT-6.3 Astra and Meshy 7.5 and playable in the browser.<br>
-<sub>AEROSTRIKE 是一款太空战斗游戏，有两架定制星际战机，用 GPT-6.3 Astra 和 Meshy 7.5 制作，可在浏览器中游玩。</sub><br>
-<a href="https://x.com/ada_oddbuilds">@ada_oddbuilds</a>
-<br><a href="https://x.com/ada_oddbuilds/status/2133661931798139010">Post</a> · 2026-12-17
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="alexmmmmichael-759123"></a>
-<a href="https://x.com/alexmmmmichael/status/2133713439436759123"><img src="https://pbs.twimg.com/amplify_video_thumb/2133711924902944768/img/mLuUSC6ZwSyoVJeX.jpg" width="240" alt="Five mechs that combine into one"></a><br>
-<b><a href="https://x.com/alexmmmmichael/status/2133713439436759123">Five mechs that combine into one</a></b><br>
-Five mechs that fight individually and then combine into one giant mech, made with Astra 6.3, Blender MCP and Meshy, with the workflow shared below the post.<br>
-<sub>五台分别作战、最后合体成巨型机甲的机甲，用 Astra 6.3、Blender MCP 和 Meshy 制作，帖子下方分享了完整流程。</sub><br>
-<a href="https://x.com/alexmmmmichael">@alexmmmmichael</a>
-<br><a href="https://x.com/alexmmmmichael/status/2133713439436759123">Post</a> · 2026-12-17
-</td>
-<td width="33%" valign="top">
-<a id="citizenwarwick-093743"></a>
-<a href="https://x.com/CitizenWarwick/status/2133688426348093743"><img src="https://pbs.twimg.com/amplify_video_thumb/2133688146130829312/img/LgGnxOEtuWydlWWw.jpg" width="240" alt="Sci-Fi Space Battle 0.4.0 dev trailer"></a><br>
-<b><a href="https://x.com/CitizenWarwick/status/2133688426348093743">Sci-Fi Space Battle 0.4.0 dev trailer</a></b><br>
-A development trailer for Sci-Fi Space Battle 0.4.0, created with GPT 6.3 Astra.<br>
-<sub>《Sci-Fi Space Battle》0.4.0 的开发预告片，用 GPT 6.3 Astra 创作。</sub><br>
-<a href="https://x.com/CitizenWarwick">@CitizenWarwick</a>
-<br><a href="https://x.com/CitizenWarwick/status/2133688426348093743">Post</a> · 2026-12-17
-</td>
-<td width="33%" valign="top">
-<a id="feifeiuo-785188"></a>
-<a href="https://x.com/Feifeiuo/status/2133535076973785188"><img src="https://pbs.twimg.com/amplify_video_thumb/2133534806453694465/img/wnB6DqHjOMB-zZC9.jpg" width="240" alt="A 3D jungle rally game in the browser"></a><br>
-<b><a href="https://x.com/Feifeiuo/status/2133535076973785188">A 3D jungle rally game in the browser</a></b><br>
-A playable 3D jungle rally game with drifting boost physics and an original soundtrack, built with GPT-6.3 Astra, Three.js and Blender, with the project open-sourced.<br>
-<sub>一款可玩的 3D 丛林拉力赛游戏，有漂移加速物理和原创配乐，用 GPT-6.3 Astra、Three.js 和 Blender 制作，项目已开源。</sub><br>
-<a href="https://x.com/Feifeiuo">@Feifeiuo</a>
-<br><a href="https://x.com/Feifeiuo/status/2133535076973785188">Post</a> · 2026-12-17
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="itsvariance-311723"></a>
-<a href="https://x.com/itsvariance/status/2133315500302311723"><img src="https://pbs.twimg.com/amplify_video_thumb/2133312782846349312/img/wItRBA2rGYuZ_mQz.jpg" width="240" alt="KRAMPUSNACHT, a co-op survival horror game"></a><br>
-<b><a href="https://x.com/itsvariance/status/2133315500302311723">KRAMPUSNACHT, a co-op survival horror game</a></b><br>
-KRAMPUSNACHT is a co-op survival horror game in the browser, solo or with up to 3 friends, built with GPT-6.3 Astra.<br>
-<sub>KRAMPUSNACHT 是一款浏览器合作生存恐怖游戏，可单人或最多 3 名好友一起玩，用 GPT-6.3 Astra 制作。</sub><br>
-<a href="https://x.com/itsvariance">@itsvariance</a>
-<br><a href="https://x.com/itsvariance/status/2133315500302311723">Post</a> · <a href="https://playkrampus.com">Demo</a> · 2026-12-17
-</td>
-<td width="33%" valign="top">
-<a id="jdpeterson-333289"></a>
-<a href="https://x.com/jdpeterson/status/2133683049783333289"><img src="https://pbs.twimg.com/amplify_video_thumb/2133683005625712640/img/RjFrDvGUmFQaSLZF.jpg" width="240" alt="Kumite, a Budokan-style martial arts game"></a><br>
-<b><a href="https://x.com/jdpeterson/status/2133683049783333289">Kumite, a Budokan-style martial arts game</a></b><br>
-Kumite, a spiritual successor to the DOS martial arts game Budokan, built with Astra 6.3 with old DOS-style graphics and slower combat.<br>
-<sub>Kumite 是 DOS 格斗游戏 Budokan 的精神续作，用 Astra 6.3 制作，采用老式 DOS 画面和更慢、更讲究的战斗。</sub><br>
-<a href="https://x.com/jdpeterson">@jdpeterson</a>
-<br><a href="https://x.com/jdpeterson/status/2133683049783333289">Post</a> · 2026-12-17
-</td>
-<td width="33%" valign="top">
-<a id="matthewvdev-421735"></a>
-<a href="https://x.com/MatthewVDev/status/2133632069469421735"><img src="https://pbs.twimg.com/amplify_video_thumb/2133631874803400705/img/z5qzTp86Nj2igrlJ.jpg" width="240" alt="A datacenter operations game"></a><br>
-<b><a href="https://x.com/MatthewVDev/status/2133632069469421735">A datacenter operations game</a></b><br>
-A PC game about running a datacenter, built with Astra 6.3, with 32 racks, GPU clusters, hardware failures, network troubleshooting and server replacements.<br>
-<sub>一款关于运维数据中心的 PC 游戏，用 Astra 6.3 制作，包含 32 个机架、GPU 集群、硬件故障、网络排查和服务器更换。</sub><br>
-<a href="https://x.com/MatthewVDev">@MatthewVDev</a>
-<br><a href="https://x.com/MatthewVDev/status/2133632069469421735">Post</a> · 2026-12-17
 </td>
 </tr>
 </table>

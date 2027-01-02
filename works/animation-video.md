@@ -4,9 +4,9 @@
 
 Animation, video, and pieces with sound.
 
-1550 works. This page shows 120.
+1589 works. This page shows 120.
 
-1 / 13 · [Next](animation-video-2.md) · [简体中文](animation-video.zh-CN.md)
+1 / 14 · [Next](animation-video-2.md) · [简体中文](animation-video.zh-CN.md)
 
 <table>
 <tr>
@@ -1186,4 +1186,4 @@ A 69-second edit of AI-made xQc clips that the author pushed to go even further 
 </tr>
 </table>
 
-1 / 13 · [Next](animation-video-2.md) · [简体中文](animation-video.zh-CN.md)
+1 / 14 · [Next](animation-video-2.md) · [简体中文](animation-video.zh-CN.md)
