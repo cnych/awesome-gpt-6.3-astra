@@ -4,7 +4,7 @@
 
 Data visualization.
 
-36 works. This page shows 36.
+37 works. This page shows 37.
 
 <table>
 <tr>
@@ -163,6 +163,15 @@ A browser piece that links 141,972 Apollo 11 archive records through embeddings 
 <br><a href="https://x.com/muratcan/status/2131772135160815676">Post</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="qg7777-433640"></a>
+<a href="https://x.com/qg7777/status/2138924577317433640"><img src="https://pbs.twimg.com/amplify_video_thumb/2138923698413531137/img/oJ3G1XmltA_4trkn.jpg" width="240" alt="Personal 2026 year in review on X"></a><br>
+<b><a href="https://x.com/qg7777/status/2138924577317433640">Personal 2026 year in review on X</a></b><br>
+A visual retrospective of the author's 2026 activity on X, made with GPT-6.3 Astra.<br>
+<sub>用 GPT-6.3 Astra 制作的可视化作品，回顾作者 2026 年在 X 上的活动。</sub><br>
+<a href="https://x.com/qg7777">@qg7777</a>
+<br><a href="https://x.com/qg7777/status/2138924577317433640">Post</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="ivanainai-725797"></a>
 <a href="https://x.com/ivanainai/status/2135878012998725797"><img src="https://pbs.twimg.com/amplify_video_thumb/2135876858352656384/img/tAlqhruMKNuqcL85.jpg" width="240" alt="Why pouring water on an oil fire explodes (animated explainer)"></a><br>
 <b><a href="https://x.com/ivanainai/status/2135878012998725797">Why pouring water on an oil fire explodes (animated explainer)</a></b><br>
@@ -171,6 +180,8 @@ An animated physics explainer made with GPT-6.3 Astra illustrating how water sin
 <a href="https://x.com/ivanainai">@ivanainai</a>
 <br><a href="https://x.com/ivanainai/status/2135878012998725797">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="johnpill2000-640866"></a>
 <a href="https://x.com/johnpill2000/status/2135811279201640866"><img src="https://pbs.twimg.com/amplify_video_thumb/2135811131524448256/img/_VhlDmUAy5kW6DhE.jpg" width="240" alt="10,000-race highway lane-switching traffic simulation"></a><br>
@@ -180,8 +191,6 @@ A highway traffic simulation running 10,000 virtual 20 km races built with GPT-6
 <a href="https://x.com/johnpill2000">@johnpill2000</a>
 <br><a href="https://x.com/johnpill2000/status/2135811279201640866">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="grovenx-643655"></a>
 <a href="https://x.com/grovenx/status/2136228067697643655"><img src="https://pbs.twimg.com/amplify_video_thumb/2136227695784534016/img/ZtQiRtJoYSqUOdvZ.jpg" width="240" alt="Visualizing the Sperm Race"></a><br>
@@ -200,6 +209,8 @@ A 39-second wordless visual explanation of the Birch and Swinnerton-Dyer rank co
 <a href="https://x.com/willwang_xx">@willwang_xx</a>
 <br><a href="https://x.com/willwang_xx/status/2135616403759899016">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="BrodyYanggl-809196"></a>
 <a href="https://x.com/BrodyYanggl/status/2136473398062809196"><img src="https://pbs.twimg.com/amplify_video_thumb/2136473292311830528/img/Py0EHqTRSTM_wGt_.jpg" width="240" alt="A moving ranking of model capability since 2023"></a><br>
@@ -209,8 +220,6 @@ An animated ranking of global model capability from 2023 to now, made with GPT-6
 <a href="https://x.com/BrodyYanggl">@BrodyYanggl</a>
 <br><a href="https://x.com/BrodyYanggl/status/2136473398062809196">Post</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mcharles55230-348106"></a>
 <a href="https://x.com/MCharles55230/status/2135172456235348106"><img src="https://pbs.twimg.com/amplify_video_thumb/2135171327241916416/img/3TjYr4l6IWfdlaRg.jpg" width="240" alt="Where Starship is, and when it passes your country"></a><br>
@@ -229,6 +238,8 @@ A short globe visualization of six months of real COVID case data across Europe.
 <a href="https://x.com/NodePrint">@NodePrint</a>
 <br><a href="https://x.com/NodePrint/status/2136462816341320121">Post</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shriniket73-190673"></a>
 <a href="https://x.com/shriniket73/status/2135754141465190673"><img src="https://pbs.twimg.com/amplify_video_thumb/2135753585124421632/img/3wh01YluCQLB7K4R.jpg" width="240" alt="All SpaceX launches (2008–2026) animated timeline"></a><br>
@@ -238,8 +249,6 @@ A video chronicling 18 years of SpaceX launches, successes, and failures from 20
 <a href="https://x.com/shriniket73">@shriniket73</a>
 <br><a href="https://x.com/shriniket73/status/2135754141465190673">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lixf888-306894"></a>
 <a href="https://x.com/lixf888/status/2135226315322306894"><img src="https://pbs.twimg.com/amplify_video_thumb/2135226121553862656/img/P3tBOIOUTaQGUstT.jpg" width="240" alt="MH370 seabed and sonar simulation"></a><br>
@@ -258,6 +267,8 @@ A motion graphics engine called APEX, built with Codex and GPT-6.3 Astra on an 8
 <a href="https://x.com/Shraunak1422">@Shraunak1422</a>
 <br><a href="https://x.com/Shraunak1422/status/2135305754831986741">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cassielao18-374948"></a>
 <a href="https://x.com/cassielao18/status/2135742628868374948"><img src="https://pbs.twimg.com/amplify_video_thumb/2135742425285136385/img/qSZTg15Z_Bt9r2xD.jpg" width="240" alt="Jensen Huang under Senate-hearing pressure, as a net of cameras"></a><br>
@@ -267,8 +278,6 @@ A visualization of the pressure on Nvidia CEO Jensen Huang at a Senate hearing, 
 <a href="https://x.com/cassielao18">@cassielao18</a>
 <br><a href="https://x.com/cassielao18/status/2135742628868374948">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="skjune12-743333"></a>
 <a href="https://x.com/skjune12/status/2135872147268743333"><img src="https://pbs.twimg.com/amplify_video_thumb/2135872131183644673/img/5SO1gT5dvzEMs7vv.jpg" width="240" alt="1,000 km winter Hokkaido road-trip route visualization"></a><br>
@@ -287,6 +296,8 @@ Two rival models built one piece: Opus 5.6 turned Bitcoin's 2026 price into a da
 <a href="https://x.com/saniksinX">@saniksinX</a>
 <br><a href="https://x.com/saniksinX/status/2138350577297788971">Post</a> · 2026-12-31
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="itscuthulhu-876159"></a>
 <a href="https://x.com/ItsCuthulhu/status/2135469389960876159"><img src="https://pbs.twimg.com/amplify_video_thumb/2135468619165310977/img/ZmbOFSVcCdktZbGk.jpg" width="240" alt="States and the constitution"></a><br>
@@ -296,8 +307,6 @@ A piece created by GPT-6.3 Astra asking which states align most with the constit
 <a href="https://x.com/ItsCuthulhu">@ItsCuthulhu</a>
 <br><a href="https://x.com/ItsCuthulhu/status/2135469389960876159">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="neonorion55-502348"></a>
 <a href="https://x.com/NeonOrion55/status/2135625918559502348"><img src="https://pbs.twimg.com/amplify_video_thumb/2135625455801663488/img/65qCHWAn5g-TeHaE.jpg" width="240" alt="Buried Ohio river valley model from 32,376 bedrock records"></a><br>
@@ -316,6 +325,8 @@ A comparison of one U.S. campus with 25 other universities, mapping 77 roles, bu
 <a href="https://x.com/Farbodfjavan">@Farbodfjavan</a>
 <br><a href="https://x.com/Farbodfjavan/status/2135266227539071273">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xchimeleo-366606"></a>
 <a href="https://x.com/0xchimeleo/status/2135818221408366606"><img src="https://pbs.twimg.com/amplify_video_thumb/2135799343101698048/img/M8Wlhj8xAGVU68MF.jpg" width="240" alt="45,600-run dry spaghetti fracture simulator (Feynman's problem)"></a><br>
@@ -325,8 +336,6 @@ A fracture simulation written by GPT-6.3 Astra that tested 12 snapping methods a
 <a href="https://x.com/0xchimeleo">@0xchimeleo</a>
 <br><a href="https://x.com/0xchimeleo/status/2135818221408366606">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xorvex-481544"></a>
 <a href="https://x.com/0xOrvex/status/2135792750297481544"><img src="https://pbs.twimg.com/amplify_video_thumb/2135792631988858880/img/T1cP9ezo7ap_zwT6.jpg" width="240" alt="Interactive NBA iconic game analytics dashboard in Codex"></a><br>
@@ -345,6 +354,8 @@ An animated biological explainer created with GPT-6.3 Astra following a drop of 
 <a href="https://x.com/abyssallD">@abyssallD</a>
 <br><a href="https://x.com/abyssallD/status/2135791103546622129">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shraddhac92-474361"></a>
 <a href="https://x.com/shraddhac92/status/2138329505538474361"><img src="https://pbs.twimg.com/amplify_video_thumb/2138327746208235520/img/lpjyYp1HqMhMpw36.jpg" width="240" alt="A tracker for AI data centers"></a><br>
@@ -354,5 +365,7 @@ A site that tracks which AI data centers are being built or already live, which 
 <a href="https://x.com/shraddhac92">@shraddhac92</a>
 <br><a href="https://x.com/shraddhac92/status/2138329505538474361">Post</a> · <a href="https://ai-data-center-viz.shraddha-chaurasia.chatgpt.site/">Demo</a> · 2026-12-31
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

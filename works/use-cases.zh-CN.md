@@ -4,7 +4,7 @@
 
 用这个模型讲清楚一件事：讲解、模拟、课程。
 
-共 228 条。本页 120 条。
+共 233 条。本页 120 条。
 
 1 / 2 · [下一页](use-cases-2.zh-CN.md) · [English](use-cases.md)
 
@@ -980,6 +980,15 @@ GPT-6.3 Astra 做的刷手机颈部受力模型，同一头部和手机、六个
 <br><a href="https://x.com/geklopyx/status/2136139423209173066">原帖</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
+<a id="RomaKumakura-073680"></a>
+<a href="https://x.com/RomaKumakura/status/2138949378845073680"><img src="https://pbs.twimg.com/media/Ha8THyKbAAAC2pj.jpg" width="240" alt="通过电脑操作自动混音"></a><br>
+<b><a href="https://x.com/RomaKumakura/status/2138949378845073680">通过电脑操作自动混音</a></b><br>
+作者完成编曲后，让 GPT-6.3 Astra 直接操作数字音频工作站完成混音。<br>
+<sub>The author has GPT-6.3 Astra operate a digital audio workstation to mix music after arranging it.</sub><br>
+<a href="https://x.com/RomaKumakura">@RomaKumakura</a>
+<br><a href="https://x.com/RomaKumakura/status/2138949378845073680">原帖</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="BitSharC-553752"></a>
 <a href="https://x.com/BitSharC/status/2136079443768553752"><img src="https://pbs.twimg.com/media/HaQMkgfbIAAcu9X.jpg" width="240" alt="Arena 网页开发成绩汇总"></a><br>
 <b><a href="https://x.com/BitSharC/status/2136079443768553752">Arena 网页开发成绩汇总</a></b><br>
@@ -988,6 +997,8 @@ GPT-6.3 Astra 做的刷手机颈部受力模型，同一头部和手机、六个
 <a href="https://x.com/BitSharC">@BitSharC</a>
 <br><a href="https://x.com/BitSharC/status/2136079443768553752">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="CEOAlexColon-757457"></a>
 <a href="https://x.com/CEOAlexColon/status/2135999259023757457"><img src="https://pbs.twimg.com/amplify_video_thumb/2135995881472102401/img/ujP8th4WvhX3Ok_8.jpg" width="240" alt="用新声音技能做成的报告动画"></a><br>
@@ -997,8 +1008,6 @@ GPT-6.3 Astra 做的刷手机颈部受力模型，同一头部和手机、六个
 <a href="https://x.com/CEOAlexColon">@CEOAlexColon</a>
 <br><a href="https://x.com/CEOAlexColon/status/2135999259023757457">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nyx_vesper1-278359"></a>
 <a href="https://x.com/nyx_vesper1/status/2135981894571278359"><img src="https://pbs.twimg.com/amplify_video_thumb/2135981586415824896/img/g482l7jLiHm1wyST.jpg" width="240" alt="弹珠台路径统计与两万次模拟"></a><br>
@@ -1018,6 +1027,8 @@ GPT-6.3 Astra 做的刷手机颈部受力模型，同一头部和手机、六个
 <br><a href="https://x.com/Decoded08/status/2132076811538289091">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>Draw 1,000 clients around a central API. Give me an Outage button.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="AshwaniK39-534642"></a>
 <a href="https://x.com/AshwaniK39/status/2135958116982534642"><img src="https://pbs.twimg.com/amplify_video_thumb/2135957870185476096/img/FCFTwtOoe6vFRPkD.jpg" width="240" alt="小鬼当家圣诞幻想第九集"></a><br>
@@ -1027,8 +1038,6 @@ GPT-6.3 Astra 做的刷手机颈部受力模型，同一头部和手机、六个
 <a href="https://x.com/AshwaniK39">@AshwaniK39</a>
 <br><a href="https://x.com/AshwaniK39/status/2135958116982534642">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Liuhua-122811"></a>
 <a href="https://x.com/Liuhua/status/2136062168584122811"><img src="https://pbs.twimg.com/amplify_video_thumb/2136061671659745280/img/YMKBvlmg_HcNXcgg.jpg" width="240" alt="全力做出的圣诞树"></a><br>
@@ -1047,6 +1056,8 @@ GPT-6.3 Astra 做的刷手机颈部受力模型，同一头部和手机、六个
 <a href="https://x.com/SpikeCalls">@SpikeCalls</a>
 <br><a href="https://x.com/SpikeCalls/status/2136041105758011735">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="TylerCLaprade-669413"></a>
 <a href="https://x.com/TylerCLaprade/status/2135892373217669413"><img src="https://pbs.twimg.com/media/HaQ2J_JXsAAsGxz.jpg" width="240" alt="梦里漫步一座无限城堡"></a><br>
@@ -1056,8 +1067,6 @@ GPT-6.3 Astra 做的刷手机颈部受力模型，同一头部和手机、六个
 <a href="https://x.com/TylerCLaprade">@TylerCLaprade</a>
 <br><a href="https://x.com/TylerCLaprade/status/2135892373217669413">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="SpikeCalls-013683"></a>
 <a href="https://x.com/SpikeCalls/status/2136205551621013683"><img src="https://pbs.twimg.com/amplify_video_thumb/2136205329939542016/img/yzOloCUhV64DK5dJ.jpg" width="240" alt="脚趾撞伤为何迟一秒才疼"></a><br>
@@ -1076,6 +1085,8 @@ GPT-6.3 Astra 解释脚趾撞伤为何要等一秒才疼：痛觉以每秒一米
 <a href="https://x.com/dilemma017">@dilemma017</a>
 <br><a href="https://x.com/dilemma017/status/2136158457896018221">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shivamdesignin-058152"></a>
 <a href="https://x.com/shivamdesignin/status/2136314304333058152"><img src="https://pbs.twimg.com/amplify_video_thumb/2136314050342768640/img/3_MdaTiLBuVR1-EN.jpg" width="240" alt="跟一波潮流做的短片"></a><br>
@@ -1085,8 +1096,6 @@ GPT-6.3 Astra 解释脚趾撞伤为何要等一秒才疼：痛觉以每秒一米
 <a href="https://x.com/shivamdesignin">@shivamdesignin</a>
 <br><a href="https://x.com/shivamdesignin/status/2136314304333058152">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Lumesssss-749008"></a>
 <a href="https://x.com/Lumesssss/status/2135757467002749008"><img src="https://pbs.twimg.com/amplify_video_thumb/2135757104493277184/img/JO7OAEmwdqXFaTvv.jpg" width="240" alt="红车驶出挤满的 7×7 停车场"></a><br>
@@ -1105,6 +1114,8 @@ Opus 5.6 与 Astra 6.3 做同一道题：把困在挤满的 7×7 停车场里的
 <a href="https://x.com/andreaa_wwe">@andreaa_wwe</a>
 <br><a href="https://x.com/andreaa_wwe/status/2135728548656627799">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="TheAister-274813"></a>
 <a href="https://x.com/TheAister/status/2135812684956274813"><img src="https://pbs.twimg.com/amplify_video_thumb/2135512890689888256/img/SQuiWmfmDYG2XPi8.jpg" width="240" alt="小便池回溅研究的重建演示"></a><br>
@@ -1114,8 +1125,6 @@ Opus 5.6 与 Astra 6.3 做同一道题：把困在挤满的 7×7 停车场里的
 <a href="https://x.com/TheAister">@TheAister</a>
 <br><a href="https://x.com/TheAister/status/2135812684956274813">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="anion_ex-504696"></a>
 <a href="https://x.com/anion_ex/status/2136109908806504696"><img src="https://pbs.twimg.com/amplify_video_thumb/2136107270169899010/img/HZjxEavwie0Pwmi6.jpg" width="240" alt="全用生成音效的 Sound 宣传片"></a><br>
@@ -1134,6 +1143,8 @@ Opus 5.6 与 Astra 6.3 做同一道题：把困在挤满的 7×7 停车场里的
 <a href="https://x.com/boyuedu">@boyuedu</a>
 <br><a href="https://x.com/boyuedu/status/2135901734967115802">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="DsclsdAwareness-789716"></a>
 <a href="https://x.com/DsclsdAwareness/status/2136209965861789716"><img src="https://pbs.twimg.com/media/HaVXQu5XIAAKBr5.jpg" width="240" alt="想象中能穿越宇宙的飞行器"></a><br>
@@ -1143,8 +1154,6 @@ Opus 5.6 与 Astra 6.3 做同一道题：把困在挤满的 7×7 停车场里的
 <a href="https://x.com/DsclsdAwareness">@DsclsdAwareness</a>
 <br><a href="https://x.com/DsclsdAwareness/status/2136209965861789716">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="fayl1ze-631573"></a>
 <a href="https://x.com/fayl1ze/status/2136203867939631573"><img src="https://pbs.twimg.com/amplify_video_thumb/2136203797563129856/img/ZBlCRLNEiWEFD5qO.jpg" width="240" alt="马桶痕迹为何冲三次还在"></a><br>
@@ -1162,15 +1171,6 @@ Opus 5.6 与 Astra 6.3 做同一道题：把困在挤满的 7×7 停车场里的
 <sub>A free learning app built with Astra 6.3 for children aged 4 to 12, with interactive circuits, chemistry labs, 3D Earth science, coding puzzles and reading quests.</sub><br>
 <a href="https://x.com/santi_">@santi_</a>
 <br><a href="https://x.com/santi_/status/2134056010658767222">原帖</a> · 2026-12-18
-</td>
-<td width="33%" valign="top">
-<a id="Needrixcom-781968"></a>
-<a href="https://x.com/Needrixcom/status/2135725562966781968"><img src="https://pbs.twimg.com/amplify_video_thumb/2135725543287037952/img/TlJOuTE8d_z6tfE-.jpg" width="240" alt="用 Astra 6.3 做的 Needrix 品牌机器人"></a><br>
-<b><a href="https://x.com/Needrixcom/status/2135725562966781968">用 Astra 6.3 做的 Needrix 品牌机器人</a></b><br>
-作者用 Astra 6.3 为 Needrix 做的品牌机器人，并附上了制作过程。<br>
-<sub>A brand robot for Needrix that the author made with Astra 6.3, shown along with the making process.</sub><br>
-<a href="https://x.com/Needrixcom">@Needrixcom</a>
-<br><a href="https://x.com/Needrixcom/status/2135725562966781968">原帖</a> · 2026-12-23
 </td>
 </tr>
 </table>

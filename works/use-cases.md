@@ -4,7 +4,7 @@
 
 A real task explained or simulated with the model.
 
-228 works. This page shows 120.
+233 works. This page shows 120.
 
 1 / 2 · [Next](use-cases-2.md) · [简体中文](use-cases.zh-CN.md)
 
@@ -980,6 +980,15 @@ A GPT-6.3 Astra model of neck load while scrolling, using one head and phone at 
 <br><a href="https://x.com/geklopyx/status/2136139423209173066">Post</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
+<a id="RomaKumakura-073680"></a>
+<a href="https://x.com/RomaKumakura/status/2138949378845073680"><img src="https://pbs.twimg.com/media/Ha8THyKbAAAC2pj.jpg" width="240" alt="Mixing music through computer use"></a><br>
+<b><a href="https://x.com/RomaKumakura/status/2138949378845073680">Mixing music through computer use</a></b><br>
+The author has GPT-6.3 Astra operate a digital audio workstation to mix music after arranging it.<br>
+<sub>作者完成编曲后，让 GPT-6.3 Astra 直接操作数字音频工作站完成混音。</sub><br>
+<a href="https://x.com/RomaKumakura">@RomaKumakura</a>
+<br><a href="https://x.com/RomaKumakura/status/2138949378845073680">Post</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="BitSharC-553752"></a>
 <a href="https://x.com/BitSharC/status/2136079443768553752"><img src="https://pbs.twimg.com/media/HaQMkgfbIAAcu9X.jpg" width="240" alt="Arena Web Dev Rankings with Astra Max"></a><br>
 <b><a href="https://x.com/BitSharC/status/2136079443768553752">Arena Web Dev Rankings with Astra Max</a></b><br>
@@ -988,6 +997,8 @@ A recap of Arena web-development results listing GPT-6.3 Astra Max at 1938 and $
 <a href="https://x.com/BitSharC">@BitSharC</a>
 <br><a href="https://x.com/BitSharC/status/2136079443768553752">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="CEOAlexColon-757457"></a>
 <a href="https://x.com/CEOAlexColon/status/2135999259023757457"><img src="https://pbs.twimg.com/amplify_video_thumb/2135995881472102401/img/ujP8th4WvhX3Ok_8.jpg" width="240" alt="Animated Report with the New Sound Skill"></a><br>
@@ -997,8 +1008,6 @@ An animation of a report made with GPT-6.3 Astra, which the author says uses the
 <a href="https://x.com/CEOAlexColon">@CEOAlexColon</a>
 <br><a href="https://x.com/CEOAlexColon/status/2135999259023757457">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nyx_vesper1-278359"></a>
 <a href="https://x.com/nyx_vesper1/status/2135981894571278359"><img src="https://pbs.twimg.com/amplify_video_thumb/2135981586415824896/img/g482l7jLiHm1wyST.jpg" width="240" alt="Plinko Path Count and 20,000-Ball Test"></a><br>
@@ -1018,6 +1027,8 @@ A simulator of 1,000 clients around a central API with an Outage button; the aut
 <br><a href="https://x.com/Decoded08/status/2132076811538289091">Post</a> · 2026-12-13
 <details><summary>Prompt</summary><p>Draw 1,000 clients around a central API. Give me an Outage button.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="AshwaniK39-534642"></a>
 <a href="https://x.com/AshwaniK39/status/2135958116982534642"><img src="https://pbs.twimg.com/amplify_video_thumb/2135957870185476096/img/FCFTwtOoe6vFRPkD.jpg" width="240" alt="Home Alone Christmas Fantasies, Ep. 9"></a><br>
@@ -1027,8 +1038,6 @@ Episode 9 of a fantasies series, made with atoms and Astra 6.3, about childhood 
 <a href="https://x.com/AshwaniK39">@AshwaniK39</a>
 <br><a href="https://x.com/AshwaniK39/status/2135958116982534642">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Liuhua-122811"></a>
 <a href="https://x.com/Liuhua/status/2136062168584122811"><img src="https://pbs.twimg.com/amplify_video_thumb/2136061671659745280/img/YMKBvlmg_HcNXcgg.jpg" width="240" alt="Full-Effort Christmas Tree"></a><br>
@@ -1047,6 +1056,8 @@ The author asked GPT-6.3 Astra why a phone dropped above the face cannot be dodg
 <a href="https://x.com/SpikeCalls">@SpikeCalls</a>
 <br><a href="https://x.com/SpikeCalls/status/2136041105758011735">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="TylerCLaprade-669413"></a>
 <a href="https://x.com/TylerCLaprade/status/2135892373217669413"><img src="https://pbs.twimg.com/media/HaQ2J_JXsAAsGxz.jpg" width="240" alt="A dream walk through an infinite castle"></a><br>
@@ -1056,8 +1067,6 @@ A recreation of the author's dream, made with 6.3 Astra, of walking around and e
 <a href="https://x.com/TylerCLaprade">@TylerCLaprade</a>
 <br><a href="https://x.com/TylerCLaprade/status/2135892373217669413">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="SpikeCalls-013683"></a>
 <a href="https://x.com/SpikeCalls/status/2136205551621013683"><img src="https://pbs.twimg.com/amplify_video_thumb/2136205329939542016/img/yzOloCUhV64DK5dJ.jpg" width="240" alt="Why Stubbed-Toe Pain Arrives Late"></a><br>
@@ -1076,6 +1085,8 @@ A Christmas music-box clock with 78 gifts, made with GPT-6.3 Astra, in which all
 <a href="https://x.com/dilemma017">@dilemma017</a>
 <br><a href="https://x.com/dilemma017/status/2136158457896018221">Post</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shivamdesignin-058152"></a>
 <a href="https://x.com/shivamdesignin/status/2136314304333058152"><img src="https://pbs.twimg.com/amplify_video_thumb/2136314050342768640/img/3_MdaTiLBuVR1-EN.jpg" width="240" alt="A clip made for a current trend"></a><br>
@@ -1085,8 +1096,6 @@ A clip the author made with GPT 6.3 Astra after joining a trend, without describ
 <a href="https://x.com/shivamdesignin">@shivamdesignin</a>
 <br><a href="https://x.com/shivamdesignin/status/2136314304333058152">Post</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Lumesssss-749008"></a>
 <a href="https://x.com/Lumesssss/status/2135757467002749008"><img src="https://pbs.twimg.com/amplify_video_thumb/2135757104493277184/img/JO7OAEmwdqXFaTvv.jpg" width="240" alt="Red car escape from a packed 7x7 lot"></a><br>
@@ -1105,6 +1114,8 @@ An Astra 6.3 demo that uses an AI gaze tracker to follow eye and head movement f
 <a href="https://x.com/andreaa_wwe">@andreaa_wwe</a>
 <br><a href="https://x.com/andreaa_wwe/status/2135728548656627799">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="TheAister-274813"></a>
 <a href="https://x.com/TheAister/status/2135812684956274813"><img src="https://pbs.twimg.com/amplify_video_thumb/2135512890689888256/img/SQuiWmfmDYG2XPi8.jpg" width="240" alt="Urinal Splashback Study Reconstruction"></a><br>
@@ -1114,8 +1125,6 @@ A GPT-6.3 Astra reconstruction of a study in which researchers tested urinal spl
 <a href="https://x.com/TheAister">@TheAister</a>
 <br><a href="https://x.com/TheAister/status/2135812684956274813">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="anion_ex-504696"></a>
 <a href="https://x.com/anion_ex/status/2136109908806504696"><img src="https://pbs.twimg.com/amplify_video_thumb/2136107270169899010/img/HZjxEavwie0Pwmi6.jpg" width="240" alt="OpenAI Sound Promo with Generated Audio"></a><br>
@@ -1134,6 +1143,8 @@ A tribute to computers and artificial intelligence across their history, taking 
 <a href="https://x.com/boyuedu">@boyuedu</a>
 <br><a href="https://x.com/boyuedu/status/2135901734967115802">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="DsclsdAwareness-789716"></a>
 <a href="https://x.com/DsclsdAwareness/status/2136209965861789716"><img src="https://pbs.twimg.com/media/HaVXQu5XIAAKBr5.jpg" width="240" alt="An imagined vehicle for travel across the cosmos"></a><br>
@@ -1143,8 +1154,6 @@ A craft GPT 6.3 Astra imagined after the author asked it to picture a vehicle th
 <a href="https://x.com/DsclsdAwareness">@DsclsdAwareness</a>
 <br><a href="https://x.com/DsclsdAwareness/status/2136209965861789716">Post</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="fayl1ze-631573"></a>
 <a href="https://x.com/fayl1ze/status/2136203867939631573"><img src="https://pbs.twimg.com/amplify_video_thumb/2136203797563129856/img/ZBlCRLNEiWEFD5qO.jpg" width="240" alt="Why a toilet mark can survive three flushes"></a><br>
@@ -1162,15 +1171,6 @@ A free learning app built with Astra 6.3 for children aged 4 to 12, with interac
 <sub>一个用 Astra 6.3 制作的免费学习应用，面向 4 到 12 岁儿童，包含互动电路、化学实验、3D 地球科学、编程谜题和阅读任务。</sub><br>
 <a href="https://x.com/santi_">@santi_</a>
 <br><a href="https://x.com/santi_/status/2134056010658767222">Post</a> · 2026-12-18
-</td>
-<td width="33%" valign="top">
-<a id="Needrixcom-781968"></a>
-<a href="https://x.com/Needrixcom/status/2135725562966781968"><img src="https://pbs.twimg.com/amplify_video_thumb/2135725543287037952/img/TlJOuTE8d_z6tfE-.jpg" width="240" alt="Needrix Brand Robot, built with Astra 6.3"></a><br>
-<b><a href="https://x.com/Needrixcom/status/2135725562966781968">Needrix Brand Robot, built with Astra 6.3</a></b><br>
-A brand robot for Needrix that the author made with Astra 6.3, shown along with the making process.<br>
-<sub>作者用 Astra 6.3 为 Needrix 做的品牌机器人，并附上了制作过程。</sub><br>
-<a href="https://x.com/Needrixcom">@Needrixcom</a>
-<br><a href="https://x.com/Needrixcom/status/2135725562966781968">Post</a> · 2026-12-23
 </td>
 </tr>
 </table>

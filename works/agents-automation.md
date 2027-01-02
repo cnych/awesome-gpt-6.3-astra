@@ -4,7 +4,7 @@
 
 Agents and automation.
 
-139 works. This page shows 120.
+141 works. This page shows 120.
 
 1 / 2 · [Next](agents-automation-2.md) · [简体中文](agents-automation.zh-CN.md)
 
@@ -912,6 +912,15 @@ A 120-second piece made with GPT-6.3 Astra connected to a Runway MCP; the post d
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="mert_gulsun-552128"></a>
+<a href="https://x.com/mert_gulsun/status/2139089302558552128"><img src="https://pbs.twimg.com/amplify_video_thumb/2138895263859101697/img/5QPteOBIDVLDgTEH.jpg" width="240" alt="Agent attempts Europa Universalis IV"></a><br>
+<b><a href="https://x.com/mert_gulsun/status/2139089302558552128">Agent attempts Europa Universalis IV</a></b><br>
+An experiment in which Skydive, coached by GPT-6.3 Astra, tries and ultimately fails to play Europa Universalis IV.<br>
+<sub>一次实验：Skydive 在 GPT-6.3 Astra 的指导下尝试游玩《欧陆风云 IV》，最终未能成功。</sub><br>
+<a href="https://x.com/mert_gulsun">@mert_gulsun</a>
+<br><a href="https://x.com/mert_gulsun/status/2139089302558552128">Post</a> · 2027-01-02
+</td>
+<td width="33%" valign="top">
 <a id="fiyalkin-663569"></a>
 <a href="https://x.com/fiyalkin/status/2131739649181663569"><img src="https://pbs.twimg.com/amplify_video_thumb/2131738373668683776/img/dSzgwOhx5X3QB1jC.jpg" width="240" alt="A cross-chain swap widget and explainer video"></a><br>
 <b><a href="https://x.com/fiyalkin/status/2131739649181663569">A cross-chain swap widget and explainer video</a></b><br>
@@ -929,6 +938,8 @@ The author asked GPT-6.3 Astra to build a Twitter-like page and fill it with hum
 <a href="https://x.com/swiatekology">@swiatekology</a>
 <br><a href="https://x.com/swiatekology/status/2135164666779169209">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="Xman01_-624057"></a>
 <a href="https://x.com/Xman01_/status/2136423141580624057"><img src="https://pbs.twimg.com/amplify_video_thumb/2136421974469484544/img/qGc-_1nRYds-so7f.jpg" width="240" alt="An agent that keeps asking for payment approval"></a><br>
@@ -938,8 +949,6 @@ A comic demo of an AI agent that interrupts a move by asking for payment approva
 <a href="https://x.com/Xman01_">@Xman01_</a>
 <br><a href="https://x.com/Xman01_/status/2136423141580624057">Post</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rua_hud-917369"></a>
 <a href="https://x.com/rua_hud/status/2135905184890917369"><img src="https://pbs.twimg.com/amplify_video_thumb/2135905143467954176/img/9OnT7lH6lb28aQCp.jpg" width="240" alt="A piano-playing eval for frontier agents"></a><br>
@@ -958,6 +967,8 @@ A 32-second clip; the authors say Astra was connected to Recast AI MCP with thei
 <a href="https://x.com/recastaixyz">@recastaixyz</a>
 <br><a href="https://x.com/recastaixyz/status/2131734387226038409">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="p-rabtsevich-305092"></a>
 <a href="https://x.com/p_rabtsevich/status/2131502822831305092"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488666606268416/img/p9lXHAZnXyvmvyZF.jpg" width="240" alt="Comparing two gameplay clips in Codex"></a><br>
@@ -967,8 +978,6 @@ The author gives Astra two gameplay clips in Codex, asks it to compare them and 
 <a href="https://x.com/p_rabtsevich">@p_rabtsevich</a>
 <br><a href="https://x.com/p_rabtsevich/status/2131502822831305092">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="shuut-ai-197785"></a>
 <a href="https://x.com/shuut_ai/status/2131652356962197785"><img src="https://pbs.twimg.com/amplify_video_thumb/2131651302300237824/img/UOjLdTv6xyCqU0Ka.jpg" width="240" alt="Twelve shuut clips cut into a 36-second film"></a><br>
@@ -987,6 +996,8 @@ Astra built a MuJoCo simulation of the author's apartment and a control harness 
 <a href="https://x.com/kmushegi">@kmushegi</a>
 <br><a href="https://x.com/kmushegi/status/2131472645778784422">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="irinatoxi-060301"></a>
 <a href="https://x.com/irinatoxi/status/2132050622929060301"><img src="https://pbs.twimg.com/amplify_video_thumb/2132048315906756609/img/d9hbKvtmWzYoGNZ1.jpg" width="240" alt="Three Astra agents reconstructing what happened before an event"></a><br>
@@ -996,8 +1007,6 @@ A 37-second demo; the author says three Astra agents worked together from eviden
 <a href="https://x.com/irinatoxi">@irinatoxi</a>
 <br><a href="https://x.com/irinatoxi/status/2132050622929060301">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="madhav-goyal-098783"></a>
 <a href="https://x.com/Madhav_goyal_/status/2131958446065098783"><img src="https://pbs.twimg.com/amplify_video_thumb/2131958431225630720/img/OeSTCVLG2hNcAfSP.jpg" width="240" alt="Astra solving 9 of 10 LIBERO-Long tasks"></a><br>
@@ -1016,6 +1025,8 @@ A one-minute motion design piece; the author says it was made inside ChatGPT wit
 <a href="https://x.com/infernoxbt">@infernoxbt</a>
 <br><a href="https://x.com/infernoxbt/status/2132019686409933203">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="xcxgavin-574385"></a>
 <a href="https://x.com/xcxgavin/status/2138736477588574385"><img src="https://pbs.twimg.com/media/Ha5RfZ1XYAAVWkH.jpg" width="240" alt="A Twitter page filled by an Astra agent"></a><br>
@@ -1025,8 +1036,6 @@ A Twitter-like page filled with human-like tweets by an Astra-powered agent that
 <a href="https://x.com/xcxgavin">@xcxgavin</a>
 <br><a href="https://x.com/xcxgavin/status/2138736477588574385">Post</a> · 2027-01-01
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="intimacylabx-812371"></a>
 <a href="https://x.com/IntimacyLabX/status/2131766119123812371"><img src="https://pbs.twimg.com/amplify_video_thumb/2131765881214803970/img/EOAy59Y1cgTZsXBh.jpg" width="240" alt="Six parallel Astra agents make a 27-second animation"></a><br>
@@ -1045,6 +1054,8 @@ A 24-second clip of the model looking into competitors' Meta ads through the Sca
 <a href="https://x.com/mikefutia">@mikefutia</a>
 <br><a href="https://x.com/mikefutia/status/2131548458892812633">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bamitav-624741"></a>
 <a href="https://x.com/bamitav/status/2131914076498624741"><img src="https://pbs.twimg.com/amplify_video_thumb/2131914051634728960/img/f2AygDDJEZEmDUvl.jpg" width="240" alt="Astra with video, audio and physics sims"></a><br>
@@ -1054,8 +1065,6 @@ A 96-second demo that combines video, audio, object recognition and NVIDIA physi
 <a href="https://x.com/bamitav">@bamitav</a>
 <br><a href="https://x.com/bamitav/status/2131914076498624741">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="celinemadethis-845015"></a>
 <a href="https://x.com/celinemadethis/status/2134358437886845015"><img src="https://pbs.twimg.com/amplify_video_thumb/2134358338280570880/img/LULzRmyHJEZKLzTG.jpg" width="240" alt="A business card worn on a Galaxy Watch"></a><br>
@@ -1074,6 +1083,8 @@ A Tokyo subway simulator with all 13 lines running, built by someone else with a
 <a href="https://x.com/huagechen">@huagechen</a>
 <br><a href="https://x.com/huagechen/status/2132055910596198805">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mika-systems-515655"></a>
 <a href="https://x.com/mika_systems/status/2131505029903515655"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502438431559680/img/15YGhwlZOTIxNfyl.jpg" width="240" alt="An iOS app built by a four-model team"></a><br>
@@ -1084,8 +1095,6 @@ The author says one idea went to App Store review in 2 h 12 min: Astra planned a
 <br><a href="https://x.com/mika_systems/status/2131505029903515655">Post</a> · 2026-12-11
 <details><summary>Prompt</summary><p>you're the boss of a 4-model team. read my one-page idea and build it as an iOS app with Expo.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tlakomy-925922"></a>
 <a href="https://x.com/tlakomy/status/2131544982393925922"><img src="https://pbs.twimg.com/amplify_video_thumb/2131544923526586368/img/z0zZR5x3bONNMhYo.jpg" width="240" alt="Runway MCP experiments"></a><br>
@@ -1104,6 +1113,8 @@ An autonomous trading demo the author built with GPT-6.3 Astra. They say six age
 <a href="https://x.com/Virginia01x">@Virginia01x</a>
 <br><a href="https://x.com/Virginia01x/status/2134690948579828193">Post</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ZefredAi-791892"></a>
 <a href="https://x.com/ZefredAi/status/2136575712752791892"><img src="https://pbs.twimg.com/amplify_video_thumb/2136567600326795264/img/YPCTueY275fuC6pR.jpg" width="240" alt="A Christmas film edited while the author was away"></a><br>
@@ -1113,8 +1124,6 @@ A Christmas film the author says GPT-6.3 Astra edited on their PC while they wer
 <a href="https://x.com/ZefredAi">@ZefredAi</a>
 <br><a href="https://x.com/ZefredAi/status/2136575712752791892">Post</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="box-133772"></a>
 <a href="https://x.com/Box/status/2131518144586133772"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506079104385024/img/A2P1w0X9mKSCVgAj.jpg" width="240" alt="Valuing a business from a Box deal room"></a><br>
@@ -1133,6 +1142,8 @@ From one prompt in persistent mode, the model wrote its own 3D renderer instead 
 <a href="https://x.com/imikerussell">@imikerussell</a>
 <br><a href="https://x.com/imikerussell/status/2131510278424551483">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hanumatori-686230"></a>
 <a href="https://x.com/hanumatori/status/2135761899488686230"><img src="https://pbs.twimg.com/amplify_video_thumb/2135761332980920320/img/DA6jvpQasAfasHeO.jpg" width="240" alt="Simi Book Agent Motion Demo"></a><br>
@@ -1142,8 +1153,6 @@ A motion demo for Simi, the author's book agent, made in three prompts with Astr
 <a href="https://x.com/hanumatori">@hanumatori</a>
 <br><a href="https://x.com/hanumatori/status/2135761899488686230">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="younus_azz-823037"></a>
 <a href="https://x.com/younus_azz/status/2135563886778823037"><img src="https://pbs.twimg.com/amplify_video_thumb/2135562206179897344/img/z8WPqdJuo6U2ybiK.jpg" width="240" alt="End-to-End Agentic Robotics policy lifecycle"></a><br>
@@ -1161,15 +1170,6 @@ A hardware build that puts an agent on a small mobility robot, after the author 
 <sub>作者把带代理的控制板装到小型移动平台上，让这台小机器人能动起来。</sub><br>
 <a href="https://x.com/orange_boy">@orange_boy</a>
 <br><a href="https://x.com/orange_boy/status/2136344961314431252">Post</a> · 2026-12-25
-</td>
-<td width="33%" valign="top">
-<a id="hAru_mAki_ch-029237"></a>
-<a href="https://x.com/hAru_mAki_ch/status/2136726271594029237"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2136726217634299904/pu/img/a12i1_XjmtRO25uj.jpg" width="240" alt="Five character rigs moved by five agents"></a><br>
-<b><a href="https://x.com/hAru_mAki_ch/status/2136726271594029237">Five character rigs moved by five agents</a></b><br>
-Five character rigs animated in parallel by GPT-6.3 Astra agents, with parts drawn by another image model and a separate review pass.<br>
-<sub>五个 GPT-6.3 Astra 智能体并行驱动五套角色绑定，零件由另一个图像模型绘制，并另做一轮对照评分。</sub><br>
-<a href="https://x.com/hAru_mAki_ch">@hAru_mAki_ch</a>
-<br><a href="https://x.com/hAru_mAki_ch/status/2136726271594029237">Post</a> · 2026-12-26
 </td>
 </tr>
 </table>

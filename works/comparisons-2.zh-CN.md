@@ -4,7 +4,7 @@
 
 同一任务、多个模型的对照。
 
-共 759 条。本页 120 条。
+共 788 条。本页 120 条。
 
 [上一页](comparisons.zh-CN.md) · 2 / 7 · [下一页](comparisons-3.zh-CN.md) · [English](comparisons-2.md)
 
@@ -518,6 +518,15 @@ GPT-6.3 Astra 做的佐助对宿傩，随后由 Opus 5.6 用代码逐帧重新�
 <br><a href="https://x.com/RezAIT00/status/2131481465074729418">原帖</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
+<a id="RoundtableSpace-816057"></a>
+<a href="https://x.com/RoundtableSpace/status/2139025103857816057"><img src="https://pbs.twimg.com/amplify_video_thumb/2139010408908242944/img/RZ6wfq8VvCUmJx7j.jpg" width="240" alt="老鹰俯冲维多利亚瀑布对比"></a><br>
+<b><a href="https://x.com/RoundtableSpace/status/2139025103857816057">老鹰俯冲维多利亚瀑布对比</a></b><br>
+GPT-6.3 Astra 与 Claude Opus 5.6 分别制作三维镜头：跟随老鹰飞过河流，再俯冲进入维多利亚瀑布。<br>
+<sub>GPT-6.3 Astra and Claude Opus 5.6 build 3D shots of an eagle flying over a river and diving into Victoria Falls.</sub><br>
+<a href="https://x.com/RoundtableSpace">@RoundtableSpace</a>
+<br><a href="https://x.com/RoundtableSpace/status/2139025103857816057">原帖</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="0xrhinox-956676"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/0xRhinoX/status/2129535772889956676">姜饼屋施工现场 · GPT-6.3 Astra 对比 Opus 5.6</a></b><br>
@@ -526,6 +535,8 @@ GPT-6.3 Astra 的姜饼屋工地：8 个戴糖果安全帽的姜饼人，拐杖�
 <a href="https://x.com/0xRhinoX">@0xRhinoX</a>
 <br><a href="https://x.com/0xRhinoX/status/2129535772889956676">原帖</a> · 2026-12-06
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yxzrainy-345196"></a>
 <a href="https://x.com/YxzRainy/status/2130328926413345196"><img src="https://pbs.twimg.com/amplify_video_thumb/2130325459170992128/img/M1bqZBW4lxRHaG4K.jpg" width="240" alt="MiniMax M4 与 Astra 的 3D 场景对比"></a><br>
@@ -535,8 +546,6 @@ GPT-6.3 Astra 的姜饼屋工地：8 个戴糖果安全帽的姜饼人，拐杖�
 <a href="https://x.com/YxzRainy">@YxzRainy</a>
 <br><a href="https://x.com/YxzRainy/status/2130328926413345196">原帖</a> · 2026-12-08
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="databricks-590013"></a>
 <a href="https://x.com/databricks/status/2131476511865590013"><img src="https://pbs.twimg.com/media/HZSGl55XIAAxK99.jpg" width="240" alt="Databricks 上线 GPT-6.3 Astra"></a><br>
@@ -555,6 +564,8 @@ GPT-6.3 Astra 的姜饼屋工地：8 个戴糖果安全帽的姜饼人，拐杖�
 <a href="https://x.com/shmopixbzn">@shmopixbzn</a>
 <br><a href="https://x.com/shmopixbzn/status/2129524252688748721">原帖</a> · 2026-12-06
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xorionvega-165227"></a>
 <p><em>无静帧预览</em></p>
@@ -564,8 +575,6 @@ GPT-6.3 Astra 的姜饼屋工地：8 个戴糖果安全帽的姜饼人，拐杖�
 <a href="https://x.com/0xOrionVega">@0xOrionVega</a>
 <br><a href="https://x.com/0xOrionVega/status/2130031460044165227">原帖</a> · 2026-12-07
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="deepstarts-766919"></a>
 <a href="https://x.com/DeepStarts/status/2131726997147766919"><img src="https://pbs.twimg.com/amplify_video_thumb/2131726969691938816/img/2vQzXhiJxtPIq3nU.jpg" width="240" alt="由一张猫照片建 3D 猫：对比 Opus 5.6"></a><br>
@@ -584,6 +593,8 @@ GPT-6.3 Astra 的姜饼屋工地：8 个戴糖果安全帽的姜饼人，拐杖�
 <a href="https://x.com/EnvolDev">@EnvolDev</a>
 <br><a href="https://x.com/EnvolDev/status/2131806286199095761">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="stefan-3d-ai-480529"></a>
 <a href="https://x.com/Stefan_3D_AI/status/2132110868087480529"><img src="https://pbs.twimg.com/amplify_video_thumb/2132109899438096384/img/0Xe-1Yij-KGO6yTp.jpg" width="240" alt="Unity 中的三模型对比测试"></a><br>
@@ -593,8 +604,6 @@ GPT-6.3 Astra 的姜饼屋工地：8 个戴糖果安全帽的姜饼人，拐杖�
 <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a>
 <br><a href="https://x.com/Stefan_3D_AI/status/2132110868087480529">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xrhinox-030669"></a>
 <p><em>无静帧预览</em></p>
@@ -613,6 +622,8 @@ GPT-6.3 Astra 的姜饼屋工地：8 个戴糖果安全帽的姜饼人，拐杖�
 <a href="https://x.com/FiniYang">@FiniYang</a>
 <br><a href="https://x.com/FiniYang/status/2130884047325053314">原帖</a> · 2026-12-10
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="vib3coded-940660"></a>
 <a href="https://x.com/vib3coded/status/2135781143391940660"><img src="https://pbs.twimg.com/amplify_video_thumb/2135780857684054016/img/7z0NNPGHPLQVwjcj.jpg" width="240" alt="玻璃瓶内体素石油钻井平台：Kimi K3.2 Flash 对比 Astra"></a><br>
@@ -622,8 +633,6 @@ GPT-6.3 Astra 的姜饼屋工地：8 个戴糖果安全帽的姜饼人，拐杖�
 <a href="https://x.com/vib3coded">@vib3coded</a>
 <br><a href="https://x.com/vib3coded/status/2135781143391940660">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="noclipepe-758528"></a>
 <p><em>无静帧预览</em></p>
@@ -642,6 +651,8 @@ GPT-6.3 Astra 的姜饼屋工地：8 个戴糖果安全帽的姜饼人，拐杖�
 <a href="https://x.com/JamesMalsawm">@JamesMalsawm</a>
 <br><a href="https://x.com/JamesMalsawm/status/2129765339265175809">原帖</a> · 2026-12-07
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lumesssss-084683"></a>
 <p><em>无静帧预览</em></p>
@@ -651,8 +662,6 @@ GPT-6.3 Astra 的姜饼屋工地：8 个戴糖果安全帽的姜饼人，拐杖�
 <a href="https://x.com/Lumesssss">@Lumesssss</a>
 <br><a href="https://x.com/Lumesssss/status/2130060387878084683">原帖</a> · 2026-12-07
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="javpixel_art-889001"></a>
 <a href="https://x.com/javpixel_art/status/2136196322482889001"><img src="https://pbs.twimg.com/amplify_video_thumb/2136195539070816257/img/HWUB_vyocU7VSi1w.jpg" width="240" alt="夜店场景：Astra 对阵 Opus"></a><br>
@@ -671,6 +680,8 @@ GPT-6.3 Astra 的姜饼屋工地：8 个戴糖果安全帽的姜饼人，拐杖�
 <a href="https://x.com/intheworldofai">@intheworldofai</a>
 <br><a href="https://x.com/intheworldofai/status/2131615817028485568">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rjasonha-440082"></a>
 <a href="https://x.com/RJasonHA/status/2131578467674440082"><img src="https://pbs.twimg.com/amplify_video_thumb/2131578197095718912/img/UcuvR4GMBewVM6wK.jpg" width="240" alt="一轮测试：Astra 对比 Claude Sonnet"></a><br>
@@ -680,8 +691,6 @@ GPT-6.3 Astra 的姜饼屋工地：8 个戴糖果安全帽的姜饼人，拐杖�
 <a href="https://x.com/RJasonHA">@RJasonHA</a>
 <br><a href="https://x.com/RJasonHA/status/2131578467674440082">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pr0mptcat-751641"></a>
 <a href="https://x.com/pr0mptcat/status/2132140273903751641"><img src="https://pbs.twimg.com/amplify_video_thumb/2132139252573949952/img/ZQNSg4k1juqqbzbf.jpg" width="240" alt="与 Claude Opus 5.5 的对比测试"></a><br>
@@ -700,6 +709,8 @@ GPT-6.3 Astra 的姜饼屋工地：8 个戴糖果安全帽的姜饼人，拐杖�
 <a href="https://x.com/xiaosangawa">@xiaosangawa</a>
 <br><a href="https://x.com/xiaosangawa/status/2129827302431142054">原帖</a> · 2026-12-07
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0x-vetra-109124"></a>
 <a href="https://x.com/0X_Vetra/status/2130427524874109124"><img src="https://pbs.twimg.com/amplify_video_thumb/2130427492309610497/img/nCxHhwZ5S2pGQ-RQ.jpg" width="240" alt="早期测试：对比 GPT-6.2"></a><br>
@@ -709,8 +720,6 @@ GPT-6.3 Astra 的姜饼屋工地：8 个戴糖果安全帽的姜饼人，拐杖�
 <a href="https://x.com/0X_Vetra">@0X_Vetra</a>
 <br><a href="https://x.com/0X_Vetra/status/2130427524874109124">原帖</a> · 2026-12-08
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="luckeyfaraday-426881"></a>
 <a href="https://x.com/luckeyfaraday/status/2131509497407426881"><img src="https://pbs.twimg.com/amplify_video_thumb/2131509478994456576/img/Q-i3l-CbdjRmblyR.jpg" width="240" alt="1.75 美元从零做成的作品"></a><br>
@@ -729,6 +738,8 @@ GPT-6.3 Astra 的姜饼屋工地：8 个戴糖果安全帽的姜饼人，拐杖�
 <a href="https://x.com/xujennyc">@xujennyc</a>
 <br><a href="https://x.com/xujennyc/status/2131568117210104017">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="anikacodes-447078"></a>
 <a href="https://x.com/AnikaCodes/status/2131587788508447078"><img src="https://pbs.twimg.com/amplify_video_thumb/2131587636045459456/img/D8vsfpDdsd5uBt41.jpg" width="240" alt="与 Sonnet 5.6 的近同提示词对比"></a><br>
@@ -738,8 +749,6 @@ GPT-6.3 Astra 的姜饼屋工地：8 个戴糖果安全帽的姜饼人，拐杖�
 <a href="https://x.com/AnikaCodes">@AnikaCodes</a>
 <br><a href="https://x.com/AnikaCodes/status/2131587788508447078">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mr-salio-588775"></a>
 <a href="https://x.com/Mr_Salio/status/2132116393432588775"><img src="https://pbs.twimg.com/amplify_video_thumb/2132116340626333697/img/TqEnD6huCnKvK5U6.jpg" width="240" alt="猫咪照片转 3D：Astra 对比 Opus 5.5"></a><br>
@@ -758,6 +767,8 @@ GPT-6.3 Astra 的姜饼屋工地：8 个戴糖果安全帽的姜饼人，拐杖�
 <a href="https://x.com/yohakujpn">@yohakujpn</a>
 <br><a href="https://x.com/yohakujpn/status/2132057175883411889">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rezait00-430432"></a>
 <a href="https://x.com/RezAIT00/status/2131961690325430432"><img src="https://pbs.twimg.com/amplify_video_thumb/2131961205442936832/img/akjc2SOaqBkdZnxP.jpg" width="240" alt="夜晚的中国：Astra 对比 Fable 5.2"></a><br>
@@ -767,8 +778,6 @@ GPT-6.3 Astra 的姜饼屋工地：8 个戴糖果安全帽的姜饼人，拐杖�
 <a href="https://x.com/RezAIT00">@RezAIT00</a>
 <br><a href="https://x.com/RezAIT00/status/2131961690325430432">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="EnvolDev-898898"></a>
 <a href="https://x.com/EnvolDev/status/2136935835823898898"><img src="https://pbs.twimg.com/amplify_video_thumb/2136859998164811776/img/bpzwMS5rn9NCz90z.jpg" width="240" alt="马走过玉石渡口，三个模型"></a><br>
@@ -787,6 +796,8 @@ Opus 5.6、Sonnet 5.6 和 GPT-6.3 Astra 用同一条提示词，各自做马走�
 <a href="https://x.com/Tech_girl">@Tech_girl</a>
 <br><a href="https://x.com/Tech_girl/status/2131656129193160704">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xrhinox-619715"></a>
 <a href="https://x.com/0xRhinoX/status/2130764580137619715"><img src="https://pbs.twimg.com/amplify_video_thumb/2130764400969539584/img/yqtBHtzSanA40EP4.jpg" width="240" alt="与 Opus 5.6 的对比"></a><br>
@@ -796,8 +807,6 @@ Opus 5.6、Sonnet 5.6 和 GPT-6.3 Astra 用同一条提示词，各自做马走�
 <a href="https://x.com/0xRhinoX">@0xRhinoX</a>
 <br><a href="https://x.com/0xRhinoX/status/2130764580137619715">原帖</a> · 2026-12-09
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rames-jusso-993700"></a>
 <a href="https://x.com/Rames_Jusso/status/2131497714755993700"><img src="https://pbs.twimg.com/amplify_video_thumb/2131497129398894592/img/adGmPTtA8iAACBTG.jpg" width="240" alt="视频生成对比 Opus 5.5 与 Fable 5.2"></a><br>
@@ -816,6 +825,8 @@ Opus 5.6、Sonnet 5.6 和 GPT-6.3 Astra 用同一条提示词，各自做马走�
 <a href="https://x.com/RetroChainer">@RetroChainer</a>
 <br><a href="https://x.com/RetroChainer/status/2135108303512273152">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="adamholtererer-178992"></a>
 <a href="https://x.com/AdamHoltererer/status/2131484925606178992"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484909613027328/img/H4M8zyQSFhHq4hVg.jpg" width="240" alt="前端测试：用与不用 Skills 对比"></a><br>
@@ -825,8 +836,6 @@ Opus 5.6、Sonnet 5.6 和 GPT-6.3 Astra 用同一条提示词，各自做马走�
 <a href="https://x.com/AdamHoltererer">@AdamHoltererer</a>
 <br><a href="https://x.com/AdamHoltererer/status/2131484925606178992">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kickingkeys-107124"></a>
 <a href="https://x.com/kickingkeys/status/2131777521784107124"><img src="https://pbs.twimg.com/amplify_video_thumb/2131775420966285313/img/jpbymXJ60uPGm5jc.jpg" width="240" alt="三个模型同一批提示词的对比"></a><br>
@@ -845,6 +854,8 @@ Opus 5.6、Sonnet 5.6 和 GPT-6.3 Astra 用同一条提示词，各自做马走�
 <a href="https://x.com/defimeron">@defimeron</a>
 <br><a href="https://x.com/defimeron/status/2130015459902640201">原帖</a> · 2026-12-07
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zyphorrl-287764"></a>
 <a href="https://x.com/Zyphorrl/status/2130017839373287764"><img src="https://pbs.twimg.com/amplify_video_thumb/2130017792229277696/img/d-e9WXEn0L5LHorN.jpg" width="240" alt="可拉扯的果冻块：Astra 对比 Opus 5.5"></a><br>
@@ -854,8 +865,6 @@ Opus 5.6、Sonnet 5.6 和 GPT-6.3 Astra 用同一条提示词，各自做马走�
 <a href="https://x.com/Zyphorrl">@Zyphorrl</a>
 <br><a href="https://x.com/Zyphorrl/status/2130017839373287764">原帖</a> · 2026-12-07
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aifindr-169558"></a>
 <a href="https://x.com/aifindr/status/2131529730046169558"><img src="https://pbs.twimg.com/amplify_video_thumb/2131529383932309504/img/ikpG_i8zTqPKo7v1.jpg" width="240" alt="视觉任务：Astra 对比 Claude Opus 5.5"></a><br>
@@ -874,6 +883,8 @@ Opus 5.6、Sonnet 5.6 和 GPT-6.3 Astra 用同一条提示词，各自做马走�
 <a href="https://x.com/marcthecreatorr">@marcthecreatorr</a>
 <br><a href="https://x.com/marcthecreatorr/status/2131494399662084114">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="23aiart-459937"></a>
 <a href="https://x.com/23AIart/status/2131945053652459937"><img src="https://pbs.twimg.com/amplify_video_thumb/2131944893333549056/img/3Je3vOmWiGwynuJX.jpg" width="240" alt="用 Codex 修正 Grok 视频的并排对比"></a><br>
@@ -883,8 +894,6 @@ Opus 5.6、Sonnet 5.6 和 GPT-6.3 Astra 用同一条提示词，各自做马走�
 <a href="https://x.com/23AIart">@23AIart</a>
 <br><a href="https://x.com/23AIart/status/2131945053652459937">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aura-uniiiii-851672"></a>
 <a href="https://x.com/aura_uniiiii/status/2129270105309851672"><img src="https://pbs.twimg.com/amplify_video_thumb/2129269924761837568/img/mIvYSz5WV4xwX214.jpg" width="240" alt="海难视频：Astra 对比 Fable 5.2"></a><br>
@@ -903,6 +912,8 @@ Opus 5.6、Sonnet 5.6 和 GPT-6.3 Astra 用同一条提示词，各自做马走�
 <a href="https://x.com/melvynx">@melvynx</a>
 <br><a href="https://x.com/melvynx/status/2131612032504041724">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="abhinavflac-394753"></a>
 <a href="https://x.com/abhinavflac/status/2131933857918394753"><img src="https://pbs.twimg.com/amplify_video_thumb/2131933323958308864/img/s21K85a1exSSeUky.jpg" width="240" alt="骑车鹈鹕动画 SVG 双模型对比"></a><br>
@@ -913,8 +924,6 @@ GPT-6.3 Astra 和 Claude Fable 5.2 都开到 Max，用同一个经典提示词�
 <br><a href="https://x.com/abhinavflac/status/2131933857918394753">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>generate an animated svg of pelican riding a bicycle realistic an detailed as much as you can</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="k_ritij24-357623"></a>
 <a href="https://x.com/k_ritij24/status/2135634191828357623"><img src="https://pbs.twimg.com/amplify_video_thumb/2135634065529475072/img/SRQTssNCEdIhaU_E.jpg" width="240" alt="写实画面三模型对比：Opus 5.6、Astra 与 Gemini Neon"></a><br>
@@ -933,6 +942,8 @@ Claude Opus 5.6 和 GPT-6.3 Astra 在同一条提示词下的对照。<br>
 <a href="https://x.com/0xGoldTooth">@0xGoldTooth</a>
 <br><a href="https://x.com/0xGoldTooth/status/2136488520286150849">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="IryhaCodex-468324"></a>
 <a href="https://x.com/IryhaCodex/status/2138433532087468324"><img src="https://pbs.twimg.com/amplify_video_thumb/2138430729646149632/img/j3-WvtWiHACQ0KTK.jpg" width="240" alt="果冻岛上的维京村庄"></a><br>
@@ -942,8 +953,6 @@ Opus 5.6 和 GPT-6.3 Astra 拿到同一提示，做果冻岛上的三维维京�
 <a href="https://x.com/IryhaCodex">@IryhaCodex</a>
 <br><a href="https://x.com/IryhaCodex/status/2138433532087468324">原帖</a> · 2026-12-31
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0chob-774155"></a>
 <a href="https://x.com/0chob/status/2131510805732774155"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510481441484800/img/mkTdGBazhXGKAPFg.jpg" width="240" alt="雪中高架桥上的蒸汽火车：Astra 对比 Fable 5.2"></a><br>
@@ -963,6 +972,8 @@ Opus 5.6 和 GPT-6.3 Astra 拿到同一提示，做果冻岛上的三维维京�
 <a href="https://x.com/AIMind_Ai">@AIMind_Ai</a>
 <br><a href="https://x.com/AIMind_Ai/status/2131369549928767883">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="madvortex-881457"></a>
 <a href="https://x.com/madvortex_/status/2131638176376881457"><img src="https://pbs.twimg.com/amplify_video_thumb/2131630031139143680/img/uyryG-84ilWBtpuD.jpg" width="240" alt="在两个创作工具里测试视频剪辑"></a><br>
@@ -972,8 +983,6 @@ Opus 5.6 和 GPT-6.3 Astra 拿到同一提示，做果冻岛上的三维维京�
 <a href="https://x.com/madvortex_">@madvortex_</a>
 <br><a href="https://x.com/madvortex_/status/2131638176376881457">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="marcthecreatorr-852809"></a>
 <a href="https://x.com/marcthecreatorr/status/2135363698545852809"><img src="https://pbs.twimg.com/amplify_video_thumb/2135363239345004544/img/QSJzL0jwa_8IKtHF.jpg" width="240" alt="鹈鹕 SVG 测试：Sonnet 5.6 与 Astra"></a><br>
@@ -992,6 +1001,8 @@ Sonnet 5.6 和 GPT-6.3 Astra 分别做一个四季中鹈鹕骑自行车的精细
 <a href="https://x.com/Octoberry">@Octoberry</a>
 <br><a href="https://x.com/Octoberry/status/2135808779140890817">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="n1njacodex-548496"></a>
 <p><em>无静帧预览</em></p>
@@ -1001,8 +1012,6 @@ Sonnet 5.6 和 GPT-6.3 Astra 分别做一个四季中鹈鹕骑自行车的精细
 <a href="https://x.com/N1njaCodex">@N1njaCodex</a>
 <br><a href="https://x.com/N1njaCodex/status/2130385069491548496">原帖</a> · 2026-12-08
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xmurasame-470819"></a>
 <a href="https://x.com/0xmurasame/status/2131557044360470819"><img src="https://pbs.twimg.com/amplify_video_thumb/2131533793500463104/img/tYNRoTYiTnQlCzHw.jpg" width="240" alt="同一提示词：Astra 与三款模型对比"></a><br>
@@ -1021,6 +1030,8 @@ Sonnet 5.6 和 GPT-6.3 Astra 分别做一个四季中鹈鹕骑自行车的精细
 <a href="https://x.com/wono_strategy">@wono_strategy</a>
 <br><a href="https://x.com/wono_strategy/status/2131782111006990592">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="n1njacodex-658439"></a>
 <p><em>无静帧预览</em></p>
@@ -1030,8 +1041,6 @@ Sonnet 5.6 和 GPT-6.3 Astra 分别做一个四季中鹈鹕骑自行车的精细
 <a href="https://x.com/N1njaCodex">@N1njaCodex</a>
 <br><a href="https://x.com/N1njaCodex/status/2129630992201658439">原帖</a> · 2026-12-06
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="teddyaisi-662339"></a>
 <a href="https://x.com/teddyaisi/status/2131618478054662339"><img src="https://pbs.twimg.com/amplify_video_thumb/2131616754703212544/img/ZZYAencpvDEHlsfY.jpg" width="240" alt="黄昏吊桥 WebGPU 场景：6.2 对比 6.3"></a><br>
@@ -1051,6 +1060,8 @@ GPT-6.3 Astra 和 Claude Fable 5.2 用同一个提示词的产出对比，约 62
 <a href="https://x.com/0hearl">@0hearl</a>
 <br><a href="https://x.com/0hearl/status/2131652984551420382">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="manxlab-636137"></a>
 <a href="https://x.com/manxlab/status/2131890984325636137"><img src="https://pbs.twimg.com/amplify_video_thumb/2131890434733469696/img/qF8d74WEAjEW4uAE.jpg" width="240" alt="机械细节：Astra 对比 Fable 5.2"></a><br>
@@ -1060,8 +1071,6 @@ GPT-6.3 Astra 和 Claude Fable 5.2 用同一个提示词的产出对比，约 62
 <a href="https://x.com/manxlab">@manxlab</a>
 <br><a href="https://x.com/manxlab/status/2131890984325636137">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jamesmalsawm-532795"></a>
 <a href="https://x.com/JamesMalsawm/status/2131939667079532795"><img src="https://pbs.twimg.com/amplify_video_thumb/2131792292860264448/img/OSJKK-6X_uLsVRsL.jpg" width="240" alt="海盗船场景：Astra 对比 Fable 5.2"></a><br>
@@ -1080,6 +1089,8 @@ GPT-6.3 Astra 和 Claude Fable 5.2 用同一个提示词的产出对比，约 62
 <a href="https://x.com/heRiverYY">@heRiverYY</a>
 <br><a href="https://x.com/heRiverYY/status/2129584147786248199">原帖</a> · 2026-12-06
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aimind-ai-662646"></a>
 <a href="https://x.com/AIMind_Ai/status/2131006910203662646"><img src="https://pbs.twimg.com/amplify_video_thumb/2131006429137928192/img/UwmHR8LZYrnYZ43a.jpg" width="240" alt="在 Blender 雕 Krampus 手办，两个模型对比"></a><br>
@@ -1089,8 +1100,6 @@ GPT-6.3 Astra 和 Claude Fable 5.2 用同一个提示词的产出对比，约 62
 <a href="https://x.com/AIMind_Ai">@AIMind_Ai</a>
 <br><a href="https://x.com/AIMind_Ai/status/2131006910203662646">原帖</a> · 2026-12-10
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aura-uniiiii-728257"></a>
 <a href="https://x.com/aura_uniiiii/status/2132008562142728257"><img src="https://pbs.twimg.com/amplify_video_thumb/2132008004560252928/img/RRro4f56WSP_q7_m.jpg" width="240" alt="Max 档位 Astra 对比 Opus 5.5"></a><br>
@@ -1109,6 +1118,8 @@ Claude Opus 5.6 和 GPT-6.3 Astra 用同一提示词，在 45 秒内做一个 HT
 <a href="https://x.com/painn_x">@painn_x</a>
 <br><a href="https://x.com/painn_x/status/2135298681532453106">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xorionvega-407602"></a>
 <p><em>无静帧预览</em></p>
@@ -1118,8 +1129,6 @@ Claude Opus 5.6 和 GPT-6.3 Astra 用同一提示词，在 45 秒内做一个 HT
 <a href="https://x.com/0xOrionVega">@0xOrionVega</a>
 <br><a href="https://x.com/0xOrionVega/status/2129901818486407602">原帖</a> · 2026-12-07
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xrhinox-093877"></a>
 <p><em>无静帧预览</em></p>
@@ -1138,6 +1147,8 @@ GPT-6.3 Astra、Gemini Neon 和 Claude Opus 5.5 各用 Pollo MCP 剪同一段素
 <a href="https://x.com/itsPolloAI">@itsPolloAI</a>
 <br><a href="https://x.com/itsPolloAI/status/2131596151233073430">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pr0mptcat-233033"></a>
 <a href="https://x.com/pr0mptcat/status/2131793141242233033"><img src="https://pbs.twimg.com/amplify_video_thumb/2131785851285749760/img/TIbuBiB5tKeYE8xJ.jpg" width="240" alt="新场景：Astra 对比 Fable 5.2"></a><br>
@@ -1147,8 +1158,6 @@ GPT-6.3 Astra、Gemini Neon 和 Claude Opus 5.5 各用 Pollo MCP 剪同一段素
 <a href="https://x.com/pr0mptcat">@pr0mptcat</a>
 <br><a href="https://x.com/pr0mptcat/status/2131793141242233033">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vuaxviet69-799709"></a>
 <a href="https://x.com/vuaxviet69/status/2131935753634799709"><img src="https://pbs.twimg.com/amplify_video_thumb/2131935507424980992/img/rZbNbC9bCggyWwMU.jpg" width="240" alt="六场景 Blender 故事：Opus 对比 Astra"></a><br>
@@ -1166,15 +1175,6 @@ GPT-6.3 Astra、Gemini Neon 和 Claude Opus 5.5 各用 Pollo MCP 剪同一段素
 <sub>A same-prompt Blender comparison asking Claude Opus 5.6 High and GPT-6.3 Astra High to turn an X post into a 3D explainer video.</sub><br>
 <a href="https://x.com/thegreatola">@thegreatola</a>
 <br><a href="https://x.com/thegreatola/status/2135825096858128712">原帖</a> · 2026-12-24
-</td>
-<td width="33%" valign="top">
-<a id="0xmurasame-791525"></a>
-<a href="https://x.com/0xmurasame/status/2136880336390791525"><img src="https://pbs.twimg.com/amplify_video_thumb/2136879645446283264/img/flaycH8z_jHaf73G.jpg" width="240" alt="工厂里装配汽车底盘的机器人"></a><br>
-<b><a href="https://x.com/0xmurasame/status/2136880336390791525">工厂里装配汽车底盘的机器人</a></b><br>
-包括 GPT-6.3 Astra 在内的四个模型，用同一条提示词做工厂里装配超跑底盘的实时三维机器人。<br>
-<sub>Four models, including GPT-6.3 Astra, build the same live 3D robot assembling a supercar chassis in a factory.</sub><br>
-<a href="https://x.com/0xmurasame">@0xmurasame</a>
-<br><a href="https://x.com/0xmurasame/status/2136880336390791525">原帖</a> · 2026-12-26
 </td>
 </tr>
 </table>

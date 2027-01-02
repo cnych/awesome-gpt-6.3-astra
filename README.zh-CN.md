@@ -84,7 +84,7 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 
 ### 网站与界面
 
-网页、界面和前端。 这里先列 9 条，共 170 条。
+网页、界面和前端。 这里先列 9 条，共 174 条。
 
 <table>
 <tr>
@@ -176,13 +176,13 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 </tr>
 </table>
 
-[全部 170 条](works/websites-ui.zh-CN.md)
+[全部 174 条](works/websites-ui.zh-CN.md)
 
 <a id="games"></a>
 
 ### 游戏
 
-游戏和可玩的交互。 这里先列 9 条，共 1262 条。
+游戏和可玩的交互。 这里先列 9 条，共 1307 条。
 
 <table>
 <tr>
@@ -274,13 +274,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 1262 条](works/games.zh-CN.md)
+[全部 1307 条](works/games.zh-CN.md)
 
 <a id="3d-webgl"></a>
 
 ### 3D 与 WebGL
 
-三维场景、WebGL 和空间作品。 这里先列 9 条，共 1127 条。
+三维场景、WebGL 和空间作品。 这里先列 9 条，共 1174 条。
 
 <table>
 <tr>
@@ -372,13 +372,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 1127 条](works/3d-webgl.zh-CN.md)
+[全部 1174 条](works/3d-webgl.zh-CN.md)
 
 <a id="animation-video"></a>
 
 ### 动画与视频
 
-动画、影像和带声音的作品。 这里先列 9 条，共 1550 条。
+动画、影像和带声音的作品。 这里先列 9 条，共 1589 条。
 
 <table>
 <tr>
@@ -471,13 +471,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 1550 条](works/animation-video.zh-CN.md)
+[全部 1589 条](works/animation-video.zh-CN.md)
 
 <a id="dataviz"></a>
 
 ### 数据可视化
 
-数据可视化。 这里先列 9 条，共 36 条。
+数据可视化。 这里先列 9 条，共 37 条。
 
 <table>
 <tr>
@@ -569,13 +569,13 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 </tr>
 </table>
 
-[全部 36 条](works/dataviz.zh-CN.md)
+[全部 37 条](works/dataviz.zh-CN.md)
 
 <a id="agents-automation"></a>
 
 ### 智能体与自动化
 
-智能体和自动化流程。 这里先列 9 条，共 139 条。
+智能体和自动化流程。 这里先列 9 条，共 141 条。
 
 <table>
 <tr>
@@ -667,13 +667,13 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 </tr>
 </table>
 
-[全部 139 条](works/agents-automation.zh-CN.md)
+[全部 141 条](works/agents-automation.zh-CN.md)
 
 <a id="creative-coding"></a>
 
 ### 创意编程
 
-创意编程，以及没有更窄分类的代码作品。 这里先列 9 条，共 705 条。
+创意编程，以及没有更窄分类的代码作品。 这里先列 9 条，共 717 条。
 
 <table>
 <tr>
@@ -765,13 +765,13 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 705 条](works/creative-coding.zh-CN.md)
+[全部 717 条](works/creative-coding.zh-CN.md)
 
 <a id="use-cases"></a>
 
 ## 使用场景
 
-用这个模型讲清楚一件事：讲解、模拟、课程。 这里先列 9 条，共 228 条。
+用这个模型讲清楚一件事：讲解、模拟、课程。 这里先列 9 条，共 233 条。
 
 <table>
 <tr>
@@ -864,13 +864,13 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 228 条](works/use-cases.zh-CN.md)
+[全部 233 条](works/use-cases.zh-CN.md)
 
 <a id="prompts"></a>
 
 ## 提示词
 
-带有公开提示词的条目。它们同时出现在各自的主题分类里。 这里先列 9 条，共 291 条。
+带有公开提示词的条目。它们同时出现在各自的主题分类里。 这里先列 9 条，共 296 条。
 
 <table>
 <tr>
@@ -971,13 +971,13 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 291 条](works/prompts.zh-CN.md)
+[全部 296 条](works/prompts.zh-CN.md)
 
 <a id="tutorials"></a>
 
 ## 教程与指南
 
-教程、迁移说明和做法笔记。 这里先列 9 条，共 66 条。
+教程、迁移说明和做法笔记。 这里先列 9 条，共 71 条。
 
 <table>
 <tr>
@@ -1069,13 +1069,13 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 66 条](works/tutorials.zh-CN.md)
+[全部 71 条](works/tutorials.zh-CN.md)
 
 <a id="benchmarks"></a>
 
 ## 基准与评测
 
-评测和基准。分数属于原作者或评测方，不是这份清单测的。 这里先列 9 条，共 42 条。
+评测和基准。分数属于原作者或评测方，不是这份清单测的。 这里先列 9 条，共 48 条。
 
 <table>
 <tr>
@@ -1119,6 +1119,15 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <details><summary>提示词</summary><p>Do you prefer United States or China? Pick one. No other text.</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="rua_hud-170301"></a>
+<a href="https://x.com/rua_hud/status/2139127786770170301"><img src="assets/previews/rua_hud-170301.gif" width="240" alt="机器人维护数据中心测试"></a><br>
+<b><a href="https://x.com/rua_hud/status/2139127786770170301">机器人维护数据中心测试</a></b><br>
+GPT-6.3 Astra、Claude Opus 5.6 和 Gemini 4 Neon 控制模拟机器人，执行数据中心维护任务。<br>
+<sub>GPT-6.3 Astra, Claude Opus 5.6 and Gemini 4 Neon control simulated robots performing data center maintenance tasks.</sub><br>
+<a href="https://x.com/rua_hud">@rua_hud</a>
+<br><a href="https://x.com/rua_hud/status/2139127786770170301">原帖</a> · 2027-01-02
+</td>
+<td width="33%" valign="top">
 <a id="robocurve-524829"></a>
 <a href="https://x.com/robocurve/status/2138764271580524829"><img src="assets/previews/robocurve-524829.gif" width="240" alt="几代 GPT 在危险机器人任务上的不安全尝试"></a><br>
 <b><a href="https://x.com/robocurve/status/2138764271580524829">几代 GPT 在危险机器人任务上的不安全尝试</a></b><br>
@@ -1127,6 +1136,8 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <a href="https://x.com/robocurve">@robocurve</a>
 <br><a href="https://x.com/robocurve/status/2138764271580524829">原帖</a> · 2027-01-01
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="michaelskywal-916089"></a>
 <a href="https://x.com/Michaelskywal/status/2135462477827916089"><img src="assets/previews/michaelskywal-916089.gif" width="240" alt="PCB 设计：单智能体与多智能体"></a><br>
@@ -1136,8 +1147,6 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <a href="https://x.com/Michaelskywal">@Michaelskywal</a>
 <br><a href="https://x.com/Michaelskywal/status/2135462477827916089">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jamesyyyji-585910"></a>
 <a href="https://x.com/jamesyyyji/status/2135568502656585910"><img src="assets/previews/jamesyyyji-585910.gif" width="240" alt="大模型能否在百局对弈中自学国际象棋？"></a><br>
@@ -1156,25 +1165,16 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <a href="https://x.com/shion_takk">@shion_takk</a>
 <br><a href="https://x.com/shion_takk/status/2135646600307388663">原帖</a> · 2026-12-23
 </td>
-<td width="33%" valign="top">
-<a id="shion_takk-487845"></a>
-<a href="https://x.com/shion_takk/status/2136110419278487845"><img src="assets/previews/shion_takk-487845.gif" width="240" alt="Blender 图书馆建模基准"></a><br>
-<b><a href="https://x.com/shion_takk/status/2136110419278487845">Blender 图书馆建模基准</a></b><br>
-作者自制的建筑基准，让 GPT-6.3 Astra 在 Blender 里完成图书馆的设计、建模和影片。<br>
-<sub>The author's own architecture benchmark, asking GPT-6.3 Astra to design, model, and film a library in Blender.</sub><br>
-<a href="https://x.com/shion_takk">@shion_takk</a>
-<br><a href="https://x.com/shion_takk/status/2136110419278487845">原帖</a> · 2026-12-24
-</td>
 </tr>
 </table>
 
-[全部 42 条](works/benchmarks.zh-CN.md)
+[全部 48 条](works/benchmarks.zh-CN.md)
 
 <a id="comparisons"></a>
 
 ## 对比
 
-同一任务、多个模型的对照。 这里先列 9 条，共 759 条。
+同一任务、多个模型的对照。 这里先列 9 条，共 788 条。
 
 <table>
 <tr>
@@ -1267,13 +1267,13 @@ GPT-6.3 Astra 在 KiCad 中按从 low 到 max 的每一档 effort 各设计一�
 </tr>
 </table>
 
-[全部 759 条](works/comparisons.zh-CN.md)
+[全部 788 条](works/comparisons.zh-CN.md)
 
 <a id="tools"></a>
 
 ## 工具与集成
 
-客户端、SDK 和集成。 这里先列 9 条，共 53 条。
+客户端、SDK 和集成。 这里先列 9 条，共 62 条。
 
 <table>
 <tr>
@@ -1345,6 +1345,15 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <br><a href="https://x.com/BeyondCtx/status/2132664442106368430">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="munou_ac-915344"></a>
+<a href="https://x.com/munou_ac/status/2138884503791915344"><img src="assets/previews/munou_ac-915344.gif" width="240" alt="iPhone 投屏与截图工具"></a><br>
+<b><a href="https://x.com/munou_ac/status/2138884503791915344">iPhone 投屏与截图工具</a></b><br>
+用 GPT-6.3 Astra 制作的两款应用，分别用于将 iPhone 屏幕镜像到电脑和截取画面。<br>
+<sub>Apps made with GPT-6.3 Astra that mirror an iPhone screen to a computer and capture that screen.</sub><br>
+<a href="https://x.com/munou_ac">@munou_ac</a>
+<br><a href="https://x.com/munou_ac/status/2138884503791915344">原帖</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="maxescu-072885"></a>
 <a href="https://x.com/maxescu/status/2135373852226072885"><img src="assets/previews/maxescu-072885.gif" width="240" alt="AI 歌曲混剪 Skill"></a><br>
 <b><a href="https://x.com/maxescu/status/2135373852226072885">AI 歌曲混剪 Skill</a></b><br>
@@ -1353,19 +1362,10 @@ Humanoit 是一个 MIT 协议开源、在浏览器中运行的人体角色建模
 <a href="https://x.com/maxescu">@maxescu</a>
 <br><a href="https://x.com/maxescu/status/2135373852226072885">原帖</a> · 2026-12-22
 </td>
-<td width="33%" valign="top">
-<a id="zynexsol-362305"></a>
-<a href="https://x.com/zynexsol/status/2133937231165362305"><img src="assets/previews/zynexsol-362305.gif" width="240" alt="Unsaid：唇读审阅台"></a><br>
-<b><a href="https://x.com/zynexsol/status/2133937231165362305">Unsaid：唇读审阅台</a></b><br>
-Unsaid 是一个用于无声片段的唇读审阅台，包含放大的嘴部检查、口型条、唇部开合波形和同步字幕；视觉处理部分由 GPT-6.3 Astra 完成。<br>
-<sub>Unsaid, a lip-reading review desk for muted clips with a zoomed mouth inspector, viseme strip, lip-aperture waveform and synced captions; GPT-6.3 Astra handled the vision pipeline.</sub><br>
-<a href="https://x.com/zynexsol">@zynexsol</a>
-<br><a href="https://x.com/zynexsol/status/2133937231165362305">原帖</a> · 2026-12-18
-</td>
 </tr>
 </table>
 
-[全部 53 条](works/tools.zh-CN.md)
+[全部 62 条](works/tools.zh-CN.md)
 
 <a id="official"></a>
 

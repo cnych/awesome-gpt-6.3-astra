@@ -4,9 +4,9 @@
 
 动画、影像和带声音的作品。
 
-共 1550 条。本页 120 条。
+共 1589 条。本页 120 条。
 
-[上一页](animation-video.zh-CN.md) · 2 / 13 · [下一页](animation-video-3.zh-CN.md) · [English](animation-video-2.md)
+[上一页](animation-video.zh-CN.md) · 2 / 14 · [下一页](animation-video-3.zh-CN.md) · [English](animation-video-2.md)
 
 <table>
 <tr>
@@ -1166,6 +1166,15 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <br><a href="https://x.com/quintanilha/status/2131524827253293117">原帖</a> · <a href="https://Programe.ai/">演示</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
+<a id="Hizuru_Saito-272389"></a>
+<a href="https://x.com/Hizuru_Saito/status/2138905367065272389"><img src="https://pbs.twimg.com/amplify_video_thumb/2138903427652681728/img/5KHDrG9PMx3z3CLN.jpg" width="240" alt="五连音英国钻头音乐视频"></a><br>
+<b><a href="https://x.com/Hizuru_Saito/status/2138905367065272389">五连音英国钻头音乐视频</a></b><br>
+新年英国钻头音乐视频，画面由 GPT-6.3 Astra 制作，音乐结合了 Claude Opus 5.6 和 Suno。<br>
+<sub>A New Year UK drill music video whose visuals were made by GPT-6.3 Astra and whose music combines Claude Opus 5.6 and Suno.</sub><br>
+<a href="https://x.com/Hizuru_Saito">@Hizuru_Saito</a>
+<br><a href="https://x.com/Hizuru_Saito/status/2138905367065272389">原帖</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="marmaduke091-940447"></a>
 <a href="https://x.com/marmaduke091/status/2131795862346940447"><img src="https://pbs.twimg.com/amplify_video_thumb/2131795601939456000/img/vl44xviiLYrl9E9M.jpg" width="240" alt="一段 24 秒的混剪"></a><br>
 <b><a href="https://x.com/marmaduke091/status/2131795862346940447">一段 24 秒的混剪</a></b><br>
@@ -1174,16 +1183,7 @@ GPT-6.3 Astra 把门德尔松弦乐四重奏的一个乐章从 MP3 转写成 Lil
 <a href="https://x.com/marmaduke091">@marmaduke091</a>
 <br><a href="https://x.com/marmaduke091/status/2131795862346940447">原帖</a> · 2026-12-12
 </td>
-<td width="33%" valign="top">
-<a id="yumzlef-820684"></a>
-<a href="https://x.com/Yumzlef/status/2135081913626820684"><img src="https://pbs.twimg.com/amplify_video_thumb/2134698641730248704/img/BCVbIiCux-HPRLJc.jpg" width="240" alt="肯尼迪车队旁的伞"></a><br>
-<b><a href="https://x.com/Yumzlef/status/2135081913626820684">肯尼迪车队旁的伞</a></b><br>
-作者用 GPT-6.3 Astra 围绕扎普鲁德影片第 224 帧做的概念作品，探讨肯尼迪车队经过时为何有人打开伞。<br>
-<sub>A concept the author built with GPT-6.3 Astra around frame 224 of the Zapruder film, asking why an umbrella was opened as JFK drove by.</sub><br>
-<a href="https://x.com/Yumzlef">@Yumzlef</a>
-<br><a href="https://x.com/Yumzlef/status/2135081913626820684">原帖</a> · 2026-12-22
-</td>
 </tr>
 </table>
 
-[上一页](animation-video.zh-CN.md) · 2 / 13 · [下一页](animation-video-3.zh-CN.md) · [English](animation-video-2.md)
+[上一页](animation-video.zh-CN.md) · 2 / 14 · [下一页](animation-video-3.zh-CN.md) · [English](animation-video-2.md)

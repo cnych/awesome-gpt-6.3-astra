@@ -4,7 +4,7 @@
 
 游戏和可玩的交互。
 
-共 1262 条。本页 120 条。
+共 1307 条。本页 120 条。
 
 1 / 11 · [下一页](games-2.zh-CN.md) · [English](games.md)
 
@@ -951,6 +951,15 @@ Oblo Kart，一个 NES 技术演示，有四条赛道和五个角色，由 GPT-6
 <br><a href="https://x.com/ChillaiKalan__/status/2132736764381102547">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="diegocabezas01-472816"></a>
+<a href="https://x.com/diegocabezas01/status/2138983831101472816"><img src="https://pbs.twimg.com/amplify_video_thumb/2138888504645918720/img/Ap83YcYyZjQTjvoy.jpg" width="240" alt="可玩的霍格沃茨与魁地奇"></a><br>
+<b><a href="https://x.com/diegocabezas01/status/2138983831101472816">可玩的霍格沃茨与魁地奇</a></b><br>
+用 GPT-6.3 Astra 制作的浏览器游戏，玩家可在霍格沃茨飞行，并进行七对七的魁地奇比赛。<br>
+<sub>A browser game made with GPT-6.3 Astra that lets players fly through Hogwarts and play a seven-against-seven Quidditch match.</sub><br>
+<a href="https://x.com/diegocabezas01">@diegocabezas01</a>
+<br><a href="https://x.com/diegocabezas01/status/2138983831101472816">原帖</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="intheworldofai-920218"></a>
 <a href="https://x.com/intheworldofai/status/2131610999903920218"><img src="https://pbs.twimg.com/amplify_video_thumb/2131610824636518400/img/NcHEFMnJ-jMysjp2.jpg" width="240" alt="受《艾尔登法环》启发的单文件游戏"></a><br>
 <b><a href="https://x.com/intheworldofai/status/2131610999903920218">受《艾尔登法环》启发的单文件游戏</a></b><br>
@@ -959,6 +968,8 @@ Oblo Kart，一个 NES 技术演示，有四条赛道和五个角色，由 GPT-6
 <a href="https://x.com/intheworldofai">@intheworldofai</a>
 <br><a href="https://x.com/intheworldofai/status/2131610999903920218">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jasonmichalas-082539"></a>
 <a href="https://x.com/JasonMichalas/status/2135569721194082539"><img src="https://pbs.twimg.com/amplify_video_thumb/2135566020718850049/img/apGacgYy_7EJ9bcB.jpg" width="240" alt="5.8 MB 的海啸无尽 BMX 滑板公园游戏"></a><br>
@@ -968,8 +979,6 @@ Oblo Kart，一个 NES 技术演示，有四条赛道和五个角色，由 GPT-6
 <a href="https://x.com/JasonMichalas">@JasonMichalas</a>
 <br><a href="https://x.com/JasonMichalas/status/2135569721194082539">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ryolu_-920390"></a>
 <a href="https://x.com/ryolu_/status/2134499713105920390"><img src="https://pbs.twimg.com/amplify_video_thumb/2134499247877955585/img/nikoqVEjc1i_4L-C.jpg" width="240" alt="日月潭变成浏览器里的开放世界"></a><br>
@@ -988,6 +997,8 @@ Oblo Kart，一个 NES 技术演示，有四条赛道和五个角色，由 GPT-6
 <a href="https://x.com/haydenbleasel">@haydenbleasel</a>
 <br><a href="https://x.com/haydenbleasel/status/2135101301495304197">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hakimieiqbal-137558"></a>
 <a href="https://x.com/hakimieiqbal/status/2134259239598137558"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134259212054093824/pu/img/M9uMWGTs3LjBQtOO.jpg" width="240" alt="SLOP HEAVEN：动漫风浏览器游戏"></a><br>
@@ -998,8 +1009,6 @@ SLOP HEAVEN 是用 GPT-6.3 Astra 在两三个小时内做出的动漫风浏览�
 <br><a href="https://x.com/hakimieiqbal/status/2134259239598137558">原帖</a> · 2026-12-19
 <details><summary>提示词</summary><p>Make a beautiful anime type game. / Make it look better. / Repeat.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vib3coded-117196"></a>
 <a href="https://x.com/vib3coded/status/2134009024295117196"><img src="https://pbs.twimg.com/amplify_video_thumb/2134007960082788353/img/3oMJqHL6pUAEjLzz.jpg" width="240" alt="180 KB 的 3D 像素机甲射击游戏"></a><br>
@@ -1018,6 +1027,8 @@ GPT-6.3 Astra 用纯 JavaScript 和 WebGL2 制作的 3D 像素机甲射击游戏
 <a href="https://x.com/flavioAd">@flavioAd</a>
 <br><a href="https://x.com/flavioAd/status/2131467180415881722">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="yorkeccak-370508"></a>
 <a href="https://x.com/yorkeccak/status/2131731409853370508"><img src="https://pbs.twimg.com/amplify_video_thumb/2131729044588613632/img/hMlw6_C6MwqnbeWy.jpg" width="240" alt="把国家变成台球桌的网页游戏"></a><br>
@@ -1028,8 +1039,6 @@ GPT-6.3 Astra 用纯 JavaScript 和 WebGL2 制作的 3D 像素机甲射击游戏
 <br><a href="https://x.com/yorkeccak/status/2131731409853370508">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>make me a browser game i will go viral on X for</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="creative-wotaku-920803"></a>
 <a href="https://x.com/creative_wotaku/status/2131582370704920803"><img src="https://pbs.twimg.com/amplify_video_thumb/2131582132724371456/img/Jyt82qOCT3xlw5R9.jpg" width="240" alt="30 分钟做成的摩托赛车游戏"></a><br>
@@ -1048,6 +1057,8 @@ GPT-6.3 Astra 用纯 JavaScript 和 WebGL2 制作的 3D 像素机甲射击游戏
 <a href="https://x.com/lorenics_ceo">@lorenics_ceo</a>
 <br><a href="https://x.com/lorenics_ceo/status/2131632253126205671">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="georgevibing-933265"></a>
 <a href="https://x.com/georgevibing/status/2136823652460933265"><img src="https://pbs.twimg.com/amplify_video_thumb/2136823568440635392/img/ipvpoNEJ6ytjU3_d.jpg" width="240" alt="重做后的哥特小镇，角色有了配音"></a><br>
@@ -1057,8 +1068,6 @@ GPT-6.3 Astra 用纯 JavaScript 和 WebGL2 制作的 3D 像素机甲射击游戏
 <a href="https://x.com/georgevibing">@georgevibing</a>
 <br><a href="https://x.com/georgevibing/status/2136823652460933265">原帖</a> · <a href="https://github.com/georgevibing/raysynapse">演示</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="deryatr-500790"></a>
 <a href="https://x.com/DeryaTR_/status/2131483734633500790"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482687487594496/img/FlERxvbpLC_drMkc.jpg" width="240" alt="用 Astra 做的一批游戏"></a><br>
@@ -1077,6 +1086,8 @@ GPT-6.3 Astra 用纯 JavaScript 和 WebGL2 制作的 3D 像素机甲射击游戏
 <a href="https://x.com/0xTanlang">@0xTanlang</a>
 <br><a href="https://x.com/0xTanlang/status/2131690583085527332">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dynamicwangs-448477"></a>
 <a href="https://x.com/dynamicwangs/status/2131907466749448477"><img src="https://pbs.twimg.com/amplify_video_thumb/2131903261154426880/img/KcnE9K9vBuPpWdJk.jpg" width="240" alt="耗时 6 小时做成的游戏与预告片"></a><br>
@@ -1086,8 +1097,15 @@ GPT-6.3 Astra 用纯 JavaScript 和 WebGL2 制作的 3D 像素机甲射击游戏
 <a href="https://x.com/dynamicwangs">@dynamicwangs</a>
 <br><a href="https://x.com/dynamicwangs/status/2131907466749448477">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="therealcliffyb-919348"></a>
+<a href="https://x.com/therealcliffyb/status/2139077893409919348"><img src="https://pbs.twimg.com/media/Ha-FLzPWAAAEims.jpg" width="240" alt="SlenderMine 荒岛生存原型"></a><br>
+<b><a href="https://x.com/therealcliffyb/status/2139077893409919348">SlenderMine 荒岛生存原型</a></b><br>
+使用 GPT-6.3 Astra 开发中的多人像素体素生存游戏原型，玩家收集宝藏和柴火，同时躲避追踪者。<br>
+<sub>A multiplayer voxel survival game prototype being developed with GPT-6.3 Astra, in which players collect treasure and firewood while a Tiki god stalks them.</sub><br>
+<a href="https://x.com/therealcliffyb">@therealcliffyb</a>
+<br><a href="https://x.com/therealcliffyb/status/2139077893409919348">原帖</a> · 2027-01-02
+</td>
 <td width="33%" valign="top">
 <a id="pbarbaste-169922"></a>
 <a href="https://x.com/PBarbaste/status/2135471710191169922"><img src="https://pbs.twimg.com/amplify_video_thumb/2135469867146817536/img/v3V_Nb0D75iNmEFg.jpg" width="240" alt="星球大战星系飞行模拟"></a><br>
@@ -1097,6 +1115,8 @@ GPT-6.3 Astra 用纯 JavaScript 和 WebGL2 制作的 3D 像素机甲射击游戏
 <a href="https://x.com/PBarbaste">@PBarbaste</a>
 <br><a href="https://x.com/PBarbaste/status/2135471710191169922">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="k2sbhai-940232"></a>
 <a href="https://x.com/k2sbhai/status/2134241284818940232"><img src="https://pbs.twimg.com/amplify_video_thumb/2134239333519630336/img/NLH5WF3WpSxt8GKk.jpg" width="240" alt="Rushline：狂野飙车风格竞速游戏"></a><br>
@@ -1115,8 +1135,6 @@ Rushline 是 GPT-6.3 Astra 一次运行用 Three.js 和 TypeScript 做出的狂�
 <a href="https://x.com/RivMist">@RivMist</a>
 <br><a href="https://x.com/RivMist/status/2136172338291093705">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="distinctlee-730654"></a>
 <a href="https://x.com/DistinctLee/status/2131724303699730654"><img src="https://pbs.twimg.com/amplify_video_thumb/2131722719083278336/img/z4Oqg2HB5EcmYaTl.jpg" width="240" alt="花 14 小时做成的可玩游戏"></a><br>
@@ -1126,6 +1144,8 @@ Rushline 是 GPT-6.3 Astra 一次运行用 Three.js 和 TypeScript 做出的狂�
 <a href="https://x.com/DistinctLee">@DistinctLee</a>
 <br><a href="https://x.com/DistinctLee/status/2131724303699730654">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jl19831113-565487"></a>
 <a href="https://x.com/jl19831113/status/2131740194055565487"><img src="https://pbs.twimg.com/amplify_video_thumb/2131740153932836864/img/-AZiNEo1-u8M60vg.jpg" width="240" alt="一款现代战争游戏"></a><br>
@@ -1144,8 +1164,6 @@ Rushline 是 GPT-6.3 Astra 一次运行用 Three.js 和 TypeScript 做出的狂�
 <a href="https://x.com/TokenGremlin">@TokenGremlin</a>
 <br><a href="https://x.com/TokenGremlin/status/2135579015964434896">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="deryatr-528269"></a>
 <a href="https://x.com/DeryaTR_/status/2131878174145528269"><img src="https://pbs.twimg.com/amplify_video_thumb/2131876882043854848/img/135CU1lMgR_cAT8D.jpg" width="240" alt="车子就是 RPG 角色的可爱赛车游戏"></a><br>
@@ -1154,24 +1172,6 @@ Rushline 是 GPT-6.3 Astra 一次运行用 Three.js 和 TypeScript 做出的狂�
 <sub>A cute racing game in which the cars themselves are the RPG characters, shown in a 58-second clip.</sub><br>
 <a href="https://x.com/DeryaTR_">@DeryaTR_</a>
 <br><a href="https://x.com/DeryaTR_/status/2131878174145528269">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="blcnyy-518091"></a>
-<a href="https://x.com/BLCNYY/status/2131511491702518091"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510453503250432/img/ad-XzuKw8K95xcsz.jpg" width="240" alt="一小时做出的开放世界猫模拟游戏"></a><br>
-<b><a href="https://x.com/BLCNYY/status/2131511491702518091">一小时做出的开放世界猫模拟游戏</a></b><br>
-一段 25 秒的开放世界猫咪模拟游戏片段，作者说一次生成、约一小时完成。<br>
-<sub>A 25-second clip of an open-world cat simulator game that the author says was made in one shot in about an hour.</sub><br>
-<a href="https://x.com/BLCNYY">@BLCNYY</a>
-<br><a href="https://x.com/BLCNYY/status/2131511491702518091">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="alex_vainshtein-901527"></a>
-<a href="https://x.com/Alex_Vainshtein/status/2132888147079901527"><img src="https://pbs.twimg.com/amplify_video_thumb/2132887994260410368/img/B2bS6tsZ-qCVLlA1.jpg" width="240" alt="极端天气开放世界生存 Demo"></a><br>
-<b><a href="https://x.com/Alex_Vainshtein/status/2132888147079901527">极端天气开放世界生存 Demo</a></b><br>
-由 GPT-6.3 Astra 在 Unreal Engine 5.8 和 Blender 中做的写实开放世界生存 Demo，主题是极端天气。作者说它协调了 30 个工作会话，历时约 9.5 小时。<br>
-<sub>A photorealistic open-world survival demo with extreme weather, built by GPT-6.3 Astra in Unreal Engine 5.8 and Blender. The author says it coordinated 30 worker sessions over abo…</sub><br>
-<a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a>
-<br><a href="https://x.com/Alex_Vainshtein/status/2132888147079901527">原帖</a> · 2026-12-16
 </td>
 </tr>
 </table>

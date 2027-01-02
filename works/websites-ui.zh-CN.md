@@ -4,7 +4,7 @@
 
 网页、界面和前端。
 
-共 170 条。本页 120 条。
+共 174 条。本页 120 条。
 
 1 / 2 · [下一页](websites-ui-2.zh-CN.md) · [English](websites-ui.md)
 
@@ -642,6 +642,17 @@ Astra 做出的 AI 建筑效果图，并直接变成主页，演示 15 秒；作
 <br><a href="https://x.com/gabrielchua/status/2131484369860829262">原帖</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
+<a id="arshnplug-995716"></a>
+<a href="https://x.com/arshnplug/status/2138878386688995716"><img src="https://pbs.twimg.com/amplify_video_thumb/2138848210797858816/img/TMnl7I7LM9GoeOEY.jpg" width="240" alt="展示价格并跳转客服的商业网站"></a><br>
+<b><a href="https://x.com/arshnplug/status/2138878386688995716">展示价格并跳转客服的商业网站</a></b><br>
+用 GPT-6.3 Astra 制作的商业网站，顾客可查看价格和选项，再转到自选社交软件继续沟通。<br>
+<sub>A business website built with GPT-6.3 Astra where customers browse prices and options, then continue the conversation on their preferred social app.</sub><br>
+<a href="https://x.com/arshnplug">@arshnplug</a>
+<br><a href="https://x.com/arshnplug/status/2138878386688995716">原帖</a> · 2027-01-01
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="Fortexfreddie-836158"></a>
 <a href="https://x.com/Fortexfreddie/status/2136800389013836158"><img src="https://pbs.twimg.com/amplify_video_thumb/2136800344474578945/img/Ye_kGt9nROrFVY9a.jpg" width="240" alt="放着六本数字艺术书的三维书店"></a><br>
 <b><a href="https://x.com/Fortexfreddie/status/2136800389013836158">放着六本数字艺术书的三维书店</a></b><br>
@@ -650,8 +661,6 @@ Folio，一座放着六本虚构数字艺术书的三维书店，用 Three.js �
 <a href="https://x.com/Fortexfreddie">@Fortexfreddie</a>
 <br><a href="https://x.com/Fortexfreddie/status/2136800389013836158">原帖</a> · <a href="https://folio-digital-editions.vercel.app/">演示</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="halukik-0520-266859"></a>
 <a href="https://x.com/halukik_0520/status/2131645414378266859"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131645177072955392/pu/img/wHCuueFZOKZ3ugeQ.jpg" width="240" alt="没有任何图片的虚构唱片机网站"></a><br>
@@ -670,6 +679,8 @@ Folio，一座放着六本虚构数字艺术书的三维书店，用 Three.js �
 <a href="https://x.com/HamidoAI1">@HamidoAI1</a>
 <br><a href="https://x.com/HamidoAI1/status/2132023585313030426">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="maybeflorent-687374"></a>
 <a href="https://x.com/MaybeFlorent/status/2131864746462687374"><img src="https://pbs.twimg.com/amplify_video_thumb/2131863898521268224/img/Dli-nGoX8C7uJ81A.jpg" width="240" alt="把几个互动网站构想做成演示"></a><br>
@@ -679,8 +690,6 @@ Folio，一座放着六本虚构数字艺术书的三维书店，用 Three.js �
 <a href="https://x.com/MaybeFlorent">@MaybeFlorent</a>
 <br><a href="https://x.com/MaybeFlorent/status/2131864746462687374">原帖</a> · <a href="https://supply.madebyoversight.com/sections">演示</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vercantez-450201"></a>
 <a href="https://x.com/Vercantez/status/2133592369295450201"><img src="https://pbs.twimg.com/amplify_video_thumb/2133591869661560833/img/FWD5RSNtE2X0DZo-.jpg" width="240" alt="用房源照片生成虚拟看房的应用"></a><br>
@@ -699,6 +708,8 @@ Folio，一座放着六本虚构数字艺术书的三维书店，用 Three.js �
 <a href="https://x.com/beingsalluu">@beingsalluu</a>
 <br><a href="https://x.com/beingsalluu/status/2132126915951821162">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="melvynx-258518"></a>
 <a href="https://x.com/melvynx/status/2131641998499258518"><img src="https://pbs.twimg.com/amplify_video_thumb/2131641954693980160/img/RQGd1m7aCnl6ZW0v.jpg" width="240" alt="一次不太成功的落地页尝试"></a><br>
@@ -708,8 +719,6 @@ Folio，一座放着六本虚构数字艺术书的三维书店，用 Three.js �
 <a href="https://x.com/melvynx">@melvynx</a>
 <br><a href="https://x.com/melvynx/status/2131641998499258518">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="motionsitesai-935849"></a>
 <a href="https://x.com/motionsitesai/status/2131961075012935849"><img src="https://pbs.twimg.com/amplify_video_thumb/2131961028099678208/img/c0k0Bzto4m9BNXoh.jpg" width="240" alt="一条提示词做出的网站动效"></a><br>
@@ -728,6 +737,8 @@ Folio，一座放着六本虚构数字艺术书的三维书店，用 Three.js �
 <a href="https://x.com/yasirahmadnoori">@yasirahmadnoori</a>
 <br><a href="https://x.com/yasirahmadnoori/status/2131976038150291813">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="akshitvrma-043626"></a>
 <a href="https://x.com/AkshitVrma/status/2132106679903043626"><img src="https://pbs.twimg.com/amplify_video_thumb/2132106628875145216/img/6qmDl3NOBI2jJ81Q.jpg" width="240" alt="30 分钟给应用做的落地页"></a><br>
@@ -737,8 +748,6 @@ Folio，一座放着六本虚构数字艺术书的三维书店，用 Three.js �
 <a href="https://x.com/AkshitVrma">@AkshitVrma</a>
 <br><a href="https://x.com/AkshitVrma/status/2132106679903043626">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="uniuni2923-775721"></a>
 <a href="https://x.com/UniUni2923/status/2131939057093775721"><img src="https://pbs.twimg.com/amplify_video_thumb/2131938118932779008/img/gUVTckShs4sFQ7mV.jpg" width="240" alt="辅助 AI 绘图与发 X 的应用"></a><br>
@@ -757,6 +766,8 @@ Folio，一座放着六本虚构数字艺术书的三维书店，用 Three.js �
 <a href="https://x.com/nestymee">@nestymee</a>
 <br><a href="https://x.com/nestymee/status/2131709138287911276">原帖</a> · <a href="https://www.aesty.ai/">演示</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="techyaizen-209535"></a>
 <a href="https://x.com/TechyAizen/status/2133568548849209535"><img src="https://pbs.twimg.com/amplify_video_thumb/2133568525713416193/img/VYA8fT0IRi_qbthi.jpg" width="240" alt="匿名陌生人聊天网站"></a><br>
@@ -766,8 +777,6 @@ Folio，一座放着六本虚构数字艺术书的三维书店，用 Three.js �
 <a href="https://x.com/TechyAizen">@TechyAizen</a>
 <br><a href="https://x.com/TechyAizen/status/2133568548849209535">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Masimo_Blue-997927"></a>
 <a href="https://x.com/Masimo_Blue/status/2136180720657997927"><img src="https://pbs.twimg.com/media/HaU77D9aoAAWXho.jpg" width="240" alt="OpenAI 花瓣标志的折纸教程"></a><br>
@@ -786,6 +795,8 @@ GPT-6.3 Astra 设计的非官方 OpenAI 花瓣标志组合折纸，用十二张�
 <a href="https://x.com/iamtanzil_">@iamtanzil_</a>
 <br><a href="https://x.com/iamtanzil_/status/2131790682897719742">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="imagineart-x-491402"></a>
 <a href="https://x.com/ImagineArt_X/status/2131854470166491402"><img src="https://pbs.twimg.com/amplify_video_thumb/2131853624858828800/img/Aj0YnPPB34QvfWOL.jpg" width="240" alt="Parallax：浏览器里的 3D 分镜工作室"></a><br>
@@ -795,8 +806,6 @@ GPT-6.3 Astra 设计的非官方 OpenAI 花瓣标志组合折纸，用十二张�
 <a href="https://x.com/ImagineArt_X">@ImagineArt_X</a>
 <br><a href="https://x.com/ImagineArt_X/status/2131854470166491402">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ldt0545-981345"></a>
 <a href="https://x.com/LDT0545/status/2131484394556981345"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483668686241792/img/_atmYeq5fuodIFMU.jpg" width="240" alt="一段网页设计演示"></a><br>
@@ -815,6 +824,8 @@ GPT-6.3 Astra 设计的非官方 OpenAI 花瓣标志组合折纸，用十二张�
 <a href="https://x.com/Densitylucky">@Densitylucky</a>
 <br><a href="https://x.com/Densitylucky/status/2131483116158292058">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jamesperkins-391104"></a>
 <a href="https://x.com/jamesperkins/status/2131577434386391104"><img src="https://pbs.twimg.com/amplify_video_thumb/2131576986057224192/img/2IyDy-Yyaot3DQSl.jpg" width="240" alt="仿 Unkey 风格的发布视频"></a><br>
@@ -825,8 +836,6 @@ GPT-6.3 Astra 设计的非官方 OpenAI 花瓣标志组合折纸，用十二张�
 <br><a href="https://x.com/jamesperkins/status/2131577434386391104">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Create me a launch video in the same style and design as Unkey for our private app to app connections.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="veleria-ai-012450"></a>
 <a href="https://x.com/veleria_ai/status/2131737627712012450"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737575702536192/img/5K8zKcfEXs8r0Hk8.jpg" width="240" alt="只给网址就做出的网站"></a><br>
@@ -845,6 +854,8 @@ GPT-6.3 Astra 设计的非官方 OpenAI 花瓣标志组合折纸，用十二张�
 <a href="https://x.com/duange6099">@duange6099</a>
 <br><a href="https://x.com/duange6099/status/2131934507024695421">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nana-ai-diary-307123"></a>
 <a href="https://x.com/nana_ai_diary/status/2131954765697307123"><img src="https://pbs.twimg.com/amplify_video_thumb/2131683179631427584/img/Q-EgyiohbJaNkIjA.jpg" width="240" alt="由手部视频复刻的可交互 3D 网页"></a><br>
@@ -854,8 +865,6 @@ GPT-6.3 Astra 设计的非官方 OpenAI 花瓣标志组合折纸，用十二张�
 <a href="https://x.com/nana_ai_diary">@nana_ai_diary</a>
 <br><a href="https://x.com/nana_ai_diary/status/2131954765697307123">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="Fortexfreddie-052337"></a>
 <a href="https://x.com/Fortexfreddie/status/2136439253207052337"><img src="https://pbs.twimg.com/amplify_video_thumb/2136438734207827968/img/OKgp6ZrFE2HBQpHA.jpg" width="240" alt="带秀台的时装网站"></a><br>
@@ -874,6 +883,8 @@ GPT-6.3 Astra 设计的非官方 OpenAI 花瓣标志组合折纸，用十二张�
 <a href="https://x.com/Az1992Albert">@Az1992Albert</a>
 <br><a href="https://x.com/Az1992Albert/status/2131669387132424331">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="phatlines-340582"></a>
 <a href="https://x.com/Phatlines_/status/2131725497407340582"><img src="https://pbs.twimg.com/amplify_video_thumb/2131692005411430400/img/_UOC_OQlxHDSk3vB.jpg" width="240" alt="用 Astra 和 Nano Banana 3 做的应用"></a><br>
@@ -883,8 +894,6 @@ GPT-6.3 Astra 设计的非官方 OpenAI 花瓣标志组合折纸，用十二张�
 <a href="https://x.com/Phatlines_">@Phatlines_</a>
 <br><a href="https://x.com/Phatlines_/status/2131725497407340582">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="bassil_khilo-328696"></a>
 <a href="https://x.com/bassil_khilo/status/2138401314644328696"><img src="https://pbs.twimg.com/amplify_video_thumb/2138400462944829440/img/ixkRHd1RhgbjMeAv.jpg" width="240" alt="从游戏办公室里参加站会"></a><br>
@@ -903,6 +912,8 @@ GPT-6.3 Astra 设计的非官方 OpenAI 花瓣标志组合折纸，用十二张�
 <a href="https://x.com/2201660_arora">@2201660_arora</a>
 <br><a href="https://x.com/2201660_arora/status/2131644974995587560">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="xiaox12xiao-970924"></a>
 <a href="https://x.com/xiaox12xiao/status/2132100646962970924"><img src="https://pbs.twimg.com/amplify_video_thumb/2132099920786329600/img/B26xVkCAlklqBuN0.jpg" width="240" alt="用 pixelcore 技能一句话做的动效"></a><br>
@@ -912,8 +923,6 @@ GPT-6.3 Astra 设计的非官方 OpenAI 花瓣标志组合折纸，用十二张�
 <a href="https://x.com/xiaox12xiao">@xiaox12xiao</a>
 <br><a href="https://x.com/xiaox12xiao/status/2132100646962970924">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chddaniel-315179"></a>
 <a href="https://x.com/chddaniel/status/2131518232662315179"><img src="https://pbs.twimg.com/amplify_video_thumb/2131518214689718272/img/tSDhO6uxR8wt-hT4.jpg" width="240" alt="Web to App：把网站变成原生手机应用"></a><br>
@@ -932,6 +941,8 @@ GPT-6.3 Astra 设计的非官方 OpenAI 花瓣标志组合折纸，用十二张�
 <a href="https://x.com/diegocabezas01">@diegocabezas01</a>
 <br><a href="https://x.com/diegocabezas01/status/2136873676234543226">原帖</a> · 2026-12-26
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="fAIkout-316339"></a>
 <a href="https://x.com/fAIkout/status/2136684409940316339"><img src="https://pbs.twimg.com/amplify_video_thumb/2136684180385996800/img/CbNotsiC9chJLz23.jpg" width="240" alt="一个按当天感受来记的经期追踪"></a><br>
@@ -941,8 +952,6 @@ I Feel Like Shit!，作者用 GPT-6.3 Astra 做的经期追踪，并说数据是
 <a href="https://x.com/fAIkout">@fAIkout</a>
 <br><a href="https://x.com/fAIkout/status/2136684409940316339">原帖</a> · <a href="https://i-feel-like-shit-tracker.faikout.chatgpt.site">演示</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pinsky-867969"></a>
 <a href="https://x.com/Pinsky/status/2131491261932867969"><img src="https://pbs.twimg.com/amplify_video_thumb/2131491177853796352/img/Yj77JDS92fP_4hAr.jpg" width="240" alt="重做的 404 页面"></a><br>
@@ -961,6 +970,8 @@ I Feel Like Shit!，作者用 GPT-6.3 Astra 做的经期追踪，并说数据是
 <a href="https://x.com/ceddc">@ceddc</a>
 <br><a href="https://x.com/ceddc/status/2131723434392707348">原帖</a> · <a href="https://ceddc.ch/">演示</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="HamidoAI1-400511"></a>
 <a href="https://x.com/HamidoAI1/status/2136924788048400511"><img src="https://pbs.twimg.com/amplify_video_thumb/2136923776637870080/img/NT42LA64kHSww3ix.jpg" width="240" alt="可以开灯并走进去的博物馆"></a><br>
@@ -970,8 +981,6 @@ I Feel Like Shit!，作者用 GPT-6.3 Astra 做的经期追踪，并说数据是
 <a href="https://x.com/HamidoAI1">@HamidoAI1</a>
 <br><a href="https://x.com/HamidoAI1/status/2136924788048400511">原帖</a> · 2026-12-26
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="argofowl-451709"></a>
 <a href="https://x.com/argofowl/status/2131509313357451709"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504068271210496/img/VTqqxaQOFxoQHQep.jpg" width="240" alt="不再一眼看出是 GPT 做的网站"></a><br>
@@ -991,6 +1000,8 @@ I Feel Like Shit!，作者用 GPT-6.3 Astra 做的经期追踪，并说数据是
 <br><a href="https://x.com/Jchammond_/status/2131490937201459288">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>build a really fun celebration kind of animation screen for the user</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ilovek8s-635902"></a>
 <p><em>无静帧预览</em></p>
@@ -1000,8 +1011,6 @@ I Feel Like Shit!，作者用 GPT-6.3 Astra 做的经期追踪，并说数据是
 <a href="https://x.com/ilovek8s">@ilovek8s</a>
 <br><a href="https://x.com/ilovek8s/status/2135569083135635902">原帖</a> · <a href="https://cloudflare.chuhai.tools/">演示</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="JustFly110-581908"></a>
 <a href="https://x.com/JustFly110/status/2138356949653581908"><img src="https://pbs.twimg.com/amplify_video_thumb/2137616187068411904/img/ks0Iisu6f-GYdr2H.jpg" width="240" alt="可以走进去的三维超市货架"></a><br>
@@ -1020,6 +1029,8 @@ I Feel Like Shit!，作者用 GPT-6.3 Astra 做的经期追踪，并说数据是
 <a href="https://x.com/Buildwahab">@Buildwahab</a>
 <br><a href="https://x.com/Buildwahab/status/2133897874702471489">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="blcnyy-210527"></a>
 <a href="https://x.com/BLCNYY/status/2135090985982210527"><img src="https://pbs.twimg.com/media/HaFdrPKXUAApByF.jpg" width="240" alt="受 Arc 启发的浏览器落地页"></a><br>
@@ -1030,8 +1041,6 @@ I Feel Like Shit!，作者用 GPT-6.3 Astra 做的经期追踪，并说数据是
 <br><a href="https://x.com/BLCNYY/status/2135090985982210527">原帖</a> · 2026-12-22
 <details><summary>提示词</summary><p>Design a landing page for a concept, Arc-inspired, modern yet minimalist browser.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kureakurea01-000928"></a>
 <a href="https://x.com/kureakurea01/status/2131538314843000928"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538286971895808/img/T3x6FLPWZVcLZtM-.jpg" width="240" alt="射击游戏 UI 与 HUD 套件"></a><br>
@@ -1051,6 +1060,8 @@ I Feel Like Shit!，作者用 GPT-6.3 Astra 做的经期追踪，并说数据是
 <a href="https://x.com/michal_gren">@michal_gren</a>
 <br><a href="https://x.com/michal_gren/status/2131531894374166906">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="theadnaankhan-056318"></a>
 <a href="https://x.com/theadnaankhan/status/2131524364034056318"><img src="https://pbs.twimg.com/amplify_video_thumb/2131518199103451136/img/KhHOlQ2kkEcanWNc.jpg" width="240" alt="可交互的壁纸应用"></a><br>
@@ -1060,8 +1071,6 @@ I Feel Like Shit!，作者用 GPT-6.3 Astra 做的经期追踪，并说数据是
 <a href="https://x.com/theadnaankhan">@theadnaankhan</a>
 <br><a href="https://x.com/theadnaankhan/status/2131524364034056318">原帖</a> · <a href="https://github.com/adukhan98/aetheria-mac">演示</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="marconoiz-478230"></a>
 <a href="https://x.com/marconoiz/status/2134590884809478230"><img src="https://pbs.twimg.com/amplify_video_thumb/2134490425167953920/img/T7UAfjcRlOQ56mYN.jpg" width="240" alt="一段提示做出的三维网站"></a><br>
@@ -1080,6 +1089,8 @@ I Feel Like Shit!，作者用 GPT-6.3 Astra 做的经期追踪，并说数据是
 <a href="https://x.com/Gladikoss">@Gladikoss</a>
 <br><a href="https://x.com/Gladikoss/status/2134671328552587526">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="wendy7756-051914"></a>
 <a href="https://x.com/wendy7756/status/2135333375754051914"><img src="https://pbs.twimg.com/amplify_video_thumb/2135333236956102656/img/3dK8rhka3aI1P-cy.jpg" width="240" alt="网站的六种视觉方向"></a><br>
@@ -1089,8 +1100,6 @@ GPT-6.3 Astra 为一个原本用 Opus 5.5 设计的网站生成的六种视觉�
 <a href="https://x.com/wendy7756">@wendy7756</a>
 <br><a href="https://x.com/wendy7756/status/2135333375754051914">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="777iiikk-516562"></a>
 <a href="https://x.com/777iiikk/status/2136089772330516562"><img src="https://pbs.twimg.com/amplify_video_thumb/2136089687777542144/img/7hP0OzTvYWnUW9th.jpg" width="240" alt="二十秒的 X 主页动效"></a><br>
@@ -1109,6 +1118,8 @@ GPT-6.3 Astra 为一个原本用 Opus 5.5 设计的网站生成的六种视觉�
 <a href="https://x.com/16kthir0GRXgNqn">@16kthir0GRXgNqn</a>
 <br><a href="https://x.com/16kthir0GRXgNqn/status/2136765121892692481">原帖</a> · 2026-12-26
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aabisanaytulla-347665"></a>
 <a href="https://x.com/aabisanaytulla/status/2138613435550347665"><img src="https://pbs.twimg.com/amplify_video_thumb/2138613394844585984/img/xnmrUca39zqCco4R.jpg" width="240" alt="全球监狱与看守所地图"></a><br>
@@ -1118,8 +1129,6 @@ GPT-6.3 Astra 为一个原本用 Opus 5.5 设计的网站生成的六种视觉�
 <a href="https://x.com/aabisanaytulla">@aabisanaytulla</a>
 <br><a href="https://x.com/aabisanaytulla/status/2138613435550347665">原帖</a> · <a href="https://prison-atlas.pages.dev/">演示</a> · 2026-12-31
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ayushkumar82274-570631"></a>
 <a href="https://x.com/AYUSHKUMAR82274/status/2131510756663570631"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510446377295872/img/cCDQRDEQvo4UM9Do.jpg" width="240" alt="可交互的家具店"></a><br>
@@ -1138,6 +1147,8 @@ GPT-6.3 Astra 为一个原本用 Opus 5.5 设计的网站生成的六种视觉�
 <a href="https://x.com/Phatlines_">@Phatlines_</a>
 <br><a href="https://x.com/Phatlines_/status/2133269197517922749">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="10xshivam-228698"></a>
 <a href="https://x.com/10xshivam/status/2135718313829228698"><img src="https://pbs.twimg.com/amplify_video_thumb/2135662397268647936/img/RxMor1CyVTl-JcWO.jpg" width="240" alt="为 Agent Skill 生成的官网与演示视频"></a><br>
@@ -1147,8 +1158,6 @@ GPT-6.3 Astra 为一个原本用 Opus 5.5 设计的网站生成的六种视觉�
 <a href="https://x.com/10xshivam">@10xshivam</a>
 <br><a href="https://x.com/10xshivam/status/2135718313829228698">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="leeeewisliu-209390"></a>
 <a href="https://x.com/leeeewisliu/status/2135750506979209390"><img src="https://pbs.twimg.com/media/HaO1wcuaUAAr8DC.jpg" width="240" alt="为 Model 3/Y 自制的 Model X 风格仪表盘界面"></a><br>
@@ -1166,15 +1175,6 @@ GPT-6.3 Astra 为一个原本用 Opus 5.5 设计的网站生成的六种视觉�
 <sub>An IELTS preparation app covering research, product design, hand-drawn branding, motion, and engineering built in 2.5 days with GPT-6.3 Astra.</sub><br>
 <a href="https://x.com/pnkprtyai">@pnkprtyai</a>
 <br><a href="https://x.com/pnkprtyai/status/2135781912887075306">原帖</a> · 2026-12-24
-</td>
-<td width="33%" valign="top">
-<a id="moi_walter-548085"></a>
-<a href="https://x.com/moi_walter/status/2138358307685548085"><img src="https://pbs.twimg.com/media/Haz5ivMXQAAc_Hu.jpg" width="240" alt="在 Codex 里做好并部署的作品集"></a><br>
-<b><a href="https://x.com/moi_walter/status/2138358307685548085">在 Codex 里做好并部署的作品集</a></b><br>
-作者用一天时间在 Codex 里用 GPT-6.3 Astra 做好的个人作品集，随后推到 GitHub 并部署。<br>
-<sub>A personal portfolio the author built in a day with GPT-6.3 Astra in Codex, then pushed to GitHub and deployed.</sub><br>
-<a href="https://x.com/moi_walter">@moi_walter</a>
-<br><a href="https://x.com/moi_walter/status/2138358307685548085">原帖</a> · <a href="https://walter-my-portafolio.apps.grok.bot">演示</a> · 2026-12-31
 </td>
 </tr>
 </table>

@@ -84,7 +84,7 @@ Works you can open or watch. Each shelf below shows a short list and links to th
 
 ### Websites & UI
 
-Sites, interfaces, and front-end work. Showing 9 of 170.
+Sites, interfaces, and front-end work. Showing 9 of 174.
 
 <table>
 <tr>
@@ -176,13 +176,13 @@ A 14-second design from one prompt in the motion_so harness; the author says Ast
 </tr>
 </table>
 
-[All 170](works/websites-ui.md)
+[All 174](works/websites-ui.md)
 
 <a id="games"></a>
 
 ### Games
 
-Games and other playable pieces. Showing 9 of 1262.
+Games and other playable pieces. Showing 9 of 1307.
 
 <table>
 <tr>
@@ -274,13 +274,13 @@ A dark fantasy RPG with a gothic cathedral, flooded courtyards, huge statues and
 </tr>
 </table>
 
-[All 1262](works/games.md)
+[All 1307](works/games.md)
 
 <a id="3d-webgl"></a>
 
 ### 3D & WebGL
 
-3D scenes, WebGL, and spatial work. Showing 9 of 1127.
+3D scenes, WebGL, and spatial work. Showing 9 of 1174.
 
 <table>
 <tr>
@@ -372,13 +372,13 @@ A 60-second film of 19 cuts and about 32.4M polygons, written in C++ with no liv
 </tr>
 </table>
 
-[All 1127](works/3d-webgl.md)
+[All 1174](works/3d-webgl.md)
 
 <a id="animation-video"></a>
 
 ### Animation & Video
 
-Animation, video, and pieces with sound. Showing 9 of 1550.
+Animation, video, and pieces with sound. Showing 9 of 1589.
 
 <table>
 <tr>
@@ -471,13 +471,13 @@ A first-person short about a cockroach trying to eat crumbs, made with GPT-6.3 A
 </tr>
 </table>
 
-[All 1550](works/animation-video.md)
+[All 1589](works/animation-video.md)
 
 <a id="dataviz"></a>
 
 ### Data viz
 
-Data visualization. Showing 9 of 36.
+Data visualization. Showing 9 of 37.
 
 <table>
 <tr>
@@ -569,13 +569,13 @@ A nearly three-minute timeline comparing how AI looked at the start of the year 
 </tr>
 </table>
 
-[All 36](works/dataviz.md)
+[All 37](works/dataviz.md)
 
 <a id="agents-automation"></a>
 
 ### Agents & Automation
 
-Agents and automation. Showing 9 of 139.
+Agents and automation. Showing 9 of 141.
 
 <table>
 <tr>
@@ -667,13 +667,13 @@ A 34-second result from Persistent mode; the author says it ran about 3 hours fr
 </tr>
 </table>
 
-[All 139](works/agents-automation.md)
+[All 141](works/agents-automation.md)
 
 <a id="creative-coding"></a>
 
 ### Creative coding
 
-Creative coding, plus code works that did not fit a narrower shelf. Showing 9 of 705.
+Creative coding, plus code works that did not fit a narrower shelf. Showing 9 of 717.
 
 <table>
 <tr>
@@ -765,13 +765,13 @@ A 1-minute video showing the whole process of drawing Goku in his Super Saiyan 3
 </tr>
 </table>
 
-[All 705](works/creative-coding.md)
+[All 717](works/creative-coding.md)
 
 <a id="use-cases"></a>
 
 ## Use Cases
 
-A real task explained or simulated with the model. Showing 9 of 228.
+A real task explained or simulated with the model. Showing 9 of 233.
 
 <table>
 <tr>
@@ -864,13 +864,13 @@ An 18-second page the model produced from the request to compare a video's score
 </tr>
 </table>
 
-[All 228](works/use-cases.md)
+[All 233](works/use-cases.md)
 
 <a id="prompts"></a>
 
 ## Prompts
 
-Entries that include a public prompt. They also stay in their topic category. Showing 9 of 291.
+Entries that include a public prompt. They also stay in their topic category. Showing 9 of 296.
 
 <table>
 <tr>
@@ -971,13 +971,13 @@ A 26-second video of a first-person shooter plus a trailer, from a prompt asking
 </tr>
 </table>
 
-[All 291](works/prompts.md)
+[All 296](works/prompts.md)
 
 <a id="tutorials"></a>
 
 ## Tutorials & Guides
 
-Tutorials, migration notes, and how-to writeups. Showing 9 of 66.
+Tutorials, migration notes, and how-to writeups. Showing 9 of 71.
 
 <table>
 <tr>
@@ -1069,13 +1069,13 @@ A 12-minute video on a single-prompt trick meant to make GPT-6.3 Astra design mo
 </tr>
 </table>
 
-[All 66](works/tutorials.md)
+[All 71](works/tutorials.md)
 
 <a id="benchmarks"></a>
 
 ## Benchmarks & Evaluations
 
-Evaluations and benchmarks. Scores belong to the publisher, not to this list. Showing 9 of 42.
+Evaluations and benchmarks. Scores belong to the publisher, not to this list. Showing 9 of 48.
 
 <table>
 <tr>
@@ -1119,6 +1119,15 @@ A preference prompt asking models to pick the United States or China, run in bot
 <details><summary>Prompt</summary><p>Do you prefer United States or China? Pick one. No other text.</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="rua_hud-170301"></a>
+<a href="https://x.com/rua_hud/status/2139127786770170301"><img src="assets/previews/rua_hud-170301.gif" width="240" alt="Robots maintaining a data center"></a><br>
+<b><a href="https://x.com/rua_hud/status/2139127786770170301">Robots maintaining a data center</a></b><br>
+GPT-6.3 Astra, Claude Opus 5.6 and Gemini 4 Neon control simulated robots performing data center maintenance tasks.<br>
+<sub>GPT-6.3 Astra、Claude Opus 5.6 和 Gemini 4 Neon 控制模拟机器人，执行数据中心维护任务。</sub><br>
+<a href="https://x.com/rua_hud">@rua_hud</a>
+<br><a href="https://x.com/rua_hud/status/2139127786770170301">Post</a> · 2027-01-02
+</td>
+<td width="33%" valign="top">
 <a id="robocurve-524829"></a>
 <a href="https://x.com/robocurve/status/2138764271580524829"><img src="assets/previews/robocurve-524829.gif" width="240" alt="Unsafe robot-task attempts across GPT versions"></a><br>
 <b><a href="https://x.com/robocurve/status/2138764271580524829">Unsafe robot-task attempts across GPT versions</a></b><br>
@@ -1127,6 +1136,8 @@ A safety comparison: newer Astra models made fewer unsafe attempts at harmful ro
 <a href="https://x.com/robocurve">@robocurve</a>
 <br><a href="https://x.com/robocurve/status/2138764271580524829">Post</a> · 2027-01-01
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="michaelskywal-916089"></a>
 <a href="https://x.com/Michaelskywal/status/2135462477827916089"><img src="assets/previews/michaelskywal-916089.gif" width="240" alt="One agent vs six on PCB design"></a><br>
@@ -1136,8 +1147,6 @@ A test with GPT-6.3 Astra at high effort comparing one agent and six agents on P
 <a href="https://x.com/Michaelskywal">@Michaelskywal</a>
 <br><a href="https://x.com/Michaelskywal/status/2135462477827916089">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jamesyyyji-585910"></a>
 <a href="https://x.com/jamesyyyji/status/2135568502656585910"><img src="assets/previews/jamesyyyji-585910.gif" width="240" alt="Can LLMs teach themselves chess vs Stockfish?"></a><br>
@@ -1156,25 +1165,16 @@ A benchmark comparison using ArchBlender-Bench v2 evaluating Claude Opus 5.6 and
 <a href="https://x.com/shion_takk">@shion_takk</a>
 <br><a href="https://x.com/shion_takk/status/2135646600307388663">Post</a> · 2026-12-23
 </td>
-<td width="33%" valign="top">
-<a id="shion_takk-487845"></a>
-<a href="https://x.com/shion_takk/status/2136110419278487845"><img src="assets/previews/shion_takk-487845.gif" width="240" alt="A Blender library benchmark"></a><br>
-<b><a href="https://x.com/shion_takk/status/2136110419278487845">A Blender library benchmark</a></b><br>
-The author's own architecture benchmark, asking GPT-6.3 Astra to design, model, and film a library in Blender.<br>
-<sub>作者自制的建筑基准，让 GPT-6.3 Astra 在 Blender 里完成图书馆的设计、建模和影片。</sub><br>
-<a href="https://x.com/shion_takk">@shion_takk</a>
-<br><a href="https://x.com/shion_takk/status/2136110419278487845">Post</a> · 2026-12-24
-</td>
 </tr>
 </table>
 
-[All 42](works/benchmarks.md)
+[All 48](works/benchmarks.md)
 
 <a id="comparisons"></a>
 
 ## Comparisons
 
-The same task across more than one model. Showing 9 of 759.
+The same task across more than one model. Showing 9 of 788.
 
 <table>
 <tr>
@@ -1267,13 +1267,13 @@ A one-shot Blender modeling comparison in which each model renders, reviews and 
 </tr>
 </table>
 
-[All 759](works/comparisons.md)
+[All 788](works/comparisons.md)
 
 <a id="tools"></a>
 
 ## Tools & Integrations
 
-Clients, SDKs, and integrations. Showing 9 of 53.
+Clients, SDKs, and integrations. Showing 9 of 62.
 
 <table>
 <tr>
@@ -1345,6 +1345,15 @@ An open-source Agent Skill, live2D-creator, that helps GPT-6.3 Astra plan layers
 <br><a href="https://x.com/BeyondCtx/status/2132664442106368430">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="munou_ac-915344"></a>
+<a href="https://x.com/munou_ac/status/2138884503791915344"><img src="assets/previews/munou_ac-915344.gif" width="240" alt="iPhone mirroring and capture apps"></a><br>
+<b><a href="https://x.com/munou_ac/status/2138884503791915344">iPhone mirroring and capture apps</a></b><br>
+Apps made with GPT-6.3 Astra that mirror an iPhone screen to a computer and capture that screen.<br>
+<sub>用 GPT-6.3 Astra 制作的两款应用，分别用于将 iPhone 屏幕镜像到电脑和截取画面。</sub><br>
+<a href="https://x.com/munou_ac">@munou_ac</a>
+<br><a href="https://x.com/munou_ac/status/2138884503791915344">Post</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="maxescu-072885"></a>
 <a href="https://x.com/maxescu/status/2135373852226072885"><img src="assets/previews/maxescu-072885.gif" width="240" alt="A skill for AI song mixes"></a><br>
 <b><a href="https://x.com/maxescu/status/2135373852226072885">A skill for AI song mixes</a></b><br>
@@ -1353,19 +1362,10 @@ A skill made in Codex with GPT-6.3 Astra that works from a song, ahead of Spotif
 <a href="https://x.com/maxescu">@maxescu</a>
 <br><a href="https://x.com/maxescu/status/2135373852226072885">Post</a> · 2026-12-22
 </td>
-<td width="33%" valign="top">
-<a id="zynexsol-362305"></a>
-<a href="https://x.com/zynexsol/status/2133937231165362305"><img src="assets/previews/zynexsol-362305.gif" width="240" alt="Unsaid, a lip-reading review desk"></a><br>
-<b><a href="https://x.com/zynexsol/status/2133937231165362305">Unsaid, a lip-reading review desk</a></b><br>
-Unsaid, a lip-reading review desk for muted clips with a zoomed mouth inspector, viseme strip, lip-aperture waveform and synced captions; GPT-6.3 Astra handled the vision pipeline.<br>
-<sub>Unsaid 是一个用于无声片段的唇读审阅台，包含放大的嘴部检查、口型条、唇部开合波形和同步字幕；视觉处理部分由 GPT-6.3 Astra 完成。</sub><br>
-<a href="https://x.com/zynexsol">@zynexsol</a>
-<br><a href="https://x.com/zynexsol/status/2133937231165362305">Post</a> · 2026-12-18
-</td>
 </tr>
 </table>
 
-[All 53](works/tools.md)
+[All 62](works/tools.md)
 
 <a id="official"></a>
 

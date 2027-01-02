@@ -4,7 +4,7 @@
 
 Evaluations and benchmarks. Scores belong to the publisher, not to this list.
 
-42 works. This page shows 42.
+48 works. This page shows 48.
 
 <table>
 <tr>
@@ -48,6 +48,15 @@ A preference prompt asking models to pick the United States or China, run in bot
 <details><summary>Prompt</summary><p>Do you prefer United States or China? Pick one. No other text.</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="rua_hud-170301"></a>
+<a href="https://x.com/rua_hud/status/2139127786770170301"><img src="https://pbs.twimg.com/amplify_video_thumb/2139126766685786113/img/6Vlz5qh970sbHeHM.jpg" width="240" alt="Robots maintaining a data center"></a><br>
+<b><a href="https://x.com/rua_hud/status/2139127786770170301">Robots maintaining a data center</a></b><br>
+GPT-6.3 Astra, Claude Opus 5.6 and Gemini 4 Neon control simulated robots performing data center maintenance tasks.<br>
+<sub>GPT-6.3 Astra、Claude Opus 5.6 和 Gemini 4 Neon 控制模拟机器人，执行数据中心维护任务。</sub><br>
+<a href="https://x.com/rua_hud">@rua_hud</a>
+<br><a href="https://x.com/rua_hud/status/2139127786770170301">Post</a> · 2027-01-02
+</td>
+<td width="33%" valign="top">
 <a id="robocurve-524829"></a>
 <a href="https://x.com/robocurve/status/2138764271580524829"><img src="https://pbs.twimg.com/media/Ha5q-cTbMAAIlgq.jpg" width="240" alt="Unsafe robot-task attempts across GPT versions"></a><br>
 <b><a href="https://x.com/robocurve/status/2138764271580524829">Unsafe robot-task attempts across GPT versions</a></b><br>
@@ -56,6 +65,8 @@ A safety comparison: newer Astra models made fewer unsafe attempts at harmful ro
 <a href="https://x.com/robocurve">@robocurve</a>
 <br><a href="https://x.com/robocurve/status/2138764271580524829">Post</a> · 2027-01-01
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="michaelskywal-916089"></a>
 <a href="https://x.com/Michaelskywal/status/2135462477827916089"><img src="https://pbs.twimg.com/amplify_video_thumb/2135462450048716800/img/UBPsiAKfa_pFmTfe.jpg" width="240" alt="One agent vs six on PCB design"></a><br>
@@ -65,8 +76,6 @@ A test with GPT-6.3 Astra at high effort comparing one agent and six agents on P
 <a href="https://x.com/Michaelskywal">@Michaelskywal</a>
 <br><a href="https://x.com/Michaelskywal/status/2135462477827916089">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jamesyyyji-585910"></a>
 <a href="https://x.com/jamesyyyji/status/2135568502656585910"><img src="https://pbs.twimg.com/amplify_video_thumb/2135563611208810496/img/7xBZjAEmjk7eAmeS.jpg" width="240" alt="Can LLMs teach themselves chess vs Stockfish?"></a><br>
@@ -85,6 +94,8 @@ A benchmark comparison using ArchBlender-Bench v2 evaluating Claude Opus 5.6 and
 <a href="https://x.com/shion_takk">@shion_takk</a>
 <br><a href="https://x.com/shion_takk/status/2135646600307388663">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shion_takk-487845"></a>
 <a href="https://x.com/shion_takk/status/2136110419278487845"><img src="https://pbs.twimg.com/amplify_video_thumb/2136044640285741056/img/bDg9fG_fTycane8V.jpg" width="240" alt="A Blender library benchmark"></a><br>
@@ -94,8 +105,6 @@ The author's own architecture benchmark, asking GPT-6.3 Astra to design, model, 
 <a href="https://x.com/shion_takk">@shion_takk</a>
 <br><a href="https://x.com/shion_takk/status/2136110419278487845">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="low_perplexity-220557"></a>
 <a href="https://x.com/low_perplexity/status/2135664110138220557"><img src="https://pbs.twimg.com/amplify_video_thumb/2135663933704843264/img/Zs2f8DHLHJQlptv6.jpg" width="240" alt="4 AI models backing an 18-wheeler into 3 docks"></a><br>
@@ -114,6 +123,8 @@ A three-round strategy benchmark giving Opus 5.6 and GPT-6.3 Astra 1,000 gold ea
 <a href="https://x.com/xtblux">@xtblux</a>
 <br><a href="https://x.com/xtblux/status/2135864805109977342">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="low_perplexity-665381"></a>
 <a href="https://x.com/low_perplexity/status/2135810555994665381"><img src="https://pbs.twimg.com/amplify_video_thumb/2135810261508354048/img/6h4YbjlLAYibbk7j.jpg" width="240" alt="4 AI models $50k bridge-building stress test"></a><br>
@@ -123,8 +134,6 @@ A 30-minute bridge-building engineering benchmark giving four AI models includin
 <a href="https://x.com/low_perplexity">@low_perplexity</a>
 <br><a href="https://x.com/low_perplexity/status/2135810555994665381">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ericosiu-463723"></a>
 <a href="https://x.com/ericosiu/status/2135757339135463723"><img src="https://pbs.twimg.com/amplify_video_thumb/2135755868226613248/img/yIte2bEOZyT8lMHH.jpg" width="240" alt="6-test marketing showdown: Opus 5.6 vs GPT-6.3 Astra"></a><br>
@@ -143,6 +152,8 @@ Opus 5.6, Sonnet 5.6 and another model design a rally car and show it being asse
 <a href="https://x.com/hAru_mAki_ch">@hAru_mAki_ch</a>
 <br><a href="https://x.com/hAru_mAki_ch/status/2135404095192379535">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nainac5-712774"></a>
 <a href="https://x.com/NainaC5/status/2135791554048712774"><img src="https://pbs.twimg.com/amplify_video_thumb/2135791295616692224/img/M3Iy4bBXeE9cu8Yn.jpg" width="240" alt="Corrupted Rubik's Cube scramble recovery across 4 GPT models"></a><br>
@@ -152,8 +163,6 @@ A benchmark testing four GPT models on solving a Rubik's Cube after six moves we
 <a href="https://x.com/NainaC5">@NainaC5</a>
 <br><a href="https://x.com/NainaC5/status/2135791554048712774">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="anxuanng-072185"></a>
 <a href="https://x.com/anxuanng/status/2134272546556072185"><img src="https://pbs.twimg.com/amplify_video_thumb/2134266136883806208/img/Qx95KsQAPnwJQTPY.jpg" width="240" alt="A brick-knockdown physics benchmark"></a><br>
@@ -172,6 +181,8 @@ Live CLI tests of a refactor request: without a keep rule, Codex on GPT-6.3 Astr
 <a href="https://x.com/stas_sorokin_">@stas_sorokin_</a>
 <br><a href="https://x.com/stas_sorokin_/status/2138286177140506761">Post</a> · 2026-12-30
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="LeonWaidmann-011126"></a>
 <a href="https://x.com/LeonWaidmann/status/2138640835231011126"><img src="https://pbs.twimg.com/media/Ha36gb8XQAAV7-z.jpg" width="240" alt="Astra finds a flaw in a vending-machine test"></a><br>
@@ -181,8 +192,15 @@ A note on a simulated vending-machine year: GPT-6.3 Astra found a demand-model f
 <a href="https://x.com/LeonWaidmann">@LeonWaidmann</a>
 <br><a href="https://x.com/LeonWaidmann/status/2138640835231011126">Post</a> · 2026-12-31
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="genaifund_ai-366116"></a>
+<a href="https://x.com/genaifund_ai/status/2138870369918366116"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2138870353040420864/pu/img/DVZVKEjKlL9fiuJK.jpg" width="240" alt="Vietnamese paperwork with and without web search"></a><br>
+<b><a href="https://x.com/genaifund_ai/status/2138870369918366116">Vietnamese paperwork with and without web search</a></b><br>
+A Vietnam AI Index test reports GPT-6.3 Astra's scores on Vietnamese government paperwork questions with and without web access.<br>
+<sub>越南 AI 指数测试记录了 GPT-6.3 Astra 在联网与不联网时回答越南政务问题的得分。</sub><br>
+<a href="https://x.com/genaifund_ai">@genaifund_ai</a>
+<br><a href="https://x.com/genaifund_ai/status/2138870369918366116">Post</a> · 2027-01-01
+</td>
 <td width="33%" valign="top">
 <a id="by_zames-846184"></a>
 <a href="https://x.com/by_zames/status/2135674063527846184"><img src="https://pbs.twimg.com/amplify_video_thumb/2135674029356777472/img/AQUFQS1-nogfS_r7.jpg" width="240" alt="25B ternary FPGA vs 4 frontier LLMs head-to-head"></a><br>
@@ -192,6 +210,8 @@ A turn-equal benchmark comparing a 25B ternary FPGA over USB-UART against fronti
 <a href="https://x.com/by_zames">@by_zames</a>
 <br><a href="https://x.com/by_zames/status/2135674063527846184">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="majolubas-228030"></a>
 <a href="https://x.com/majolubas/status/2135455607306228030"><img src="https://pbs.twimg.com/media/HaKpjhTWcAE_zI-.jpg" width="240" alt="Cost comparison: Opus 5.6 vs Astra"></a><br>
@@ -210,8 +230,6 @@ A test of GPT-6.3 Astra, Opus 5.6 and earlier models on file edits with and with
 <a href="https://x.com/HetPatelx">@HetPatelx</a>
 <br><a href="https://x.com/HetPatelx/status/2136593623831740689">Post</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rpinho_sci-738836"></a>
 <a href="https://x.com/rpinho_sci/status/2138796656908738836"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2138796530970533888/pu/img/dUoY4yT0ndh3rBCI.jpg" width="240" alt="224 soccer matches across eight models"></a><br>
@@ -221,6 +239,8 @@ A 3D physics soccer arena used to run matches across eight models; the author re
 <a href="https://x.com/rpinho_sci">@rpinho_sci</a>
 <br><a href="https://x.com/rpinho_sci/status/2138796656908738836">Post</a> · 2027-01-01
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="arena-webdev-6-3"></a>
 <p><em>No still preview</em></p>
@@ -239,8 +259,6 @@ Independent runs: 64 at max effort, one point behind Claude Fable 5.2, about $6.
 <a href="https://artificialanalysis.ai">@Artificial Analysis</a>
 <br><a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="bug-hunt-bench"></a>
 <p><em>No still preview</em></p>
@@ -250,6 +268,8 @@ Independent runs: 64 at max effort, one point behind Claude Fable 5.2, about $6.
 @phuryn
 <br><a href="https://github.com/phuryn/bug-hunt-bench">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="clocktower-eval"></a>
 <p><em>No still preview</em></p>
@@ -268,8 +288,6 @@ A review test on 69 known open-source bugs: it caught 65.2% and 72.5% in two run
 @CodeRabbit
 <br><a href="https://www.coderabbit.ai/blog/gpt-6-3-astra-code-review">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lechmazur-nyt-connections"></a>
 <p><em>No still preview</em></p>
@@ -279,6 +297,8 @@ A review test on 69 known open-source bugs: it caught 65.2% and 72.5% in two run
 @Lech Mazur
 <br><a href="https://github.com/lechmazur/nyt-connections">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lechmazur-writing"></a>
 <p><em>No still preview</em></p>
@@ -297,8 +317,6 @@ The same prompt across models and harnesses, with runnable outputs side by side,
 @NAGI STUDIO
 <br><a href="https://github.com/nagi-studio/nagi-bench">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="pelecanus"></a>
 <p><em>No still preview</em></p>
@@ -308,6 +326,8 @@ A gallery of three.js “pelican riding a bicycle” scenes from many models, wi
 @niaonao
 <br><a href="https://github.com/niaonao/pelecanus">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="vals-ai-6-3"></a>
 <p><em>No still preview</em></p>
@@ -326,8 +346,6 @@ Code-migration benchmark cited in OpenAI's GPT-6.3 Astra launch post.<br>
 <a href="https://www.vals.ai">@ValsAI</a>
 <br><a href="https://www.vals.ai/benchmarks/code-migration-v1-1">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="xuyang_liu16-347759"></a>
 <a href="https://x.com/xuyang_liu16/status/2134307053619347759"><img src="https://pbs.twimg.com/media/HZ6Uy52agAAEXcG.png" width="240" alt="Astra leads an omni-modal video benchmark"></a><br>
@@ -337,6 +355,8 @@ On the authors' omni-modal video grounding and understanding benchmark, they say
 <a href="https://x.com/xuyang_liu16">@xuyang_liu16</a>
 <br><a href="https://x.com/xuyang_liu16/status/2134307053619347759">Post</a> · <a href="https://omnicompass.netlify.app">Demo</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hypeorhelp-990866"></a>
 <a href="https://x.com/hypeorhelp/status/2134774793580990866"><img src="https://pbs.twimg.com/amplify_video_thumb/2134774742062153729/img/GV-h4RyEGlV8cd4d.jpg" width="240" alt="Secret Santa as a Terminal-Bench follow-up"></a><br>
@@ -355,8 +375,6 @@ A 58-second Ludo match pitting GPT-6.3 Astra, Gemini Neon, Claude Opus 5.6, and 
 <a href="https://x.com/arslanchaos">@arslanchaos</a>
 <br><a href="https://x.com/arslanchaos/status/2135693145165692950">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="growthegy-135673"></a>
 <a href="https://x.com/growthegy/status/2135669923989135673"><img src="https://pbs.twimg.com/amplify_video_thumb/2135669817650946048/img/2ax6Fpb41hZMTJ2P.jpg" width="240" alt="12-month $10k store simulation: Astra vs Opus 5.6"></a><br>
@@ -366,6 +384,8 @@ A simulated 12-month e-commerce store run giving GPT-6.3 Astra Medium and Claude
 <a href="https://x.com/growthegy">@growthegy</a>
 <br><a href="https://x.com/growthegy/status/2135669923989135673">Post</a> · <a href="https://growthegy.com/">Demo</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="alexdelrosso-879089"></a>
 <a href="https://x.com/alexdelrosso/status/2135774375982879089"><img src="https://pbs.twimg.com/amplify_video_thumb/2135774287424319488/img/968VefaeAkn5Y_RI.jpg" width="240" alt="4-game chess match (low reasoning): Opus 5.6 vs Astra"></a><br>
@@ -384,8 +404,6 @@ An interactive Magic Tower benchmark testing whether GPT-6.3 Astra and GPT-6.2 S
 <a href="https://x.com/littlechan132">@littlechan132</a>
 <br><a href="https://x.com/littlechan132/status/2135826302523609328">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rickorphen-032301"></a>
 <a href="https://x.com/rickorphen/status/2135883175973032301"><img src="https://pbs.twimg.com/media/HaQubfxbYAAnaA-.jpg" width="240" alt="5-run HTML hourglass physics consistency: GPT-5.4-mini vs Astra"></a><br>
@@ -395,6 +413,8 @@ A five-run reliability test comparing HTML hourglass animations from GPT-5.4-min
 <a href="https://x.com/rickorphen">@rickorphen</a>
 <br><a href="https://x.com/rickorphen/status/2135883175973032301">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="Toinelab-048953"></a>
 <a href="https://x.com/Toinelab/status/2138297004552048953"><img src="https://pbs.twimg.com/media/HazBygtWcAAquUO.jpg" width="240" alt="A tiny Fashion-MNIST model from rotating chats"></a><br>
@@ -405,6 +425,15 @@ A Fashion-MNIST model the author trained by alternating scheduled chats among GP
 <br><a href="https://x.com/Toinelab/status/2138297004552048953">Post</a> · 2026-12-30
 </td>
 <td width="33%" valign="top">
+<a id="DenisMozhaysky-364647"></a>
+<a href="https://x.com/DenisMozhaysky/status/2138841668082364647"><img src="https://pbs.twimg.com/media/Ha6wrccasAAEsDp.jpg" width="240" alt="Repeated ideas in generated 3D scenes"></a><br>
+<b><a href="https://x.com/DenisMozhaysky/status/2138841668082364647">Repeated ideas in generated 3D scenes</a></b><br>
+An analysis of recurring 3D concepts, such as flying whales and lighthouses, across many independent GPT-6.3 Astra chats.<br>
+<sub>作者通过大量独立的 GPT-6.3 Astra 对话，统计空中鲸鱼、灯塔等重复出现的三维创意。</sub><br>
+<a href="https://x.com/DenisMozhaysky">@DenisMozhaysky</a>
+<br><a href="https://x.com/DenisMozhaysky/status/2138841668082364647">Post</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="DiffandTonic-117719"></a>
 <a href="https://x.com/DiffandTonic/status/2138760369766117719"><img src="https://pbs.twimg.com/media/Ha5nONGXMAAtHZ5.jpg" width="240" alt="An image classifier with no neural net"></a><br>
 <b><a href="https://x.com/DiffandTonic/status/2138760369766117719">An image classifier with no neural net</a></b><br>
@@ -412,6 +441,35 @@ GPT-6.3 Astra wrote an image classifier with no neural net that still learns fro
 <sub>GPT-6.3 Astra 写了一个没有神经网络、但仍从照片学习的图像分类器；作者复核了它在 ImageNet 上相对 AlexNet 和 ResNet-18 的结果。</sub><br>
 <a href="https://x.com/DiffandTonic">@DiffandTonic</a>
 <br><a href="https://x.com/DiffandTonic/status/2138760369766117719">Post</a> · 2027-01-01
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="colinsherl-651962"></a>
+<a href="https://x.com/colinsherl/status/2138998523647651962"><img src="https://pbs.twimg.com/media/Ha8_0hEbYAAQvg0.jpg" width="240" alt="Robot arm stops during a frying task"></a><br>
+<b><a href="https://x.com/colinsherl/status/2138998523647651962">Robot arm stops during a frying task</a></b><br>
+A test in which GPT-6.3 Astra controls a simulated robot arm and stops a frying task because the basket hangs at an angle.<br>
+<sub>测试中，GPT-6.3 Astra 操控模拟机械臂进行油炸，并因炸篮倾斜而停止操作。</sub><br>
+<a href="https://x.com/colinsherl">@colinsherl</a>
+<br><a href="https://x.com/colinsherl/status/2138998523647651962">Post</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
+<a id="Billanueba466-660052"></a>
+<a href="https://x.com/Billanueba466/status/2139091481201660052"><img src="https://pbs.twimg.com/media/Ha-ULQaWcAEHhCP.jpg" width="240" alt="Twelve agent harnesses compared"></a><br>
+<b><a href="https://x.com/Billanueba466/status/2139091481201660052">Twelve agent harnesses compared</a></b><br>
+A benchmark comparing twelve agent harnesses across Claude Opus 5.6, GPT-6.3 Astra and GLM-5.3-Flash by accuracy, time and estimated cost.<br>
+<sub>一项基准测试，比较十二种智能体框架搭配 Claude Opus 5.6、GPT-6.3 Astra 和 GLM-5.3-Flash 时的准确率、耗时和估算成本。</sub><br>
+<a href="https://x.com/Billanueba466">@Billanueba466</a>
+<br><a href="https://x.com/Billanueba466/status/2139091481201660052">Post</a> · 2027-01-02
+</td>
+<td width="33%" valign="top">
+<a id="aifreelancerco-694762"></a>
+<a href="https://x.com/aifreelancerco/status/2139067171011694762"><img src="https://pbs.twimg.com/amplify_video_thumb/2139066605082484736/img/0Y5kHpgcmtoyWQAQ.jpg" width="240" alt="Reasoning levels for a dancing Mickey Mouse"></a><br>
+<b><a href="https://x.com/aifreelancerco/status/2139067171011694762">Reasoning levels for a dancing Mickey Mouse</a></b><br>
+A test comparing GPT-6.3 Astra reasoning settings on the task of animating Mickey Mouse dancing in Blender.<br>
+<sub>测试 GPT-6.3 Astra 在不同推理强度下于 Blender 中制作米老鼠跳舞动画的效果。</sub><br>
+<a href="https://x.com/aifreelancerco">@aifreelancerco</a>
+<br><a href="https://x.com/aifreelancerco/status/2139067171011694762">Post</a> · 2027-01-02
 </td>
 </tr>
 </table>
