@@ -378,7 +378,7 @@ GPT-6.3 Astra 分析 OpenAI 内部协作视频剪辑工具 Cutroom 的演示视�
 作者只用代码建模并用 Three.js 渲染 3D 画面，因为有人不信，又做了个可操作的网站，附有演示链接。<br>
 <sub>The author modeled a 3D scene only in code, drew it with Three.js, then made an interactive website so doubters can try it; a demo is linked.</sub><br>
 <a href="https://x.com/korodesign">@korodesign</a>
-<br><a href="https://x.com/korodesign/status/2131712937610154175">原帖</a> · <a href="https://hand-lyart.vercel.app/">演示</a> · 2026-12-12
+<br><a href="https://x.com/korodesign/status/2131712937610154175">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
 <a id="yamachan-ai-log-783556"></a>
